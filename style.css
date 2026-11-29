@@ -116,3 +116,5 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
                       url("arduino-banner.png");
   }
 }
+
+.tile img.ready { position: absolute; inset: 0; height: 100%; width: 100%; }
