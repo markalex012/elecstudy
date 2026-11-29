@@ -36,3 +36,83 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 .group h2{background:linear-gradient(180deg,#f9f0ff,#e8d8f9);border-bottom:1px solid #ddd0ee}
 .side-group h2,.button{background:linear-gradient(160deg,#8045ad,#4a1e71)}
 .tile.new{border-color:#8e70b0;background:linear-gradient(145deg,#28536e,#13263f)}
+
+/* Compact study dashboard. */
+.layout {
+  grid-template-columns: minmax(0, 1fr) clamp(190px, 15.7vw, 265px);
+  gap: 6px;
+  padding: 4px;
+}
+.hero {
+  min-height: clamp(158px, 13vw, 224px);
+  border-radius: 14px;
+}
+.hero-copy { max-width: 48%; padding: 10px 14px; }
+.hero h1 { font-size: clamp(29px, 3.6vw, 61px); line-height: 1.06; }
+.catalog { margin-top: 8px; gap: 8px; }
+.group { border-radius: 18px; }
+.group h2 { padding: 4px 3px; line-height: 1.25; font-size: clamp(19px, 2.05vw, 33px); }
+.tiles { gap: 8px; padding: 10px; }
+.tile.new { min-height: 38px; width: 61%; box-shadow: inset 0 0 0 2px #aabbd84f, 0 2px 4px #170b3050; }
+.tile.new span { padding: 1px 5px; font-size: clamp(17px, 1.65vw, 25px); }
+.tile.new i { font-style: normal; margin-right: .5em; }
+.layout > aside {
+  gap: 10px;
+  min-height: calc(100vh - 8px);
+  align-content: start;
+  padding: 6px;
+  background:
+    radial-gradient(ellipse 105% 18% at 87% 105%, #d5b9ef 75%, transparent 77%),
+    radial-gradient(ellipse 110% 18% at 9% 105%, #e3cdf6 82%, #faf2ff 83%, transparent 85%),
+    linear-gradient(150deg, #ece1f8, #f4edfb 54%, #e6d7f6);
+}
+.brand { gap: 7px; padding: 9px 0 12px; font-size: clamp(24px, 2.4vw, 39px); }
+.brand img { width: clamp(37px, 3.4vw, 51px); height: auto; }
+.featured, .side-group summary, .youtube {
+  min-height: 54px;
+  padding: 7px;
+  border-radius: 13px;
+  background: linear-gradient(150deg, #fffaff, #eee5f9);
+  color: var(--ink);
+  box-shadow: inset 0 1px 0 white, 0 3px 6px #3c1b6b25;
+}
+.featured { position: relative; padding-left: 34px; }
+.featured strong { font-size: clamp(15px, 1.25vw, 21px); }
+.featured span { font-size: .73rem; }
+.featured i { position: absolute; top: 50%; left: 8px; transform: translateY(-50%); color: #7036a1; font: bold 38px/1 Arial; }
+.side-group summary, .youtube { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; font-weight: 800; font-size: clamp(14px, 1.28vw, 21px); }
+.side-group summary { list-style: none; padding-inline: 12px; }
+.side-group summary::-webkit-details-marker { display: none; }
+.side-group summary:focus-visible { outline: 3px solid var(--purple); outline-offset: -4px; }
+.side-icon { min-width: 32px; text-align: center; color: #7036a1; font-size: 1.35em; }
+.youtube { justify-content: flex-start; padding-inline: 12px; border: 1px solid var(--line); }
+.youtube:hover { background: #eadcf8; }
+.youtube span { margin: 0; color: white; }
+.paypal { margin-top: 4px; opacity: 1; font-size: .92rem; }
+@media (min-width: 1051px) { .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 740px) {
+  .layout { grid-template-columns: 1fr; padding: 6px; }
+  .layout > aside { min-height: 0; }
+  .hero-copy { max-width: 60%; }
+}
+
+.tile:has(img.ready) { aspect-ratio: 2.62; }
+.wide .tile:has(img.ready) { aspect-ratio: 5.55; }
+.tile img.ready { height: 100%; object-fit: fill; }
+.tile.new span { display: flex; align-items: center; gap: .4em; }
+.tile.new i { display: flex; margin: 0; }
+.tile.new svg { width: 1.85em; height: 1.3em; }
+.youtube { justify-content: center; }
+.youtube span { background: #c91522; font-size: 1rem; padding: 0 .6rem; }
+.paypal { box-shadow: inset 0 0 0 2px #ffffff55, 0 3px 6px #3c1b6b33; }
+
+.hero {
+  background: linear-gradient(270deg, #f1e9fa 1%, #f1e9fa 18%, #f1e9fa00 40%),
+              url("arduino-banner.png") left center / cover no-repeat #e5d7f3;
+}
+@media (max-width: 740px) {
+  .hero {
+    background-image: linear-gradient(270deg, #f1e9fa 0%, #f1e9fae8 32%, #f1e9fa00 82%),
+                      url("arduino-banner.png");
+  }
+}
