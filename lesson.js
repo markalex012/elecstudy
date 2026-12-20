@@ -8,6 +8,31 @@
   const params = new URLSearchParams(location.search);
   const requestedId = params.get("id") || "ch1";
 
+  const formatRichText = (text) => {
+    const frag = document.createDocumentFragment();
+    const re = /([A-Za-zεΔδ])_([A-Za-z0-9א-ת]+)(\*)?/g;
+    let last = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m.index > last) frag.append(document.createTextNode(text.slice(last, m.index)));
+      const span = document.createElement("span");
+      span.className = "math-inline";
+      span.append(document.createTextNode(m[1]));
+      const sub = document.createElement("sub");
+      sub.textContent = m[2];
+      span.append(sub);
+      if (m[3]) {
+        const sup = document.createElement("sup");
+        sup.textContent = m[3];
+        span.append(sup);
+      }
+      frag.append(span);
+      last = re.lastIndex;
+    }
+    if (last < text.length) frag.append(document.createTextNode(text.slice(last)));
+    return frag;
+  };
+
   const el = (tag, props = {}, children = []) => {
     const node = document.createElement(tag);
     for (const [k, v] of Object.entries(props)) {
@@ -18,7 +43,7 @@
     }
     for (const child of [].concat(children)) {
       if (child === null || child === undefined || child === false) continue;
-      node.append(typeof child === "string" ? document.createTextNode(child) : child);
+      node.append(typeof child === "string" ? formatRichText(child) : child);
     }
     return node;
   };
@@ -107,7 +132,9 @@
           sec.formulas.map((f) =>
             el("div", { className: "formula-box" }, [
               el("span", { className: "formula-label" }, f.label),
-              el("div", { className: "formula-eq" }, f.eq),
+              f.mathml
+                ? el("div", { className: "formula-eq", innerHTML: f.mathml })
+                : el("div", { className: "formula-eq" }, f.eq),
               f.note ? el("span", { className: "formula-note" }, f.note) : null
             ])
           )
