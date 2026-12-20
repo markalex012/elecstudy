@@ -38,13 +38,14 @@
     const icon = el("span", { className: "subpage-icon", innerHTML: ICONS[kind] || ICONS.lesson });
     const label = el("span", {}, item.label);
     if (item.url) {
+      const openNew = /^https?:\/\//i.test(item.url) || /\.(pdf|mp4|pptx?|docx?)(\?|$)/i.test(item.url);
       return el(
         "a",
         {
           className: cls,
           href: item.url,
-          target: "_blank",
-          rel: "noopener"
+          target: openNew ? "_blank" : null,
+          rel: openNew ? "noopener" : null
         },
         [icon, label]
       );

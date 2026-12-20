@@ -1,0 +1,264 @@
+/* ElecStudy — Reusable HTML Lesson & Lab Page Styles (pure white surface, purple .hero) */
+
+.lesson-shell {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.lesson-header {
+  display: grid;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  box-shadow: 0 2px 8px #39165e0d;
+}
+
+.lesson-header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lesson-header h2 {
+  margin: 0;
+  font-size: clamp(22px, 2.3vw, 34px);
+  line-height: 1.18;
+  color: var(--ink);
+}
+
+.lesson-lead {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #4b2b68;
+}
+
+.lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lesson-card {
+  display: grid;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  box-shadow: 0 2px 8px #39165e0d;
+}
+
+.lesson-card h3 {
+  margin: 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ece2f7;
+  font-size: clamp(1.1rem, 1.45vw, 1.32rem);
+  color: var(--ink);
+}
+
+.lesson-card p {
+  margin: 0;
+  line-height: 1.65;
+  font-size: 0.97rem;
+}
+
+.lesson-list {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 5px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+/* Formula Blocks */
+.formula-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px;
+}
+
+.formula-box {
+  display: grid;
+  gap: 4px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #d7c4ed;
+  background: #faf7fe;
+}
+
+.formula-label {
+  font-size: 0.82rem;
+  font-weight: 750;
+  color: #5d3285;
+}
+
+.formula-eq {
+  direction: ltr;
+  text-align: center;
+  font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+  font-size: 1.16rem;
+  font-weight: 700;
+  color: var(--ink);
+  padding: 4px 2px;
+}
+
+.formula-note {
+  font-size: 0.8rem;
+  color: #5b3b78;
+}
+
+/* Inline SVG Diagrams */
+.diagram-figure {
+  margin: 0;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #e2d5f2;
+  background: #ffffff;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.diagram-figure svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.diagram-figure figcaption {
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: #5b3480;
+  text-align: center;
+}
+
+/* Worked Examples (711001 Style) */
+.example-box {
+  border-radius: 14px;
+  border: 1px solid #d5c1ec;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.example-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 14px;
+  background: #f8f3fd;
+  border-bottom: 1px solid #e4d6f3;
+}
+
+.example-head strong {
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+.example-body {
+  padding: 12px 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.solution-details {
+  border-top: 1px solid #ebe1f6;
+  padding-top: 8px;
+}
+
+.solution-details > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: linear-gradient(155deg, #7d40aa, #4e1f76);
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.solution-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.solution-details > summary:hover {
+  filter: brightness(1.08);
+}
+
+.solution-steps {
+  margin: 10px 0 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.ltr-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92em;
+  background: #f5effb;
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+/* Lab Measurement Table */
+.lab-table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.lab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.lab-table th,
+.lab-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #ebe1f6;
+  text-align: start;
+}
+
+.lab-table th {
+  background: #f8f3fd;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.lab-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Bottom Prev / Next Navigation */
+.lesson-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .lesson-header,
+  .lesson-card {
+    padding: 12px 14px;
+  }
+}

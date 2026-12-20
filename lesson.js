@@ -1,0 +1,193 @@
+/* ElecStudy — Reusable HTML Lesson & Lab Renderer */
+
+(async function initLessonPage() {
+  const root = document.getElementById("lesson-root");
+  if (!root) return;
+
+  const dataUrl = root.dataset.lessons || "lessons.json";
+  const params = new URLSearchParams(location.search);
+  const requestedId = params.get("id") || "ch1";
+
+  const el = (tag, props = {}, children = []) => {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (v === null || v === undefined || v === false) continue;
+      if (k === "className") node.className = v;
+      else if (k === "innerHTML") node.innerHTML = v;
+      else node.setAttribute(k, v === true ? "" : String(v));
+    }
+    for (const child of [].concat(children)) {
+      if (child === null || child === undefined || child === false) continue;
+      node.append(typeof child === "string" ? document.createTextNode(child) : child);
+    }
+    return node;
+  };
+
+  let pack;
+  try {
+    const res = await fetch(dataUrl);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    pack = await res.json();
+  } catch (err) {
+    root.replaceChildren(
+      el("div", { className: "course-error", role: "alert" }, `לא ניתן לטעון את תוכן השיעור (${err.message}).`)
+    );
+    return;
+  }
+
+  const items = pack.items || [];
+  const idx = items.findIndex((x) => x.id === requestedId);
+  const lesson = idx >= 0 ? items[idx] : items[0];
+  if (!lesson) {
+    root.replaceChildren(el("div", { className: "course-error" }, "השיעור המבוקש לא נמצא."));
+    return;
+  }
+
+  document.title = `${lesson.title} | ${pack.courseTitle} | ElecStudy`;
+
+  const backHref = lesson.backHash ? `./${lesson.backHash}` : "./";
+
+  const header = el("header", { className: "lesson-header" }, [
+    el("div", { className: "lesson-header-top" }, [
+      el("nav", { className: "breadcrumbs", "aria-label": "מיקום באתר" }, [
+        el("a", { href: "../../" }, "ראשי"),
+        el("span", { className: "sep", "aria-hidden": "true" }, "/"),
+        el("a", { href: backHref }, pack.courseTitle),
+        el("span", { className: "sep", "aria-hidden": "true" }, "/"),
+        el("span", { "aria-current": "page" }, lesson.shortTitle || lesson.title)
+      ]),
+      el("div", { className: "course-meta" }, [
+        ...(lesson.badges || []).map((b) =>
+          el("span", { className: `meta-pill${b.accent ? " accent" : ""}` }, b.label)
+        )
+      ])
+    ]),
+    el("h2", {}, lesson.title),
+    lesson.lead ? el("p", { className: "lesson-lead" }, lesson.lead) : null,
+    el("div", { className: "lesson-actions" }, [
+      el("a", { className: "subpage-btn practice", href: backHref }, "→ חזרה לקטלוג הקורס"),
+      ...(lesson.links || []).map((lnk) =>
+        el(
+          "a",
+          {
+            className: `subpage-btn${lnk.kind ? " " + lnk.kind : ""}`,
+            href: lnk.url,
+            target: "_blank",
+            rel: "noopener"
+          },
+          lnk.label
+        )
+      )
+    ])
+  ]);
+
+  const bodyNodes = [];
+
+  /* Render theory / lab sections */
+  (lesson.sections || []).forEach((sec) => {
+    const children = [el("h3", {}, sec.heading)];
+
+    (sec.paragraphs || []).forEach((p) => children.push(el("p", {}, p)));
+
+    if (Array.isArray(sec.bullets) && sec.bullets.length) {
+      children.push(
+        el(
+          "ul",
+          { className: "lesson-list" },
+          sec.bullets.map((b) => el("li", {}, b))
+        )
+      );
+    }
+
+    if (Array.isArray(sec.formulas) && sec.formulas.length) {
+      children.push(
+        el(
+          "div",
+          { className: "formula-strip" },
+          sec.formulas.map((f) =>
+            el("div", { className: "formula-box" }, [
+              el("span", { className: "formula-label" }, f.label),
+              el("div", { className: "formula-eq" }, f.eq),
+              f.note ? el("span", { className: "formula-note" }, f.note) : null
+            ])
+          )
+        )
+      );
+    }
+
+    if (sec.svg) {
+      children.push(
+        el("figure", { className: "diagram-figure" }, [
+          el("div", { innerHTML: sec.svg }),
+          sec.caption ? el("figcaption", {}, sec.caption) : null
+        ])
+      );
+    }
+
+    if (sec.table && Array.isArray(sec.table.headers)) {
+      children.push(
+        el("div", { className: "lab-table-wrap" }, [
+          el("table", { className: "lab-table" }, [
+            el("thead", {}, [
+              el("tr", {}, sec.table.headers.map((h) => el("th", { scope: "col" }, h)))
+            ]),
+            el(
+              "tbody",
+              {},
+              (sec.table.rows || []).map((row) =>
+                el("tr", {}, row.map((cell) => el("td", {}, cell)))
+              )
+            )
+          ])
+        ])
+      );
+    }
+
+    bodyNodes.push(el("section", { className: "lesson-card" }, children));
+  });
+
+  /* Render worked examples */
+  if (Array.isArray(lesson.examples) && lesson.examples.length) {
+    const exCard = el("section", { className: "lesson-card" }, [
+      el("h3", {}, lesson.examplesHeading || "דוגמאות פתורות בסגנון שאלון 711001"),
+      ...lesson.examples.map((ex, i) =>
+        el("article", { className: "example-box" }, [
+          el("div", { className: "example-head" }, [
+            el("strong", {}, ex.title || `דוגמה ${i + 1}`),
+            ex.tag ? el("span", { className: "topic-badge" }, ex.tag) : null
+          ]),
+          el("div", { className: "example-body" }, [
+            el("p", {}, ex.problem),
+            el("details", { className: "solution-details" }, [
+              el("summary", {}, "הצג פתרון שלב אחר שלב"),
+              el(
+                "ol",
+                { className: "solution-steps" },
+                (ex.steps || []).map((st) => el("li", {}, st))
+              )
+            ])
+          ])
+        ])
+      )
+    ]);
+    bodyNodes.push(exCard);
+  }
+
+  /* Prev / Next navigation within same group (ch / lab / practice) */
+  const sameGroup = items.filter((x) => x.group === lesson.group);
+  const gIdx = sameGroup.findIndex((x) => x.id === lesson.id);
+  const prev = gIdx > 0 ? sameGroup[gIdx - 1] : null;
+  const next = gIdx >= 0 && gIdx < sameGroup.length - 1 ? sameGroup[gIdx + 1] : null;
+
+  const pager = el("nav", { className: "lesson-pager", "aria-label": "ניווט בין שיעורים" }, [
+    prev
+      ? el("a", { className: "subpage-btn", href: `lesson.html?id=${encodeURIComponent(prev.id)}` }, `→ הקודם: ${prev.shortTitle}`)
+      : el("span", {}),
+    el("a", { className: "subpage-btn practice", href: backHref }, "לכל פרקי הקורס"),
+    next
+      ? el("a", { className: "subpage-btn", href: `lesson.html?id=${encodeURIComponent(next.id)}` }, `הבא: ${next.shortTitle} ←`)
+      : el("span", {})
+  ]);
+
+  root.replaceChildren(header, ...bodyNodes, pager);
+})();
