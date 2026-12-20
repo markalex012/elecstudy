@@ -1,0 +1,329 @@
+{
+  "slug": "electricity",
+  "title": "מבוא להנדסת חשמל",
+  "subtitle": "תורת החשמל — מגמת הנדסת אלקטרוניקה ומחשבים (כיתה י״ג)",
+  "groupName": "נושאים בסיסיים",
+  "meta": [
+    { "label": "כיתה י״ג" },
+    { "label": "סמל 11.9001 · 112 שעות" },
+    { "label": "מעבדה 11.9011" },
+    { "label": "שאלון 711001", "accent": true }
+  ],
+  "officialDocs": [
+    {
+      "label": "תכנית לימודים 11.9001 (PDF)",
+      "url": "https://drive.google.com/file/d/19iL73H_IEHcyHaoFCJ378Luvi3I_kVz8/view?usp=sharing"
+    },
+    {
+      "label": "סילבוס מעבדה 11.9011 (PDF)",
+      "url": "https://drive.google.com/file/d/12yOKzjyyOqE7jAbEH4kWrMdotMZ1z7S7/view?usp=sharing"
+    },
+    {
+      "label": "נוסחאון 711001 (PDF)",
+      "url": "https://drive.google.com/file/d/1vaowJiTY64IhokHgWNMIzsBDNbjoggAL/view?usp=sharing"
+    },
+    {
+      "label": "מאגר הבחינות (bagmgr)",
+      "url": "https://meyda.education.gov.il/bagmgr/default.html#/",
+      "primary": true
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מקורות אנרגיה DC",
+      "hours": 6,
+      "items": [
+        { "label": "מקורות אנרגיה", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "1.1 מקור מתח אידאלי ומקור מתח מעשי.",
+        "1.2 מקור זרם אידאלי ומקור זרם מעשי.",
+        "1.3 התמרת מקור זרם למתח ולהיפך."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "מעגלים מעורבים DC",
+      "hours": 12,
+      "formulaPages": "עמ׳ 1",
+      "relatedLabs": "ניסויים 1–2",
+      "items": [
+        { "label": "מעגלים מעורבים", "kind": "lesson" },
+        { "label": "נגדים בטור ובמקביל", "kind": "video" },
+        { "label": "מקור ורשת נגדים", "kind": "video" },
+        { "label": "מקור ורשת נגדים המשך", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice", "full": true }
+      ],
+      "subtopics": [
+        "2.1 שימוש בחוקי קירכהוף בפתרון מעגלים חשמליים.",
+        "2.2 מחלק מתח טורי ומחלק זרם מקבילי.",
+        "2.3 פוטנציומטר כנגד משתנה וחיבורו כמחלק מתח במעגלים חשמליים.",
+        "2.4 מדידת התנגדות חשמלית בעזרת גשר וויטסטון.",
+        "2.5 חישוב זרמים, מתחים והספקים במעגלים חשמליים הכוללים נגד משתנה."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "שיטות ומשפטי רשת",
+      "hours": 26,
+      "formulaPages": "עמ׳ 2",
+      "relatedLabs": "ניסוי 3",
+      "items": [
+        { "label": "משפטי הרשת", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "3.1 המרת כוכב משולש.",
+        "3.2 שיטת זרמי חוגים.",
+        "3.3 שיטת מתחי צמתים.",
+        "3.4 המרה והזזת מקורות מתח וזרם.",
+        "3.5 משפט ההרכבה – לכל היותר שלושה מקורות אנרגיה.",
+        "3.6 משפט תבנין ונורטון.",
+        "3.7 תנאי להעברת הספק מרבי לעומס.",
+        "3.8 ניתוח רשתות בשיטת זרמי עניבות ומתחי צמתים – פתרון באמצעות מחשבון (עד 3X3)."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "אלקטרוסטטיקה וקיבול",
+      "hours": 8,
+      "formulaPages": "עמ׳ 3",
+      "items": [
+        { "label": "אלקטרוסטטיקה וקיבול", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "4.1 הגדרת המטען החשמלי.",
+        "4.2 חוק קולון – הגדרה.",
+        "4.3 תיאור שדה חשמלי וקווי השדה החשמלי.",
+        "4.4 הקשר בין שדה לפוטנציאל חשמלי.",
+        "4.5 הגדרת הקיבול.",
+        "4.6 קבל לוחות – תיאור, מבנה וחישוב קיבולו של קבל לוחות.",
+        "4.7 חיבור טורי, מקבילי ומעורב של קבלים ב-DC – קיבול שקול, מטענים, מתחים ואנרגיה."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "מספרים מרוכבים",
+      "hours": 6,
+      "items": [
+        { "label": "מספרים מרוכבים", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "5.1 ייצוג קרטזי וקוטבי (פולארי) של מספר מרוכב.",
+        "5.2 פעולות חשבון פשוטות בין מספרים מרוכבים: חיבור, חיסור, כפל וחילוק."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "מעגלי זרם חילופין (AC)",
+      "hours": 32,
+      "formulaPages": "עמ׳ 4–5",
+      "relatedLabs": "ניסויים 4–7",
+      "items": [
+        { "label": "מעגלי AC", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "6.1 עקרון פעולה של מחולל לזרם חילופין.",
+        "6.2 תיאור גרפי ומתמטי של אות הסינוס כולל חישובים רגעיים.",
+        "6.3 היגב השראותי וקיבולי.",
+        "6.4 חישוב עכבה, ערך מוחלט, זוויות, ערך ממשי וערך מדומה של עכבה.",
+        "6.5 מעגלים טוריים: חישובי זרם, מתח על כל רכיב ותיאור פאזורי.",
+        "6.6 מעגלים מקבילים: חישובי זרמים ותיאור פאזורי.",
+        "6.7 מעגלים מעורבים: חישובי זרמים ומתחים ותיאור פאזורי.",
+        "6.8 ניתוח רשת AC הכוללת 2 עניבות באמצעות מטריצות ודטרמיננטים."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "הספקים בזרם חילופין",
+      "hours": 10,
+      "formulaPages": "עמ׳ 6",
+      "items": [
+        { "label": "הספקים ב-AC", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "7.1 חישובי הספק במעגלים לזרם חילופין.",
+        "7.2 סרטוט משולש ההספקים."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "מעגלי תהודה",
+      "hours": 12,
+      "formulaPages": "עמ׳ 7",
+      "relatedLabs": "ניסוי 8",
+      "items": [
+        { "label": "מעגלי תהודה", "kind": "lesson", "full": true },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול 711001", "kind": "practice" }
+      ],
+      "subtopics": [
+        "8.1 מעגל תהודה טורי: זרם, מתח על כל רכיב ותיאור פאזורי.",
+        "8.2 מעגל תהודה מקבילי: זרמים ותיאור פאזורי.",
+        "8.3 תדר תהודה, גורם הטיב, רוחב פס ותדרי חצי הספק."
+      ]
+    }
+  ],
+  "labsCountLabel": "10",
+  "labsLead": "מעבדה במבוא להנדסת חשמל (סמל מקצוע 11.9011): 8 ניסויי חובה ו-2 ניסויי בחירה של המרצה. ניתן לבצע עד שני ניסויים מתוך העשרה בהדמייה.",
+  "labs": [
+    {
+      "title": "ניסוי 1 — מעגלי זרם ישר (נגדים)",
+      "chapterRef": "פרק 2",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "מדידת התנגדות שקולה, מתח וזרם על רכיבי המעגל.",
+        "התייחסות לשגיאות מדידה מוחלטת ויחסית."
+      ]
+    },
+    {
+      "title": "ניסוי 2 — חוקי קירכהוף",
+      "chapterRef": "פרק 2",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "בדיקת חוק המתחים של קירכהוף (KVL).",
+        "בדיקת חוק הזרמים של קירכהוף (KCL)."
+      ]
+    },
+    {
+      "title": "ניסוי 3 — משפטי רשת",
+      "chapterRef": "פרק 3",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "בדיקת משפט ההרכבה ומשפט תבנין.",
+        "בדיקת העברת הספק מרבי לעומס."
+      ]
+    },
+    {
+      "title": "ניסוי 4 — מעגל RL טורי ב-AC",
+      "chapterRef": "פרק 6",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "מדידת הזרם, זווית הפאזור והמתח על כל רכיב.",
+        "סרטוט תרשים פאזורי של מתחי המעגל."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — מעגל RC טורי",
+      "chapterRef": "פרק 6",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "מדידת הזרם, זווית הפאזור והמתח על כל רכיב.",
+        "סרטוט תרשים פאזורי של מתחי המעגל."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — מעגל RLC טורי",
+      "chapterRef": "פרק 6",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "מדידת הזרם, זווית פאזור הזרם ומתח על כל רכיב.",
+        "סרטוט תרשים פאזורי של מתחי המעגל."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — מעגל RLC מקבילי",
+      "chapterRef": "פרק 6",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "מדידת הזרם וזווית הפאזור בכל רכיב והזרם השקול.",
+        "סרטוט תרשים פאזורי של זרמי המעגל."
+      ]
+    },
+    {
+      "title": "ניסוי 8 — מעגל תהודה טורי",
+      "chapterRef": "פרק 8",
+      "items": [
+        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "הדמייה / דוח", "kind": "practice" }
+      ],
+      "tasks": [
+        "חישוב ומדידת תדר תהודה ותדרי חצי הספק.",
+        "סרטוט עקום תלות הזרם בתדר."
+      ]
+    },
+    {
+      "title": "ניסויים 9–10 — בחירת המרצה",
+      "items": [
+        { "label": "ניסוי 9", "kind": "lab" },
+        { "label": "ניסוי 10", "kind": "lab" }
+      ],
+      "tasks": [
+        "שני ניסויים נוספים באישור הפיקוח במשרד החינוך.",
+        "ניתן לבצע עד שני ניסויים מתוך העשרה בהדמייה."
+      ]
+    }
+  ],
+  "formulas": {
+    "lead": "נוסחאון רשמי במבוא להנדסת חשמל לכיתה י״ג (שאלון 711001, 7 עמודים).",
+    "pdfUrl": "https://drive.google.com/file/d/1vaowJiTY64IhokHgWNMIzsBDNbjoggAL/view?usp=sharing",
+    "pdfLabel": "פתיחת הנוסחאון המלא (PDF)",
+    "pages": [
+      { "page": 1, "title": "מחלק מתח ומחלק זרם", "summary": "חלוקת מתח בטור וחלוקת זרם במקביל עבור עכבות Z1, Z2.", "chapterRef": "פרק 2" },
+      { "page": 2, "title": "המרת כוכב–משולש (Y ↔ Δ)", "summary": "המרת עכבות מכוכב למשולש וממשולש לכוכב כולל סרטוט.", "chapterRef": "פרק 3" },
+      { "page": 3, "title": "קבל לוחות ואנרגיה", "summary": "קבוע דיאלקטרי ε0, קיבול C = εA/d, מטען Q ואנרגיה W.", "chapterRef": "פרק 4" },
+      { "page": 4, "title": "זרם חילופין והיגבים", "summary": "ערכים רגעיים ויעילים (Ieff, Ueff), זמן מחזור T, תדירות ω, והיגבים XL, XC.", "chapterRef": "פרק 6" },
+      { "page": 5, "title": "משולש העכבות", "summary": "עכבה Z = R ± jX, גודל |Z| ויחסי sin φ, cos φ, tg φ.", "chapterRef": "פרק 6" },
+      { "page": 6, "title": "הספקים ומשולש ההספקים", "summary": "הספק פעיל P, היגבי Q, מדומה S = P ± jQ ומשולש ההספקים.", "chapterRef": "פרק 7" },
+      { "page": 7, "title": "מעגל תהודה טורי ומקבילי", "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.", "chapterRef": "פרק 8" }
+    ]
+  },
+  "exams": {
+    "tabLabel": "בחינות גמר 711001",
+    "code": "711001",
+    "heading": "בחינות גמר משרד החינוך — שאלון 711001 (2012–2026)",
+    "lead": "כל 15 שאלוני הגמר הזמינים לפי שנים (שאלות מבוא להנדסת חשמל כלולות בשאלון 711001).",
+    "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
+    "portalLabel": "מאגר משרד החינוך (bagmgr)",
+    "items": [
+      { "year": 2026, "session": "אביב תשפ״ו", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2026/4/HEB/711001.pdf" },
+      { "year": 2025, "session": "אביב תשפ״ה", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2025/4/HEB/711001.pdf" },
+      { "year": 2024, "session": "אביב תשפ״ד", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2024/4/HEB/711001.pdf" },
+      { "year": 2023, "session": "אביב תשפ״ג", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2023/4/HEB/711001.pdf" },
+      { "year": 2022, "session": "אביב תשפ״ב", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2022/4/HEB/711001.pdf" },
+      { "year": 2021, "session": "אביב תשפ״א", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2021/4/HEB/711001.pdf" },
+      { "year": 2020, "session": "אביב תש״ף", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2020/4/HEB/711001.pdf" },
+      { "year": 2019, "session": "אביב תשע״ט", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2019/4/HEB/711001.pdf" },
+      { "year": 2018, "session": "אביב תשע״ח", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2018/4/HEB/711001.pdf" },
+      { "year": 2017, "session": "אביב תשע״ז", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2017/4/HEB/711001.pdf" },
+      { "year": 2016, "session": "אביב תשע״ו", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2016/4/HEB/711001.pdf" },
+      { "year": 2015, "session": "אביב תשע״ה", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2015/4/HEB/711001.pdf" },
+      { "year": 2014, "session": "אביב תשע״ד", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2014/4/HEB/711001.pdf" },
+      { "year": 2013, "session": "אביב תשע״ג", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2013/4/HEB/711001.pdf" },
+      { "year": 2012, "session": "אביב תשע״ב", "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2012/4/HEB/711001.pdf" }
+    ]
+  }
+}

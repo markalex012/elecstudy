@@ -1,0 +1,541 @@
+/* ElecStudy — Reusable Course Subpage Catalog (preserves homepage hero & sidebar) */
+
+.course-shell {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* Compact Course Title & Quick-Jump Bar */
+.course-bar {
+  display: grid;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, #fffaff, #eee3fa);
+  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c721c;
+}
+
+.course-bar-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 650;
+  color: #5b3180;
+}
+
+.breadcrumbs a {
+  text-decoration: underline;
+  text-decoration-color: #b592d6;
+  text-underline-offset: 3px;
+}
+
+.breadcrumbs a:hover {
+  color: var(--purple);
+}
+
+.breadcrumbs .sep {
+  opacity: 0.5;
+}
+
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #ffffffd9;
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.meta-pill.accent {
+  background: linear-gradient(150deg, #7e41ab, #51217a);
+  border-color: transparent;
+  color: #fff;
+}
+
+.course-bar-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.course-bar h2 {
+  margin: 0;
+  font-size: clamp(22px, 2.2vw, 32px);
+  line-height: 1.15;
+}
+
+.course-subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #4f2a70;
+  font-weight: 550;
+}
+
+/* Section Filter Tabs (single row, scrollable on mobile) */
+.tablist {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: inline proximity;
+  scrollbar-width: thin;
+  gap: 6px;
+  padding: 4px 2px 2px;
+  border-top: 1px solid #e2d3f2;
+}
+
+.tablist [role="tab"] {
+  position: relative;
+  flex: none;
+  scroll-snap-align: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #4f2b70;
+  font: inherit;
+  font-size: 0.94rem;
+  font-weight: 750;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.tablist [role="tab"]:hover {
+  background: #ffffff99;
+  color: var(--ink);
+}
+
+.tablist [role="tab"]:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: -2px;
+}
+
+.tablist [role="tab"][aria-selected="true"] {
+  background: #fff;
+  border-color: var(--line);
+  color: var(--ink);
+  box-shadow: 0 2px 5px #3c1b6b14;
+}
+
+.tablist [role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 10px 0;
+  border-block-end: 3px solid var(--purple);
+}
+
+.tab-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #e6d8f5;
+  color: var(--ink);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.tablist [role="tab"][aria-selected="true"] .tab-count {
+  background: var(--purple);
+  color: #fff;
+}
+
+/* Panels container (no padding/border on [role="tabpanel"] itself for hidden="until-found") */
+.course-panels {
+  display: grid;
+}
+
+.course-panels > [role="tabpanel"] {
+  grid-area: 1 / 1;
+}
+
+.panel-body {
+  display: grid;
+  gap: 10px;
+}
+
+/* 3-Column Subpage Catalog Grid (mirrors homepage .catalog) */
+.topic-catalog {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  align-items: start;
+}
+
+.topic-card {
+  display: grid;
+  align-content: start;
+  background: linear-gradient(160deg, #fffaff, #eee3fa);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c7223;
+  overflow: hidden;
+}
+
+.topic-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 11px;
+  background: linear-gradient(180deg, #f9f0ff, #e8d8f9);
+  border-bottom: 1px solid #ddd0ee;
+}
+
+.topic-card-head h3 {
+  margin: 0;
+  font-size: clamp(1rem, 1.2vw, 1.16rem);
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.topic-badge {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #d5c1ec;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #55267d;
+  white-space: nowrap;
+}
+
+.topic-card-body {
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+/* Color-Coded Subpage Pill Buttons (Presentation / Video / Practice / PDF) */
+.subpage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.subpage-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  border: 1px solid #c3d5f5;
+  background: linear-gradient(180deg, #eef4ff, #dfebff);
+  color: #1f2e52;
+  font-size: 0.88rem;
+  font-weight: 750;
+  text-align: center;
+  line-height: 1.22;
+  box-shadow: 0 2px 4px #2c165014;
+  transition: transform 0.14s, filter 0.14s;
+}
+
+.subpage-btn.full {
+  grid-column: 1 / -1;
+}
+
+.subpage-btn.video {
+  border-color: #f0ccb0;
+  background: linear-gradient(180deg, #fff5ec, #fde7d4);
+  color: #4f2a14;
+}
+
+.subpage-btn.practice {
+  border-color: #d2bce9;
+  background: linear-gradient(180deg, #f8f0ff, #eadbfa);
+  color: var(--ink);
+}
+
+.subpage-btn.pdf {
+  border-color: #7c45ad;
+  background: linear-gradient(155deg, #7d40aa, #4e1f76);
+  color: #fff;
+}
+
+a.subpage-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.97);
+}
+
+a.subpage-btn.pdf:hover {
+  filter: brightness(1.1);
+}
+
+.subpage-btn.pending {
+  border-style: dashed;
+  opacity: 0.78;
+}
+
+.subpage-icon {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+}
+
+.subpage-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Compact Collapsible MoE Syllabus Inside Each Card */
+.syllabus-fold {
+  border-top: 1px solid #e7dbf4;
+  padding-top: 6px;
+}
+
+.syllabus-fold > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 750;
+  color: #5b3180;
+  padding: 2px 4px;
+  border-radius: 6px;
+}
+
+.syllabus-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.syllabus-fold > summary:hover {
+  background: #efe3fb;
+}
+
+.syllabus-fold > summary::after {
+  content: "▾";
+  font-size: 0.9rem;
+  rotate: 90deg;
+}
+
+.syllabus-fold[open] > summary::after {
+  rotate: 0deg;
+}
+
+.syllabus-list {
+  margin: 6px 0 2px;
+  padding-inline-start: 18px;
+  font-size: 0.83rem;
+  line-height: 1.4;
+  display: grid;
+  gap: 3px;
+  color: #3f205b;
+}
+
+.card-cross-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.cross-chip {
+  padding: 3px 8px;
+  border-radius: 8px;
+  border: 1px solid #ceb9e8;
+  background: #fff;
+  color: #4d2273;
+  font: inherit;
+  font-size: 0.77rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.cross-chip:hover {
+  background: #ede0fa;
+}
+
+/* Section Container Cards (for Docs, Formulas, Exams) */
+.section-card {
+  background: linear-gradient(160deg, #fffaff, #eee3fa);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c7223;
+  overflow: hidden;
+}
+
+.section-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 14px;
+  background: linear-gradient(180deg, #f9f0ff, #e8d8f9);
+  border-bottom: 1px solid #ddd0ee;
+}
+
+.section-card-head h3 {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+}
+
+.section-card-body {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.section-lead {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4f2a70;
+}
+
+/* Dedicated 711001 Exams Grid by Year */
+.exams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  gap: 8px;
+}
+
+.exam-card {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: 0 2px 5px #3c1b6b12;
+}
+
+.exam-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.exam-year {
+  font-size: 1.15rem;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.exam-session {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #5e3485;
+}
+
+.exam-actions {
+  display: grid;
+  gap: 5px;
+}
+
+.exam-actions .subpage-btn {
+  min-height: 36px;
+  padding: 5px 8px;
+  font-size: 0.83rem;
+}
+
+/* Formula Sheet Map Grid */
+.formula-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.formula-card {
+  display: grid;
+  gap: 5px;
+  align-content: start;
+  padding: 11px 13px;
+  border-radius: 13px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.formula-page {
+  font-size: 0.78rem;
+  font-weight: 850;
+  color: var(--purple);
+}
+
+.formula-card h4 {
+  margin: 0;
+  font-size: 0.96rem;
+}
+
+.formula-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #4f2d6e;
+}
+
+.docs-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px;
+}
+
+.course-loading,
+.course-error {
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  font-weight: 650;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .syllabus-fold > summary::after {
+    transition: rotate 0.18s ease;
+  }
+}
+
+@media (max-width: 1050px) {
+  .topic-catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tablist [role="tab"] {
+    padding: 6px 10px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .topic-catalog {
+    grid-template-columns: 1fr;
+  }
+  .course-bar {
+    padding: 10px 12px;
+  }
+}
