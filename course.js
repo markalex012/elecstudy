@@ -38,19 +38,18 @@
     const icon = el("span", { className: "subpage-icon", innerHTML: ICONS[kind] || ICONS.lesson });
     const label = el("span", {}, item.label);
     if (item.url) {
-      const external = /^https?:\/\//i.test(item.url);
       return el(
         "a",
         {
           className: cls,
           href: item.url,
-          target: external ? "_blank" : null,
-          rel: external ? "noopener" : null
+          target: "_blank",
+          rel: "noopener"
         },
         [icon, label]
       );
     }
-    return el("span", { className: cls, title: "יתווסף בהמשך" }, [icon, label]);
+    return el("span", { className: cls, title: "חומר חסר — יתווסף בהמשך" }, [icon, label]);
   };
 
   let course;
@@ -206,9 +205,12 @@
       el(
         "div",
         { className: "course-meta" },
-        (course.meta || []).map((m) =>
-          el("span", { className: `meta-pill${m.accent ? " accent" : ""}` }, m.label)
-        )
+        [
+          ...(course.meta || []).map((m) =>
+            el("span", { className: `meta-pill${m.accent ? " accent" : ""}` }, m.label)
+          ),
+          el("span", { className: "legend-pending" }, "חסר / להשלמה")
+        ]
       )
     ]),
     el("div", { className: "course-bar-head" }, [
@@ -283,11 +285,20 @@
   }
 
   function renderLabsCatalog(data, goTab) {
-    const intro = data.labsLead
-      ? el("section", { className: "section-card" }, [
-          el("div", { className: "section-card-body" }, [el("p", { className: "section-lead" }, data.labsLead)])
-        ])
-      : null;
+    const intro =
+      data.labsLead || data.labsBooklet
+        ? el("section", { className: "section-card" }, [
+            el("div", { className: "section-card-head" }, [
+              el("h3", {}, "מעבדה במבוא להנדסת חשמל (11.9011)"),
+              data.labsBooklet
+                ? makeTileBtn({ label: data.labsBooklet.label, url: data.labsBooklet.url, kind: "pdf" })
+                : null
+            ]),
+            data.labsLead
+              ? el("div", { className: "section-card-body" }, [el("p", { className: "section-lead" }, data.labsLead)])
+              : null
+          ])
+        : null;
 
     const grid = el(
       "div",
@@ -372,12 +383,19 @@
   }
 
   function renderExamsCatalog(exams) {
+    const headActions = [
+      exams.collectionUrl
+        ? makeTileBtn({ label: exams.collectionLabel || "אוסף שאלות (PDF)", url: exams.collectionUrl, kind: "lesson" })
+        : null,
+      exams.portalUrl
+        ? makeTileBtn({ label: exams.portalLabel || "מאגר משרד החינוך (bagmgr)", url: exams.portalUrl, kind: "pdf" })
+        : null
+    ].filter(Boolean);
+
     const card = el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
         el("h3", {}, exams.heading || "מאגר בחינות גמר לפי שנים"),
-        exams.portalUrl
-          ? makeTileBtn({ label: exams.portalLabel || "מאגר משרד החינוך (bagmgr)", url: exams.portalUrl, kind: "pdf" })
-          : null
+        headActions.length ? el("div", { className: "section-head-actions" }, headActions) : null
       ]),
       el("div", { className: "section-card-body" }, [
         exams.lead ? el("p", { className: "section-lead" }, exams.lead) : null,
