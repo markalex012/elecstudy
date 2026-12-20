@@ -34,7 +34,8 @@
       "title": "מקורות אנרגיה DC",
       "hours": 6,
       "items": [
-        { "label": "מקורות אנרגיה (מצגת)", "kind": "lesson", "full": true, "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch1" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf" },
         { "label": "סרטוני הסבר", "kind": "video" },
         { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
       ],
@@ -51,11 +52,12 @@
       "formulaPages": "עמ׳ 1",
       "relatedLabs": "ניסויים 1–2",
       "items": [
-        { "label": "מעגלים מעורבים (מצגת)", "kind": "lesson", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch2" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf" },
         { "label": "נגדים בטור ובמקביל", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4" },
         { "label": "מקור ורשת נגדים", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source1.mp4" },
         { "label": "מקור ורשת נגדים המשך", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "full": true, "url": "../../materials/electricity/practice-dc-exams.pdf" }
+        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
       ],
       "subtopics": [
         "2.1 שימוש בחוקי קירכהוף בפתרון מעגלים חשמליים.",
@@ -72,7 +74,8 @@
       "formulaPages": "עמ׳ 2",
       "relatedLabs": "ניסוי 3",
       "items": [
-        { "label": "משפטי הרשת (מצגת)", "kind": "lesson", "full": true, "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch3" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf" },
         { "label": "סרטוני הסבר", "kind": "video" },
         { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
       ],
@@ -93,7 +96,8 @@
       "hours": 8,
       "formulaPages": "עמ׳ 3",
       "items": [
-        { "label": "אלקטרוסטטיקה וקיבול (מצגת)", "kind": "lesson", "full": true, "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch4" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf" },
         { "label": "סרטוני הסבר", "kind": "video" },
         { "label": "סיכום קבלים (PDF)", "kind": "practice", "url": "../../materials/electricity/summary-capacitors.pdf" }
       ],
@@ -112,9 +116,10 @@
       "title": "מספרים מרוכבים",
       "hours": 6,
       "items": [
-        { "label": "מספרים מרוכבים (מצגת)", "kind": "lesson", "full": true, "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch5" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf" },
         { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול מספרים מרוכבים", "kind": "practice" }
+        { "label": "תרגול פתור (פרק 5)", "kind": "practice", "url": "lesson.html?id=practice5" }
       ],
       "subtopics": [
         "5.1 ייצוג קרטזי וקוטבי (פולארי) של מספר מרוכב.",
@@ -128,10 +133,11 @@
       "formulaPages": "עמ׳ 4–5",
       "relatedLabs": "ניסויים 4–7",
       "items": [
-        { "label": "מעגלי AC (מצגת)", "kind": "lesson", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch6" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf" },
         { "label": "סיכום RL / RC / RLC", "kind": "lesson", "url": "../../materials/electricity/summary-ac-rlc.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" }
+        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
+        { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
         "6.1 עקרון פעולה של מחולל לזרם חילופין.",
@@ -150,10 +156,11 @@
       "hours": 10,
       "formulaPages": "עמ׳ 6",
       "items": [
-        { "label": "הספקים ב-AC (מצגת)", "kind": "lesson", "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch7" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf" },
         { "label": "סיכום הספקים P, Q, S", "kind": "lesson", "url": "../../materials/electricity/summary-ac-power.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" }
+        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
+        { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
         "7.1 חישובי הספק במעגלים לזרם חילופין.",
@@ -167,10 +174,11 @@
       "formulaPages": "עמ׳ 7",
       "relatedLabs": "ניסוי 8",
       "items": [
-        { "label": "מעגלי תהודה (מצגת)", "kind": "lesson", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch8" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf" },
         { "label": "סיכום תהודה (PDF)", "kind": "lesson", "url": "../../materials/electricity/summary-resonance.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" }
+        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
+        { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
         "8.1 מעגל תהודה טורי: זרם, מתח על כל רכיב ותיאור פאזורי.",
@@ -190,7 +198,7 @@
       "title": "ניסוי 1 — מעגלי זרם ישר (נגדים)",
       "chapterRef": "פרק 2",
       "items": [
-        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab1" },
         { "label": "הדמייה / דוח", "kind": "practice" }
       ],
       "tasks": [
@@ -202,7 +210,7 @@
       "title": "ניסוי 2 — חוקי קירכהוף",
       "chapterRef": "פרק 2",
       "items": [
-        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab2" },
         { "label": "הדמייה / דוח", "kind": "practice" }
       ],
       "tasks": [
@@ -214,7 +222,7 @@
       "title": "ניסוי 3 — משפטי רשת",
       "chapterRef": "פרק 3",
       "items": [
-        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab3" },
         { "label": "הדמייה / דוח", "kind": "practice" }
       ],
       "tasks": [
@@ -226,7 +234,7 @@
       "title": "ניסוי 4 — מעגל RL טורי ב-AC",
       "chapterRef": "פרק 6",
       "items": [
-        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab4" },
         { "label": "הדמייה / דוח", "kind": "practice" }
       ],
       "tasks": [
@@ -262,7 +270,7 @@
       "title": "ניסוי 7 — מעגל RLC מקבילי",
       "chapterRef": "פרק 6",
       "items": [
-        { "label": "דף הנחיות", "kind": "lab" },
+        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab7" },
         { "label": "הדמייה / דוח", "kind": "practice" }
       ],
       "tasks": [
@@ -285,8 +293,8 @@
     {
       "title": "ניסויים 9–10 — בחירת המרצה",
       "items": [
-        { "label": "ניסוי 9", "kind": "lab" },
-        { "label": "ניסוי 10", "kind": "lab" }
+        { "label": "ניסוי 9 (הדמייה)", "kind": "lab", "url": "lesson.html?id=lab9" },
+        { "label": "ניסוי 10 (תהודה מקבילית)", "kind": "lab", "url": "lesson.html?id=lab10" }
       ],
       "tasks": [
         "שני ניסויים נוספים באישור הפיקוח במשרד החינוך.",

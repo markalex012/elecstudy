@@ -13,8 +13,8 @@
   padding: 12px 16px;
   border-radius: 18px;
   border: 1px solid var(--line);
-  background: linear-gradient(160deg, #fffaff, #eee3fa);
-  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c721c;
+  background: #ffffff;
+  box-shadow: 0 2px 8px #39165e0d;
 }
 
 .course-bar-top {
@@ -176,6 +176,13 @@
 
 .course-panels > [role="tabpanel"] {
   grid-area: 1 / 1;
+  position: relative;
+  z-index: 1;
+}
+
+.course-panels > [role="tabpanel"][hidden] {
+  pointer-events: none;
+  z-index: -1;
 }
 
 .panel-body {
@@ -194,10 +201,10 @@
 .topic-card {
   display: grid;
   align-content: start;
-  background: linear-gradient(160deg, #fffaff, #eee3fa);
+  background: #ffffff;
   border: 1px solid var(--line);
   border-radius: 18px;
-  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c7223;
+  box-shadow: 0 2px 8px #39165e0d;
   overflow: hidden;
 }
 
@@ -207,8 +214,8 @@
   justify-content: space-between;
   gap: 6px;
   padding: 7px 11px;
-  background: linear-gradient(180deg, #f9f0ff, #e8d8f9);
-  border-bottom: 1px solid #ddd0ee;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
 }
 
 .topic-card-head h3 {
@@ -412,10 +419,10 @@ a.subpage-btn.pdf:hover {
 
 /* Section Container Cards (for Docs, Formulas, Exams) */
 .section-card {
-  background: linear-gradient(160deg, #fffaff, #eee3fa);
+  background: #ffffff;
   border: 1px solid var(--line);
   border-radius: 18px;
-  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #421c7223;
+  box-shadow: 0 2px 8px #39165e0d;
   overflow: hidden;
 }
 
@@ -426,8 +433,8 @@ a.subpage-btn.pdf:hover {
   justify-content: space-between;
   gap: 8px;
   padding: 9px 14px;
-  background: linear-gradient(180deg, #f9f0ff, #e8d8f9);
-  border-bottom: 1px solid #ddd0ee;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
 }
 
 .section-card-head h3 {

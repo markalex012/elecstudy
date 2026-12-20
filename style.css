@@ -117,4 +117,13 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   }
 }
 
+/* Clean pure white #ffffff site-wide surface (only .hero keeps the purple banner). */
+:root { --paper: #ffffff; --line: #ded1ed; }
+body { background: #ffffff; }
+.layout > aside { background: #ffffff; border-color: var(--line); box-shadow: 0 2px 10px #39165e0d; }
+.group, .side-group, .topic { background: #ffffff; border-color: var(--line); box-shadow: 0 2px 8px #39165e0d; }
+.group h2 { background: #ffffff; border-bottom: 1px solid var(--line); }
+.featured, .side-group summary, .youtube { background: #ffffff; border: 1px solid var(--line); box-shadow: 0 2px 5px #39165e10; }
+.side-group a:hover, .featured:hover, .youtube:hover { background: #f5effb; }
+
 .tile img.ready { position: absolute; inset: 0; height: 100%; width: 100%; }
