@@ -208,6 +208,14 @@
   overflow: hidden;
 }
 
+.topic-card.full-span {
+  grid-column: 1 / -1;
+}
+
+.topic-card.full-span .subpage-grid {
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+}
+
 .topic-card-head {
   display: flex;
   align-items: center;

@@ -268,10 +268,14 @@
               ])
             : null;
 
-        return el("article", { className: "topic-card" }, [
+        return el("article", { className: ch.fullWidth ? "topic-card full-span" : "topic-card" }, [
           el("div", { className: "topic-card-head" }, [
             el("h3", {}, `${ch.number}. ${ch.title}`),
-            ch.hours ? el("span", { className: "topic-badge" }, `${ch.hours} שעות`) : null
+            ch.hours
+              ? el("span", { className: "topic-badge" }, `${ch.hours} שעות`)
+              : ch.badge
+                ? el("span", { className: "topic-badge" }, ch.badge)
+                : null
           ]),
           el("div", { className: "topic-card-body" }, [
             subpages,

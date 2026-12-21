@@ -30,6 +30,25 @@
   ],
   "chapters": [
     {
+      "number": 0,
+      "title": "נושאים בסיסיים — זרם, מתח, התנגדות ומוליכות",
+      "badge": "יסודות",
+      "fullWidth": true,
+      "items": [
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch0" },
+        { "label": "סיכום יסודות DC (PDF)", "kind": "pdf", "url": "../../materials/electricity/summary-dc-base.pdf" },
+        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" },
+        { "label": "סרטוני הסבר", "kind": "video" }
+      ],
+      "subtopics": [
+        "0.1 זרם חשמלי (I = Q/t) ויחידות מידה.",
+        "0.2 מתח חשמלי והפרש פוטנציאלים (U = W/Q).",
+        "0.3 התנגדות חשמלית של מוליך (R = ρ·ℓ/A) ותלות בטמפרטורה.",
+        "0.4 מוליכות חשמלית (G = 1/R) ומוליכות סגולית.",
+        "0.5 חוק אוהם, הספק ואנרגיה בזרם ישר."
+      ]
+    },
+    {
       "number": 1,
       "title": "מקורות אנרגיה DC",
       "hours": 6,
@@ -113,77 +132,95 @@
     },
     {
       "number": 5,
-      "title": "מספרים מרוכבים",
-      "hours": 6,
+      "title": "אלקטרומגנטיות והשראות",
+      "badge": "השלמה",
       "items": [
         { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch5" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf" },
+        { "label": "השראות וסלילים (PDF)", "kind": "pdf", "url": "../../materials/electricity/summary-inductance.pdf" },
         { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול פתור (פרק 5)", "kind": "practice", "url": "lesson.html?id=practice5" }
+        { "label": "מעגלים מגנטיים (PDF)", "kind": "practice", "url": "../../materials/electricity/summary-magnetic-circuits.pdf" }
       ],
       "subtopics": [
-        "5.1 ייצוג קרטזי וקוטבי (פולארי) של מספר מרוכב.",
-        "5.2 פעולות חשבון פשוטות בין מספרים מרוכבים: חיבור, חיסור, כפל וחילוק."
+        "5.1 שדה מגנטי סביב מוליך נושא זרם וסליל (סולנואיד).",
+        "5.2 שטף מגנטי (Φ) וצפיפות שטף מגנטי (B = Φ/A).",
+        "5.3 חוק פאראדיי וחוק לנץ — כא״מ מושרה.",
+        "5.4 השראות עצמית (L) של סליל וחדירות מגנטית.",
+        "5.5 חיבור טורי ומקבילי של סלילים ואנרגיה אגורה (W = ½·L·I²)."
       ]
     },
     {
       "number": 6,
+      "title": "מספרים מרוכבים",
+      "hours": 6,
+      "items": [
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch6" },
+        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf" },
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול פתור (פרק 6)", "kind": "practice", "url": "lesson.html?id=practice6" }
+      ],
+      "subtopics": [
+        "6.1 ייצוג קרטזי וקוטבי (פולארי) של מספר מרוכב.",
+        "6.2 פעולות חשבון פשוטות בין מספרים מרוכבים: חיבור, חיסור, כפל וחילוק."
+      ]
+    },
+    {
+      "number": 7,
       "title": "מעגלי זרם חילופין (AC)",
       "hours": 32,
       "formulaPages": "עמ׳ 4–5",
       "relatedLabs": "ניסויים 4–7",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch6" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch7" },
         { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf" },
         { "label": "סיכום RL / RC / RLC", "kind": "lesson", "url": "../../materials/electricity/summary-ac-rlc.pdf" },
         { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
         { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
-        "6.1 עקרון פעולה של מחולל לזרם חילופין.",
-        "6.2 תיאור גרפי ומתמטי של אות הסינוס כולל חישובים רגעיים.",
-        "6.3 היגב השראותי וקיבולי.",
-        "6.4 חישוב עכבה, ערך מוחלט, זוויות, ערך ממשי וערך מדומה של עכבה.",
-        "6.5 מעגלים טוריים: חישובי זרם, מתח על כל רכיב ותיאור פאזורי.",
-        "6.6 מעגלים מקבילים: חישובי זרמים ותיאור פאזורי.",
-        "6.7 מעגלים מעורבים: חישובי זרמים ומתחים ותיאור פאזורי.",
-        "6.8 ניתוח רשת AC הכוללת 2 עניבות באמצעות מטריצות ודטרמיננטים."
+        "7.1 עקרון פעולה של מחולל לזרם חילופין.",
+        "7.2 תיאור גרפי ומתמטי של אות הסינוס כולל חישובים רגעיים.",
+        "7.3 היגב השראותי וקיבולי.",
+        "7.4 חישוב עכבה, ערך מוחלט, זוויות, ערך ממשי וערך מדומה של עכבה.",
+        "7.5 מעגלים טוריים: חישובי זרם, מתח על כל רכיב ותיאור פאזורי.",
+        "7.6 מעגלים מקבילים: חישובי זרמים ותיאור פאזורי.",
+        "7.7 מעגלים מעורבים: חישובי זרמים ומתחים ותיאור פאזורי.",
+        "7.8 ניתוח רשת AC הכוללת 2 עניבות באמצעות מטריצות ודטרמיננטים."
       ]
     },
     {
-      "number": 7,
+      "number": 8,
       "title": "הספקים בזרם חילופין",
       "hours": 10,
       "formulaPages": "עמ׳ 6",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch7" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch8" },
         { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf" },
         { "label": "סיכום הספקים P, Q, S", "kind": "lesson", "url": "../../materials/electricity/summary-ac-power.pdf" },
         { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
         { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
-        "7.1 חישובי הספק במעגלים לזרם חילופין.",
-        "7.2 סרטוט משולש ההספקים."
+        "8.1 חישובי הספק במעגלים לזרם חילופין.",
+        "8.2 סרטוט משולש ההספקים."
       ]
     },
     {
-      "number": 8,
+      "number": 9,
       "title": "מעגלי תהודה",
       "hours": 12,
       "formulaPages": "עמ׳ 7",
       "relatedLabs": "ניסוי 8",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch8" },
+        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch9" },
         { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf" },
         { "label": "סיכום תהודה (PDF)", "kind": "lesson", "url": "../../materials/electricity/summary-resonance.pdf" },
         { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
         { "label": "סרטוני הסבר", "kind": "video", "full": true }
       ],
       "subtopics": [
-        "8.1 מעגל תהודה טורי: זרם, מתח על כל רכיב ותיאור פאזורי.",
-        "8.2 מעגל תהודה מקבילי: זרמים ותיאור פאזורי.",
-        "8.3 תדר תהודה, גורם הטיב, רוחב פס ותדרי חצי הספק."
+        "9.1 מעגל תהודה טורי: זרם, מתח על כל רכיב ותיאור פאזורי.",
+        "9.2 מעגל תהודה מקבילי: זרמים ותיאור פאזורי.",
+        "9.3 תדר תהודה, גורם הטיב, רוחב פס ותדרי חצי הספק."
       ]
     }
   ],
@@ -232,7 +269,7 @@
     },
     {
       "title": "ניסוי 4 — מעגל RL טורי ב-AC",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 7",
       "items": [
         { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab4" },
         { "label": "הדמייה / דוח", "kind": "practice" }
@@ -244,7 +281,7 @@
     },
     {
       "title": "ניסוי 5 — מעגל RC טורי",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 7",
       "items": [
         { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-05-rc-ac.pdf" },
         { "label": "הדמייה / דוח", "kind": "practice" }
@@ -256,7 +293,7 @@
     },
     {
       "title": "ניסוי 6 — מעגל RLC טורי",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 7",
       "items": [
         { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-06-rlc-ac.pdf" },
         { "label": "הדמייה / דוח", "kind": "practice" }
@@ -268,7 +305,7 @@
     },
     {
       "title": "ניסוי 7 — מעגל RLC מקבילי",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 7",
       "items": [
         { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab7" },
         { "label": "הדמייה / דוח", "kind": "practice" }
@@ -280,7 +317,7 @@
     },
     {
       "title": "ניסוי 8 — מעגל תהודה טורי",
-      "chapterRef": "פרק 8",
+      "chapterRef": "פרק 9",
       "items": [
         { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-08-resonance-series.pdf" },
         { "label": "הדמייה / דוח", "kind": "practice" }
@@ -310,10 +347,10 @@
       { "page": 1, "title": "מחלק מתח ומחלק זרם", "summary": "חלוקת מתח בטור וחלוקת זרם במקביל עבור עכבות Z1, Z2.", "chapterRef": "פרק 2" },
       { "page": 2, "title": "המרת כוכב–משולש (Y ↔ Δ)", "summary": "המרת עכבות מכוכב למשולש וממשולש לכוכב כולל סרטוט.", "chapterRef": "פרק 3" },
       { "page": 3, "title": "קבל לוחות ואנרגיה", "summary": "קבוע דיאלקטרי ε0, קיבול C = εA/d, מטען Q ואנרגיה W.", "chapterRef": "פרק 4" },
-      { "page": 4, "title": "זרם חילופין והיגבים", "summary": "ערכים רגעיים ויעילים (Ieff, Ueff), זמן מחזור T, תדירות ω, והיגבים XL, XC.", "chapterRef": "פרק 6" },
-      { "page": 5, "title": "משולש העכבות", "summary": "עכבה Z = R ± jX, גודל |Z| ויחסי sin φ, cos φ, tg φ.", "chapterRef": "פרק 6" },
-      { "page": 6, "title": "הספקים ומשולש ההספקים", "summary": "הספק פעיל P, היגבי Q, מדומה S = P ± jQ ומשולש ההספקים.", "chapterRef": "פרק 7" },
-      { "page": 7, "title": "מעגל תהודה טורי ומקבילי", "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.", "chapterRef": "פרק 8" }
+      { "page": 4, "title": "זרם חילופין והיגבים", "summary": "ערכים רגעיים ויעילים (Ieff, Ueff), זמן מחזור T, תדירות ω, והיגבים XL, XC.", "chapterRef": "פרק 7" },
+      { "page": 5, "title": "משולש העכבות", "summary": "עכבה Z = R ± jX, גודל |Z| ויחסי sin φ, cos φ, tg φ.", "chapterRef": "פרק 7" },
+      { "page": 6, "title": "הספקים ומשולש ההספקים", "summary": "הספק פעיל P, היגבי Q, מדומה S = P ± jQ ומשולש ההספקים.", "chapterRef": "פרק 8" },
+      { "page": 7, "title": "מעגל תהודה טורי ומקבילי", "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.", "chapterRef": "פרק 9" }
     ]
   },
   "exams": {
