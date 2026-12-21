@@ -1742,14 +1742,14 @@
       "id": "sol01",
       "group": "solutions",
       "shortTitle": "פתרון תרגילים — פרק 1",
-      "title": "פתרון תרגילים ממבחנים — פרק 1: מקורות אנרגיה DC",
-      "lead": "פתרונות מלאים ומאומתים לכל השאלות בקובץ התרגול של פרק 1 (שאלון 711001 2023 + חוברת תרגילי דוגמה 2022).",
+      "title": "פתרון מפורט — שאלה 6 (שאלון 711001, אביב תשפ״ג) + תרגילי פרק 1",
+      "lead": "פתרון מלא בסגנון ספר לימוד: תנאי השאלה המקוריים, סרטוטים צבעוניים לכל שלב, משוואות מלאות, בדיקת KCL, טבלת ריכוז תשובות ודגשים חשובים לתלמידים.",
       "badges": [
         {
-          "label": "פרק 1"
+          "label": "פרק 1 · מקורות אנרגיה DC"
         },
         {
-          "label": "3 שאלות פתורות",
+          "label": "דוגמת תקן לפתרון מלא",
           "accent": true
         }
       ],
@@ -1765,21 +1765,222 @@
           "kind": "lesson"
         }
       ],
-      "examplesHeading": "פתרונות מפורטים שלב אחר שלב",
-      "examples": [
+      "sections": [
         {
-          "title": "שאלון 711001 (אביב 2023) — שאלה 6: המרת מקורות וחוג יחיד",
-          "tag": "711001 · 2023",
-          "problem": "באיור א׳ נתון מעגל עם E₁ = 7.2V, R₁ = 2.4kΩ, מקור זרם I_s1 = 3mA במקביל ל-R₂ = 1.6kΩ, ענף ימני עם E₂ = 5V בטור ל-R₃ = 1kΩ במקביל ל-I_s2 = 3mA (מטה), ועומס R_L = 3kΩ. א. מצא את ערכי איור ב׳. ב. חשב I_L. ג. חשב U_AB. ד. חשב הספק ב-R₃.",
-          "steps": [
-            "סעיף א׳ — ענף AD: נותר ללא שינוי: E_AD = E₁ = 7.2V , R_AD = R₁ = 2.4kΩ.",
-            "ענף BA: המרת מקור הזרם I_s1 = 3mA (ימינה) במקביל ל-R₂ = 1.6kΩ למקור מתח: E_BA = I_s1 · R₂ = 3mA · 1.6kΩ = 4.8V (הדק + ב-B), R_BA = 1.6kΩ.",
-            "ענף BC: ממירים את E₂ = 5V בטור ל-R₃ = 1kΩ למקור זרם 5mA (מעלה) במקביל ל-1kΩ. חיבור מקבילי עם I_s2 = 3mA (מטה) נותן מקור זרם שקול 5 − 3 = 2mA (מעלה) במקביל ל-1kΩ. ממירים חזרה למקור מתח: E_BC = 2mA · 1kΩ = 2V (הדק + ב-B), R_BC = 1kΩ.",
-            "סעיף ב׳ — זרם בחוג היחיד (בכיוון השעון, תואם ל-I_L): I_L = (E_AD + E_BA − E_BC) / (R_AD + R_BA + R_BC + R_L) = (7.2 + 4.8 − 2) / (2.4 + 1.6 + 1 + 3)kΩ = 10V / 8kΩ = 1.25mA.",
-            "סעיף ג׳ — מתח U_AB = V_A − V_B: לאורך הענף AB (מ-A ל-B) יש עליית מתח E_BA ומפל I_L·R_BA, לכן U_AB = I_L · R_BA − E_BA = 1.25mA · 1.6kΩ − 4.8V = 2 − 4.8 = −2.8V.",
-            "סעיף ד׳ — הספק ב-R₃ (במעגל המקורי): המתח על הענף BC הוא U_BC = E_BC + I_L · R_BC = 2 + 1.25mA · 1kΩ = 3.25V. הזרם בנגד R₃ הוא I_R3 = (E₂ − U_BC) / R₃ = (5 − 3.25) / 1kΩ = 1.75mA. לכן P_R3 = I_R3² · R₃ = (1.75mA)² · 1kΩ = 3.063mW."
+          "heading": "שאלה 6 — תנאי השאלה המקוריים (שאלון 711001, אביב תשפ״ג)",
+          "blocks": [
+            {
+              "img": "../../materials/electricity/img/711001-2023-q6.png",
+              "caption": "תנאי השאלה המקוריים מתוך שאלון 711001 (אביב תשפ״ג, 2023)"
+            }
           ]
         },
+        {
+          "heading": "סעיף א׳ — מציאת מקורות המתח והנגדים השקולים (10 נקודות)",
+          "blocks": [
+            {
+              "subheading": "שלב 1 — המרת מקור הזרם בענף A–B"
+            },
+            {
+              "text": "מקור הזרם בכיוון A אל B מחובר במקביל לנגד R_2. בהמרה למקור מתח, הנגד נשאר באותו ערך ומתחבר בטור למקור. הקוטב החיובי (+) נמצא בכיוון חץ הזרם — כלומר לכיוון B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mi>BA</mi></msub><mo>=</mo><msub><mi>I</mi><mi>S1</mi></msub><mo>×</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn><mi> mA</mi><mo>×</mo><mn>1.6</mn><mi> kΩ</mi><mo>=</mo><mn>4.8</mn><mi> V</mi><mspace width='1.5em'/><msub><mi>R</mi><mi>BA</mi></msub><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mn>1.6</mn><mi> kΩ</mi></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 500 230\" width=\"500\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  \n      <path d=\"M110 45 H148 M157 45 H228 M268 45 H310\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"52\" stroke=\"#14804a\" stroke-width=\"3\"/><line x1=\"157\" y1=\"31\" x2=\"157\" y2=\"59\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"145\" y=\"65\" font-size=\"11\" fill=\"#14804a\" text-anchor=\"middle\">−</text><text x=\"161\" y=\"65\" font-size=\"11\" fill=\"#14804a\" text-anchor=\"middle\">+</text>\n      <path d=\"M228 45 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"154\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n      <text x=\"248\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n\n      <path d=\"M110 45 V75 M110 115 V145 M110 154 V195 H190 M230 195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <path d=\"M110 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"96\" y1=\"145\" x2=\"124\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"103\" y1=\"154\" x2=\"117\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"92\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"92\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n      <path d=\"M190 195 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"95\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 2.4 kΩ</tspan></text>\n      <text x=\"90\" y=\"153\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 7.2 V</tspan></text>\n      <text x=\"210\" y=\"216\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 3 kΩ</tspan></text>\n      <path d=\"M292 206 H244 M251 202 L243 206 L251 210\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n      <text x=\"268\" y=\"220\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n      <circle cx=\"110\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/>\n      <text x=\"98\" y=\"39\" font-weight=\"800\" font-size=\"13\">A</text>\n      <text x=\"316\" y=\"39\" font-weight=\"800\" font-size=\"13\">B</text>\n      <text x=\"98\" y=\"209\" font-weight=\"800\" font-size=\"13\">D</text>\n      <text x=\"316\" y=\"209\" font-weight=\"800\" font-size=\"13\">C</text>\n    \n  <path d=\"M310 45 V107 M310 133 V195\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"310\" cy=\"120\" r=\"13\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><path d=\"M310 112 V127 M306 122 L310 128 L314 122\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"290\" y=\"124\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">I<tspan dy=\"3\" font-size=\"9\">S2</tspan><tspan dy=\"-3\"> = 3 mA</tspan></text>\n  <path d=\"M310 45 H415 V75 M415 115 V145 M415 154 V195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M415 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"401\" y1=\"145\" x2=\"429\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"408\" y1=\"154\" x2=\"422\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"397\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"397\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n  <text x=\"430\" y=\"99\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">3</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n  <text x=\"434\" y=\"153\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"9\">2</tspan><tspan dy=\"-3\"> = 5 V</tspan></text>\n</svg>",
+              "caption": "איור 1 — המעגל לאחר המרת מקור הזרם בענף העליון (מסומן בירוק)."
+            },
+            {
+              "subheading": "שלב 2 — המרת מקור המתח בענף B–C למקור זרם"
+            },
+            {
+              "text": "מקור המתח E_2 = 5 V מחובר בטור לנגד R_3 = 1 kΩ. נמיר אותו למקור זרם המקביל לנגד. כיוון מקור הזרם החדש הוא מ-C ל-B, משום שהקוטב החיובי של מקור המתח פונה אל B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>S3</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>E</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mi> V</mi></mrow><mrow><mn>1</mn><mi> kΩ</mi></mrow></mfrac><mo>=</mo><mn>5</mn><mi> mA</mi></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 540 230\" width=\"540\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  \n      <path d=\"M110 45 H148 M157 45 H228 M268 45 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"157\" y1=\"31\" x2=\"157\" y2=\"59\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"145\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"161\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n      <path d=\"M228 45 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"154\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n      <text x=\"248\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n\n      <path d=\"M110 45 V75 M110 115 V145 M110 154 V195 H190 M230 195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <path d=\"M110 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"96\" y1=\"145\" x2=\"124\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"103\" y1=\"154\" x2=\"117\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"92\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"92\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n      <path d=\"M190 195 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"95\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 2.4 kΩ</tspan></text>\n      <text x=\"90\" y=\"153\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 7.2 V</tspan></text>\n      <text x=\"210\" y=\"216\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 3 kΩ</tspan></text>\n      <path d=\"M292 206 H244 M251 202 L243 206 L251 210\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n      <text x=\"268\" y=\"220\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n      <circle cx=\"110\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/>\n      <text x=\"98\" y=\"39\" font-weight=\"800\" font-size=\"13\">A</text>\n      <text x=\"316\" y=\"39\" font-weight=\"800\" font-size=\"13\">B</text>\n      <text x=\"98\" y=\"209\" font-weight=\"800\" font-size=\"13\">D</text>\n      <text x=\"316\" y=\"209\" font-weight=\"800\" font-size=\"13\">C</text>\n    \n  <path d=\"M310 45 V107 M310 133 V195\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"310\" cy=\"120\" r=\"13\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><path d=\"M310 112 V127 M306 122 L310 128 L314 122\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"292\" y=\"124\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">I<tspan dy=\"3\" font-size=\"9\">S2</tspan><tspan dy=\"-3\"> = 3 mA</tspan></text>\n  <path d=\"M310 45 H455 V100 M455 140 V195 H310 M385 45 V107 M385 133 V195\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M385 45 V107 M385 133 V195\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"385\" cy=\"120\" r=\"13\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><path d=\"M385 128 V113 M381 118 L385 112 L389 118\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"402\" y=\"124\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">I<tspan dy=\"3\" font-size=\"9\">S3</tspan><tspan dy=\"-3\"> = 5 mA</tspan></text>\n  <path d=\"M455 100 V100\" stroke=\"#14804a\"/>\n  <path d=\"M455 100 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"470\" y=\"124\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">R<tspan dy=\"3\" font-size=\"9\">3</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n</svg>",
+              "caption": "איור 2 — שני מקורות זרם מנוגדים במקביל לנגד R_3."
+            },
+            {
+              "subheading": "שלב 3 — חיבור מקורות הזרם המקבילים"
+            },
+            {
+              "text": "מקורות הזרם מחוברים בין אותן נקודות (B ו-C) ובכיוונים הפוכים. נבחר את הכיוון מ-C ל-B כחיובי ונחסר את גדלי הזרמים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>N</mi></msub><mo>=</mo><msub><mi>I</mi><mi>S3</mi></msub><mo>−</mo><msub><mi>I</mi><mi>S2</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>2</mn><mi> mA</mi></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 500 230\" width=\"500\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  \n      <path d=\"M110 45 H148 M157 45 H228 M268 45 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"157\" y1=\"31\" x2=\"157\" y2=\"59\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"145\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"161\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n      <path d=\"M228 45 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"154\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n      <text x=\"248\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n\n      <path d=\"M110 45 V75 M110 115 V145 M110 154 V195 H190 M230 195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <path d=\"M110 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"96\" y1=\"145\" x2=\"124\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"103\" y1=\"154\" x2=\"117\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"92\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"92\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n      <path d=\"M190 195 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"95\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 2.4 kΩ</tspan></text>\n      <text x=\"90\" y=\"153\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"10\">1</tspan><tspan dy=\"-3\"> = 7.2 V</tspan></text>\n      <text x=\"210\" y=\"216\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 3 kΩ</tspan></text>\n      <path d=\"M292 206 H244 M251 202 L243 206 L251 210\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n      <text x=\"268\" y=\"220\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n      <circle cx=\"110\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/>\n      <text x=\"98\" y=\"39\" font-weight=\"800\" font-size=\"13\">A</text>\n      <text x=\"316\" y=\"39\" font-weight=\"800\" font-size=\"13\">B</text>\n      <text x=\"98\" y=\"209\" font-weight=\"800\" font-size=\"13\">D</text>\n      <text x=\"316\" y=\"209\" font-weight=\"800\" font-size=\"13\">C</text>\n    \n  <path d=\"M310 45 V107 M310 133 V195\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"310\" cy=\"120\" r=\"13\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><path d=\"M310 128 V113 M306 118 L310 112 L314 118\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"290\" y=\"124\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">I<tspan dy=\"3\" font-size=\"9\">N</tspan><tspan dy=\"-3\"> = 2 mA</tspan></text>\n  <path d=\"M310 45 H415 V100 M415 140 V195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M415 100 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"430\" y=\"124\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">3</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n</svg>",
+              "caption": "איור 3 — מקור זרם שקול I_N = 2 mA בכיוון C אל B."
+            },
+            {
+              "subheading": "שלב 4 — המרת מקור הזרם השקול למקור מתח"
+            },
+            {
+              "text": "נמיר את מקור הזרם השקול למקור מתח בטור לנגד R_3. הקוטב החיובי יהיה לכיוון B. הענף השמאלי שבין A ל-D נשאר ללא שינוי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mi>BC</mi></msub><mo>=</mo><msub><mi>I</mi><mi>N</mi></msub><mo>×</mo><msub><mi>R</mi><mn>3</mn></msub><mo>=</mo><mn>2</mn><mi> mA</mi><mo>×</mo><mn>1</mn><mi> kΩ</mi><mo>=</mo><mn>2</mn><mi> V</mi></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>R</mi><mi>BC</mi></msub><mo>=</mo><mn>1</mn><mi> kΩ</mi><mspace width='1.4em'/><msub><mi>E</mi><mi>AD</mi></msub><mo>=</mo><mn>7.2</mn><mi> V</mi><mspace width='1.4em'/><msub><mi>R</mi><mi>AD</mi></msub><mo>=</mo><mn>2.4</mn><mi> kΩ</mi></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  \n      <path d=\"M110 45 H148 M157 45 H228 M268 45 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"157\" y1=\"31\" x2=\"157\" y2=\"59\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"145\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"161\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n      <path d=\"M228 45 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"154\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n      <text x=\"248\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n\n      <path d=\"M110 45 V75 M110 115 V145 M110 154 V195 H190 M230 195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <path d=\"M110 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"96\" y1=\"145\" x2=\"124\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"103\" y1=\"154\" x2=\"117\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"92\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"92\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n      <path d=\"M190 195 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"95\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"10\">AD</tspan><tspan dy=\"-3\"> = 2.4 kΩ</tspan></text>\n      <text x=\"90\" y=\"153\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"10\">AD</tspan><tspan dy=\"-3\"> = 7.2 V</tspan></text>\n      <text x=\"210\" y=\"216\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 3 kΩ</tspan></text>\n      <path d=\"M292 206 H244 M251 202 L243 206 L251 210\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n      <text x=\"268\" y=\"220\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n      <circle cx=\"110\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/>\n      <text x=\"98\" y=\"39\" font-weight=\"800\" font-size=\"13\">A</text>\n      <text x=\"316\" y=\"39\" font-weight=\"800\" font-size=\"13\">B</text>\n      <text x=\"98\" y=\"209\" font-weight=\"800\" font-size=\"13\">D</text>\n      <text x=\"316\" y=\"209\" font-weight=\"800\" font-size=\"13\">C</text>\n    \n  <path d=\"M310 45 V75 M310 115 V145 M310 154 V195\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M310 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"296\" y1=\"145\" x2=\"324\" y2=\"145\" stroke=\"#14804a\" stroke-width=\"2\"/><line x1=\"303\" y1=\"154\" x2=\"317\" y2=\"154\" stroke=\"#14804a\" stroke-width=\"3\"/><text x=\"292\" y=\"143\" font-size=\"11\" fill=\"#14804a\">+</text><text x=\"292\" y=\"162\" font-size=\"11\" fill=\"#14804a\">−</text>\n  <text x=\"328\" y=\"99\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">R<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n  <text x=\"328\" y=\"153\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">E<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 2 V</tspan></text>\n</svg>",
+              "caption": "איור 4 — המעגל הטורי הסופי, בהתאם לאיור ב׳ בשאלה."
+            }
+          ]
+        },
+        {
+          "heading": "סעיף ב׳ — חישוב זרם העומס I_L (3 נקודות)",
+          "blocks": [
+            {
+              "text": "במעגל הטורי השקול אותו זרם זורם דרך כל הנגדים. נחשב את סכום ההתנגדויות בחוג:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><msub><mi>R</mi><mi>AD</mi></msub><mo>+</mo><msub><mi>R</mi><mi>BA</mi></msub><mo>+</mo><msub><mi>R</mi><mi>BC</mi></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>2.4</mn><mo>+</mo><mn>1.6</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn><mi> kΩ</mi></math>"
+            },
+            {
+              "text": "נבחר כיוון הקפה עם כיוון זרם העומס (עם כיוון השעון), בהתאם לאיור 4. במעבר מ-D אל A ולאחר מכן אל B מתקבלות עליות מתח; במעבר מ-B אל C מתקבלת ירידת מתח. לפי חוק המתחים של קירכהוף (KVL):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>E</mi><mi>AD</mi></msub><mo>+</mo><msub><mi>E</mi><mi>BA</mi></msub><mo>−</mo><msub><mi>E</mi><mi>BC</mi></msub><mo>−</mo><msub><mi>I</mi><mi>L</mi></msub><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><mn>0</mn></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><mn>7.2</mn><mo>+</mo><mn>4.8</mn><mo>−</mo><mn>2</mn></mrow><mrow><mn>8</mn><mi> kΩ</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mi> V</mi></mrow><mrow><mn>8</mn><mi> kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.25</mn><mi> mA</mi></math>"
+            },
+            {
+              "text": "הזרם חיובי, ולכן כיוונו בפועל תואם לכיוון המסומן בשאלה — מ-C ל-D דרך נגד העומס R_L."
+            }
+          ]
+        },
+        {
+          "heading": "סעיף ג׳ — חישוב המתח בין A ל-B (3 נקודות)",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 440 105\" width=\"440\" height=\"105\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  <path d=\"M45 48 H125 M134 48 H260 M300 48 H395\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"125\" y1=\"41\" x2=\"125\" y2=\"55\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"122\" y=\"68\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"138\" y=\"68\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n  <path d=\"M260 48 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"45\" cy=\"48\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"395\" cy=\"48\" r=\"3.2\" fill=\"#1f1630\"/>\n  <text x=\"32\" y=\"52\" font-weight=\"800\" font-size=\"14\">A</text>\n  <text x=\"405\" y=\"52\" font-weight=\"800\" font-size=\"14\">B</text>\n  <text x=\"130\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n  <text x=\"280\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n  <path d=\"M165 76 H275 M267 71 L276 76 L267 81\" stroke=\"#1565c0\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"220\" y=\"95\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 1.25 mA</tspan></text>\n</svg>",
+              "caption": "איור 5 — ענף A–B במעגל השקול."
+            },
+            {
+              "text": "במעבר מ-A ל-B מתקבלת עליית מתח על המקור E_BA ומפל מתח על הנגד R_BA. נגדיר את מתח ההדקים כהפרש הפוטנציאלים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>V</mi><mi>B</mi></msub><mo>=</mo><msub><mi>V</mi><mi>A</mi></msub><mo>+</mo><mn>4.8</mn><mo>−</mo><mrow><mo>(</mo><mn>1.25</mn><mo>×</mo><mn>1.6</mn><mo>)</mo></mrow><mo>=</mo><msub><mi>V</mi><mi>A</mi></msub><mo>+</mo><mn>2.8</mn><mi> V</mi></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>U</mi><mi>AB</mi></msub><mo>=</mo><msub><mi>V</mi><mi>A</mi></msub><mo>−</mo><msub><mi>V</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>2.8</mn><mi> V</mi></math>"
+            },
+            {
+              "text": "הפוטנציאל בנקודה B גבוה ב-2.8 וולט מהפוטנציאל בנקודה A."
+            }
+          ]
+        },
+        {
+          "heading": "סעיף ד׳ — חישוב ההספק בנגד המקורי R_3 ובדיקת הפתרון (4 נקודות)",
+          "blocks": [
+            {
+              "text": "המרת מקורות שומרת על מתח וזרם בהדקי הענף, אך לא בהכרח על זרמים פנימיים. לכן אין להשתמש בזרם העומס לחישוב ההספק בנגד המקורי R_3."
+            },
+            {
+              "subheading": "שלב 1 — חישוב מתח ההדקים של הענף השקול"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>U</mi><mi>BC</mi></msub><mo>=</mo><msub><mi>E</mi><mi>BC</mi></msub><mo>+</mo><msub><mi>I</mi><mi>L</mi></msub><msub><mi>R</mi><mi>BC</mi></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>1.25</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>3.25</mn><mi> V</mi></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 280 185\" width=\"280\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  <path d=\"M140 22 V48 M140 88 V122 M140 131 V165\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M140 48 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"126\" y1=\"122\" x2=\"154\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"133\" y1=\"131\" x2=\"147\" y2=\"131\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"122\" y=\"120\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"122\" y=\"139\" font-size=\"11\" fill=\"#1f1630\">−</text>\n  <circle cx=\"140\" cy=\"22\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"140\" cy=\"165\" r=\"3.2\" fill=\"#1f1630\"/>\n  <text x=\"150\" y=\"26\" font-weight=\"800\" font-size=\"13\">B</text>\n  <text x=\"150\" y=\"169\" font-weight=\"800\" font-size=\"13\">C</text>\n  <text x=\"160\" y=\"72\" font-style=\"italic\" font-size=\"13\">R<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n  <text x=\"160\" y=\"131\" font-style=\"italic\" font-size=\"13\">E<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 2 V</tspan></text>\n  <text x=\"160\" y=\"102\" font-style=\"italic\" font-size=\"13\" fill=\"#1565c0\">U<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 3.25 V</tspan></text>\n  <path d=\"M95 55 V115 M90 107 L95 116 L100 107\" stroke=\"#1565c0\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"84\" y=\"89\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1565c0\">1.25 mA</text>\n</svg>",
+              "caption": "איור 6 — המתח על הענף השקול B–C."
+            },
+            {
+              "subheading": "שלב 2 — חזרה לענף המקורי"
+            },
+            {
+              "text": "נגדיר את זרם הנגד המקורי I_R3 כלפי מטה (מ-B ל-C). מתח ההדקים U_BC = 3.25 V נשמר גם במעגל המקורי:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>U</mi><mi>BC</mi></msub><mo>=</mo><msub><mi>I</mi><mi>R3</mi></msub><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><msub><mi>E</mi><mn>2</mn></msub><mspace width='1.2em'/><mo>⇒</mo><mspace width='1.2em'/><msub><mi>I</mi><mi>R3</mi></msub><mo>=</mo><mfrac><mrow><mn>3.25</mn><mo>−</mo><mn>5</mn></mrow><mrow><mn>1</mn><mi> kΩ</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>1.75</mn><mi> mA</mi></math>"
+            },
+            {
+              "text": "הסימן השלילי מעיד שכיוון הזרם בפועל הוא כלפי מעלה — מ-C ל-B."
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" width=\"380\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  <path d=\"M190 10 V35 M190 155 V178\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M110 35 H270 V58 M270 98 V120 M270 129 V155 H110 V108 M110 82 V35\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"110\" cy=\"95\" r=\"13\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><path d=\"M110 87 V102 M106 97 L110 103 L114 97\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M270 58 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"256\" y1=\"120\" x2=\"284\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"263\" y1=\"129\" x2=\"277\" y2=\"129\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"252\" y=\"118\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"252\" y=\"137\" font-size=\"11\" fill=\"#1f1630\">−</text>\n  <circle cx=\"190\" cy=\"35\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"190\" cy=\"155\" r=\"3.2\" fill=\"#1f1630\"/>\n  <text x=\"174\" y=\"31\" font-weight=\"800\" font-size=\"13\">B</text>\n  <text x=\"174\" y=\"168\" font-weight=\"800\" font-size=\"13\">C</text>\n  <text x=\"90\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\">I<tspan dy=\"3\" font-size=\"9\">S2</tspan><tspan dy=\"-3\"> = 3 mA</tspan></text>\n  <text x=\"286\" y=\"82\" font-style=\"italic\" font-size=\"13\">R<tspan dy=\"3\" font-size=\"9\">3</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n  <text x=\"288\" y=\"129\" font-style=\"italic\" font-size=\"13\">E<tspan dy=\"3\" font-size=\"9\">2</tspan><tspan dy=\"-3\"> = 5 V</tspan></text>\n  <path d=\"M236 125 V62 M231 70 L236 61 L241 70\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"228\" y=\"96\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">1.75 mA</text>\n  <path d=\"M196 10 V27 M192 21 L196 28 L200 21\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n  <text x=\"206\" y=\"22\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 1.25 mA</tspan></text>\n  <path d=\"M196 158 V176 M192 170 L196 177 L200 170\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n  <text x=\"206\" y=\"172\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n  <text x=\"190\" y=\"146\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">U<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 3.25 V</tspan></text>\n</svg>",
+              "caption": "איור 7 — הענף המקורי וכיוון הזרם האמיתי בנגד R_3 (בירוק)."
+            },
+            {
+              "subheading": "שלב 3 — חישוב ההספק המתפתח בנגד"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>P</mi><mi>R3</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>R3</mi><mn>2</mn></msubsup><mo>×</mo><msub><mi>R</mi><mn>3</mn></msub><mo>=</mo><msup><mrow><mo>(</mo><mo>−</mo><mn>1.75</mn><mi> mA</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>×</mo><mn>1</mn><mi> kΩ</mi><mo>=</mo><mn>3.0625</mn><mi> mW</mi></math>"
+            },
+            {
+              "text": "ההספק בנגד תמיד חיובי ללא תלות בכיוון הזרם."
+            },
+            {
+              "verify": {
+                "title": "בדיקת התוצאה באמצעות חוק הזרמים של קירכהוף (KCL)",
+                "text": "בנקודה C נכנסים 3 mA ממקור הזרם I_S2. יוצאים ממנה זרם העומס I_L והזרם דרך הענף הימני |I_R3|:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>S2</mi></msub><mo>=</mo><msub><mi>I</mi><mi>L</mi></msub><mo>+</mo><mo>|</mo><msub><mi>I</mi><mi>R3</mi></msub><mo>|</mo><mspace width='1.2em'/><mo>⇒</mo><mspace width='1.2em'/><mn>3</mn><mi> mA</mi><mo>=</mo><mn>1.25</mn><mi> mA</mi><mo>+</mo><mn>1.75</mn><mi> mA</mi><mo>=</mo><mn>3</mn><mi> mA</mi><mspace width='0.6em'/><mi>✓</mi></math>"
+              }
+            }
+          ]
+        },
+        {
+          "heading": "ריכוז התשובות הסופיות ודגשים חשובים לתלמידים",
+          "blocks": [
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (10 נקודות)",
+                    {
+                      "html": "<bdi dir=\"ltr\">E<sub>BA</sub> = 4.8 V , R<sub>BA</sub> = 1.6 kΩ</bdi> &nbsp;|&nbsp; <bdi dir=\"ltr\">E<sub>BC</sub> = 2 V , R<sub>BC</sub> = 1 kΩ</bdi> &nbsp;|&nbsp; <bdi dir=\"ltr\">E<sub>AD</sub> = 7.2 V , R<sub>AD</sub> = 2.4 kΩ</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳ (3 נקודות)",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>L</sub> = 1.25 mA</bdi> (מ-C ל-D)"
+                    }
+                  ],
+                  [
+                    "ג׳ (3 נקודות)",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>AB</sub> = −2.8 V</bdi>"
+                    }
+                  ],
+                  [
+                    "ד׳ (4 נקודות)",
+                    {
+                      "html": "<bdi dir=\"ltr\">P<sub>R3</sub> = 3.0625 mW</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בהמרת מקור זרם למקור מתח, הקוטב החיובי (+) נמצא תמיד בכיוון חץ מקור הזרם.",
+                  "בחיבור מקורות זרם במקביל יש להביא בחשבון את הכיוונים (כיוונים מנוגדים מחסרים).",
+                  "בחישוב הספק ברכיב פנימי של ענף שהומר — חובה לחזור למעגל המקורי ולחשב את הזרם האמיתי ברכיב!"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "examplesHeading": "שאלות נוספות מפרק 1 (תרגילי דוגמה 2022)",
+      "examples": [
         {
           "title": "תרגילי דוגמה 2022 — שאלה 1.1: מערך תאים בקוטביות שונה",
           "tag": "Sample Book 2022",
@@ -1787,8 +1988,8 @@
           "steps": [
             "ענף עליון: E_top = 4 · 1.5 = 6V (+ שמאלה), r_top = 4 · 0.2 = 0.8Ω.",
             "ענף תחתון (3 תאים שמאלה, 1 ימינה): E_bot = (3 − 1) · 1.5 = 3V (+ שמאלה), r_bot = 4 · 0.2 = 0.8Ω.",
-            "סעיף א׳ — מתח ריקם (מילמן / ממוצע שני ענפים זהי-התנגדות): U_AB(נתק) = (6/0.8 + 3/0.8) / (1/0.8 + 1/0.8) = 4.5V (הדק A חיובי ביחס ל-B).",
-            "סעיף ב׳ — התנגדות פנימית שקולה בין AB: r_eq = (0.8 || 0.8) + R₁ + R₁ = 0.4 + 0.3 + 0.3 = 1Ω. עם עומס R_L = 6Ω: U_AB = 4.5 · 6 / (6 + 1) = 3.857V."
+            "סעיף א׳ — מתח ריקם: U_AB(נתק) = (6/0.8 + 3/0.8) / (1/0.8 + 1/0.8) = 4.5V (הדק A חיובי ביחס ל-B).",
+            "סעיף ב׳ — התנגדות פנימית שקולה: r_eq = (0.8 || 0.8) + 0.3 + 0.3 = 1Ω. עם עומס 6Ω: U_AB = 4.5 · 6 / (6 + 1) = 3.857V."
           ]
         },
         {
@@ -1796,9 +1997,9 @@
           "tag": "Sample Book 2022",
           "problem": "סוללה מ-8 תאים זהים (E = 1.5V, r = 0.2Ω) מחוברת לצרכן R_L = 24Ω. חשב הספק הצרכן וההספק המתבזבז בסוללה בחיבור טורי ובחיבור מקבילי.",
           "steps": [
-            "סעיף א׳ (חיבור טורי): E_s = 8 · 1.5 = 12V , r_s = 8 · 0.2 = 1.6Ω. הזרם: I_s = 12 / (24 + 1.6) = 0.4688A. הספק הצרכן: P_L = I_s² · 24 = 5.273W.",
-            "סעיף ב׳ (חיבור מקבילי): E_p = 1.5V , r_p = 0.2 / 8 = 0.025Ω. הזרם: I_p = 1.5 / (24 + 0.025) = 0.06243A. הספק הצרכן: P_L = I_p² · 24 = 0.0936W (93.6mW).",
-            "סעיף ג׳ (הספק מתבזבז בסוללה): בטור P_bat = 0.4688² · 1.6 = 0.352W; במקביל P_bat = 0.06243² · 0.025 = 0.0975mW."
+            "סעיף א׳ (טורי): E_s = 12V , r_s = 1.6Ω ⇒ I_s = 12 / 25.6 = 0.4688A ⇒ P_L = 5.273W.",
+            "סעיף ב׳ (מקבילי): E_p = 1.5V , r_p = 0.025Ω ⇒ I_p = 1.5 / 24.025 = 0.06243A ⇒ P_L = 0.0936W.",
+            "סעיף ג׳ (הפסד בסוללה): בטור P_bat = 0.352W ; במקביל P_bat = 0.0975mW."
           ]
         }
       ]

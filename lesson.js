@@ -114,6 +114,73 @@
 
     (sec.paragraphs || []).forEach((p) => children.push(el("p", {}, p)));
 
+    if (Array.isArray(sec.blocks)) {
+      sec.blocks.forEach((blk) => {
+        if (blk.subheading) children.push(el("h4", { className: "step-subheading" }, blk.subheading));
+        if (blk.text) children.push(el("p", {}, blk.text));
+        if (blk.mathml) children.push(el("div", { className: "eq-center", innerHTML: blk.mathml }));
+        if (blk.img) {
+          children.push(
+            el("figure", { className: "diagram-figure" }, [
+              el("img", { className: "exam-orig-img", src: blk.img, alt: blk.caption || "" }),
+              blk.caption ? el("figcaption", {}, blk.caption) : null
+            ])
+          );
+        }
+        if (blk.svg) {
+          children.push(
+            el("figure", { className: "diagram-figure" }, [
+              el("div", { innerHTML: blk.svg }),
+              blk.caption ? el("figcaption", {}, blk.caption) : null
+            ])
+          );
+        }
+        if (blk.verify) {
+          children.push(
+            el("div", { className: "callout-verify" }, [
+              el("strong", {}, blk.verify.title || "בדיקת התוצאה"),
+              blk.verify.text ? el("p", {}, blk.verify.text) : null,
+              blk.verify.mathml ? el("div", { className: "eq-center", innerHTML: blk.verify.mathml }) : null
+            ])
+          );
+        }
+        if (blk.table && Array.isArray(blk.table.headers)) {
+          children.push(
+            el("div", { className: "lab-table-wrap" }, [
+              el("table", { className: "lab-table" }, [
+                el("thead", {}, [
+                  el("tr", {}, blk.table.headers.map((h) => el("th", { scope: "col" }, h)))
+                ]),
+                el(
+                  "tbody",
+                  {},
+                  (blk.table.rows || []).map((row) =>
+                    el(
+                      "tr",
+                      {},
+                      row.map((cell) =>
+                        cell && typeof cell === "object" && cell.html
+                          ? el("td", { innerHTML: cell.html })
+                          : el("td", {}, cell)
+                      )
+                    )
+                  )
+                )
+              ])
+            ])
+          );
+        }
+        if (blk.tips) {
+          children.push(
+            el("div", { className: "callout-tips" }, [
+              el("strong", {}, blk.tips.title || "דגשים חשובים לתלמידים"),
+              el("ul", { className: "lesson-list" }, (blk.tips.items || []).map((t) => el("li", {}, t)))
+            ])
+          );
+        }
+      });
+    }
+
     if (Array.isArray(sec.bullets) && sec.bullets.length) {
       children.push(
         el(

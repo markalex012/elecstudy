@@ -145,10 +145,68 @@
 }
 
 .diagram-figure figcaption {
-  font-size: 0.84rem;
-  font-weight: 650;
-  color: #5b3480;
+  font-size: 0.86rem;
+  font-weight: 750;
+  color: #3a1a5e;
   text-align: center;
+}
+
+.exam-orig-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #e7dbf4;
+}
+
+.eq-center {
+  direction: ltr;
+  text-align: center;
+  font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif;
+  font-size: 1.22rem;
+  color: var(--ink);
+  padding: 6px 10px;
+  margin: 2px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.eq-center math {
+  font-size: 1.15em;
+}
+
+.callout-verify {
+  padding: 12px 16px;
+  border-radius: 13px;
+  border: 1px solid #96d1a8;
+  background: #f2fbf4;
+  display: grid;
+  gap: 6px;
+}
+
+.callout-verify strong {
+  color: #124a24;
+  font-size: 0.98rem;
+}
+
+.callout-tips {
+  padding: 12px 16px;
+  border-radius: 13px;
+  border: 1px solid #cdb7e8;
+  background: #faf6fe;
+  display: grid;
+  gap: 6px;
+}
+
+.callout-tips strong {
+  color: var(--purple);
+  font-size: 0.98rem;
+}
+
+.step-subheading {
+  margin: 6px 0 0;
+  font-size: 1.03rem;
+  font-weight: 800;
+  color: #4b1e73;
 }
 
 /* Worked Examples (711001 Style) */
