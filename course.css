@@ -326,6 +326,12 @@
   color: #144736;
 }
 
+.subpage-btn.solution {
+  border-color: #96d1a8;
+  background: linear-gradient(180deg, #edfbf0, #d4f3dc);
+  color: #124a24;
+}
+
 a.subpage-btn:hover {
   transform: translateY(-1px);
   filter: brightness(0.97);
