@@ -154,6 +154,14 @@
             "כיוון החץ במקור הזרם תואם תמיד לקוטב החיובי (+) של מקור המתח.",
             "שני מקורות זרם במקביל ניתן לחבר אלגברית למקור זרם שקול אחד; שני מקורות מתח בטור מחברים אלגברית למקור מתח אחד."
           ]
+        },
+        {
+          "heading": "הרחבה (33.9001): אופיין מתח–זרם וחיבור תאים זהים",
+          "bullets": [
+            "אופיין מתח–זרם U(I) של מקור מתח מעשי הוא קו ישר יורד מ-(0, E) בנתק ועד (I_sc, 0) בקצר, ששיפועו −r.",
+            "חיבור n תאים זהים בטור: E_T = n·E , r_T = n·r. חיבור m ענפים זהים במקביל: E_T = E , r_T = r / m.",
+            "בחיבור מעורב (m ענפים מקביליים של n תאים בטור): זרם מרבי בצרכן R_L מתקבל כאשר r_T = R_L, כלומר (n/m)·r = R_L."
+          ]
         }
       ],
       "examples": [
@@ -406,6 +414,14 @@
             "חיבור טורי: המטען Q על כל הקבלים זהה, והקיבול השקול קטן מהקטן שבהם: 1/C_T = 1/C₁ + 1/C₂ + …",
             "בטור של שני קבלים המתח מתחלק ביחס הפוך לקיבול: U₁ = U · C₂ / (C₁ + C₂)."
           ]
+        },
+        {
+          "heading": "הרחבה (מגמת חשמל): השפעת הכנסת חומר דיאלקטרי לקבל",
+          "bullets": [
+            "הכנסת חומר דיאלקטרי בעל קבוע ε_r בין לוחות קבל מגדילה את הקיבול פי ε_r: C = ε_r · C₀.",
+            "אם הקבל נשאר מחובר למקור מתח U קבוע: המתח נשאר קבוע, והמטען Q והאנרגיה W גדלים פי ε_r.",
+            "אם הקבל מנותק מהמקור (Q קבוע): המתח U והאנרגיה W קטנים פי ε_r."
+          ]
         }
       ],
       "examples": [
@@ -492,6 +508,26 @@
             "חיבור טורי של סלילים: ההשראויות מתחברות כמו נגדים בטור — L_T = L₁ + L₂ + …",
             "חיבור מקבילי של סלילים: 1/L_T = 1/L₁ + 1/L₂ + … (עבור שני סלילים: L_T = L₁·L₂ / (L₁ + L₂)).",
             "במצב מתמיד בזרם ישר (DC) אין שינוי בזרם (ΔI/Δt = 0), ולכן סליל אידאלי מתנהג כקצר (בניגוד לקבל המתנהג כנתק)."
+          ]
+        },
+        {
+          "heading": "הרחבה (33.9001): כוח מגנטי, עקום מגנוט ומעגלים מגנטיים",
+          "paragraphs": [
+            "במגמת חשמל (סמל 33.9001, 30 שעות) מעמיקים בכוח המגנטי על תיל נושא זרם, בחומרים פרומגנטיים (עקום מגנוט B=f(H) ועניבת חשל) ובפתרון מעגלים מגנטיים לפי משוואת הופקינסון — האנלוגיה המלאה לחוק אוהם."
+          ],
+          "formulas": [
+            {
+              "label": "כוח מגנטי על תיל נושא זרם",
+              "eq": "F = B · I · ℓ · sin α [N]",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>F</mi><mo>=</mo><mi>B</mi><mo>·</mo><mi>I</mi><mo>·</mo><mi>ℓ</mi><mo>·</mo><mi>sin</mi><mi>α</mi><mspace width='0.4em'/><mi>[N]</mi></math>",
+              "note": "כיוון הכוח נקבע לפי כלל יד שמאל / ימין"
+            },
+            {
+              "label": "כמ״מ, מיאון ומשוואת הופקינסון",
+              "eq": "F_m = N·I [At] , R_m = ℓ / (μ·A) , Φ = F_m / R_m",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>F</mi><mi>m</mi></msub><mo>=</mo><mi>N</mi><mi>I</mi><mspace width='0.9em'/><msub><mi>R</mi><mi>m</mi></msub><mo>=</mo><mfrac><mrow><mi>ℓ</mi></mrow><mrow><mi>μ</mi><mi>A</mi></mrow></mfrac><mspace width='0.9em'/><mi>Φ</mi><mo>=</mo><mfrac><mrow><msub><mi>F</mi><mi>m</mi></msub></mrow><mrow><msub><mi>R</mi><mi>m</mi></msub></mrow></mfrac></math>",
+              "note": "חריץ אוויר קטן מגדיל מאוד את המיאון הכולל"
+            }
           ]
         }
       ],
@@ -662,6 +698,21 @@
             "במעגל מקבילי המתח U משותף; סכום הזרמים הוא סכום וקטורי (פאזורי), ולא אלגברי רגיל!",
             "במעגל AC בן 2 עניבות כותבים 2 משוואות זרמי עניבות עם עכבות מרוכבות ופותרים באמצעות דטרמיננטים (כלל קרמר)."
           ]
+        },
+        {
+          "heading": "הרחבה (33.9001): מניחות B, מתירות Y ותלות בתדר",
+          "formulas": [
+            {
+              "label": "מתירות (Admittance) ומניחות (Susceptance)",
+              "eq": "Y = 1 / Z = G ± jB [S]",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>Y</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>Z</mi></mrow></mfrac><mo>=</mo><mi>G</mi><mo>±</mo><mi>j</mi><mi>B</mi><mspace width='0.4em'/><mi>[S]</mi></math>",
+              "note": "נוח במיוחד לניתוח מעגלים מקביליים (Y_T = Y₁ + Y₂)"
+            }
+          ],
+          "bullets": [
+            "עם עליית התדר f: ההיגב ההשראותי X_L גדל ליניארית, בעוד ההיגב הקיבולי X_C קטן ביחס הפוך לתדר.",
+            "מניחות קיבולית B_C = +ωC ומניחות השראותית B_L = −1/(ωL)."
+          ]
         }
       ],
       "examples": [
@@ -736,6 +787,20 @@
           ],
           "svg": "<svg viewBox=\"0 0 420 150\" width=\"420\" height=\"150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Arial\" font-size=\"13\" fill=\"#2e134f\">\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <polygon points=\"80,115 250,115 250,30\" fill=\"#eef4ff\"/>\n    <rect x=\"238\" y=\"103\" width=\"12\" height=\"12\"/>\n    <path d=\"M122 115 A42 42 0 0 0 117 96\" stroke=\"#7533a3\"/>\n  </g>\n  <text x=\"165\" y=\"133\" text-anchor=\"middle\" font-weight=\"700\">P [W] — הספק פעיל</text>\n  <text x=\"262\" y=\"76\" font-weight=\"700\">Q [VAr] — היגבי</text>\n  <text x=\"148\" y=\"66\" font-weight=\"800\" fill=\"#7533a3\">|S| [VA]</text>\n  <text x=\"132\" y=\"109\" font-weight=\"700\">φ</text>\n  <text x=\"210\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#5d3285\">משולש ההספקים: S = P ± jQ, cos φ = P / |S|</text>\n</svg>",
           "caption": "משולש ההספקים בזרם חילופין"
+        },
+        {
+          "heading": "הרחבה (33.9001): שיפור גורם הספק cos φ באמצעות קבל במקביל",
+          "paragraphs": [
+            "עומסים תעשייתיים (מנועים ושנאים) הם בעלי אופי השראותי ולכן צורכים זרם היגבי גבוה. חיבור קבל במקביל מקזז חלק מההספק ההיגבי Q ומקטין את הזרם בקו ההזנה."
+          ],
+          "formulas": [
+            {
+              "label": "הספק הקבל הנדרש וקיבולו",
+              "eq": "Q_C = P·(tg φ₁ − tg φ₂)  ,  C = Q_C / (ω · U²)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>Q</mi><mi>C</mi></msub><mo>=</mo><mi>P</mi><mrow><mo>(</mo><mi>tg</mi><msub><mi>φ</mi><mn>1</mn></msub><mo>−</mo><mi>tg</mi><msub><mi>φ</mi><mn>2</mn></msub><mo>)</mo></mrow><mspace width='1em'/><mi>C</mi><mo>=</mo><mfrac><mrow><msub><mi>Q</mi><mi>C</mi></msub></mrow><mrow><mi>ω</mi><msup><mi>U</mi><mn>2</mn></msup></mrow></mfrac></math>",
+              "note": "φ₁ לפני השיפור, φ₂ הזווית הרצויה לאחר השיפור"
+            }
+          ]
         }
       ],
       "examples": [
@@ -816,6 +881,14 @@
           ],
           "svg": "<svg viewBox=\"0 0 420 155\" width=\"420\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Arial\" font-size=\"13\" fill=\"#2e134f\">\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <line x1=\"45\" y1=\"125\" x2=\"380\" y2=\"125\"/>\n    <line x1=\"55\" y1=\"132\" x2=\"55\" y2=\"18\"/>\n    <path d=\"M60 122 C130 120, 165 25, 210 25 C255 25, 290 120, 365 122\" stroke=\"#7533a3\" stroke-width=\"3\"/>\n    <line x1=\"210\" y1=\"25\" x2=\"210\" y2=\"125\" stroke=\"#9b78bd\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"55\" y1=\"55\" x2=\"262\" y2=\"55\" stroke=\"#d67f98\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"168\" y1=\"55\" x2=\"168\" y2=\"125\" stroke=\"#d67f98\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"252\" y1=\"55\" x2=\"252\" y2=\"125\" stroke=\"#d67f98\" stroke-dasharray=\"3 3\"/>\n  </g>\n  <text x=\"210\" y=\"142\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#7533a3\">f0</text>\n  <text x=\"168\" y=\"142\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#8f2347\">f1</text>\n  <text x=\"252\" y=\"142\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#8f2347\">f2</text>\n  <text x=\"48\" y=\"59\" text-anchor=\"end\" font-size=\"11\" fill=\"#8f2347\">0.707·Imax</text>\n  <text x=\"48\" y=\"28\" text-anchor=\"end\" font-weight=\"700\">Imax</text>\n  <text x=\"385\" y=\"129\" font-weight=\"700\">f [Hz]</text>\n  <text x=\"210\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#8f2347\">← BW = f2 - f1 →</text>\n</svg>",
           "caption": "עקום התהודה של הזרם במעגל RLC טורי ותדרי חצי ההספק"
+        },
+        {
+          "heading": "הרחבה (מגמת חשמל): חילופי אנרגיה ועקומי תדר Z(f), Y(f)",
+          "bullets": [
+            "בתהודה מתרחשים חילופי אנרגיה פנימיים בין השדה החשמלי של הקבל (W_C) לבין השדה המגנטי של הסליל (W_L), כך שהמקור מספק רק את הפסדי ההספק הפעיל על R.",
+            "בתהודה טורית: גרף |Z(f)| מקבל מינימום שווה ל-R ב-f₀, וגרף I(f) מקבל מקסימום.",
+            "בתהודה מקבילית: גרף |Y(f)| מקבל מינימום ב-f₀ (עכבה |Z(f)| מקסימלית), והזרם הכללי מהמקור מקבל מינימום."
+          ]
         }
       ],
       "examples": [
@@ -829,6 +902,361 @@
             "זרם בתהודה: I₀ = U / R = 20 / 10 = 2A.",
             "גורם טיב: Q₀ = ω₀·L / R = (10,000 · 0.01) / 10 = 10.",
             "רוחב פס: BW = f₀ / Q₀ ≈ 159.2 Hz; מתח על הקבל בתהודה: U_C = Q₀ · U = 10 · 20 = 200V."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "group": "chapters",
+      "shortTitle": "פרק 10: יסודות במדידות",
+      "title": "פרק 10 (מגמת חשמל) — יסודות במדידות",
+      "lead": "מדידה ישירה ועקיפה, שגיאות מדידה שיטתיות, אקראיות, מוחלטות ויחסיות, מאפייני מכשירים ומבנה מערכת מדידה (סילבוס 33.9001 — 8 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 10"
+        },
+        {
+          "label": "8 שעות"
+        }
+      ],
+      "links": [
+        {
+          "label": "סיכום מדידות (PDF)",
+          "url": "../../materials/electricity/summary-measurements.pdf",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "10.1–10.7 סוגי מדידות, שגיאות ומערכת מדידה",
+          "paragraphs": [
+            "במדידה ישירה קוראים את הגודל ישירות ממכשיר המדידה (כגון וולטמטר או אמפרמטר). במדידה עקיפה מחשבים את הגודל מתוך מדידות אחרות (למשל R = U / I או P = U · I).",
+            "שגיאה שיטתית נובעת מכיול לקוי, התנגדות פנימית של המכשיר או תנאי סביבה וניתנת לתיקון; שגיאה אקראית משתנה באקראי ומקטינים אותה באמצעות ממוצע של מדידות חוזרות."
+          ],
+          "formulas": [
+            {
+              "label": "שגיאה מוחלטת ושגיאה יחסית",
+              "eq": "ΔX = |X_m − X_t| , δ% = (ΔX / X_t) · 100%",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>ΔX</mi><mo>=</mo><mo>|</mo><msub><mi>X</mi><mi>m</mi></msub><mo>−</mo><msub><mi>X</mi><mi>t</mi></msub><mo>|</mo><mspace width='1.1em'/><mi>δ%</mi><mo>=</mo><mfrac><mrow><mi>ΔX</mi></mrow><mrow><msub><mi>X</mi><mi>t</mi></msub></mrow></mfrac><mo>·</mo><mn>100</mn><mi>%</mi></math>",
+              "note": "X_m ערך מדוד, X_t ערך אמיתי/מחושב"
+            }
+          ],
+          "bullets": [
+            "מאפייני מכשיר מדידה: דיוק, לינאריות, קריאות, רגישות, ברירות (רזולוציה), חזרתיות, תחום והתאמה.",
+            "מבנה אופייני של מערכת מדידה: חיישן ← מתמר ← מגבר מכשור ← יחידת תצוגה / זיכרון."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 10: חישוב שגיאה מוחלטת ויחסית במדידת מתח",
+          "tag": "סעיף 10.4",
+          "problem": "מתח מחושב על נגד הוא 12.5V. רב-מודד דיגיטלי הראה 12.1V. חשב את השגיאה המוחלטת והיחסית.",
+          "steps": [
+            "שגיאה מוחלטת: ΔU = |12.1 − 12.5| = 0.4V.",
+            "שגיאה יחסית: δ% = (0.4 / 12.5) · 100% = 3.2%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "group": "chapters",
+      "shortTitle": "פרק 11: תופעות מעבר RC/RL",
+      "title": "פרק 11 (מגמת חשמל) — תופעות מעבר עם קבלים או סלילים",
+      "lead": "טעינה ופריקה במעגלי RC ו-RL טוריים, משוואות וגרפים של מתח וזרם רגעי, וניתוח מעגל מעורב באמצעות משפט תבנין (18 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 11"
+        },
+        {
+          "label": "18 שעות"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "11.1–11.3 קבוע זמן τ ומשוואות תופעת המעבר",
+          "paragraphs": [
+            "בעת מיתוג במעגל הכולל קבל או סליל, המתח על הקבל u_C(t) והזרם בסליל i_L(t) אינם יכולים להשתנות בקפיצה אלא משתנים בצורה מעריכית עם קבוע זמן τ. לאחר כ-5τ המעגל מגיע למעשה למצב המתמיד החדש.",
+            "במעגל מעורב ממירים תחילה את כל הרשת שסביב הקבל (או הסליל) למעגל שקול תבנין (U_th, R_th), וכך חוזרים למעגל טורי פשוט עם τ = R_th·C או τ = L / R_th."
+          ],
+          "formulas": [
+            {
+              "label": "קבוע הזמן במעגל RC ובמעגל RL",
+              "eq": "τ_RC = R_th · C  ,  τ_RL = L / R_th [sec]",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>τ</mi><mi>RC</mi></msub><mo>=</mo><msub><mi>R</mi><mi>th</mi></msub><mo>·</mo><mi>C</mi><mspace width='1.1em'/><msub><mi>τ</mi><mi>RL</mi></msub><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>th</mi></msub></mrow></mfrac><mspace width='0.4em'/><mi>[s]</mi></math>",
+              "note": "לאחר 1τ מגיעים ל-63.2% מהשינוי; לאחר 5τ כ-99.3%"
+            },
+            {
+              "label": "הנוסחה הכללית לתופעת מעבר מסדר ראשון",
+              "eq": "x(t) = x(∞) + [x(0) − x(∞)] · e^(−t/τ)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>x</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mi>x</mi><mrow><mo>(</mo><mi>∞</mi><mo>)</mo></mrow><mo>+</mo><mrow><mo>[</mo><mi>x</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>−</mo><mi>x</mi><mrow><mo>(</mo><mi>∞</mi><mo>)</mo></mrow><mo>]</mo></mrow><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><mi>τ</mi></mrow></msup></math>",
+              "note": "תקפה הן עבור u_C(t) והן עבור i_L(t)"
+            }
+          ],
+          "svg": "<svg viewBox=\"0 0 430 155\" width=\"430\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\" font-size=\"14\" fill=\"#2e134f\">\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <line x1=\"45\" y1=\"125\" x2=\"395\" y2=\"125\"/>\n    <line x1=\"55\" y1=\"132\" x2=\"55\" y2=\"18\"/>\n    <line x1=\"55\" y1=\"32\" x2=\"385\" y2=\"32\" stroke=\"#9b78bd\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M55 125 C95 62, 165 36, 380 33\" stroke=\"#7533a3\" stroke-width=\"3\"/>\n    <path d=\"M55 32 C95 95, 165 120, 380 124\" stroke=\"#1d6b7a\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/>\n    <line x1=\"120\" y1=\"65\" x2=\"120\" y2=\"125\" stroke=\"#d67f98\" stroke-dasharray=\"3 3\"/>\n  </g>\n  <text x=\"48\" y=\"36\" text-anchor=\"end\" font-style=\"italic\" font-weight=\"700\">E</text>\n  <text x=\"120\" y=\"142\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\" fill=\"#8f2347\">τ</text>\n  <text x=\"275\" y=\"142\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">5τ (מצב מתמיד)</text>\n  <text x=\"398\" y=\"129\" font-style=\"italic\" font-weight=\"700\">t</text>\n  <text x=\"245\" y=\"25\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"700\" fill=\"#7533a3\">u_C(t) — טעינה (63.2% ב-τ)</text>\n  <text x=\"245\" y=\"114\" font-family=\"system-ui,Arial\" font-size=\"12\" font-weight=\"700\" fill=\"#1d6b7a\">i(t) — דעיכה (36.8% ב-τ)</text>\n</svg>",
+          "caption": "טעינת קבל u_C(t) ודעיכת הזרם i(t) במעגל RC טורי"
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 11: טעינת קבל במעגל RC טורי",
+          "tag": "סעיף 11.1",
+          "problem": "קבל ריק C = 100μF מחובר דרך נגד R = 10kΩ למקור E = 20V ברגע t = 0. חשב את τ, u_C(t) ו-i(t) ברגע t = 1s.",
+          "steps": [
+            "קבוע הזמן: τ = R · C = 10·10³ · 100·10⁻⁶ = 1s.",
+            "מתח על הקבל ב-t = τ = 1s: u_C(1) = 20 · (1 − e⁻¹) = 20 · 0.632 = 12.64V.",
+            "זרם ברגע t = 1s: i(1) = (20 / 10kΩ) · e⁻¹ = 2mA · 0.368 = 0.736mA."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "group": "chapters",
+      "shortTitle": "פרק 12: מצב מתמיד DC (C ו-L)",
+      "title": "פרק 12 (מגמת חשמל) — מצב מתמיד במעגלי DC עם קבלים וסלילים",
+      "lead": "התנהגות קבל וסליל ברגע המיתוג (t = 0⁺) ולאחר סיום תופעת המעבר (t → ∞) במעגלים מעורבים (15 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 12"
+        },
+        {
+          "label": "15 שעות"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "12.1–12.3 כללי מיתוג (t = 0⁺) ומצב מתמיד (t → ∞)",
+          "table": {
+            "headers": [
+              "רכיב",
+              "ברגע המיתוג (t = 0⁺) ממצב ריק",
+              "במצב מתמיד ב-DC (t → ∞)",
+              "עיקרון פיזיקלי"
+            ],
+            "rows": [
+              [
+                "קבל (C)",
+                "קצר (u_C = 0)",
+                "נתק (i_C = 0)",
+                "מתח הקבל אינו קופץ רגעי"
+              ],
+              [
+                "סליל (L)",
+                "נתק (i_L = 0)",
+                "קצר (u_L = 0)",
+                "זרם הסליל אינו קופץ רגעי"
+              ]
+            ]
+          },
+          "bullets": [
+            "אם הקבל היה טעון מראש למתח U₀ — ברגע t = 0⁺ מחליפים אותו במקור מתח רגעי U₀.",
+            "אם בסליל זרם מראש זרם I₀ — ברגע t = 0⁺ מחליפים אותו במקור זרם רגעי I₀.",
+            "במצב המתמיד ב-DC (t → ∞) מחליפים כל קבל בנתק וכל סליל בקצר, ופותרים מעגל נגדים רגיל!"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 12: זרם מקור ב-t = 0⁺ ובמצב מתמיד",
+          "tag": "סעיף 12.3",
+          "problem": "מקור E = 24V מחובר לנגד R₁ = 6Ω בטור לשני ענפים מקביליים: ענף אחד עם R₂ = 6Ω וקבל ריק C, וענף שני עם R₃ = 6Ω וסליל ריק L. מצא את זרם המקור ב-t = 0⁺ וב-t → ∞.",
+          "steps": [
+            "ברגע t = 0⁺: הקבל הוא קצר והסליל הוא נתק ⇒ R_T(0⁺) = R₁ + R₂ = 6 + 6 = 12Ω ⇒ I(0⁺) = 24 / 12 = 2A.",
+            "במצב מתמיד (t → ∞): הקבל הוא נתק והסליל הוא קצר ⇒ R_T(∞) = R₁ + R₃ = 6 + 6 = 12Ω ⇒ I(∞) = 24 / 12 = 2A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "group": "chapters",
+      "shortTitle": "פרק 13: ניתוח רשתות במטריצות",
+      "title": "פרק 13 (מגמת חשמל) — ניתוח רשתות חשמליות במטריצות ודטרמיננטים",
+      "lead": "ייצוג מטריציאלי [Z]·[I] = [V] בשיטת זרמי חוגים ו-[Y]·[V] = [I] בשיטת מתחי צמתים ב-DC וב-AC ופתרון בדטרמיננטים (20 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 13"
+        },
+        {
+          "label": "20 שעות"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "13.1–13.3 משוואות רשת מטריציאליות (DC ו-AC)",
+          "paragraphs": [
+            "כתיבה מטריציאלית מסודרת מונעת טעויות סימן ומאפשרת פתרון שיטתי באמצעות דטרמיננטים (כלל קרמר) או מחשבון הן בזרם ישר והן בזרם חילופין (עכבות ומתירות מרוכבות)."
+          ],
+          "formulas": [
+            {
+              "label": "שיטת זרמי חוגים (עניבות)",
+              "eq": "[Z] · [I] = [V]  ⇒  I_k = Δ_k / Δ",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>[</mo><mi>Z</mi><mo>]</mo></mrow><mo>·</mo><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mo>=</mo><mrow><mo>[</mo><mi>V</mi><mo>]</mo></mrow><mspace width='1em'/><msub><mi>I</mi><mi>k</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>Δ</mi><mi>k</mi></msub></mrow><mrow><mi>Δ</mi></mrow></mfrac></math>",
+              "note": "איברי האלכסון Z_ii חיוביים; משותפים −Z_ij"
+            },
+            {
+              "label": "שיטת מתחי צמתים",
+              "eq": "[Y] · [V] = [I]  ⇒  V_k = Δ_k / Δ",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>[</mo><mi>Y</mi><mo>]</mo></mrow><mo>·</mo><mrow><mo>[</mo><mi>V</mi><mo>]</mo></mrow><mo>=</mo><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mspace width='1em'/><msub><mi>V</mi><mi>k</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>Δ</mi><mi>k</mi></msub></mrow><mrow><mi>Δ</mi></mrow></mfrac></math>",
+              "note": "איברי האלכסון Y_ii סכום המתירות בצומת; משותפים −Y_ij"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 13: פתרון 2 חוגים באמצעות דטרמיננטים",
+          "tag": "סעיף 13.1",
+          "problem": "נתונה מערכת זרמי חוגים: (10)·I₁ − 4·I₂ = 12 ו-−4·I₁ + (8)·I₂ = 0. מצא את I₁ ו-I₂ בכלל קרמר.",
+          "steps": [
+            "דטרמיננטת המערכת: Δ = 10·8 − (−4)·(−4) = 80 − 16 = 64.",
+            "Δ₁ = 12·8 − (−4)·0 = 96 ⇒ I₁ = 96 / 64 = 1.5A.",
+            "Δ₂ = 10·0 − 12·(−4) = 48 ⇒ I₂ = 48 / 64 = 0.75A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "group": "chapters",
+      "shortTitle": "פרק 14: מעגלים תלת-מופעיים",
+      "title": "פרק 14 (מגמת חשמל) — מעגלים תלת-מופעיים סימטריים ולא סימטריים",
+      "lead": "כוכב ומשולש סימטריים, הפסדים בקווי הזנה, עומסים לא סימטריים (עם ובלי תיל אפס), דיאגרמות פאזוריות ומדידת הספק (30 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 14"
+        },
+        {
+          "label": "30 שעות"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "14.1–14.5 קשרים בסיסיים במערכת תלת-מופעית (33.9001 + י״ד)",
+          "paragraphs": [
+            "במערכת תלת-מופעית סימטרית שלושת המתחים שווים בגודלם ומוסטים ב-120° זה מזה. בישראל המתח המופעי הוא U_ph = 230V והמתח הקווי U_L = 400V (יחס √3)."
+          ],
+          "formulas": [
+            {
+              "label": "קשר קווי–מופעי בכוכב (Y) ובמשולש (Δ)",
+              "eq": "Y: U_L = √3·U_ph , I_L = I_ph   |   Δ: U_L = U_ph , I_L = √3·I_ph",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><msqrt><mrow><mn>3</mn></mrow></msqrt><msub><mi>U</mi><mi>ph</mi></msub><mspace width='0.8em'/><mi>(Y)</mi><mspace width='1.2em'/><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><msqrt><mrow><mn>3</mn></mrow></msqrt><msub><mi>I</mi><mi>ph</mi></msub><mspace width='0.8em'/><mi>(Δ)</mi></math>",
+              "note": "המרת עומס סימטרי: Z_Δ = 3 · Z_Y"
+            },
+            {
+              "label": "הספק תלת-מופעי סימטרי ושיטת 2 מדי הספק",
+              "eq": "P = √3 · U_L · I_L · cos φ  ,  P_T = W₁ + W₂",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>P</mi><mo>=</mo><msqrt><mrow><mn>3</mn></mrow></msqrt><msub><mi>U</mi><mi>L</mi></msub><msub><mi>I</mi><mi>L</mi></msub><mi>cos</mi><mi>φ</mi><mspace width='1.2em'/><msub><mi>P</mi><mi>T</mi></msub><mo>=</mo><msub><mi>W</mi><mn>1</mn></msub><mo>+</mo><msub><mi>W</mi><mn>2</mn></msub></math>",
+              "note": "הפסדי קו בשלושת המוליכים: ΔP = 3 · I_L² · R_line"
+            }
+          ],
+          "svg": "<svg viewBox=\"0 0 430 155\" width=\"430\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\" font-size=\"14\" fill=\"#2e134f\">\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <line x1=\"110\" y1=\"78\" x2=\"110\" y2=\"24\" stroke=\"#7533a3\" stroke-width=\"2.5\"/>\n    <line x1=\"110\" y1=\"78\" x2=\"158\" y2=\"106\" stroke=\"#1d6b7a\" stroke-width=\"2.5\"/>\n    <line x1=\"110\" y1=\"78\" x2=\"62\" y2=\"106\" stroke=\"#b35c1e\" stroke-width=\"2.5\"/>\n    <circle cx=\"110\" cy=\"78\" r=\"3\" fill=\"#2e134f\"/>\n  </g>\n  <text x=\"110\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#7533a3\">U<tspan dy=\"4\" font-size=\"10\">R</tspan> (0°)</text>\n  <text x=\"172\" y=\"116\" font-weight=\"700\" fill=\"#1d6b7a\">U<tspan dy=\"4\" font-size=\"10\">S</tspan> (−120°)</text>\n  <text x=\"24\" y=\"116\" font-weight=\"700\" fill=\"#b35c1e\">U<tspan dy=\"4\" font-size=\"10\">T</tspan> (+120°)</text>\n  <text x=\"110\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" fill=\"#5d3285\">מערכת כוכב (Y) סימטרית — 120°</text>\n\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <polygon points=\"325,24 275,112 375,112\" fill=\"#eef4ff\"/>\n  </g>\n  <text x=\"325\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">L1</text>\n  <text x=\"262\" y=\"118\" font-weight=\"700\">L3</text>\n  <text x=\"382\" y=\"118\" font-weight=\"700\">L2</text>\n  <text x=\"325\" y=\"84\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">Z<tspan dy=\"4\" font-size=\"10\">Δ</tspan> = 3·Z<tspan dy=\"4\" font-size=\"10\">Y</tspan></text>\n  <text x=\"325\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" fill=\"#5d3285\">חיבור משולש (Δ)</text>\n</svg>",
+          "caption": "מערכת פאזורים תלת-מופעית בכוכב (120°) וחיבור משולש"
+        },
+        {
+          "heading": "עומסים לא סימטריים ותיל האפס (N)",
+          "bullets": [
+            "בכוכב לא סימטרי עם תיל אפס: המתח על כל עומס נשאר U_ph, וזרם האפס הוא הסכום הפאזורי I_N = I_R + I_S + I_T.",
+            "בכוכב לא סימטרי ללא תיל אפס: נוצר מתח הזזת כוכב U_0N = (U_R·Y_R + U_S·Y_S + U_T·Y_T) / (Y_R + Y_S + Y_T) — ועלולה להיווצר עליית מתח מסוכנת על אחת הפאזות!",
+            "במשולש לא סימטרי: כל עומס מקבל את המתח הקווי U_L, והזרמים הקוויים מחושבים מהפרש הזרמים המופעיים."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 14: עומס תלת-מופעי סימטרי בחיבור כוכב",
+          "tag": "סעיף 14.2",
+          "problem": "עומס סימטרי בכוכב בעל Z_Y = 30 + j40 Ω בכל פאזה מחובר לרשת 400V / 50Hz. חשב את הזרם הקווי I_L ואת ההספק הפעיל הכולל P.",
+          "steps": [
+            "מתח מופעי: U_ph = 400 / √3 ≈ 230.9V.",
+            "עכבת פאזה: |Z_Y| = √(30² + 40²) = 50Ω , cos φ = 30 / 50 = 0.6.",
+            "זרם קווי (= מופעי בכוכב): I_L = 230.9 / 50 ≈ 4.62A.",
+            "הספק פעיל כולל: P = √3 · 400 · 4.62 · 0.6 ≈ 1920W (בדיקה: 3 · I² · R = 3 · 4.62² · 30 ≈ 1920W ✓)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "group": "chapters",
+      "shortTitle": "פרק 15: רשתות זוגיים",
+      "title": "פרק 15 (מגמת חשמל) — רשתות זוגיים (Two-Port Networks)",
+      "lead": "מקדמי Z, Y, ABCD, חוליות T ו-π סימטריות ולא סימטריות, עכבה אופיינית/קצר/נתק, שנאי כרשת זוגיים וחיבור קסקדי (20 שעות).",
+      "badges": [
+        {
+          "label": "מגמת חשמל",
+          "accent": true
+        },
+        {
+          "label": "פרק 15"
+        },
+        {
+          "label": "20 שעות"
+        }
+      ],
+      "links": [
+        {
+          "label": "שאלות זוגיים ומסננים ממבחנים (PDF)",
+          "url": "../../materials/electricity/practice-two-port-filters.pdf",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "15.1–15.7 פרמטרי Z, Y, ABCD, חוליות T/π וחיבור קסקדי",
+          "paragraphs": [
+            "רשת זוגיים (דו-שערית) היא רשת בעלת זוג הדקי כניסה (U₁, I₁) וזוג הדקי יציאה (U₂, I₂). בחיבור קסקדי (בשרשרת) של שתי רשתות זוגיים, מכפילים פשוט את מטריצות ה-ABCD שלהן!"
+          ],
+          "formulas": [
+            {
+              "label": "משוואות מקדמי התמסורת (ABCD)",
+              "eq": "U₁ = A·U₂ + B·I₂  ,  I₁ = C·U₂ + D·I₂",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mi>A</mi><msub><mi>U</mi><mn>2</mn></msub><mo>+</mo><mi>B</mi><msub><mi>I</mi><mn>2</mn></msub><mspace width='1.1em'/><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mi>C</mi><msub><mi>U</mi><mn>2</mn></msub><mo>+</mo><mi>D</mi><msub><mi>I</mi><mn>2</mn></msub></math>",
+              "note": "לרשת הדדית: A·D − B·C = 1; סימטרית: A = D"
+            },
+            {
+              "label": "עכבה אופיינית (בבואה) מעכבת קצר ונתק",
+              "eq": "Z_0 = √(Z_oc · Z_sc)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>Z</mi><mn>0</mn></msub><mo>=</mo><msqrt><mrow><msub><mi>Z</mi><mi>oc</mi></msub><mo>·</mo><msub><mi>Z</mi><mi>sc</mi></msub></mrow></msqrt></math>",
+              "note": "Z_oc עכבת כניסה ביציאה פתוחה, Z_sc ביציאה מקוצרת"
+            }
+          ],
+          "svg": "<svg viewBox=\"0 0 430 140\" width=\"430\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\" font-size=\"15\" fill=\"#2e134f\">\n  <g stroke=\"#2e134f\" stroke-width=\"2\" fill=\"none\">\n    <rect x=\"145\" y=\"30\" width=\"140\" height=\"80\" rx=\"10\" fill=\"#eef4ff\" stroke=\"#1d6b7a\" stroke-width=\"2.2\"/>\n    <line x1=\"75\" y1=\"48\" x2=\"145\" y2=\"48\"/>\n    <line x1=\"75\" y1=\"92\" x2=\"145\" y2=\"92\"/>\n    <line x1=\"285\" y1=\"48\" x2=\"355\" y2=\"48\"/>\n    <line x1=\"285\" y1=\"92\" x2=\"355\" y2=\"92\"/>\n    <circle cx=\"72\" cy=\"48\" r=\"3\" fill=\"#fff\"/>\n    <circle cx=\"72\" cy=\"92\" r=\"3\" fill=\"#fff\"/>\n    <circle cx=\"358\" cy=\"48\" r=\"3\" fill=\"#fff\"/>\n    <circle cx=\"358\" cy=\"92\" r=\"3\" fill=\"#fff\"/>\n  </g>\n  <text x=\"215\" y=\"66\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#134a56\">רשת זוגיים</text>\n  <text x=\"215\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1d6b7a\">Z · Y · ABCD</text>\n  <text x=\"108\" y=\"40\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">I<tspan dy=\"4\" font-size=\"10\">1</tspan> →</text>\n  <text x=\"322\" y=\"40\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">→ I<tspan dy=\"4\" font-size=\"10\">2</tspan></text>\n  <text x=\"52\" y=\"75\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">U<tspan dy=\"4\" font-size=\"10\">1</tspan></text>\n  <text x=\"378\" y=\"75\" text-anchor=\"middle\" font-style=\"italic\" font-weight=\"700\">U<tspan dy=\"4\" font-size=\"10\">2</tspan></text>\n  <text x=\"215\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,Arial\" font-size=\"12\" fill=\"#5d3285\">ייצוג רשת דו-שערית (זוגיים) — כניסה (1) ויציאה (2)</text>\n</svg>",
+          "caption": "מודל כללי של רשת זוגיים (Z, Y, ABCD)"
+        }
+      ],
+      "examples": [
+        {
+          "title": "דוגמה 15: עכבה אופיינית של חוליית T סימטרית",
+          "tag": "סעיף 15.4",
+          "problem": "לחוליית T סימטרית שתי זרועות טוריות Z_1/2 = 20Ω וענף מקבילי Z_2 = 80Ω. חשב Z_oc, Z_sc והעכבה האופיינית Z_0.",
+          "steps": [
+            "ביציאה פתוחה (נתק): Z_oc = 20 + 80 = 100Ω.",
+            "ביציאה מקוצרת (קצר): Z_sc = 20 + (80 || 20) = 20 + 16 = 36Ω.",
+            "עכבה אופיינית: Z_0 = √(Z_oc · Z_sc) = √(100 · 36) = 60Ω."
           ]
         }
       ]

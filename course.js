@@ -268,14 +268,21 @@
               ])
             : null;
 
-        return el("article", { className: ch.fullWidth ? "topic-card full-span" : "topic-card" }, [
+        const badges = [];
+        if (ch.track) badges.push(el("span", { className: "topic-badge track" }, ch.track));
+        if (ch.hours) badges.push(el("span", { className: "topic-badge" }, `${ch.hours} שעות`));
+        else if (ch.badge) badges.push(el("span", { className: "topic-badge" }, ch.badge));
+
+        const cardCls = [
+          "topic-card",
+          ch.fullWidth ? "full-span" : "",
+          ch.track ? "track-electrical" : ""
+        ].filter(Boolean).join(" ");
+
+        return el("article", { className: cardCls }, [
           el("div", { className: "topic-card-head" }, [
             el("h3", {}, `${ch.number}. ${ch.title}`),
-            ch.hours
-              ? el("span", { className: "topic-badge" }, `${ch.hours} שעות`)
-              : ch.badge
-                ? el("span", { className: "topic-badge" }, ch.badge)
-                : null
+            badges.length ? el("div", { className: "topic-badges" }, badges) : null
           ]),
           el("div", { className: "topic-card-body" }, [
             subpages,

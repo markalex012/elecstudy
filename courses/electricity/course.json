@@ -1,13 +1,22 @@
 {
   "slug": "electricity",
   "title": "מבוא להנדסת חשמל",
-  "subtitle": "תורת החשמל — מגמת הנדסת אלקטרוניקה ומחשבים (כיתה י״ג)",
+  "subtitle": "תורת החשמל — מגמת אלקטרוניקה ומחשבים (11.9001) + מגמת חשמל (33.9001 / י״ד)",
   "groupName": "נושאים בסיסיים",
   "meta": [
-    { "label": "כיתה י״ג" },
-    { "label": "סמל 11.9001 · 112 שעות" },
-    { "label": "מעבדה 11.9011" },
-    { "label": "שאלון 711001", "accent": true }
+    {
+      "label": "כיתה י״ג"
+    },
+    {
+      "label": "סמל 11.9001 · 112 שעות"
+    },
+    {
+      "label": "מעבדה 11.9011"
+    },
+    {
+      "label": "שאלון 711001",
+      "accent": true
+    }
   ],
   "officialDocs": [
     {
@@ -34,10 +43,25 @@
       "title": "נושאים בסיסיים",
       "badge": "יסודות",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch0" },
-        { "label": "סיכום יסודות DC (PDF)", "kind": "pdf", "url": "../../materials/electricity/summary-dc-base.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch0"
+        },
+        {
+          "label": "סיכום יסודות DC (PDF)",
+          "kind": "pdf",
+          "url": "../../materials/electricity/summary-dc-base.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול DC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-dc-exams.pdf"
+        }
       ],
       "subtopics": [
         "0.1 זרם חשמלי (I = Q/t) ויחידות מידה.",
@@ -52,15 +76,32 @@
       "title": "מקורות אנרגיה DC",
       "hours": 6,
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch1" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch1"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול DC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-dc-exams.pdf"
+        }
       ],
       "subtopics": [
         "1.1 מקור מתח אידאלי ומקור מתח מעשי.",
         "1.2 מקור זרם אידאלי ומקור זרם מעשי.",
-        "1.3 התמרת מקור זרם למתח ולהיפך."
+        "1.3 התמרת מקור זרם למתח ולהיפך.",
+        "1.4 אופיין מתח–זרם של מקור מעשי (קצר ונתק) — 33.9001.",
+        "1.5 חיבור מקורות מתח (תאים) זהים בטור, במקביל ומעורב לקבלת זרם מרבי — 33.9001."
       ]
     },
     {
@@ -70,12 +111,36 @@
       "formulaPages": "עמ׳ 1",
       "relatedLabs": "ניסויים 1–2",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch2" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf" },
-        { "label": "נגדים בטור ובמקביל", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4" },
-        { "label": "מקור ורשת נגדים", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source1.mp4" },
-        { "label": "מקור ורשת נגדים המשך", "kind": "video", "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch2"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf"
+        },
+        {
+          "label": "נגדים בטור ובמקביל",
+          "kind": "video",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4"
+        },
+        {
+          "label": "מקור ורשת נגדים",
+          "kind": "video",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source1.mp4"
+        },
+        {
+          "label": "מקור ורשת נגדים המשך",
+          "kind": "video",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4"
+        },
+        {
+          "label": "תרגול DC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-dc-exams.pdf"
+        }
       ],
       "subtopics": [
         "2.1 שימוש בחוקי קירכהוף בפתרון מעגלים חשמליים.",
@@ -92,10 +157,25 @@
       "formulaPages": "עמ׳ 2",
       "relatedLabs": "ניסוי 3",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch3" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch3"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול DC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-dc-exams.pdf"
+        }
       ],
       "subtopics": [
         "3.1 המרת כוכב משולש.",
@@ -114,10 +194,25 @@
       "hours": 8,
       "formulaPages": "עמ׳ 3",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch4" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "סיכום קבלים (PDF)", "kind": "practice", "url": "../../materials/electricity/summary-capacitors.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch4"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "סיכום קבלים (PDF)",
+          "kind": "practice",
+          "url": "../../materials/electricity/summary-capacitors.pdf"
+        }
       ],
       "subtopics": [
         "4.1 הגדרת המטען החשמלי.",
@@ -126,7 +221,8 @@
         "4.4 הקשר בין שדה לפוטנציאל חשמלי.",
         "4.5 הגדרת הקיבול.",
         "4.6 קבל לוחות – תיאור, מבנה וחישוב קיבולו של קבל לוחות.",
-        "4.7 חיבור טורי, מקבילי ומעורב של קבלים ב-DC – קיבול שקול, מטענים, מתחים ואנרגיה."
+        "4.7 חיבור טורי, מקבילי ומעורב של קבלים ב-DC – קיבול שקול, מטענים, מתחים ואנרגיה.",
+        "4.8 השפעת הכנסת חומר דיאלקטרי בין לוחות קבל על הקיבול והאנרגיה."
       ]
     },
     {
@@ -134,17 +230,35 @@
       "title": "אלקטרומגנטיות והשראות",
       "badge": "השלמה",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch5" },
-        { "label": "השראות וסלילים (PDF)", "kind": "pdf", "url": "../../materials/electricity/summary-inductance.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "מעגלים מגנטיים (PDF)", "kind": "practice", "url": "../../materials/electricity/summary-magnetic-circuits.pdf" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch5"
+        },
+        {
+          "label": "השראות וסלילים (PDF)",
+          "kind": "pdf",
+          "url": "../../materials/electricity/summary-inductance.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "מעגלים מגנטיים (PDF)",
+          "kind": "practice",
+          "url": "../../materials/electricity/summary-magnetic-circuits.pdf"
+        }
       ],
       "subtopics": [
         "5.1 שדה מגנטי סביב מוליך נושא זרם וסליל (סולנואיד).",
         "5.2 שטף מגנטי (Φ) וצפיפות שטף מגנטי (B = Φ/A).",
         "5.3 חוק פאראדיי וחוק לנץ — כא״מ מושרה.",
         "5.4 השראות עצמית (L) של סליל וחדירות מגנטית.",
-        "5.5 חיבור טורי ומקבילי של סלילים ואנרגיה אגורה (W = ½·L·I²)."
+        "5.5 חיבור טורי ומקבילי של סלילים ואנרגיה אגורה (W = ½·L·I²).",
+        "5.6 כוחות מגנטיים על תיל נושא זרם ובין תילים מקבילים (33.9001).",
+        "5.7 חומרים דיא/פארא/פרומגנטיים, עקום מגנוט B=f(H) ועניבת חשל (33.9001).",
+        "5.8 מעגלים מגנטיים, כמ״מ, מיאון, משוואת הופקינסון וחריץ אוויר (33.9001)."
       ]
     },
     {
@@ -152,10 +266,25 @@
       "title": "מספרים מרוכבים",
       "hours": 6,
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch6" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" },
-        { "label": "תרגול פתור (פרק 6)", "kind": "practice", "url": "lesson.html?id=practice6" }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch6"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול פתור (פרק 6)",
+          "kind": "practice",
+          "url": "lesson.html?id=practice6"
+        }
       ],
       "subtopics": [
         "6.1 ייצוג קרטזי וקוטבי (פולארי) של מספר מרוכב.",
@@ -169,11 +298,31 @@
       "formulaPages": "עמ׳ 4–5",
       "relatedLabs": "ניסויים 4–7",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch7" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf" },
-        { "label": "סיכום RL / RC / RLC", "kind": "lesson", "url": "../../materials/electricity/summary-ac-rlc.pdf" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video", "full": true }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch7"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf"
+        },
+        {
+          "label": "סיכום RL / RC / RLC",
+          "kind": "lesson",
+          "url": "../../materials/electricity/summary-ac-rlc.pdf"
+        },
+        {
+          "label": "תרגול AC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-ac-exams.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video",
+          "full": true
+        }
       ],
       "subtopics": [
         "7.1 עקרון פעולה של מחולל לזרם חילופין.",
@@ -183,7 +332,8 @@
         "7.5 מעגלים טוריים: חישובי זרם, מתח על כל רכיב ותיאור פאזורי.",
         "7.6 מעגלים מקבילים: חישובי זרמים ותיאור פאזורי.",
         "7.7 מעגלים מעורבים: חישובי זרמים ומתחים ותיאור פאזורי.",
-        "7.8 ניתוח רשת AC הכוללת 2 עניבות באמצעות מטריצות ודטרמיננטים."
+        "7.8 ניתוח רשת AC הכוללת 2 עניבות באמצעות מטריצות ודטרמיננטים.",
+        "7.9 מניחות B, מתירות Y = 1/Z ותלות ההיגב והמניחות בתדר (33.9001)."
       ]
     },
     {
@@ -192,15 +342,36 @@
       "hours": 10,
       "formulaPages": "עמ׳ 6",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch8" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf" },
-        { "label": "סיכום הספקים P, Q, S", "kind": "lesson", "url": "../../materials/electricity/summary-ac-power.pdf" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video", "full": true }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch8"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf"
+        },
+        {
+          "label": "סיכום הספקים P, Q, S",
+          "kind": "lesson",
+          "url": "../../materials/electricity/summary-ac-power.pdf"
+        },
+        {
+          "label": "תרגול AC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-ac-exams.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video",
+          "full": true
+        }
       ],
       "subtopics": [
         "8.1 חישובי הספק במעגלים לזרם חילופין.",
-        "8.2 סרטוט משולש ההספקים."
+        "8.2 סרטוט משולש ההספקים.",
+        "8.3 שיפור גורם הספק cos φ על ידי הוספת קבל במקביל (33.9001)."
       ]
     },
     {
@@ -210,16 +381,222 @@
       "formulaPages": "עמ׳ 7",
       "relatedLabs": "ניסוי 8",
       "items": [
-        { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch9" },
-        { "label": "מצגת (PDF)", "kind": "pdf", "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf" },
-        { "label": "סיכום תהודה (PDF)", "kind": "lesson", "url": "../../materials/electricity/summary-resonance.pdf" },
-        { "label": "תרגול AC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-ac-exams.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video", "full": true }
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch9"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf"
+        },
+        {
+          "label": "סיכום תהודה (PDF)",
+          "kind": "lesson",
+          "url": "../../materials/electricity/summary-resonance.pdf"
+        },
+        {
+          "label": "תרגול AC ממבחנים",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-ac-exams.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video",
+          "full": true
+        }
       ],
       "subtopics": [
         "9.1 מעגל תהודה טורי: זרם, מתח על כל רכיב ותיאור פאזורי.",
         "9.2 מעגל תהודה מקבילי: זרמים ותיאור פאזורי.",
-        "9.3 תדר תהודה, גורם הטיב, רוחב פס ותדרי חצי הספק."
+        "9.3 תדר תהודה, גורם הטיב, רוחב פס ותדרי חצי הספק.",
+        "9.4 חילופי אנרגיה חשמלית–מגנטית ותיאור גרפי של Z(f), Y(f) ו-I(f)."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "יסודות במדידות",
+      "track": "מגמת חשמל",
+      "hours": 8,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch10"
+        },
+        {
+          "label": "סיכום מדידות (PDF)",
+          "kind": "pdf",
+          "url": "../../materials/electricity/summary-measurements.pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול מדידות",
+          "kind": "practice"
+        }
+      ],
+      "subtopics": [
+        "10.1 המדידה ומטרותיה; מדידה ישירה ומדידה עקיפה.",
+        "10.2 מהימנות שיטת המדידה ושגיאות (שיטתית, אקראית, מוחלטת ויחסית).",
+        "10.3 מאפייני מכשירי מדידה: דיוק, לינאריות, רגישות, ברירות וחזרתיות.",
+        "10.4 השפעת תנאי סביבה ומבנה אופייני של מערכת מדידה."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "תופעות מעבר עם קבלים או סלילים",
+      "track": "מגמת חשמל",
+      "hours": 18,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch11"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול תופעות מעבר",
+          "kind": "practice"
+        }
+      ],
+      "subtopics": [
+        "11.1 תופעות מעבר במעגל RC טורי — משוואות וגרפים של זרם ומתח.",
+        "11.2 תופעות מעבר במעגל RL טורי — משוואות וגרפים של זרם ומתח.",
+        "11.3 תופעות מעבר במעגל מעורב תוך שימוש במשפט תבנין."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "מצב מתמיד ב-DC עם קבלים וסלילים",
+      "track": "מגמת חשמל",
+      "hours": 15,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch12"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול מצב מתמיד",
+          "kind": "practice"
+        }
+      ],
+      "subtopics": [
+        "12.1 התנהגות קבל ברגע שינוי המתח ולאחר סיום תופעות המעבר.",
+        "12.2 התנהגות סליל ברגע שינוי המתח ולאחר סיום תופעות המעבר.",
+        "12.3 חישוב מתחים וזרמים במעגלים מעורבים ברגע המיתוג ובמצב מתמיד."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "ניתוח רשתות חשמליות במטריצות",
+      "track": "מגמת חשמל",
+      "hours": 20,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch13"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול מטריצות",
+          "kind": "practice"
+        }
+      ],
+      "subtopics": [
+        "13.1 שיטת זרמי חוגים ב-DC ו-AC: ייצוג מטריציאלי [Z]·[I] = [V] ודטרמיננטים.",
+        "13.2 שיטת מתחי צמתים ב-DC ו-AC: ייצוג מטריציאלי [Y]·[V] = [I] ודטרמיננטים.",
+        "13.3 משפט תבנין במעגלי זרם ישר ותנאי להעברת הספק מרבי לעומס."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "מעגלים תלת-מופעיים סימטריים ולא סימטריים",
+      "track": "מגמת חשמל",
+      "hours": 30,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch14"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        },
+        {
+          "label": "תרגול תלת-מופעי",
+          "kind": "practice"
+        }
+      ],
+      "subtopics": [
+        "14.1 המרת כוכב–משולש ומשולש–כוכב במערכת תלת-מופעית סימטרית.",
+        "14.2 פאזורי מתחים וזרמים, הספקים ונצילות כולל הפסדים בקווי הזנה.",
+        "14.3 עומסים לא סימטריים בכוכב עם תיל אפס וללא תיל אפס + דיאגרמה פאזורית.",
+        "14.4 עומסים לא סימטריים במשולש ושיטות מדידת הספק (1 ו-2 מדי הספק)."
+      ]
+    },
+    {
+      "number": 15,
+      "title": "רשתות זוגיים",
+      "track": "מגמת חשמל",
+      "hours": 20,
+      "items": [
+        {
+          "label": "דף שיעור מלא",
+          "kind": "lesson",
+          "url": "lesson.html?id=ch15"
+        },
+        {
+          "label": "שאלות זוגיים ומסננים (PDF)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice-two-port-filters.pdf"
+        },
+        {
+          "label": "מצגת (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "סרטוני הסבר",
+          "kind": "video"
+        }
+      ],
+      "subtopics": [
+        "15.1 הגדרת רשת זוגיים ותיאור באמצעות מקדמי Z, Y ו-ABCD.",
+        "15.2 חוליות T ו-π סימטריות ולא סימטריות: עכבה אופיינית, קצר ונתק.",
+        "15.3 הצגת שנאי כרשת זוגיים וחיבור עומס.",
+        "15.4 חיבור קסקדי (בשרשרת) של רשתות זוגיים."
       ]
     }
   ],
@@ -234,8 +611,15 @@
       "title": "ניסוי 1 — מעגלי זרם ישר (נגדים)",
       "chapterRef": "פרק 2",
       "items": [
-        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab1" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות מלא",
+          "kind": "lab",
+          "url": "lesson.html?id=lab1"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "מדידת התנגדות שקולה, מתח וזרם על רכיבי המעגל.",
@@ -246,8 +630,15 @@
       "title": "ניסוי 2 — חוקי קירכהוף",
       "chapterRef": "פרק 2",
       "items": [
-        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab2" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות מלא",
+          "kind": "lab",
+          "url": "lesson.html?id=lab2"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "בדיקת חוק המתחים של קירכהוף (KVL).",
@@ -258,8 +649,15 @@
       "title": "ניסוי 3 — משפטי רשת",
       "chapterRef": "פרק 3",
       "items": [
-        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab3" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות מלא",
+          "kind": "lab",
+          "url": "lesson.html?id=lab3"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "בדיקת משפט ההרכבה ומשפט תבנין.",
@@ -270,8 +668,15 @@
       "title": "ניסוי 4 — מעגל RL טורי ב-AC",
       "chapterRef": "פרק 7",
       "items": [
-        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab4" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות מלא",
+          "kind": "lab",
+          "url": "lesson.html?id=lab4"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "מדידת הזרם, זווית הפאזור והמתח על כל רכיב.",
@@ -282,8 +687,15 @@
       "title": "ניסוי 5 — מעגל RC טורי",
       "chapterRef": "פרק 7",
       "items": [
-        { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-05-rc-ac.pdf" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות (PDF)",
+          "kind": "lab",
+          "url": "../../materials/electricity/lab-05-rc-ac.pdf"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "מדידת הזרם, זווית הפאזור והמתח על כל רכיב.",
@@ -294,8 +706,15 @@
       "title": "ניסוי 6 — מעגל RLC טורי",
       "chapterRef": "פרק 7",
       "items": [
-        { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-06-rlc-ac.pdf" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות (PDF)",
+          "kind": "lab",
+          "url": "../../materials/electricity/lab-06-rlc-ac.pdf"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "מדידת הזרם, זווית פאזור הזרם ומתח על כל רכיב.",
@@ -306,8 +725,15 @@
       "title": "ניסוי 7 — מעגל RLC מקבילי",
       "chapterRef": "פרק 7",
       "items": [
-        { "label": "דף הנחיות מלא", "kind": "lab", "url": "lesson.html?id=lab7" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות מלא",
+          "kind": "lab",
+          "url": "lesson.html?id=lab7"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "מדידת הזרם וזווית הפאזור בכל רכיב והזרם השקול.",
@@ -318,8 +744,15 @@
       "title": "ניסוי 8 — מעגל תהודה טורי",
       "chapterRef": "פרק 9",
       "items": [
-        { "label": "דף הנחיות (PDF)", "kind": "lab", "url": "../../materials/electricity/lab-08-resonance-series.pdf" },
-        { "label": "הדמייה / דוח", "kind": "practice" }
+        {
+          "label": "דף הנחיות (PDF)",
+          "kind": "lab",
+          "url": "../../materials/electricity/lab-08-resonance-series.pdf"
+        },
+        {
+          "label": "הדמייה / דוח",
+          "kind": "practice"
+        }
       ],
       "tasks": [
         "חישוב ומדידת תדר תהודה ותדרי חצי הספק.",
@@ -329,8 +762,16 @@
     {
       "title": "ניסויים 9–10 — בחירת המרצה",
       "items": [
-        { "label": "ניסוי 9 (הדמייה)", "kind": "lab", "url": "lesson.html?id=lab9" },
-        { "label": "ניסוי 10 (תהודה מקבילית)", "kind": "lab", "url": "lesson.html?id=lab10" }
+        {
+          "label": "ניסוי 9 (הדמייה)",
+          "kind": "lab",
+          "url": "lesson.html?id=lab9"
+        },
+        {
+          "label": "ניסוי 10 (תהודה מקבילית)",
+          "kind": "lab",
+          "url": "lesson.html?id=lab10"
+        }
       ],
       "tasks": [
         "שני ניסויים נוספים באישור הפיקוח במשרד החינוך.",
@@ -343,13 +784,48 @@
     "pdfUrl": "https://drive.google.com/file/d/1vaowJiTY64IhokHgWNMIzsBDNbjoggAL/view?usp=sharing",
     "pdfLabel": "פתיחת הנוסחאון המלא (PDF)",
     "pages": [
-      { "page": 1, "title": "מחלק מתח ומחלק זרם", "summary": "חלוקת מתח בטור וחלוקת זרם במקביל עבור עכבות Z1, Z2.", "chapterRef": "פרק 2" },
-      { "page": 2, "title": "המרת כוכב–משולש (Y ↔ Δ)", "summary": "המרת עכבות מכוכב למשולש וממשולש לכוכב כולל סרטוט.", "chapterRef": "פרק 3" },
-      { "page": 3, "title": "קבל לוחות ואנרגיה", "summary": "קבוע דיאלקטרי ε0, קיבול C = εA/d, מטען Q ואנרגיה W.", "chapterRef": "פרק 4" },
-      { "page": 4, "title": "זרם חילופין והיגבים", "summary": "ערכים רגעיים ויעילים (Ieff, Ueff), זמן מחזור T, תדירות ω, והיגבים XL, XC.", "chapterRef": "פרק 7" },
-      { "page": 5, "title": "משולש העכבות", "summary": "עכבה Z = R ± jX, גודל |Z| ויחסי sin φ, cos φ, tg φ.", "chapterRef": "פרק 7" },
-      { "page": 6, "title": "הספקים ומשולש ההספקים", "summary": "הספק פעיל P, היגבי Q, מדומה S = P ± jQ ומשולש ההספקים.", "chapterRef": "פרק 8" },
-      { "page": 7, "title": "מעגל תהודה טורי ומקבילי", "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.", "chapterRef": "פרק 9" }
+      {
+        "page": 1,
+        "title": "מחלק מתח ומחלק זרם",
+        "summary": "חלוקת מתח בטור וחלוקת זרם במקביל עבור עכבות Z1, Z2.",
+        "chapterRef": "פרק 2"
+      },
+      {
+        "page": 2,
+        "title": "המרת כוכב–משולש (Y ↔ Δ)",
+        "summary": "המרת עכבות מכוכב למשולש וממשולש לכוכב כולל סרטוט.",
+        "chapterRef": "פרק 3"
+      },
+      {
+        "page": 3,
+        "title": "קבל לוחות ואנרגיה",
+        "summary": "קבוע דיאלקטרי ε0, קיבול C = εA/d, מטען Q ואנרגיה W.",
+        "chapterRef": "פרק 4"
+      },
+      {
+        "page": 4,
+        "title": "זרם חילופין והיגבים",
+        "summary": "ערכים רגעיים ויעילים (Ieff, Ueff), זמן מחזור T, תדירות ω, והיגבים XL, XC.",
+        "chapterRef": "פרק 7"
+      },
+      {
+        "page": 5,
+        "title": "משולש העכבות",
+        "summary": "עכבה Z = R ± jX, גודל |Z| ויחסי sin φ, cos φ, tg φ.",
+        "chapterRef": "פרק 7"
+      },
+      {
+        "page": 6,
+        "title": "הספקים ומשולש ההספקים",
+        "summary": "הספק פעיל P, היגבי Q, מדומה S = P ± jQ ומשולש ההספקים.",
+        "chapterRef": "פרק 8"
+      },
+      {
+        "page": 7,
+        "title": "מעגל תהודה טורי ומקבילי",
+        "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.",
+        "chapterRef": "פרק 9"
+      }
     ]
   },
   "exams": {
@@ -362,21 +838,81 @@
     "collectionUrl": "../../materials/electricity/practice-711001-collection.pdf",
     "collectionLabel": "אוסף שאלות חשמל 711001 (PDF)",
     "items": [
-      { "year": 2026, "session": "אביב תשפ״ו", "pdfUrl": "../../materials/electricity/exams/711001-2026-electricity.pdf" },
-      { "year": 2025, "session": "אביב תשפ״ה", "pdfUrl": "../../materials/electricity/exams/711001-2025-electricity.pdf" },
-      { "year": 2024, "session": "אביב תשפ״ד", "pdfUrl": "../../materials/electricity/exams/711001-2024-electricity.pdf" },
-      { "year": 2023, "session": "אביב תשפ״ג", "pdfUrl": "../../materials/electricity/exams/711001-2023-electricity.pdf" },
-      { "year": 2022, "session": "אביב תשפ״ב", "pdfUrl": "../../materials/electricity/exams/711001-2022-electricity.pdf" },
-      { "year": 2021, "session": "אביב תשפ״א", "pdfUrl": "../../materials/electricity/exams/711001-2021-electricity.pdf" },
-      { "year": 2020, "session": "אביב תש״ף", "pdfUrl": "../../materials/electricity/exams/711001-2020-electricity.pdf" },
-      { "year": 2019, "session": "אביב תשע״ט", "pdfUrl": "../../materials/electricity/exams/711001-2019-electricity.pdf" },
-      { "year": 2018, "session": "אביב תשע״ח", "pdfUrl": "../../materials/electricity/exams/711001-2018-electricity.pdf" },
-      { "year": 2017, "session": "אביב תשע״ז", "pdfUrl": "../../materials/electricity/exams/711001-2017-electricity.pdf" },
-      { "year": 2016, "session": "אביב תשע״ו", "pdfUrl": "../../materials/electricity/exams/711001-2016-electricity.pdf" },
-      { "year": 2015, "session": "אביב תשע״ה", "pdfUrl": "../../materials/electricity/exams/711001-2015-electricity.pdf" },
-      { "year": 2014, "session": "אביב תשע״ד", "pdfUrl": "../../materials/electricity/exams/711001-2014-electricity.pdf" },
-      { "year": 2013, "session": "אביב תשע״ג", "pdfUrl": "../../materials/electricity/exams/711001-2013-electricity.pdf" },
-      { "year": 2012, "session": "אביב תשע״ב", "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf" }
+      {
+        "year": 2026,
+        "session": "אביב תשפ״ו",
+        "pdfUrl": "../../materials/electricity/exams/711001-2026-electricity.pdf"
+      },
+      {
+        "year": 2025,
+        "session": "אביב תשפ״ה",
+        "pdfUrl": "../../materials/electricity/exams/711001-2025-electricity.pdf"
+      },
+      {
+        "year": 2024,
+        "session": "אביב תשפ״ד",
+        "pdfUrl": "../../materials/electricity/exams/711001-2024-electricity.pdf"
+      },
+      {
+        "year": 2023,
+        "session": "אביב תשפ״ג",
+        "pdfUrl": "../../materials/electricity/exams/711001-2023-electricity.pdf"
+      },
+      {
+        "year": 2022,
+        "session": "אביב תשפ״ב",
+        "pdfUrl": "../../materials/electricity/exams/711001-2022-electricity.pdf"
+      },
+      {
+        "year": 2021,
+        "session": "אביב תשפ״א",
+        "pdfUrl": "../../materials/electricity/exams/711001-2021-electricity.pdf"
+      },
+      {
+        "year": 2020,
+        "session": "אביב תש״ף",
+        "pdfUrl": "../../materials/electricity/exams/711001-2020-electricity.pdf"
+      },
+      {
+        "year": 2019,
+        "session": "אביב תשע״ט",
+        "pdfUrl": "../../materials/electricity/exams/711001-2019-electricity.pdf"
+      },
+      {
+        "year": 2018,
+        "session": "אביב תשע״ח",
+        "pdfUrl": "../../materials/electricity/exams/711001-2018-electricity.pdf"
+      },
+      {
+        "year": 2017,
+        "session": "אביב תשע״ז",
+        "pdfUrl": "../../materials/electricity/exams/711001-2017-electricity.pdf"
+      },
+      {
+        "year": 2016,
+        "session": "אביב תשע״ו",
+        "pdfUrl": "../../materials/electricity/exams/711001-2016-electricity.pdf"
+      },
+      {
+        "year": 2015,
+        "session": "אביב תשע״ה",
+        "pdfUrl": "../../materials/electricity/exams/711001-2015-electricity.pdf"
+      },
+      {
+        "year": 2014,
+        "session": "אביב תשע״ד",
+        "pdfUrl": "../../materials/electricity/exams/711001-2014-electricity.pdf"
+      },
+      {
+        "year": 2013,
+        "session": "אביב תשע״ג",
+        "pdfUrl": "../../materials/electricity/exams/711001-2013-electricity.pdf"
+      },
+      {
+        "year": 2012,
+        "session": "אביב תשע״ב",
+        "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf"
+      }
     ]
   }
 }
