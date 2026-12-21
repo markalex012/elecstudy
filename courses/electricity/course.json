@@ -59,8 +59,7 @@
         },
         {
           "label": "תרגול DC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-dc-exams.pdf"
+          "kind": "practice"
         }
       ],
       "subtopics": [
@@ -92,8 +91,7 @@
         },
         {
           "label": "תרגול DC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-dc-exams.pdf"
+          "kind": "practice"
         }
       ],
       "subtopics": [
@@ -138,8 +136,7 @@
         },
         {
           "label": "תרגול DC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-dc-exams.pdf"
+          "kind": "practice"
         }
       ],
       "subtopics": [
@@ -173,8 +170,7 @@
         },
         {
           "label": "תרגול DC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-dc-exams.pdf"
+          "kind": "practice"
         }
       ],
       "subtopics": [
@@ -315,8 +311,7 @@
         },
         {
           "label": "תרגול AC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-ac-exams.pdf"
+          "kind": "practice"
         },
         {
           "label": "סרטוני הסבר",
@@ -359,8 +354,7 @@
         },
         {
           "label": "תרגול AC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-ac-exams.pdf"
+          "kind": "practice"
         },
         {
           "label": "סרטוני הסבר",
@@ -398,8 +392,7 @@
         },
         {
           "label": "תרגול AC ממבחנים",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-ac-exams.pdf"
+          "kind": "practice"
         },
         {
           "label": "סרטוני הסבר",
@@ -579,9 +572,8 @@
           "url": "lesson.html?id=ch15"
         },
         {
-          "label": "שאלות זוגיים ומסננים (PDF)",
-          "kind": "practice",
-          "url": "../../materials/electricity/practice-two-port-filters.pdf"
+          "label": "תרגול זוגיים ממבחנים",
+          "kind": "practice"
         },
         {
           "label": "מצגת (PDF)",

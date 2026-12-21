@@ -21,11 +21,6 @@
           "label": "סיכום יסודות DC (PDF)",
           "url": "../../materials/electricity/summary-dc-base.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול DC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-dc-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -110,11 +105,6 @@
           "label": "מצגת פרק 1 (PDF)",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול DC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-dc-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -206,11 +196,6 @@
           "label": "וידאו: נגדים בטור ובמקביל",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4",
           "kind": "video"
-        },
-        {
-          "label": "תרגול DC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-dc-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -288,11 +273,6 @@
           "label": "מצגת פרק 3 (PDF)",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול DC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-dc-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -655,11 +635,6 @@
           "label": "סיכום RL / RC / RLC (PDF)",
           "url": "../../materials/electricity/summary-ac-rlc.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול AC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-ac-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -758,11 +733,6 @@
           "label": "סיכום הספקים P, Q, S (PDF)",
           "url": "../../materials/electricity/summary-ac-power.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול AC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-ac-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -845,11 +815,6 @@
           "label": "סיכום תהודה (PDF)",
           "url": "../../materials/electricity/summary-resonance.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "תרגול AC ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-ac-exams.pdf",
-          "kind": "practice"
         }
       ],
       "sections": [
@@ -1217,13 +1182,7 @@
           "label": "20 שעות"
         }
       ],
-      "links": [
-        {
-          "label": "שאלות זוגיים ומסננים ממבחנים (PDF)",
-          "url": "../../materials/electricity/practice-two-port-filters.pdf",
-          "kind": "practice"
-        }
-      ],
+      "links": [],
       "sections": [
         {
           "heading": "15.1–15.7 פרמטרי Z, Y, ABCD, חוליות T/π וחיבור קסקדי",
