@@ -95,7 +95,7 @@
           "url": "../../materials/electricity/practice/ch01-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
+          "label": "פתרון תרגילים (3)",
           "kind": "solution",
           "url": "lesson.html?id=sol01"
         }
@@ -146,8 +146,9 @@
           "url": "../../materials/electricity/practice/ch02-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (27)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol02"
         }
       ],
       "subtopics": [
@@ -185,8 +186,9 @@
           "url": "../../materials/electricity/practice/ch03-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (24)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol03"
         }
       ],
       "subtopics": [
@@ -231,8 +233,9 @@
           "url": "../../materials/electricity/practice/ch04-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (9)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol04"
         }
       ],
       "subtopics": [
@@ -276,8 +279,9 @@
           "url": "../../materials/electricity/practice/ch05-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (10)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol05"
         }
       ],
       "subtopics": [
@@ -321,7 +325,7 @@
           "url": "../../materials/electricity/practice/ch06-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
+          "label": "פתרון תרגילים (1)",
           "kind": "solution",
           "url": "lesson.html?id=sol06"
         }
@@ -364,8 +368,9 @@
           "full": true
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (45)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol07"
         }
       ],
       "subtopics": [
@@ -412,8 +417,9 @@
           "full": true
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (14)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol08"
         }
       ],
       "subtopics": [
@@ -455,8 +461,9 @@
           "full": true
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (26)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol09"
         }
       ],
       "subtopics": [
@@ -492,7 +499,7 @@
           "url": "../../materials/electricity/practice/ch10-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
+          "label": "פתרון תרגילים (2)",
           "kind": "solution",
           "url": "lesson.html?id=sol10"
         }
@@ -529,7 +536,7 @@
           "url": "../../materials/electricity/practice/ch11-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
+          "label": "פתרון תרגילים (5)",
           "kind": "solution",
           "url": "lesson.html?id=sol11"
         }
@@ -595,8 +602,9 @@
           "url": "../../materials/electricity/practice/ch13-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (17)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol13"
         }
       ],
       "subtopics": [
@@ -630,8 +638,9 @@
           "url": "../../materials/electricity/practice/ch14-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (12)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol14"
         }
       ],
       "subtopics": [
@@ -666,8 +675,9 @@
           "kind": "video"
         },
         {
-          "label": "פתרון תרגילים ממבחנים",
-          "kind": "solution"
+          "label": "פתרון תרגילים (14)",
+          "kind": "solution",
+          "url": "lesson.html?id=sol15"
         }
       ],
       "subtopics": [
