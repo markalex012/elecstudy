@@ -31,14 +31,13 @@
   "chapters": [
     {
       "number": 0,
-      "title": "נושאים בסיסיים — זרם, מתח, התנגדות ומוליכות",
+      "title": "נושאים בסיסיים",
       "badge": "יסודות",
-      "fullWidth": true,
       "items": [
         { "label": "דף שיעור מלא", "kind": "lesson", "url": "lesson.html?id=ch0" },
         { "label": "סיכום יסודות DC (PDF)", "kind": "pdf", "url": "../../materials/electricity/summary-dc-base.pdf" },
-        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" },
-        { "label": "סרטוני הסבר", "kind": "video" }
+        { "label": "סרטוני הסבר", "kind": "video" },
+        { "label": "תרגול DC ממבחנים", "kind": "practice", "url": "../../materials/electricity/practice-dc-exams.pdf" }
       ],
       "subtopics": [
         "0.1 זרם חשמלי (I = Q/t) ויחידות מידה.",
