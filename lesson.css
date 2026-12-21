@@ -315,6 +315,109 @@
   border-bottom: 0;
 }
 
+/* Mike Electro Style — Multi-Question Navigation & Accordion */
+.mike-q-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+.mike-q-nav-title {
+  font-weight: 800;
+  color: var(--ink);
+  font-size: 0.92rem;
+  margin-inline-end: 6px;
+}
+
+.mike-q-pill {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #d5c1ec;
+  background: #f8f3fd;
+  color: #4b1e73;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mike-q-pill:hover {
+  background: #672f9a;
+  color: #ffffff;
+  border-color: #672f9a;
+}
+
+.mike-q-toggle-all {
+  margin-inline-start: auto;
+  padding: 5px 12px;
+  border-radius: 10px;
+  border: 1px solid #672f9a;
+  background: #ffffff;
+  color: #4b1e73;
+  font-size: 0.84rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.mike-q-toggle-all:hover {
+  background: #f3eafc;
+}
+
+.mike-q-card {
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.mike-q-card > summary {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 18px;
+  background: #faf6ff;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 800;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.mike-q-card[open] > summary {
+  border-bottom-color: #e4d6f3;
+}
+
+.mike-q-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mike-q-card > summary::before {
+  content: "▸";
+  display: inline-block;
+  margin-inline-end: 8px;
+  color: #672f9a;
+  transition: transform 0.15s ease;
+}
+
+.mike-q-card[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.mike-q-body {
+  padding: 16px 18px;
+  display: grid;
+  gap: 14px;
+}
+
 /* Bottom Prev / Next Navigation */
 .lesson-pager {
   display: flex;

@@ -108,6 +108,73 @@
 
   const bodyNodes = [];
 
+  function renderBlocks(blocks, target) {
+    (blocks || []).forEach((blk) => {
+      if (blk.subheading) target.push(el("h4", { className: "step-subheading" }, blk.subheading));
+      if (blk.text) target.push(el("p", {}, blk.text));
+      if (blk.mathml) target.push(el("div", { className: "eq-center", innerHTML: blk.mathml }));
+      if (blk.img) {
+        target.push(
+          el("figure", { className: "diagram-figure" }, [
+            el("img", { className: "exam-orig-img", src: blk.img, alt: blk.caption || "", loading: "lazy" }),
+            blk.caption ? el("figcaption", {}, blk.caption) : null
+          ])
+        );
+      }
+      if (blk.svg) {
+        target.push(
+          el("figure", { className: "diagram-figure" }, [
+            el("div", { innerHTML: blk.svg }),
+            blk.caption ? el("figcaption", {}, blk.caption) : null
+          ])
+        );
+      }
+      if (blk.verify) {
+        target.push(
+          el("div", { className: "callout-verify" }, [
+            el("strong", {}, blk.verify.title || "בדיקת התוצאה"),
+            blk.verify.text ? el("p", {}, blk.verify.text) : null,
+            blk.verify.mathml ? el("div", { className: "eq-center", innerHTML: blk.verify.mathml }) : null
+          ])
+        );
+      }
+      if (blk.table && Array.isArray(blk.table.headers)) {
+        target.push(
+          el("div", { className: "lab-table-wrap" }, [
+            el("table", { className: "lab-table" }, [
+              el("thead", {}, [
+                el("tr", {}, blk.table.headers.map((h) => el("th", { scope: "col" }, h)))
+              ]),
+              el(
+                "tbody",
+                {},
+                (blk.table.rows || []).map((row) =>
+                  el(
+                    "tr",
+                    {},
+                    row.map((cell) =>
+                      cell && typeof cell === "object" && cell.html
+                        ? el("td", { innerHTML: cell.html })
+                        : el("td", {}, cell)
+                    )
+                  )
+                )
+              )
+            ])
+          ])
+        );
+      }
+      if (blk.tips) {
+        target.push(
+          el("div", { className: "callout-tips" }, [
+            el("strong", {}, blk.tips.title || "דגשים חשובים לתלמידים"),
+            el("ul", { className: "lesson-list" }, (blk.tips.items || []).map((t) => el("li", {}, t)))
+          ])
+        );
+      }
+    });
+  }
+
   /* Render theory / lab sections */
   (lesson.sections || []).forEach((sec) => {
     const children = [el("h3", {}, sec.heading)];
@@ -115,70 +182,7 @@
     (sec.paragraphs || []).forEach((p) => children.push(el("p", {}, p)));
 
     if (Array.isArray(sec.blocks)) {
-      sec.blocks.forEach((blk) => {
-        if (blk.subheading) children.push(el("h4", { className: "step-subheading" }, blk.subheading));
-        if (blk.text) children.push(el("p", {}, blk.text));
-        if (blk.mathml) children.push(el("div", { className: "eq-center", innerHTML: blk.mathml }));
-        if (blk.img) {
-          children.push(
-            el("figure", { className: "diagram-figure" }, [
-              el("img", { className: "exam-orig-img", src: blk.img, alt: blk.caption || "" }),
-              blk.caption ? el("figcaption", {}, blk.caption) : null
-            ])
-          );
-        }
-        if (blk.svg) {
-          children.push(
-            el("figure", { className: "diagram-figure" }, [
-              el("div", { innerHTML: blk.svg }),
-              blk.caption ? el("figcaption", {}, blk.caption) : null
-            ])
-          );
-        }
-        if (blk.verify) {
-          children.push(
-            el("div", { className: "callout-verify" }, [
-              el("strong", {}, blk.verify.title || "בדיקת התוצאה"),
-              blk.verify.text ? el("p", {}, blk.verify.text) : null,
-              blk.verify.mathml ? el("div", { className: "eq-center", innerHTML: blk.verify.mathml }) : null
-            ])
-          );
-        }
-        if (blk.table && Array.isArray(blk.table.headers)) {
-          children.push(
-            el("div", { className: "lab-table-wrap" }, [
-              el("table", { className: "lab-table" }, [
-                el("thead", {}, [
-                  el("tr", {}, blk.table.headers.map((h) => el("th", { scope: "col" }, h)))
-                ]),
-                el(
-                  "tbody",
-                  {},
-                  (blk.table.rows || []).map((row) =>
-                    el(
-                      "tr",
-                      {},
-                      row.map((cell) =>
-                        cell && typeof cell === "object" && cell.html
-                          ? el("td", { innerHTML: cell.html })
-                          : el("td", {}, cell)
-                      )
-                    )
-                  )
-                )
-              ])
-            ])
-          );
-        }
-        if (blk.tips) {
-          children.push(
-            el("div", { className: "callout-tips" }, [
-              el("strong", {}, blk.tips.title || "דגשים חשובים לתלמידים"),
-              el("ul", { className: "lesson-list" }, (blk.tips.items || []).map((t) => el("li", {}, t)))
-            ])
-          );
-        }
-      });
+      renderBlocks(sec.blocks, children);
     }
 
     if (Array.isArray(sec.bullets) && sec.bullets.length) {
@@ -239,6 +243,53 @@
 
     bodyNodes.push(el("section", { className: "lesson-card" }, children));
   });
+
+  /* Render Mike Electro Style multi-question accordion */
+  if (Array.isArray(lesson.questions) && lesson.questions.length) {
+    const qDetails = [];
+    const navBar = el("nav", { className: "mike-q-nav", "aria-label": "ניווט בין שאלות" }, [
+      el("span", { className: "mike-q-nav-title" }, `ניווט מהיר (${lesson.questions.length} שאלות):`)
+    ]);
+    lesson.questions.forEach((q, idx) => {
+      const qId = q.id || `q-${idx + 1}`;
+      const pill = el("a", { className: "mike-q-pill", href: `#${qId}` }, q.shortLabel || `שאלה ${idx + 1}`);
+      pill.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        const targetDet = qDetails[idx];
+        if (targetDet) {
+          targetDet.open = true;
+          targetDet.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+      navBar.appendChild(pill);
+    });
+    const toggleBtn = el("button", { type: "button", className: "mike-q-toggle-all" }, "פתח את כל הפתרונות");
+    let allOpen = false;
+    toggleBtn.addEventListener("click", () => {
+      allOpen = !allOpen;
+      qDetails.forEach((d) => { d.open = allOpen; });
+      toggleBtn.textContent = allOpen ? "כווץ הכל" : "פתח את כל הפתרונות";
+    });
+    navBar.appendChild(toggleBtn);
+    bodyNodes.push(navBar);
+
+    lesson.questions.forEach((q, idx) => {
+      const qId = q.id || `q-${idx + 1}`;
+      const qBodyChildren = [];
+      renderBlocks(q.blocks, qBodyChildren);
+      const sum = el("summary", {}, [
+        el("span", {}, q.title || `שאלה ${idx + 1}`),
+        q.badge ? el("span", { className: "topic-badge" }, q.badge) : null
+      ]);
+      const det = el("details", { className: "mike-q-card", id: qId }, [
+        sum,
+        el("div", { className: "mike-q-body" }, qBodyChildren)
+      ]);
+      if (q.open || idx === 0) det.open = true;
+      qDetails.push(det);
+      bodyNodes.push(det);
+    });
+  }
 
   /* Render worked examples */
   if (Array.isArray(lesson.examples) && lesson.examples.length) {
