@@ -90,8 +90,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול DC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (2 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch01-practice.pdf"
         }
       ],
       "subtopics": [
@@ -135,8 +136,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4"
         },
         {
-          "label": "תרגול DC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (27 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch02-practice.pdf"
         }
       ],
       "subtopics": [
@@ -169,8 +171,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול DC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (17 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch03-practice.pdf"
         }
       ],
       "subtopics": [
@@ -208,6 +211,11 @@
           "label": "סיכום קבלים (PDF)",
           "kind": "practice",
           "url": "../../materials/electricity/summary-capacitors.pdf"
+        },
+        {
+          "label": "תרגול ממבחנים (8 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch04-practice.pdf"
         }
       ],
       "subtopics": [
@@ -244,6 +252,11 @@
           "label": "מעגלים מגנטיים (PDF)",
           "kind": "practice",
           "url": "../../materials/electricity/summary-magnetic-circuits.pdf"
+        },
+        {
+          "label": "תרגול ממבחנים (6 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch05-practice.pdf"
         }
       ],
       "subtopics": [
@@ -280,6 +293,11 @@
           "label": "תרגול פתור (פרק 6)",
           "kind": "practice",
           "url": "lesson.html?id=practice6"
+        },
+        {
+          "label": "תרגול ממבחנים (1 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch06-practice.pdf"
         }
       ],
       "subtopics": [
@@ -310,8 +328,9 @@
           "url": "../../materials/electricity/summary-ac-rlc.pdf"
         },
         {
-          "label": "תרגול AC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (38 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch07-practice.pdf"
         },
         {
           "label": "סרטוני הסבר",
@@ -353,8 +372,9 @@
           "url": "../../materials/electricity/summary-ac-power.pdf"
         },
         {
-          "label": "תרגול AC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (14 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch08-practice.pdf"
         },
         {
           "label": "סרטוני הסבר",
@@ -391,8 +411,9 @@
           "url": "../../materials/electricity/summary-resonance.pdf"
         },
         {
-          "label": "תרגול AC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (24 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch09-practice.pdf"
         },
         {
           "label": "סרטוני הסבר",
@@ -428,8 +449,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול מדידות",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (2 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch10-practice.pdf"
         }
       ],
       "subtopics": [
@@ -459,8 +481,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול תופעות מעבר",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (5 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch11-practice.pdf"
         }
       ],
       "subtopics": [
@@ -519,8 +542,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול מטריצות",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (17 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch13-practice.pdf"
         }
       ],
       "subtopics": [
@@ -549,8 +573,9 @@
           "kind": "video"
         },
         {
-          "label": "תרגול תלת-מופעי",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (12 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch14-practice.pdf"
         }
       ],
       "subtopics": [
@@ -572,8 +597,9 @@
           "url": "lesson.html?id=ch15"
         },
         {
-          "label": "תרגול זוגיים ממבחנים",
-          "kind": "practice"
+          "label": "תרגול ממבחנים (15 עמ׳)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch15-practice.pdf"
         },
         {
           "label": "מצגת (PDF)",

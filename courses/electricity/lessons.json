@@ -105,6 +105,11 @@
           "label": "מצגת פרק 1 (PDF)",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (2 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch01-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -196,6 +201,11 @@
           "label": "וידאו: נגדים בטור ובמקביל",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4",
           "kind": "video"
+        },
+        {
+          "label": "תרגול ממבחנים (27 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch02-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -273,6 +283,11 @@
           "label": "מצגת פרק 3 (PDF)",
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (17 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch03-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -355,6 +370,11 @@
         {
           "label": "סיכום קבלים (PDF)",
           "url": "../../materials/electricity/summary-capacitors.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "תרגול ממבחנים (8 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch04-practice.pdf",
           "kind": "practice"
         }
       ],
@@ -443,6 +463,11 @@
         {
           "label": "מעגלים מגנטיים (PDF)",
           "url": "../../materials/electricity/summary-magnetic-circuits.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "תרגול ממבחנים (6 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch05-practice.pdf",
           "kind": "practice"
         }
       ],
@@ -553,6 +578,11 @@
           "label": "דף תרגול פרק 6",
           "url": "lesson.html?id=practice6",
           "kind": "practice"
+        },
+        {
+          "label": "תרגול ממבחנים (1 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch06-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -635,6 +665,11 @@
           "label": "סיכום RL / RC / RLC (PDF)",
           "url": "../../materials/electricity/summary-ac-rlc.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (38 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch07-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -733,6 +768,11 @@
           "label": "סיכום הספקים P, Q, S (PDF)",
           "url": "../../materials/electricity/summary-ac-power.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (14 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch08-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -815,6 +855,11 @@
           "label": "סיכום תהודה (PDF)",
           "url": "../../materials/electricity/summary-resonance.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (24 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch09-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -894,6 +939,11 @@
           "label": "סיכום מדידות (PDF)",
           "url": "../../materials/electricity/summary-measurements.pdf",
           "kind": "lesson"
+        },
+        {
+          "label": "תרגול ממבחנים (2 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch10-practice.pdf",
+          "kind": "practice"
         }
       ],
       "sections": [
@@ -982,6 +1032,13 @@
             "מתח על הקבל ב-t = τ = 1s: u_C(1) = 20 · (1 − e⁻¹) = 20 · 0.632 = 12.64V.",
             "זרם ברגע t = 1s: i(1) = (20 / 10kΩ) · e⁻¹ = 2mA · 0.368 = 0.736mA."
           ]
+        }
+      ],
+      "links": [
+        {
+          "label": "תרגול ממבחנים (5 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch11-practice.pdf",
+          "kind": "practice"
         }
       ]
     },
@@ -1098,6 +1155,13 @@
             "Δ₂ = 10·0 − 12·(−4) = 48 ⇒ I₂ = 48 / 64 = 0.75A."
           ]
         }
+      ],
+      "links": [
+        {
+          "label": "תרגול ממבחנים (17 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch13-practice.pdf",
+          "kind": "practice"
+        }
       ]
     },
     {
@@ -1162,6 +1226,13 @@
             "הספק פעיל כולל: P = √3 · 400 · 4.62 · 0.6 ≈ 1920W (בדיקה: 3 · I² · R = 3 · 4.62² · 30 ≈ 1920W ✓)."
           ]
         }
+      ],
+      "links": [
+        {
+          "label": "תרגול ממבחנים (12 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch14-practice.pdf",
+          "kind": "practice"
+        }
       ]
     },
     {
@@ -1182,7 +1253,13 @@
           "label": "20 שעות"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "תרגול ממבחנים (15 עמ׳ PDF)",
+          "url": "../../materials/electricity/practice/ch15-practice.pdf",
+          "kind": "practice"
+        }
+      ],
       "sections": [
         {
           "heading": "15.1–15.7 פרמטרי Z, Y, ABCD, חוליות T/π וחיבור קסקדי",
