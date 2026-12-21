@@ -103,10 +103,11 @@
   direction: ltr;
   text-align: center;
   font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
-  font-size: 1.24rem;
+  font-size: 1.2rem;
   color: var(--ink);
-  padding: 6px 4px;
+  padding: 8px 4px;
   overflow-x: auto;
+  overflow-y: hidden;
 }
 
 .formula-eq math {
