@@ -245,6 +245,27 @@
   white-space: nowrap;
 }
 
+.topic-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.topic-badge.track {
+  background: linear-gradient(150deg, #1d6b7a, #134a56);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.topic-card.track-electrical {
+  border-color: #9ecad4;
+}
+
+.topic-card.track-electrical .topic-card-head {
+  border-bottom-color: #c7e2e8;
+}
+
 .topic-card-body {
   padding: 10px;
   display: grid;
