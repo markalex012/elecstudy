@@ -1742,14 +1742,14 @@
       "id": "sol01",
       "group": "solutions",
       "shortTitle": "פתרון תרגילים — פרק 1",
-      "title": "פתרון מפורט — שאלה 6 (שאלון 711001, אביב תשפ״ג) + תרגילי פרק 1",
-      "lead": "פתרון מלא בסגנון ספר לימוד: תנאי השאלה המקוריים, סרטוטים צבעוניים לכל שלב, משוואות מלאות, בדיקת KCL, טבלת ריכוז תשובות ודגשים חשובים לתלמידים.",
+      "title": "פתרון תרגילים ממבחנים — פרק 1: מקורות אנרגיה DC (סגנון מייק)",
+      "lead": "פתרונות מלאים ומודרכים בסגנון מייק: תנאי השאלה המקוריים, שלבי חישוב, נוסחאות MathML ממורכזות, סרטוטים צבעוניים, בדיקת תוצאה, טבלת סיכום ודגשים לתלמידים.",
       "badges": [
         {
           "label": "פרק 1 · מקורות אנרגיה DC"
         },
         {
-          "label": "דוגמת תקן לפתרון מלא",
+          "label": "אלקטרו סטייל של מייק",
           "accent": true
         }
       ],
@@ -1765,19 +1765,25 @@
           "kind": "lesson"
         }
       ],
-      "sections": [
+      "sections": [],
+      "questions": [
         {
-          "heading": "שאלה 6 — תנאי השאלה המקוריים (שאלון 711001, אביב תשפ״ג)",
+          "id": "ch01-q01",
+          "shortLabel": "שאלה 1",
+          "title": "שאלה 1 — שאלון 711001 (אביב תשפ״ג 2023), שאלה 6: המרת מקורות זרם ומתח, זרם עומס והספק ברכיב מקורי",
+          "badge": "711001 · 2023",
+          "open": true,
           "blocks": [
+            {
+              "subheading": "שאלה 6 — תנאי השאלה המקוריים (שאלון 711001, אביב תשפ״ג)"
+            },
             {
               "img": "../../materials/electricity/img/711001-2023-q6.png",
               "caption": "תנאי השאלה המקוריים מתוך שאלון 711001 (אביב תשפ״ג, 2023)"
-            }
-          ]
-        },
-        {
-          "heading": "סעיף א׳ — מציאת מקורות המתח והנגדים השקולים (10 נקודות)",
-          "blocks": [
+            },
+            {
+              "subheading": "סעיף א׳ — מציאת מקורות המתח והנגדים השקולים (10 נקודות)"
+            },
             {
               "subheading": "שלב 1 — המרת מקור הזרם בענף A–B"
             },
@@ -1832,12 +1838,10 @@
             {
               "svg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  \n      <path d=\"M110 45 H148 M157 45 H228 M268 45 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"157\" y1=\"31\" x2=\"157\" y2=\"59\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"145\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"161\" y=\"65\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n      <path d=\"M228 45 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"154\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n      <text x=\"248\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n\n      <path d=\"M110 45 V75 M110 115 V145 M110 154 V195 H190 M230 195 H310\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <path d=\"M110 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <line x1=\"96\" y1=\"145\" x2=\"124\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"103\" y1=\"154\" x2=\"117\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"3\"/><text x=\"92\" y=\"143\" font-size=\"11\" fill=\"#1f1630\">+</text><text x=\"92\" y=\"162\" font-size=\"11\" fill=\"#1f1630\">−</text>\n      <path d=\"M190 195 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n      <text x=\"95\" y=\"99\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"10\">AD</tspan><tspan dy=\"-3\"> = 2.4 kΩ</tspan></text>\n      <text x=\"90\" y=\"153\" text-anchor=\"end\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">E<tspan dy=\"3\" font-size=\"10\">AD</tspan><tspan dy=\"-3\"> = 7.2 V</tspan></text>\n      <text x=\"210\" y=\"216\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1f1630\">R<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 3 kΩ</tspan></text>\n      <path d=\"M292 206 H244 M251 202 L243 206 L251 210\" stroke=\"#1565c0\" stroke-width=\"1.8\" fill=\"none\"/>\n      <text x=\"268\" y=\"220\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"12\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan></text>\n      <circle cx=\"110\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"45\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"310\" cy=\"195\" r=\"3.2\" fill=\"#1f1630\"/>\n      <text x=\"98\" y=\"39\" font-weight=\"800\" font-size=\"13\">A</text>\n      <text x=\"316\" y=\"39\" font-weight=\"800\" font-size=\"13\">B</text>\n      <text x=\"98\" y=\"209\" font-weight=\"800\" font-size=\"13\">D</text>\n      <text x=\"316\" y=\"209\" font-weight=\"800\" font-size=\"13\">C</text>\n    \n  <path d=\"M310 45 V75 M310 115 V145 M310 154 V195\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <path d=\"M310 75 l-6 5 12 6 -12 6 12 6 -12 6 12 6 -6 5\" stroke=\"#14804a\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"296\" y1=\"145\" x2=\"324\" y2=\"145\" stroke=\"#14804a\" stroke-width=\"2\"/><line x1=\"303\" y1=\"154\" x2=\"317\" y2=\"154\" stroke=\"#14804a\" stroke-width=\"3\"/><text x=\"292\" y=\"143\" font-size=\"11\" fill=\"#14804a\">+</text><text x=\"292\" y=\"162\" font-size=\"11\" fill=\"#14804a\">−</text>\n  <text x=\"328\" y=\"99\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">R<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 1 kΩ</tspan></text>\n  <text x=\"328\" y=\"153\" font-style=\"italic\" font-size=\"13\" fill=\"#14804a\">E<tspan dy=\"3\" font-size=\"9\">BC</tspan><tspan dy=\"-3\"> = 2 V</tspan></text>\n</svg>",
               "caption": "איור 4 — המעגל הטורי הסופי, בהתאם לאיור ב׳ בשאלה."
-            }
-          ]
-        },
-        {
-          "heading": "סעיף ב׳ — חישוב זרם העומס I_L (3 נקודות)",
-          "blocks": [
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב זרם העומס I_L (3 נקודות)"
+            },
             {
               "text": "במעגל הטורי השקול אותו זרם זורם דרך כל הנגדים. נחשב את סכום ההתנגדויות בחוג:"
             },
@@ -1855,12 +1859,10 @@
             },
             {
               "text": "הזרם חיובי, ולכן כיוונו בפועל תואם לכיוון המסומן בשאלה — מ-C ל-D דרך נגד העומס R_L."
-            }
-          ]
-        },
-        {
-          "heading": "סעיף ג׳ — חישוב המתח בין A ל-B (3 נקודות)",
-          "blocks": [
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב המתח בין A ל-B (3 נקודות)"
+            },
             {
               "svg": "<svg viewBox=\"0 0 440 105\" width=\"440\" height=\"105\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Cambria Math,Times New Roman,serif\">\n  <path d=\"M45 48 H125 M134 48 H260 M300 48 H395\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <line x1=\"125\" y1=\"41\" x2=\"125\" y2=\"55\" stroke=\"#1f1630\" stroke-width=\"3\"/><line x1=\"134\" y1=\"34\" x2=\"134\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"122\" y=\"68\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">−</text><text x=\"138\" y=\"68\" font-size=\"11\" fill=\"#1f1630\" text-anchor=\"middle\">+</text>\n  <path d=\"M260 48 l5 -6 6 12 6 -12 6 12 6 -12 6 12 5 -6\" stroke=\"#1f1630\" stroke-width=\"2\" fill=\"none\"/>\n  <circle cx=\"45\" cy=\"48\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"395\" cy=\"48\" r=\"3.2\" fill=\"#1f1630\"/>\n  <text x=\"32\" y=\"52\" font-weight=\"800\" font-size=\"14\">A</text>\n  <text x=\"405\" y=\"52\" font-weight=\"800\" font-size=\"14\">B</text>\n  <text x=\"130\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\">E<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 4.8 V</tspan></text>\n  <text x=\"280\" y=\"22\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\">R<tspan dy=\"3\" font-size=\"9\">BA</tspan><tspan dy=\"-3\"> = 1.6 kΩ</tspan></text>\n  <path d=\"M165 76 H275 M267 71 L276 76 L267 81\" stroke=\"#1565c0\" stroke-width=\"2\" fill=\"none\"/>\n  <text x=\"220\" y=\"95\" text-anchor=\"middle\" font-style=\"italic\" font-size=\"13\" fill=\"#1565c0\">I<tspan dy=\"3\" font-size=\"9\">L</tspan><tspan dy=\"-3\"> = 1.25 mA</tspan></text>\n</svg>",
               "caption": "איור 5 — ענף A–B במעגל השקול."
@@ -1876,12 +1878,10 @@
             },
             {
               "text": "הפוטנציאל בנקודה B גבוה ב-2.8 וולט מהפוטנציאל בנקודה A."
-            }
-          ]
-        },
-        {
-          "heading": "סעיף ד׳ — חישוב ההספק בנגד המקורי R_3 ובדיקת הפתרון (4 נקודות)",
-          "blocks": [
+            },
+            {
+              "subheading": "סעיף ד׳ — חישוב ההספק בנגד המקורי R_3 ובדיקת הפתרון (4 נקודות)"
+            },
             {
               "text": "המרת מקורות שומרת על מתח וזרם בהדקי הענף, אך לא בהכרח על זרמים פנימיים. לכן אין להשתמש בזרם העומס לחישוב ההספק בנגד המקורי R_3."
             },
@@ -1926,12 +1926,10 @@
                 "text": "בנקודה C נכנסים 3 mA ממקור הזרם I_S2. יוצאים ממנה זרם העומס I_L והזרם דרך הענף הימני |I_R3|:",
                 "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>S2</mi></msub><mo>=</mo><msub><mi>I</mi><mi>L</mi></msub><mo>+</mo><mo>|</mo><msub><mi>I</mi><mi>R3</mi></msub><mo>|</mo><mspace width='1.2em'/><mo>⇒</mo><mspace width='1.2em'/><mn>3</mn><mi> mA</mi><mo>=</mo><mn>1.25</mn><mi> mA</mi><mo>+</mo><mn>1.75</mn><mi> mA</mi><mo>=</mo><mn>3</mn><mi> mA</mi><mspace width='0.6em'/><mi>✓</mi></math>"
               }
-            }
-          ]
-        },
-        {
-          "heading": "ריכוז התשובות הסופיות ודגשים חשובים לתלמידים",
-          "blocks": [
+            },
+            {
+              "subheading": "ריכוז התשובות הסופיות ודגשים חשובים לתלמידים"
+            },
             {
               "table": {
                 "headers": [
@@ -1977,29 +1975,188 @@
               }
             }
           ]
-        }
-      ],
-      "examplesHeading": "שאלות נוספות מפרק 1 (תרגילי דוגמה 2022)",
-      "examples": [
+        },
         {
-          "title": "תרגילי דוגמה 2022 — שאלה 1.1: מערך תאים בקוטביות שונה",
-          "tag": "Sample Book 2022",
-          "problem": "שני ענפים מקביליים של 4 תאים (כל תא E = 1.5V, r = 0.2Ω) המחוברים להדקים AB דרך שני נגדים R₁ = 0.3Ω. בענף העליון כל 4 התאים באותה קוטביות (+ שמאלה); בענף התחתון התא השני הפוך. א. חשב U_AB בנתק. ב. חשב U_AB עם עומס 6Ω.",
-          "steps": [
-            "ענף עליון: E_top = 4 · 1.5 = 6V (+ שמאלה), r_top = 4 · 0.2 = 0.8Ω.",
-            "ענף תחתון (3 תאים שמאלה, 1 ימינה): E_bot = (3 − 1) · 1.5 = 3V (+ שמאלה), r_bot = 4 · 0.2 = 0.8Ω.",
-            "סעיף א׳ — מתח ריקם: U_AB(נתק) = (6/0.8 + 3/0.8) / (1/0.8 + 1/0.8) = 4.5V (הדק A חיובי ביחס ל-B).",
-            "סעיף ב׳ — התנגדות פנימית שקולה: r_eq = (0.8 || 0.8) + 0.3 + 0.3 = 1Ω. עם עומס 6Ω: U_AB = 4.5 · 6 / (6 + 1) = 3.857V."
+          "id": "ch01-q02",
+          "shortLabel": "שאלה 2",
+          "title": "שאלה 2 — חוברת דוגמה (2022), שאלה 1.1: מערך תאים בקוטביות מעורבת — מתח ריקם ומתח בעומס",
+          "badge": "Sample Book · 1.1",
+          "open": false,
+          "blocks": [
+            {
+              "img": "../../materials/electricity/img/ch01-p02.png",
+              "caption": "תנאי השאלה המקוריים — חוברת תרגילי דוגמה 2022, פרק 1, שאלה 1.1."
+            },
+            {
+              "subheading": "שלב 1 — ניתוח קוטביות וכא״מ שקול בכל ענף"
+            },
+            {
+              "text": "בהתבוננות בסרטוט המקורי רואים שבכל אחד משני הענפים המקביליים מחוברים 4 תאים בטור: שלושת התאים השמאליים מחוברים עם הקוטב החיובי (+) שמאלה, ואילו התא הימני הרביעי הפוך (+ ימינה). לכן הכא״מ השקול וההתנגדות הפנימית של כל ענף הם:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>ענף</mi></msub><mo>=</mo><mrow><mo>(</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mo>×</mo><mn>1.5</mn><mi> V</mi><mo>=</mo><mn>3.0</mn><mi> V</mi><mspace width=\"1.0em\"/><msub><mi>r</mi><mi>ענף</mi></msub><mo>=</mo><mn>4</mn><mo>×</mo><mn>0.2</mn><mi> Ω</mi><mo>=</mo><mn>0.8</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף א׳ — מתח ההדקים U_AB בריקם (ללא עומס)"
+            },
+            {
+              "text": "שני הענפים המקביליים זהים לחלוטין בכא״מ (3 V, קוטב חיובי שמאלה אל הדק A) ובהתנגדותם הפנימית (0.8 Ω), ולכן לא זורם ביניהם זרם השוואה. בנתק אין זרם גם בנגדים R₁, ומכאן שמתח ההדקים שווה לכא״מ השקול:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>AB(נתק)</mi></msub><mo>=</mo><msub><mi>E</mi><mi>eq</mi></msub><mo>=</mo><mn>3.0</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מתח ההדקים U_AB עם עומס R_L = 6 Ω"
+            },
+            {
+              "text": "נחשב תחילה את ההתנגדות הפנימית השקולה הנראית בין ההדקים A ו-B (שני הענפים במקביל, ובטור אליהם שני נגדי R₁ = 0.3 Ω):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>r</mi><mi>eq</mi></msub><mo>=</mo><mrow><mo>(</mo><msub><mi>r</mi><mi>ענף</mi></msub><mo>∥</mo><msub><mi>r</mi><mi>ענף</mi></msub><mo>)</mo></mrow><mo>+</mo><mn>2</mn><msub><mi>R</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>0.8</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mn>0.4</mn><mo>+</mo><mn>0.6</mn><mo>=</mo><mn>1.0</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מעגל תבנין שקול בין ההדקים A–B (לאחר חיבור 2 הענפים המקביליים ושני הנגדים R₁)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">A (+)</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">B (−)</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"71.5\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"117.5\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">E_eq</text><text x=\"117.5\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">3.0 V</text><rect x=\"166.5\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"212.5\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">r_par</text><text x=\"212.5\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">0.4 Ω</text><rect x=\"261.5\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"307.5\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">2·R₁</text><text x=\"307.5\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">0.6 Ω</text><rect x=\"356.5\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"402.5\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">R_L</text><text x=\"402.5\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">6 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I_L = 0.429 A  →  U_AB = 2.571 V</text></svg>",
+              "caption": "איור 1 — המעגל השקול של מערך התאים המחובר לעומס R_L = 6 Ω."
+            },
+            {
+              "text": "נחשב את זרם העומס ואת המתח על העומס באמצעות מחלק מתח:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>E</mi><mi>eq</mi></msub></mrow><mrow><msub><mi>r</mi><mi>eq</mi></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>0.429</mn><mi> A</mi><mspace width=\"1.0em\"/><msub><mi>U</mi><mi>AB</mi></msub><mo>=</mo><msub><mi>I</mi><mi>L</mi></msub><mo>×</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>0.429</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>2.571</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת התוצאה באמצעות חוק המתחים של קירכהוף (KVL)",
+                "text": "סכום מפלי המתח על ההתנגדות הפנימית השקולה ועל העומס חייב להיות שווה לכא״מ השקול:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><msub><mi>r</mi><mi>eq</mi></msub><mo>+</mo><msub><mi>U</mi><mi>AB</mi></msub><mo>=</mo><mn>0.429</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>2.571</mn><mo>=</mo><mn>3.000</mn><mi> V</mi><mo>=</mo><msub><mi>E</mi><mi>eq</mi></msub><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (נתק)",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>AB</sub> = 3.0 V</bdi> (הדק A חיובי ביחס ל-B)"
+                    }
+                  ],
+                  [
+                    "ב׳ (עומס 6 Ω)",
+                    {
+                      "html": "<bdi dir=\"ltr\">r<sub>eq</sub> = 1.0 Ω , I<sub>L</sub> = 0.429 A , U<sub>AB</sub> = 2.571 V</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בדקו תמיד את אורך הקווים של כל תא בסרטוט: קו ארוך ודק = (+), קו קצר ועבה = (−). תא אחד הפוך מקזז תא שלם אחר (הפסד של 2E).",
+                  "ההתנגדויות הפנימיות של תאים בטור תמיד מתחברות (+) ללא תלות בקוטביות התא!"
+                ]
+              }
+            }
           ]
         },
         {
-          "title": "תרגילי דוגמה 2022 — שאלה 1.2: 8 תאים זהים בטור מול במקביל",
-          "tag": "Sample Book 2022",
-          "problem": "סוללה מ-8 תאים זהים (E = 1.5V, r = 0.2Ω) מחוברת לצרכן R_L = 24Ω. חשב הספק הצרכן וההספק המתבזבז בסוללה בחיבור טורי ובחיבור מקבילי.",
-          "steps": [
-            "סעיף א׳ (טורי): E_s = 12V , r_s = 1.6Ω ⇒ I_s = 12 / 25.6 = 0.4688A ⇒ P_L = 5.273W.",
-            "סעיף ב׳ (מקבילי): E_p = 1.5V , r_p = 0.025Ω ⇒ I_p = 1.5 / 24.025 = 0.06243A ⇒ P_L = 0.0936W.",
-            "סעיף ג׳ (הפסד בסוללה): בטור P_bat = 0.352W ; במקביל P_bat = 0.0975mW."
+          "id": "ch01-q03",
+          "shortLabel": "שאלה 3",
+          "title": "שאלה 3 — חוברת דוגמה (2022), שאלה 1.2: חיבור 8 תאים זהים בטור מול במקביל — הספק עומס והפסדי סוללה",
+          "badge": "Sample Book · 1.2",
+          "open": false,
+          "blocks": [
+            {
+              "img": "../../materials/electricity/img/ch01-p02.png",
+              "caption": "תנאי השאלה המקוריים — חוברת תרגילי דוגמה 2022, פרק 1, שאלה 1.2."
+            },
+            {
+              "subheading": "סעיף א׳ — חיבור 8 תאים בטור"
+            },
+            {
+              "text": "בחיבור טורי של N = 8 תאים זהים, הכא״מ וההתנגדות הפנימית מוכפלים ב-8:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>s</mi></msub><mo>=</mo><mn>8</mn><mo>×</mo><mn>1.5</mn><mo>=</mo><mn>12</mn><mi> V</mi><mspace width=\"1.0em\"/><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><mn>8</mn><mo>×</mo><mn>0.2</mn><mo>=</mo><mn>1.6</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>E</mi><mi>s</mi></msub></mrow><mrow><msub><mi>r</mi><mi>s</mi></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>1.6</mn><mo>+</mo><mn>24</mn></mrow></mfrac><mo>=</mo><mn>0.4688</mn><mi> A</mi><mspace width=\"1.0em\"/><msub><mi>P</mi><mi>L,s</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>s</mi><mn>2</mn></msubsup><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>5.273</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חיבור 8 תאים במקביל"
+            },
+            {
+              "text": "בחיבור מקבילי של 8 תאים זהים, הכא״מ נשאר זהה לתא בודד וההתנגדות הפנימית קטנה פי 8:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>=</mo><mn>1.5</mn><mi> V</mi><mspace width=\"1.0em\"/><msub><mi>r</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mn>0.2</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mo>=</mo><mn>0.025</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mn>1.5</mn></mrow><mrow><mn>0.025</mn><mo>+</mo><mn>24</mn></mrow></mfrac><mo>=</mo><mn>0.06243</mn><mi> A</mi><mspace width=\"1.0em\"/><msub><mi>P</mi><mi>L,p</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>p</mi><mn>2</mn></msubsup><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>0.0936</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">השוואת חיבור 8 תאים: טורי (E_s = 12 V, r_s = 1.6 Ω) מול מקבילי (E_p = 1.5 V, r_p = 0.025 Ω)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">סוללה</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">צרכן</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"87.3\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"133.3\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">טורי (×8)</text><text x=\"133.3\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">12 V | 1.6 Ω</text><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">מקבילי (∥8)</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">1.5 V | 0.025 Ω</text><rect x=\"340.7\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"386.7\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R_L</text><text x=\"386.7\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">24 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">P_L(טורי) = 5.273 W  ≫  P_L(מקבילי) = 0.0936 W</text></svg>",
+              "caption": "איור 1 — השוואת פרמטרי הסוללה וההספק בעומס בין חיבור טורי לחיבור מקבילי."
+            },
+            {
+              "subheading": "סעיף ג׳ — ההספק המתבזבז בתוך הסוללה בכל מקרה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>bat,s</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>s</mi><mn>2</mn></msubsup><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><msup><mn>0.4688</mn><mn>2</mn></msup><mo>×</mo><mn>1.6</mn><mo>=</mo><mn>0.352</mn><mi> W</mi><mspace width=\"1.0em\"/><msub><mi>P</mi><mi>bat,p</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>p</mi><mn>2</mn></msubsup><msub><mi>r</mi><mi>p</mi></msub><mo>=</mo><mn>0.0975</mn><mi> mW</mi></mrow></math>"
+            },
+            {
+              "text": "נחשב את ההפסד הפנימי בסוללה לפי P_bat = I²·r:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>bat,s</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>s</mi><mn>2</mn></msubsup><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><mn>0.4688</mn><msup><mrow></mrow><mn>2</mn></msup><mo>×</mo><mn>1.6</mn><mo>=</mo><mn>0.352</mn><mi> W</mi><mspace width=\"1.0em\"/><msub><mi>P</mi><mi>bat,p</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>p</mi><mn>2</mn></msubsup><msub><mi>r</mi><mi>p</mi></msub><mo>=</mo><mn>0.0975</mn><mi> mW</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן הספקים (חיבור טורי)",
+                "text": "ההספק הכולל שמספק הכא״מ שווה לסכום ההספק בצרכן וההפסד בסוללה:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>s</mi></msub><msub><mi>I</mi><mi>s</mi></msub><mo>=</mo><mn>12</mn><mo>×</mo><mn>0.46875</mn><mo>=</mo><mn>5.625</mn><mi> W</mi><mo>=</mo><mn>5.273</mn><mo>+</mo><mn>0.352</mn><mi> W</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (טורי)",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>s</sub> = 0.4688 A , P<sub>L</sub> = 5.273 W</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳ (מקבילי)",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>p</sub> = 0.06243 A , P<sub>L</sub> = 0.0936 W</bdi>"
+                    }
+                  ],
+                  [
+                    "ג׳ (הפסד בסוללה)",
+                    {
+                      "html": "<bdi dir=\"ltr\">P<sub>bat,s</sub> = 0.352 W</bdi> (טורי) &nbsp;|&nbsp; <bdi dir=\"ltr\">P<sub>bat,p</sub> = 0.0975 mW</bdi> (מקבילי)"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "כאשר התנגדות העומס גדולה בהרבה מההתנגדות הפנימית (R_L ≫ r), חיבור טורי מעביר הספק גבוה בהרבה כי המתח גדל פי N.",
+                  "חיבור מקבילי מועיל בעיקר כאשר R_L קטן מאוד ונדרש זרם גבוה והתנגדות פנימית מזערית."
+                ]
+              }
+            }
           ]
         }
       ]
