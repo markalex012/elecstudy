@@ -4,9 +4,12 @@
   const root = document.getElementById("lesson-root");
   if (!root) return;
 
-  const dataUrl = root.dataset.lessons || "lessons.json";
   const params = new URLSearchParams(location.search);
   const requestedId = params.get("id") || "ch1";
+  const packParam = params.get("pack") || "";
+  const dataUrl = packParam && /^[a-z0-9_-]+$/i.test(packParam)
+    ? `solutions/${packParam}.json?v=1`
+    : (root.dataset.lessons || "lessons.json");
 
   const formatRichText = (text) => {
     const frag = document.createDocumentFragment();

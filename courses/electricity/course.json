@@ -918,77 +918,92 @@
       {
         "year": 2026,
         "session": "אביב תשפ״ו",
-        "pdfUrl": "../../materials/electricity/exams/711001-2026-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2026-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
       },
       {
         "year": 2025,
         "session": "אביב תשפ״ה",
-        "pdfUrl": "../../materials/electricity/exams/711001-2025-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2025-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2025"
       },
       {
         "year": 2024,
         "session": "אביב תשפ״ד",
-        "pdfUrl": "../../materials/electricity/exams/711001-2024-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2024-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2024"
       },
       {
         "year": 2023,
         "session": "אביב תשפ״ג",
-        "pdfUrl": "../../materials/electricity/exams/711001-2023-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2023-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
       },
       {
         "year": 2022,
         "session": "אביב תשפ״ב",
-        "pdfUrl": "../../materials/electricity/exams/711001-2022-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2022-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
       },
       {
         "year": 2021,
         "session": "אביב תשפ״א",
-        "pdfUrl": "../../materials/electricity/exams/711001-2021-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2021-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2021"
       },
       {
         "year": 2020,
         "session": "אביב תש״ף",
-        "pdfUrl": "../../materials/electricity/exams/711001-2020-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2020-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2020"
       },
       {
         "year": 2019,
         "session": "אביב תשע״ט",
-        "pdfUrl": "../../materials/electricity/exams/711001-2019-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2019-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2019"
       },
       {
         "year": 2018,
         "session": "אביב תשע״ח",
-        "pdfUrl": "../../materials/electricity/exams/711001-2018-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2018-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
       },
       {
         "year": 2017,
         "session": "אביב תשע״ז",
-        "pdfUrl": "../../materials/electricity/exams/711001-2017-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2017-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2017"
       },
       {
         "year": 2016,
         "session": "אביב תשע״ו",
-        "pdfUrl": "../../materials/electricity/exams/711001-2016-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2016-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
       },
       {
         "year": 2015,
         "session": "אביב תשע״ה",
-        "pdfUrl": "../../materials/electricity/exams/711001-2015-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2015-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2015"
       },
       {
         "year": 2014,
         "session": "אביב תשע״ד",
-        "pdfUrl": "../../materials/electricity/exams/711001-2014-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2014-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2014"
       },
       {
         "year": 2013,
         "session": "אביב תשע״ג",
-        "pdfUrl": "../../materials/electricity/exams/711001-2013-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2013-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
       },
       {
         "year": 2012,
         "session": "אביב תשע״ב",
-        "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf"
+        "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
       }
     ]
   },
@@ -1006,97 +1021,113 @@
           "year": 2026,
           "code": "815381",
           "session": "מועד קיץ תשפ״ו",
-          "pdfUrl": "../../materials/electricity/exams/815381-2026-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2026-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
         },
         {
           "year": 2025,
           "code": "815381",
           "session": "מועד קיץ תשפ״ה",
-          "pdfUrl": "../../materials/electricity/exams/815381-2025-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2025-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
         },
         {
           "year": 2024,
           "code": "815381",
           "session": "מועד קיץ תשפ״ד",
-          "pdfUrl": "../../materials/electricity/exams/815381-2024-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2024-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
         },
         {
           "year": 2023,
           "code": "815381",
           "session": "מועד קיץ תשפ״ג",
-          "pdfUrl": "../../materials/electricity/exams/815381-2023-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2023-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
         },
         {
           "year": 2022,
           "code": "815381",
           "session": "מועד קיץ תשפ״ב",
-          "pdfUrl": "../../materials/electricity/exams/815381-2022-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2022-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ תשפ״א",
-          "pdfUrl": "../../materials/electricity/exams/815381-2021-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2021-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ נבצרים תשפ״א",
-          "pdfUrl": "../../materials/electricity/exams/815381-2021-niv-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2021-niv-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
         },
         {
           "year": 2020,
           "code": "815381",
           "session": "מועד ספטמבר תש״ף",
-          "pdfUrl": "../../materials/electricity/exams/815381-2020-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2020-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
         },
         {
           "year": 2019,
           "code": "815381",
           "session": "מועד קיץ תשע״ט",
-          "pdfUrl": "../../materials/electricity/exams/815381-2019-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2019-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
         },
         {
           "year": 2018,
           "code": "815381",
           "session": "מועד קיץ תשע״ח",
-          "pdfUrl": "../../materials/electricity/exams/815381-2018-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2018-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
         },
         {
           "year": 2017,
           "code": "815381",
           "session": "מועד קיץ תשע״ז",
-          "pdfUrl": "../../materials/electricity/exams/815381-2017-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2017-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
         },
         {
           "year": 2016,
           "code": "815381",
           "session": "מועד קיץ תשע״ו",
-          "pdfUrl": "../../materials/electricity/exams/815381-2016-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815381-2016-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
         },
         {
           "year": 2018,
           "code": "815201",
           "session": "קיץ תשע״ח (שאלה 2 — RC)",
-          "pdfUrl": "../../materials/electricity/exams/815201-2018-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815201-2018-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815201-2018"
         },
         {
           "year": 2016,
           "code": "815201",
           "session": "קיץ תשע״ו (שאלה 2 — RC)",
-          "pdfUrl": "../../materials/electricity/exams/815201-2016-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815201-2016-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815201-2016"
         },
         {
           "year": 2012,
           "code": "815201",
           "session": "קיץ תשע״ב (שאלה 2 — RC)",
-          "pdfUrl": "../../materials/electricity/exams/815201-2012-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815201-2012-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815201-2012"
         },
         {
           "year": 2011,
           "code": "815201",
           "session": "קיץ תשע״א (שאלה 2 — RC)",
-          "pdfUrl": "../../materials/electricity/exams/815201-2011-electricity.pdf"
+          "pdfUrl": "../../materials/electricity/exams/815201-2011-electricity.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815201-2011"
         }
       ],
       "collectionUrl": "../../materials/electricity/exams/815201-electricity-collection.pdf",
