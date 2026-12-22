@@ -83,6 +83,141 @@
       ]
     },
     {
+      "id": "vid0",
+      "shortTitle": "סרטוני הסבר — פרק 0",
+      "title": "סרטוני הסבר — פרק 0: נושאים בסיסיים בתורת החשמל",
+      "lead": "אוסף סרטוני YouTube נבחרים בעברית (כולל הרצאות של אבי יום טוב @yomtov7 ומרצים מובילים) המסודרים לפי סעיפי תכנית הלימודים 0.1–0.5.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 0 · יסודות"
+        },
+        {
+          "label": "13 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 0)",
+          "url": "lesson.html?id=ch0",
+          "kind": "lesson"
+        },
+        {
+          "label": "מצגת — מקורות אנרגיה DC (PDF)",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_DC.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "0.1 זרם חשמלי (I = Q/t) ויחידות מידה",
+          "paragraphs": [
+            "הגדרת הזרם החשמלי כקצב זרימת מטען, כיוון הזרם המוסכם לעומת תנועת אלקטרונים, ויחידות מידה (אמפר, מיליאמפר, קולון)."
+          ],
+          "videos": [
+            {
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 7 — מה זה זרם חשמלי?",
+              "url": "https://www.youtube.com/watch?v=B-LNJyghhKI",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "title": "תורת החשמל 5 — זרם חשמלי",
+              "url": "https://www.youtube.com/watch?v=ntNQgSSVsTE",
+              "channel": "BroHelpMe"
+            },
+            {
+              "title": "מטען, מתח, זרם והתנגדות — מבוא משולב",
+              "url": "https://www.youtube.com/watch?v=twi1ta3mN2s",
+              "channel": "מכטרוניקה"
+            }
+          ]
+        },
+        {
+          "heading": "0.2 מתח חשמלי והפרש פוטנציאלים (U = W/Q)",
+          "paragraphs": [
+            "מושג הפוטנציאל החשמלי, הפרש פוטנציאלים בין שתי נקודות והקשר בין עבודה, מטען ומתח."
+          ],
+          "videos": [
+            {
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 5 — הפרש פוטנציאלים (מתח!)",
+              "url": "https://www.youtube.com/watch?v=0XDfnbqeNB4",
+              "channel": "משה קופל (הדרכות חשמל)"
+            }
+          ]
+        },
+        {
+          "heading": "0.3 התנגדות חשמלית של מוליך (R = ρ·ℓ/A) ותלות בטמפרטורה",
+          "paragraphs": [
+            "התנגדות מוליך לפי אורך, שטח חתך והתנגדות סגולית, קידומות הנדסיות ושינוי התנגדות בטמפרטורה."
+          ],
+          "videos": [
+            {
+              "title": "מבוא ויסודות תורת החשמל | פרמטרי התנגדות: אורך, שטח חתך, טמפרטורה והתנגדות סגולית (חלק 2)",
+              "url": "https://www.youtube.com/watch?v=EFNkhbb-wn4",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "title": "מבוא ויסודות תורת החשמל | התנגדות בתלות בטמפרטורה, קידומות הנדסיות ונוסחאות גאומטריות (חלק 3)",
+              "url": "https://www.youtube.com/watch?v=NOCfch5TTDo",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "title": "קָצָר וְלָעִנְיָן! | אורך, שטח חתך והתנגדות סגולית והקשר להתנגדות",
+              "url": "https://www.youtube.com/watch?v=AURxIwunayo",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            }
+          ]
+        },
+        {
+          "heading": "0.4 מוליכות חשמלית (G = 1/R) ומוליכות סגולית",
+          "paragraphs": [
+            "הגדרת המוליכות בסימנס (S), הקשר ההופכי להתנגדות והשוואה בין מוליכות סגולית להתנגדות סגולית."
+          ],
+          "videos": [
+            {
+              "title": "תורת החשמל 7 — התנגדות ומוליכות",
+              "url": "https://www.youtube.com/watch?v=dYRIrgCuLI4",
+              "channel": "BroHelpMe"
+            },
+            {
+              "title": "מוליכות והתנגדות",
+              "url": "https://www.youtube.com/watch?v=aFvgYvShQiU",
+              "channel": "KhanAcademyHebrew"
+            }
+          ]
+        },
+        {
+          "heading": "0.5 חוק אוהם, הספק ואנרגיה בזרם ישר",
+          "paragraphs": [
+            "חוק אוהם (U = I·R), חישובי הספק חשמלי (P = U·I = I²·R = U²/R), אנרגיה, מאזן הספקים ונצילות."
+          ],
+          "videos": [
+            {
+              "title": "קָצָר וְלָעִנְיָן! | חוק אוהם",
+              "url": "https://www.youtube.com/watch?v=zLKoR1s6Jg0",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "title": "חוק אוהם ומעגל טורי — עקרונות ונוסחאות יסוד (חשמל 2021 — חלק 1)",
+              "url": "https://www.youtube.com/watch?v=Y47fn07coXA",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "title": "הספק, עבודה, אנרגיה, מאזן הספקים ונצילות (חשמל 2021 — חלק 5)",
+              "url": "https://www.youtube.com/watch?v=jVThj8lcgv0",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "title": "חוק אוהם — הסבר והדגמה",
+              "url": "https://www.youtube.com/watch?v=sORIXe_UQRM",
+              "channel": "Physics Department Bar Ilan"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ch1",
       "group": "chapters",
       "shortTitle": "פרק 1: מקורות אנרגיה DC",

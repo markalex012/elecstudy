@@ -188,6 +188,41 @@
       renderBlocks(sec.blocks, children);
     }
 
+    if (Array.isArray(sec.videos) && sec.videos.length) {
+      children.push(
+        el(
+          "div",
+          { className: "video-grid" },
+          sec.videos.map((v) => {
+            const vidMatch = (v.url || "").match(/(?:v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+            const vidId = v.videoId || (vidMatch ? vidMatch[1] : "");
+            const thumbUrl = vidId ? `https://i.ytimg.com/vi/${vidId}/hqdefault.jpg` : "";
+            return el(
+              "a",
+              { className: "video-card", href: v.url, target: "_blank", rel: "noopener" },
+              [
+                el("div", { className: "video-thumb" }, [
+                  thumbUrl ? el("img", { src: thumbUrl, alt: v.title || "", loading: "lazy" }) : null,
+                  el("span", { className: "video-play-badge", "aria-hidden": "true" }, "▶")
+                ]),
+                el("div", { className: "video-card-body" }, [
+                  el("h4", { className: "video-card-title" }, v.title || "סרטון הסבר"),
+                  v.note ? el("p", {}, v.note) : null,
+                  el("div", { className: "video-card-meta" }, [
+                    el("span", {}, v.channel || "YouTube"),
+                    el("span", { className: "video-yt-cta" }, [
+                      el("span", { "aria-hidden": "true" }, "▶"),
+                      "צפייה ב-YouTube"
+                    ])
+                  ])
+                ])
+              ]
+            );
+          })
+        )
+      );
+    }
+
     if (Array.isArray(sec.bullets) && sec.bullets.length) {
       children.push(
         el(

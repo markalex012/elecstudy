@@ -50,12 +50,17 @@
         },
         {
           "label": "סיכום יסודות DC (PDF)",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — מקורות אנרגיה DC (PDF)",
           "kind": "pdf",
-          "url": "../../materials/electricity/summary-dc-base.pdf"
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_DC.pdf"
         },
         {
           "label": "סרטוני הסבר",
-          "kind": "video"
+          "kind": "video",
+          "url": "lesson.html?id=vid0"
         },
         {
           "label": "תרגול DC ממבחנים",
