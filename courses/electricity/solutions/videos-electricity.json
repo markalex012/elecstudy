@@ -1,0 +1,1331 @@
+{
+  "courseTitle": "מבוא להנדסת חשמל",
+  "items": [
+    {
+      "id": "vid0",
+      "shortTitle": "סרטוני הסבר — פרק 0",
+      "title": "סרטוני הסבר — פרק 0: נושאים בסיסיים בתורת החשמל",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 0.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 0 · נושאים בסיסיים בתורת החשמל"
+        },
+        {
+          "label": "25 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 0)",
+          "url": "lesson.html?id=ch0",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "0.1 זרם חשמלי (I = Q/t), מבנה האטום ויחידות מידה",
+          "videos": [
+            {
+              "videoId": "hR3wt7o7GBM",
+              "url": "https://www.youtube.com/watch?v=hR3wt7o7GBM",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 1 — מבנה האטום, מוליך ומבודד, מטען חשמלי",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "B-LNJyghhKI",
+              "url": "https://www.youtube.com/watch?v=B-LNJyghhKI",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 7 — מה זה זרם חשמלי?",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "2bpNgluKeJ0",
+              "url": "https://www.youtube.com/watch?v=2bpNgluKeJ0",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 6 — מעגל חשמלי!",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "Jf9-gD50A40",
+              "url": "https://www.youtube.com/watch?v=Jf9-gD50A40",
+              "title": "תורת החשמל 1 — מבנה החומר",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "ntNQgSSVsTE",
+              "url": "https://www.youtube.com/watch?v=ntNQgSSVsTE",
+              "title": "תורת החשמל 5 — זרם חשמלי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "gHHZvKSjdrA",
+              "url": "https://www.youtube.com/watch?v=gHHZvKSjdrA",
+              "title": "הקשר בין פיזיקה לחשמל — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            }
+          ]
+        },
+        {
+          "heading": "0.2 מתח חשמלי והפרש פוטנציאלים (U = W/Q)",
+          "videos": [
+            {
+              "videoId": "rWpOIC4ltLI",
+              "url": "https://www.youtube.com/watch?v=rWpOIC4ltLI",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 4 — פוטנציאל חשמלי",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "0XDfnbqeNB4",
+              "url": "https://www.youtube.com/watch?v=0XDfnbqeNB4",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 5 — הפרש פוטנציאלים (מתח!)",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "twi1ta3mN2s",
+              "url": "https://www.youtube.com/watch?v=twi1ta3mN2s",
+              "title": "מטען, מתח, זרם והתנגדות — מבוא משולב",
+              "channel": "מכטרוניקה"
+            }
+          ]
+        },
+        {
+          "heading": "0.3 התנגדות חשמלית של מוליך (R = ρ·ℓ/A) ותלות בטמפרטורה",
+          "videos": [
+            {
+              "videoId": "EFNkhbb-wn4",
+              "url": "https://www.youtube.com/watch?v=EFNkhbb-wn4",
+              "title": "פרמטרי התנגדות: אורך, שטח חתך, טמפרטורה והתנגדות סגולית (חלק 2)",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "NOCfch5TTDo",
+              "url": "https://www.youtube.com/watch?v=NOCfch5TTDo",
+              "title": "התנגדות בתלות בטמפרטורה, קידומות הנדסיות ונוסחאות גאומטריות (חלק 3)",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "AURxIwunayo",
+              "url": "https://www.youtube.com/watch?v=AURxIwunayo",
+              "title": "קָצָר וְלָעִנְיָן! | אורך, שטח חתך והתנגדות סגולית והקשר להתנגדות",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "Z1laMIGSfLI",
+              "url": "https://www.youtube.com/watch?v=Z1laMIGSfLI",
+              "title": "תורת החשמל 10 — הקשר שבין טמפרטורה להתנגדות של מוליך",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "8yLkBk_5trw",
+              "url": "https://www.youtube.com/watch?v=8yLkBk_5trw",
+              "title": "תורת החשמל 11 — הקשר שבין טמפרטורה להתנגדות (תרגיל 1)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Sbxwg3hAORo",
+              "url": "https://www.youtube.com/watch?v=Sbxwg3hAORo",
+              "title": "פתרון בגרות 845101 — התנגדות תיל, אורך התיל וההספק",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        },
+        {
+          "heading": "0.4 מוליכות חשמלית (G = 1/R) ומוליכות סגולית",
+          "videos": [
+            {
+              "videoId": "dYRIrgCuLI4",
+              "url": "https://www.youtube.com/watch?v=dYRIrgCuLI4",
+              "title": "תורת החשמל 7 — התנגדות ומוליכות",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "by2vhND3eYM",
+              "url": "https://www.youtube.com/watch?v=by2vhND3eYM",
+              "title": "תורת החשמל 6 — מוליכים ומבודדים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "aFvgYvShQiU",
+              "url": "https://www.youtube.com/watch?v=aFvgYvShQiU",
+              "title": "מוליכות והתנגדות",
+              "channel": "KhanAcademyHebrew"
+            }
+          ]
+        },
+        {
+          "heading": "0.5 חוק אוהם, הספק ואנרגיה בזרם ישר",
+          "videos": [
+            {
+              "videoId": "zLKoR1s6Jg0",
+              "url": "https://www.youtube.com/watch?v=zLKoR1s6Jg0",
+              "title": "קָצָר וְלָעִנְיָן! | חוק אוהם",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "Y47fn07coXA",
+              "url": "https://www.youtube.com/watch?v=Y47fn07coXA",
+              "title": "חוק אוהם ומעגל טורי — עקרונות ונוסחאות יסוד (חשמל 2021 — חלק 1)",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "jVThj8lcgv0",
+              "url": "https://www.youtube.com/watch?v=jVThj8lcgv0",
+              "title": "הספק, עבודה, אנרגיה, מאזן הספקים ונצילות (חשמל 2021 — חלק 5)",
+              "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "NpFrOnsza9E",
+              "url": "https://www.youtube.com/watch?v=NpFrOnsza9E",
+              "title": "תורת החשמל 13 — חוק אוהם",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "o27MiZZ3mac",
+              "url": "https://www.youtube.com/watch?v=o27MiZZ3mac",
+              "title": "תורת החשמל 64 — הספק חשמלי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "gfyFv0pJmGE",
+              "url": "https://www.youtube.com/watch?v=gfyFv0pJmGE",
+              "title": "המעגל החשמלי, חוק אוהם וחוק המתחים של קירכהוף",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "sORIXe_UQRM",
+              "url": "https://www.youtube.com/watch?v=sORIXe_UQRM",
+              "title": "חוק אוהם — הסבר והדגמה",
+              "channel": "Physics Department Bar Ilan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid1",
+      "shortTitle": "סרטוני הסבר — פרק 1",
+      "title": "סרטוני הסבר — פרק 1: מקורות אנרגיה DC",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 1.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 1 · מקורות אנרגיה DC"
+        },
+        {
+          "label": "8 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 1)",
+          "url": "lesson.html?id=ch1",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "מקורות מתח ומקורות זרם (אידיאלי ומעשי) והמרת מקורות",
+          "videos": [
+            {
+              "videoId": "5sFEChy48Mw",
+              "url": "https://www.youtube.com/watch?v=5sFEChy48Mw",
+              "title": "מקורות מתח ומקורות זרם — הסבר על מקור משקיע ומקור צורך",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "aGbHB50qeL4",
+              "url": "https://www.youtube.com/watch?v=aGbHB50qeL4",
+              "title": "שיטות תבנין ונורטון והמרת מקורות — חלק ה׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "SfOr2GQV9NU",
+              "url": "https://www.youtube.com/watch?v=SfOr2GQV9NU",
+              "title": "תורת החשמל 27 — מקורות חשמליים אידיאליים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "koP6Umo06-Q",
+              "url": "https://www.youtube.com/watch?v=koP6Umo06-Q",
+              "title": "תורת החשמל 28 — מקורות חשמליים לא אידיאליים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "7YjWyu1QmL8",
+              "url": "https://www.youtube.com/watch?v=7YjWyu1QmL8",
+              "title": "תורת החשמל 45 — המרת מקורות זרם למתח ומתח לזרם",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "jK9wnsgCWxw",
+              "url": "https://www.youtube.com/watch?v=jK9wnsgCWxw",
+              "title": "חיבור מקורות מתח בטור ובמקביל — מקור המתח השקול",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "ifdZ9HGEJV4",
+              "url": "https://www.youtube.com/watch?v=ifdZ9HGEJV4",
+              "title": "מעגל טורי עם מספר מקורות מתח והפרש פוטנציאלים",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "ralrrNG5-rc",
+              "url": "https://www.youtube.com/watch?v=ralrrNG5-rc",
+              "title": "חיבור מקורות מתח ישר במעגל טורי",
+              "channel": "Eviatar Moskovich"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid2",
+      "shortTitle": "סרטוני הסבר — פרק 2",
+      "title": "סרטוני הסבר — פרק 2: מעגלים מעורבים DC",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 2.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 2 · מעגלים מעורבים DC"
+        },
+        {
+          "label": "16 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 2)",
+          "url": "lesson.html?id=ch2",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "חיבור טורי, מקבילי ומחלקי מתח/זרם",
+          "videos": [
+            {
+              "videoId": "VS25n_A4hxQ",
+              "url": "https://www.youtube.com/watch?v=VS25n_A4hxQ",
+              "title": "מבוא להנדסת חשמל — מעגל חשמלי טורי",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "5KmazAwbWf8",
+              "url": "https://www.youtube.com/watch?v=5KmazAwbWf8",
+              "title": "מבוא להנדסת חשמל — מעגל חשמלי מקבילי (הסבר תיאורטי יסודי)",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "aUKLUyqywrY",
+              "url": "https://www.youtube.com/watch?v=aUKLUyqywrY",
+              "title": "טל מקדש — מעגל טורי",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "4Dh9BwGvAdo",
+              "url": "https://www.youtube.com/watch?v=4Dh9BwGvAdo",
+              "title": "טל מקדש — מעגל מקבילי",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "lI8i_akFDGA",
+              "url": "https://www.youtube.com/watch?v=lI8i_akFDGA",
+              "title": "טל מקדש — כלל מחלק הזרם",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "bE83vQNmTvc",
+              "url": "https://www.youtube.com/watch?v=bE83vQNmTvc",
+              "title": "תורת החשמל — מחלק מתח וזרם במעגל טורי",
+              "channel": "דניאל שלומוב"
+            },
+            {
+              "videoId": "99EKohf2_8U",
+              "url": "https://www.youtube.com/watch?v=99EKohf2_8U",
+              "title": "תורת החשמל 35 — מחלק מתח",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "a_RgbajWSIc",
+              "url": "https://www.youtube.com/watch?v=a_RgbajWSIc",
+              "title": "תורת החשמל 37 — מחלק זרם",
+              "channel": "BroHelpMe"
+            }
+          ]
+        },
+        {
+          "heading": "מעגלים מעורבים וגשר ויטסטון",
+          "videos": [
+            {
+              "videoId": "Kc9VbOUopKA",
+              "url": "https://www.youtube.com/watch?v=Kc9VbOUopKA",
+              "title": "מבוא להנדסת חשמל — מעגל מעורב חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "OrJncVCSIe4",
+              "url": "https://www.youtube.com/watch?v=OrJncVCSIe4",
+              "title": "מבוא להנדסת חשמל — מעגל מעורב חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "hj1XhaX00h4",
+              "url": "https://www.youtube.com/watch?v=hj1XhaX00h4",
+              "title": "מחלק מתח וזרם במעגל מקבילי ומעורב",
+              "channel": "דניאל שלומוב"
+            },
+            {
+              "videoId": "a_LgtuXhNWg",
+              "url": "https://www.youtube.com/watch?v=a_LgtuXhNWg",
+              "title": "זרם במעגל מעורב: השיטה המהירה",
+              "channel": "דניאל שלומוב"
+            },
+            {
+              "videoId": "xTLGbdOSMho",
+              "url": "https://www.youtube.com/watch?v=xTLGbdOSMho",
+              "title": "תורת החשמל 22 — מעגלים משולבים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "6Nc3VB1wLMU",
+              "url": "https://www.youtube.com/watch?v=6Nc3VB1wLMU",
+              "title": "תורת החשמל 39 — גשר ויטסטון",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "MMnWkbF6TO0",
+              "url": "https://www.youtube.com/watch?v=MMnWkbF6TO0",
+              "title": "פתרון תרגיל מעגל מעורב — התנגדות שקולה, זרמים והספק",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "djxX9ooLLXc",
+              "url": "https://www.youtube.com/watch?v=djxX9ooLLXc",
+              "title": "מעבדה: בניית מעגל מעורב ומדידת התנגדות שקולה בטינקרקד",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid3",
+      "shortTitle": "סרטוני הסבר — פרק 3",
+      "title": "סרטוני הסבר — פרק 3: שיטות ומשפטי רשת",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 3.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 3 · שיטות ומשפטי רשת"
+        },
+        {
+          "label": "21 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 3)",
+          "url": "lesson.html?id=ch3",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "שיטת מתחי הצמתים ושיטת זרמי החוגים",
+          "videos": [
+            {
+              "videoId": "tVY9ftgnKvI",
+              "url": "https://www.youtube.com/watch?v=tVY9ftgnKvI",
+              "title": "שיטת מתחי צמתים — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "7igu7ttjR5Y",
+              "url": "https://www.youtube.com/watch?v=7igu7ttjR5Y",
+              "title": "שיטת מתחי צמתים — חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "huCAKe5gWqo",
+              "url": "https://www.youtube.com/watch?v=huCAKe5gWqo",
+              "title": "שיטת מתחי צמתים — חלק ג׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "9SQAPjmPPWc",
+              "url": "https://www.youtube.com/watch?v=9SQAPjmPPWc",
+              "title": "שיטת זרמי חוגים — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "NkvmOwFAbA8",
+              "url": "https://www.youtube.com/watch?v=NkvmOwFAbA8",
+              "title": "שיטת זרמי חוגים — חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "p61DH2mgqxs",
+              "url": "https://www.youtube.com/watch?v=p61DH2mgqxs",
+              "title": "טל מקדש — שיטת זרמי חוגים (חלק 1)",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "rNLwymcC4Qk",
+              "url": "https://www.youtube.com/watch?v=rNLwymcC4Qk",
+              "title": "טל מקדש — שיטת זרמי חוגים (חלק 2)",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "DiK46oO-AYU",
+              "url": "https://www.youtube.com/watch?v=DiK46oO-AYU",
+              "title": "תורת החשמל 50 — שיטת מתחי צמתים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "tc44mKGmDTY",
+              "url": "https://www.youtube.com/watch?v=tc44mKGmDTY",
+              "title": "תורת החשמל 46 — שיטת זרמי חוגים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "QrqHgMV-130",
+              "url": "https://www.youtube.com/watch?v=QrqHgMV-130",
+              "title": "תרגיל DC עם שני מקורות מתח בשיטת זרמי חוגים",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        },
+        {
+          "heading": "משפט תבנין, משפט נורטון, סופרפוזיציה, מילמן וכוכב–משולש",
+          "videos": [
+            {
+              "videoId": "FrxLBwBWlss",
+              "url": "https://www.youtube.com/watch?v=FrxLBwBWlss",
+              "title": "שיטות תבנין ונורטון — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "-mwKwuRqHi0",
+              "url": "https://www.youtube.com/watch?v=-mwKwuRqHi0",
+              "title": "שיטות תבנין ונורטון — חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "MYL4-sBSapw",
+              "url": "https://www.youtube.com/watch?v=MYL4-sBSapw",
+              "title": "שיטות תבנין ונורטון — העברת הספק מרבי לעומס (חלק ז׳)",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "EZNYf8dA80k",
+              "url": "https://www.youtube.com/watch?v=EZNYf8dA80k",
+              "title": "שיטת הסופרפוזיציה — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "ZNTNDpGE6GY",
+              "url": "https://www.youtube.com/watch?v=ZNTNDpGE6GY",
+              "title": "המרת כוכב ומשולש (Y ↔ Δ)",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "lC4Ljscbt48",
+              "url": "https://www.youtube.com/watch?v=lC4Ljscbt48",
+              "title": "המרת כוכב משולש (Star–Delta) — המדריך המלא",
+              "channel": "דניאל שלומוב"
+            },
+            {
+              "videoId": "_feoBKJ4h3E",
+              "url": "https://www.youtube.com/watch?v=_feoBKJ4h3E",
+              "title": "תורת החשמל 53 — משפט תבנין",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Q8U8vfDIP-E",
+              "url": "https://www.youtube.com/watch?v=Q8U8vfDIP-E",
+              "title": "תורת החשמל 56 — משפט נורטון (תרגיל 1)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Nc0OPO9U3LE",
+              "url": "https://www.youtube.com/watch?v=Nc0OPO9U3LE",
+              "title": "תורת החשמל 58 — נוסחת מילמן",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "h1xXetF9UXs",
+              "url": "https://www.youtube.com/watch?v=h1xXetF9UXs",
+              "title": "תורת החשמל 61 — שיטת סופרפוזיציה",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "vzcEV_E4jbw",
+              "url": "https://www.youtube.com/watch?v=vzcEV_E4jbw",
+              "title": "מבוא להנדסת חשמל — הרצאה 6: פתרון רשת תבנין",
+              "channel": "פרופסור משה עינת"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid4",
+      "shortTitle": "סרטוני הסבר — פרק 4",
+      "title": "סרטוני הסבר — פרק 4: אלקטרוסטטיקה וקיבול",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 4.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 4 · אלקטרוסטטיקה וקיבול"
+        },
+        {
+          "label": "9 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 4)",
+          "url": "lesson.html?id=ch4",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "חוק קולון, שדה חשמלי, קבלים וחיבור קבלים",
+          "videos": [
+            {
+              "videoId": "JQ9SNvlo0MM",
+              "url": "https://www.youtube.com/watch?v=JQ9SNvlo0MM",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 2 — חוק קולון ותחיליות",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "Zjtg8OsIGSw",
+              "url": "https://www.youtube.com/watch?v=Zjtg8OsIGSw",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 3 — שדה חשמלי",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "KwwAD21EMPo",
+              "url": "https://www.youtube.com/watch?v=KwwAD21EMPo",
+              "title": "אלקטרוסטטיקה — מהות הקיבול",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "jQOCpeq4qZk",
+              "url": "https://www.youtube.com/watch?v=jQOCpeq4qZk",
+              "title": "חיבור קבלים בטור",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "e1xxS5B4LzQ",
+              "url": "https://www.youtube.com/watch?v=e1xxS5B4LzQ",
+              "title": "חיבור קבלים במקביל ובמעורב — אלקטרוסטטיקה",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "NvbJEMMgIAE",
+              "url": "https://www.youtube.com/watch?v=NvbJEMMgIAE",
+              "title": "תורת החשמל 67 — מהו קבל",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "6rcc40n5IHk",
+              "url": "https://www.youtube.com/watch?v=6rcc40n5IHk",
+              "title": "תורת החשמל 68 — חיבור קבלים בטור ובמקביל",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "nfc17VEydZs",
+              "url": "https://www.youtube.com/watch?v=nfc17VEydZs",
+              "title": "תורת החשמל 3 — חוק קולון",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "IcSBY0LPdvM",
+              "url": "https://www.youtube.com/watch?v=IcSBY0LPdvM",
+              "title": "חישוב קיבוליות ופרמיטיביות יחסית — פתרון מה״ט אביב 2018",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid5",
+      "shortTitle": "סרטוני הסבר — פרק 5",
+      "title": "סרטוני הסבר — פרק 5: אלקטרומגנטיות והשראות",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 5.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 5 · אלקטרומגנטיות והשראות"
+        },
+        {
+          "label": "9 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 5)",
+          "url": "lesson.html?id=ch5",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "שדה מגנטי, כוח לורנץ, סלילים ומעגלים מגנטיים",
+          "videos": [
+            {
+              "videoId": "BSaet2bQJzM",
+              "url": "https://www.youtube.com/watch?v=BSaet2bQJzM",
+              "title": "סרטון 1 — מבוא למגנטיות",
+              "channel": "פיזיקה אונליין אלירן יהב"
+            },
+            {
+              "videoId": "jimQN77ln5c",
+              "url": "https://www.youtube.com/watch?v=jimQN77ln5c",
+              "title": "סרטון 2 — שדה מגנטי של תיל אינסופי נושא זרם",
+              "channel": "פיזיקה אונליין אלירן יהב"
+            },
+            {
+              "videoId": "347l81_zpXU",
+              "url": "https://www.youtube.com/watch?v=347l81_zpXU",
+              "title": "סרטון 6 — שדה מגנטי של סליל ארוך",
+              "channel": "פיזיקה אונליין אלירן יהב"
+            },
+            {
+              "videoId": "d_OVEMz2dVw",
+              "url": "https://www.youtube.com/watch?v=d_OVEMz2dVw",
+              "title": "סרטון 15 — כוח מגנטי על תיל בשדה חיצוני",
+              "channel": "פיזיקה אונליין אלירן יהב"
+            },
+            {
+              "videoId": "qeLehkSeSCU",
+              "url": "https://www.youtube.com/watch?v=qeLehkSeSCU",
+              "title": "סרטון 17 — כוח מגנטי בין שני תיילים",
+              "channel": "פיזיקה אונליין אלירן יהב"
+            },
+            {
+              "videoId": "f1fyJv3PD_s",
+              "url": "https://www.youtube.com/watch?v=f1fyJv3PD_s",
+              "title": "תורת החשמל 76 — מהו סליל",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Thj5eNriy1A",
+              "url": "https://www.youtube.com/watch?v=Thj5eNriy1A",
+              "title": "תורת החשמל 107 — מגנטיות: הגדרות בסיס",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "96jkGC75DNA",
+              "url": "https://www.youtube.com/watch?v=96jkGC75DNA",
+              "title": "תורת החשמל 108 — מעגל מגנטי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "faJoT23nRTc",
+              "url": "https://www.youtube.com/watch?v=faJoT23nRTc",
+              "title": "תורת החשמל 109 — מעגל מגנטי (תרגיל 1)",
+              "channel": "BroHelpMe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid6",
+      "shortTitle": "סרטוני הסבר — פרק 6",
+      "title": "סרטוני הסבר — פרק 6: מספרים מרוכבים",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 6.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 6 · מספרים מרוכבים"
+        },
+        {
+          "label": "4 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 6)",
+          "url": "lesson.html?id=ch6",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "מספרים מרוכבים ופאזורים במעגלי זרם חילופין",
+          "videos": [
+            {
+              "videoId": "w5CYNkaLAI4",
+              "url": "https://www.youtube.com/watch?v=w5CYNkaLAI4",
+              "title": "מבוא לזרם חילופין — מספרים מרוכבים חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "uyHK53LtSyg",
+              "url": "https://www.youtube.com/watch?v=uyHK53LtSyg",
+              "title": "מבוא לזרם חילופין — מספרים מרוכבים חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "fl-1_UqsGmg",
+              "url": "https://www.youtube.com/watch?v=fl-1_UqsGmg",
+              "title": "מבוא למספרים מרוכבים והקשר לתורת החשמל — שימוש במחשבון",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "OEKIalnfYj0",
+              "url": "https://www.youtube.com/watch?v=OEKIalnfYj0",
+              "title": "זרם חילופין — משוואת המתח הסינוסואידלי ופאזורים",
+              "channel": "יוסי ישי Yossi Yishai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid7",
+      "shortTitle": "סרטוני הסבר — פרק 7",
+      "title": "סרטוני הסבר — פרק 7: מעגלי זרם חילופין (AC)",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 7.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 7 · מעגלי זרם חילופין (AC)"
+        },
+        {
+          "label": "13 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 7)",
+          "url": "lesson.html?id=ch7",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "נגד, סליל וקבל ב-AC ומעגלי RL / RC / RLC טוריים ומקביליים",
+          "videos": [
+            {
+              "videoId": "J_ur4VWSJXw",
+              "url": "https://www.youtube.com/watch?v=J_ur4VWSJXw",
+              "title": "הנגד בזרם חילופין",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "9b3XeMeePX4",
+              "url": "https://www.youtube.com/watch?v=9b3XeMeePX4",
+              "title": "הסליל בזרם חילופין",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "dsBsSCYH9ZA",
+              "url": "https://www.youtube.com/watch?v=dsBsSCYH9ZA",
+              "title": "הקבל בזרם חילופין",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "P1CKysZvTQA",
+              "url": "https://www.youtube.com/watch?v=P1CKysZvTQA",
+              "title": "מעגל RC טורי בזרם חילופין",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "VqJPTz5Dg4Q",
+              "url": "https://www.youtube.com/watch?v=VqJPTz5Dg4Q",
+              "title": "מעגל RL טורי חילופין",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "QYd5ull8LGE",
+              "url": "https://www.youtube.com/watch?v=QYd5ull8LGE",
+              "title": "מעגל RLC טורי",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "dBphl4GFIhw",
+              "url": "https://www.youtube.com/watch?v=dBphl4GFIhw",
+              "title": "מעגל RL מקבילי",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "ASWkc1SM5iU",
+              "url": "https://www.youtube.com/watch?v=ASWkc1SM5iU",
+              "title": "מעגל RC מקבילי",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "5qLUH91DCzI",
+              "url": "https://www.youtube.com/watch?v=5qLUH91DCzI",
+              "title": "מעגל RLC מקבילי",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "ND1L4pVRYt4",
+              "url": "https://www.youtube.com/watch?v=ND1L4pVRYt4",
+              "title": "תורת החשמל 83 — מעגל זרם חילופין",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "bK90iUlJBDc",
+              "url": "https://www.youtube.com/watch?v=bK90iUlJBDc",
+              "title": "תורת החשמל 86 — דיאגרמת פאזורים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Hq0X0EK0zpc",
+              "url": "https://www.youtube.com/watch?v=Hq0X0EK0zpc",
+              "title": "תורת החשמל 93 — מעגל AC חיבור טורי ומקבילי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "wos1Xw6GrwQ",
+              "url": "https://www.youtube.com/watch?v=wos1Xw6GrwQ",
+              "title": "פתרון גרף של אות סינוסואידלי — משרעת, זמן מחזור, תדר ומשוואה",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid8",
+      "shortTitle": "סרטוני הסבר — פרק 8",
+      "title": "סרטוני הסבר — פרק 8: הספקים בזרם חילופין",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 8.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 8 · הספקים בזרם חילופין"
+        },
+        {
+          "label": "8 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 8)",
+          "url": "lesson.html?id=ch8",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "הספק פעיל, היגבי ומדומה (משולש ההספקים) ושיפור מקדם הספק",
+          "videos": [
+            {
+              "videoId": "aF9k1vIQhzM",
+              "url": "https://www.youtube.com/watch?v=aF9k1vIQhzM",
+              "title": "תורת החשמל 89 — הספקים במעגל חילופין (חלק א׳)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "aSyTDwwv0IY",
+              "url": "https://www.youtube.com/watch?v=aSyTDwwv0IY",
+              "title": "תורת החשמל 90 — הספקים במעגל חילופין (חלק ב׳)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "nscj7V0n5hE",
+              "url": "https://www.youtube.com/watch?v=nscj7V0n5hE",
+              "title": "תורת החשמל 91 — הספקים במעגל חילופין (תרגיל 1)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "CNc8NGj9o84",
+              "url": "https://www.youtube.com/watch?v=CNc8NGj9o84",
+              "title": "שיפור מקדם הספק — חלק א׳",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "t2i-YQZHSIQ",
+              "url": "https://www.youtube.com/watch?v=t2i-YQZHSIQ",
+              "title": "שיפור מקדם הספק — חלק ב׳",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "H59DOGAXflQ",
+              "url": "https://www.youtube.com/watch?v=H59DOGAXflQ",
+              "title": "שיפור גורם ההספק — פתרון מבחן מה״ט אביב 2019 מועד ב׳",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "uhZNns4oLBk",
+              "url": "https://www.youtube.com/watch?v=uhZNns4oLBk",
+              "title": "מעגל מעורב עכבות, היגב, אופי מעגל ומשולש הספקים (AC)",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "nRKiAdf6Sz8",
+              "url": "https://www.youtube.com/watch?v=nRKiAdf6Sz8",
+              "title": "הספק מדומה ומשולש הספקים במעגל AC מעורב",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid9",
+      "shortTitle": "סרטוני הסבר — פרק 9",
+      "title": "סרטוני הסבר — פרק 9: מעגלי תהודה",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 9.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 9 · מעגלי תהודה"
+        },
+        {
+          "label": "9 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 9)",
+          "url": "lesson.html?id=ch9",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "תהודה טורית ותהודה מקבילית (f₀, Q₀, BW)",
+          "videos": [
+            {
+              "videoId": "PzSJRNUFKCw",
+              "url": "https://www.youtube.com/watch?v=PzSJRNUFKCw",
+              "title": "מעגל תהודה טורי — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "-jTDWGoLUyM",
+              "url": "https://www.youtube.com/watch?v=-jTDWGoLUyM",
+              "title": "מעגל תהודה טורי — חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "1vvpnexOMhc",
+              "url": "https://www.youtube.com/watch?v=1vvpnexOMhc",
+              "title": "מעגל תהודה טורי — חלק ג׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "e0CNpdQcrr8",
+              "url": "https://www.youtube.com/watch?v=e0CNpdQcrr8",
+              "title": "מעגל תהודה טורי — חלק ד׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "Kj5_Oq1pSY4",
+              "url": "https://www.youtube.com/watch?v=Kj5_Oq1pSY4",
+              "title": "מעגל תהודה טורי — תרגיל לדוגמה",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "JEu9PN0LfUQ",
+              "url": "https://www.youtube.com/watch?v=JEu9PN0LfUQ",
+              "title": "מעגל תהודה מקבילי — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "jhpM-t4Kt4g",
+              "url": "https://www.youtube.com/watch?v=jhpM-t4Kt4g",
+              "title": "מעגל תהודה מקבילי — חלק ב׳",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "wAIQmxFTfG4",
+              "url": "https://www.youtube.com/watch?v=wAIQmxFTfG4",
+              "title": "תורת החשמל 102 — מעגל תהודה טורי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "IPQ9x_6bXtE",
+              "url": "https://www.youtube.com/watch?v=IPQ9x_6bXtE",
+              "title": "תורת החשמל 105 — מעגל תהודה מקבילי",
+              "channel": "BroHelpMe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid10",
+      "shortTitle": "סרטוני הסבר — פרק 10",
+      "title": "סרטוני הסבר — פרק 10: יסודות במדידות",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 10.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 10 · יסודות במדידות"
+        },
+        {
+          "label": "6 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 10)",
+          "url": "lesson.html?id=ch10",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "מכשירי מדידה (מד-מתח, מד-זרם) ואפקט העמסה",
+          "videos": [
+            {
+              "videoId": "RcRR1504XEs",
+              "url": "https://www.youtube.com/watch?v=RcRR1504XEs",
+              "title": "תורת החשמל 31 — מכשירי מדידה",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "5nhsz4-dQbs",
+              "url": "https://www.youtube.com/watch?v=5nhsz4-dQbs",
+              "title": "תורת החשמל 32 — מכשירי מדידה (תרגיל 1)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "yasuqgfFzUE",
+              "url": "https://www.youtube.com/watch?v=yasuqgfFzUE",
+              "title": "תורת החשמל 33 — מכשירי מדידה (תרגיל 2)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "tomcqcelKrQ",
+              "url": "https://www.youtube.com/watch?v=tomcqcelKrQ",
+              "title": "תורת החשמל 34 — מכשירי מדידה (תרגיל 3)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "SbyFXsD-Urk",
+              "url": "https://www.youtube.com/watch?v=SbyFXsD-Urk",
+              "title": "פתרון מעגל חשמלי עם מכשירי מדידה, מפסקים וקצרים",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "LqoS-GDdOUg",
+              "url": "https://www.youtube.com/watch?v=LqoS-GDdOUg",
+              "title": "מעבדה וירטואלית: מדידת מתח וזרם ואימות KVL",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid11",
+      "shortTitle": "סרטוני הסבר — פרק 11",
+      "title": "סרטוני הסבר — פרק 11: תופעות מעבר עם קבלים או סלילים",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 11.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 11 · תופעות מעבר עם קבלים או סלילים"
+        },
+        {
+          "label": "7 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 11)",
+          "url": "lesson.html?id=ch11",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "טעינה ופריקה במעגלי RC ו-RL",
+          "videos": [
+            {
+              "videoId": "6ZxS8RWr7os",
+              "url": "https://www.youtube.com/watch?v=6ZxS8RWr7os",
+              "title": "תורת החשמל 71 — קבל במעגל חשמלי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "AlJj3MfNyUI",
+              "url": "https://www.youtube.com/watch?v=AlJj3MfNyUI",
+              "title": "תורת החשמל 72 — טעינה של קבל (משוואת הדפקים)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "nMdlGdj_9XE",
+              "url": "https://www.youtube.com/watch?v=nMdlGdj_9XE",
+              "title": "תורת החשמל 73 — פריקה של קבל (משוואת הדפקים)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "qBRlfY_o33c",
+              "url": "https://www.youtube.com/watch?v=qBRlfY_o33c",
+              "title": "שיעור מתוקשב בנושא מעגלי RL ו-RC טוריים",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "Wf9wYKjv0-k",
+              "url": "https://www.youtube.com/watch?v=Wf9wYKjv0-k",
+              "title": "מעגלי HPF ו-LPF עם נגד וסליל RL",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "E7faaxKGuLM",
+              "url": "https://www.youtube.com/watch?v=E7faaxKGuLM",
+              "title": "טל מקדש — מסנן מעביר גבוהים (HPF)",
+              "channel": "Tal Mikdash"
+            },
+            {
+              "videoId": "D0cjehT2dTg",
+              "url": "https://www.youtube.com/watch?v=D0cjehT2dTg",
+              "title": "טל מקדש — מסנן מעביר נמוכים (LPF)",
+              "channel": "Tal Mikdash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid12",
+      "shortTitle": "סרטוני הסבר — פרק 12",
+      "title": "סרטוני הסבר — פרק 12: מצב מתמיד ב-DC עם קבלים וסלילים",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 12.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 12 · מצב מתמיד ב-DC עם קבלים וסלילים"
+        },
+        {
+          "label": "4 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 12)",
+          "url": "lesson.html?id=ch12",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "מעגלי זרם ישר עם קבלים וסלילים במצב מתמיד (קבל = נתק, סליל = קצר)",
+          "videos": [
+            {
+              "videoId": "pRzcZSt_v5o",
+              "url": "https://www.youtube.com/watch?v=pRzcZSt_v5o",
+              "title": "אלקטרוסטטיקה — מעגלים הכוללים קבלים ונגדים ב-DC",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "uLNmgwanWj4",
+              "url": "https://www.youtube.com/watch?v=uLNmgwanWj4",
+              "title": "מעגל ז״י עם קבלים, נגדים וסלילים — פתרון מבחן מה״ט קיץ 2019",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "2T9C78Ah9mY",
+              "url": "https://www.youtube.com/watch?v=2T9C78Ah9mY",
+              "title": "מעגל ז״י עם קבלים, נגדים וסלילים — פתרון מבחן מה״ט קיץ 2020",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "IDvERAE6xZQ",
+              "url": "https://www.youtube.com/watch?v=IDvERAE6xZQ",
+              "title": "מעגל ז״י עם קבלים, נגדים ומקור זרם — פתרון מה״ט אביב 2020",
+              "channel": "Moshe Maimon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid13",
+      "shortTitle": "סרטוני הסבר — פרק 13",
+      "title": "סרטוני הסבר — פרק 13: ניתוח רשתות חשמליות במטריצות",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 13.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 13 · ניתוח רשתות חשמליות במטריצות"
+        },
+        {
+          "label": "7 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "לדף השיעור המלא (פרק 13)",
+          "url": "lesson.html?id=ch13",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "רשתות מרובות חוגים וצמתים ב-DC וב-AC",
+          "videos": [
+            {
+              "videoId": "YtzfyeQJlek",
+              "url": "https://www.youtube.com/watch?v=YtzfyeQJlek",
+              "title": "מעגל 3 חוגים ו-2 צמתים עם מקורות זרם",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "Le0RVhZvECE",
+              "url": "https://www.youtube.com/watch?v=Le0RVhZvECE",
+              "title": "זרמי חוגים ומתחי צמתים — 3 צמתים כולל מקורות זרם",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "oJIufEOjVN4",
+              "url": "https://www.youtube.com/watch?v=oJIufEOjVN4",
+              "title": "מתחי צמתים — 2 ו-3 צמתים",
+              "channel": "יוסי ישי Yossi Yishai"
+            },
+            {
+              "videoId": "z5vK0foOR1c",
+              "url": "https://www.youtube.com/watch?v=z5vK0foOR1c",
+              "title": "תורת החשמל 99 — שיטות לפתרון מעגל AC",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "PlgcW5tnwqI",
+              "url": "https://www.youtube.com/watch?v=PlgcW5tnwqI",
+              "title": "תורת החשמל 98 — נוסחת מילמן במעגל AC",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "BEMqWxoRg5k",
+              "url": "https://www.youtube.com/watch?v=BEMqWxoRg5k",
+              "title": "תורת החשמל 94 — המרת כוכב למשולש במעגל AC",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "yJF2k1QXprU",
+              "url": "https://www.youtube.com/watch?v=yJF2k1QXprU",
+              "title": "תורת החשמל להנדסאים — ניתוח מעגלים בשיטת זרמי חוגים",
+              "channel": "דוד מכללה"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

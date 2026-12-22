@@ -58,9 +58,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_DC.pdf"
         },
         {
-          "label": "סרטוני הסבר",
+          "label": "סרטוני הסבר (25)",
           "kind": "video",
-          "url": "lesson.html?id=vid0"
+          "url": "lesson.html?pack=videos-electricity&id=vid0"
         },
         {
           "label": "תרגול DC ממבחנים",
@@ -91,8 +91,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (8)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid1"
         },
         {
           "label": "תרגול ממבחנים (2 עמ׳)",
@@ -154,6 +155,11 @@
           "label": "פתרון תרגילים — סגנון מייק (2)",
           "kind": "solution",
           "url": "lesson.html?id=sol02"
+        },
+        {
+          "label": "סרטוני הסבר (16)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid2"
         }
       ],
       "subtopics": [
@@ -182,8 +188,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (21)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid3"
         },
         {
           "label": "תרגול ממבחנים (38 עמ׳)",
@@ -224,8 +231,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (9)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid4"
         },
         {
           "label": "סיכום קבלים (PDF)",
@@ -270,8 +278,9 @@
           "url": "../../materials/electricity/summary-inductance.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (9)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid5"
         },
         {
           "label": "מעגלים מגנטיים (PDF)",
@@ -316,8 +325,9 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (4)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid6"
         },
         {
           "label": "תרגול פתור (פרק 6)",
@@ -358,9 +368,10 @@
           "url": "../../materials/electricity/practice/ch07-practice.pdf"
         },
         {
-          "label": "סרטוני הסבר",
+          "label": "סרטוני הסבר (13)",
           "kind": "video",
-          "full": true
+          "full": true,
+          "url": "lesson.html?pack=videos-electricity&id=vid7"
         },
         {
           "label": "פתרון תרגילים — סגנון מייק (34)",
@@ -407,9 +418,10 @@
           "url": "../../materials/electricity/practice/ch08-practice.pdf"
         },
         {
-          "label": "סרטוני הסבר",
+          "label": "סרטוני הסבר (8)",
           "kind": "video",
-          "full": true
+          "full": true,
+          "url": "lesson.html?pack=videos-electricity&id=vid8"
         },
         {
           "label": "פתרון תרגילים — סגנון מייק (11)",
@@ -451,9 +463,10 @@
           "url": "../../materials/electricity/practice/ch09-practice.pdf"
         },
         {
-          "label": "סרטוני הסבר",
+          "label": "סרטוני הסבר (9)",
           "kind": "video",
-          "full": true
+          "full": true,
+          "url": "lesson.html?pack=videos-electricity&id=vid9"
         },
         {
           "label": "פתרון תרגילים — סגנון מייק (26)",
@@ -485,8 +498,9 @@
           "url": "../../materials/electricity/summary-measurements.pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (6)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid10"
         },
         {
           "label": "תרגול ממבחנים (2 עמ׳)",
@@ -522,8 +536,9 @@
           "kind": "pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (7)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid11"
         },
         {
           "label": "תרגול ממבחנים (13 עמ׳)",
@@ -558,8 +573,9 @@
           "kind": "pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (4)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid12"
         },
         {
           "label": "תרגול מצב מתמיד",
@@ -588,8 +604,9 @@
           "kind": "pdf"
         },
         {
-          "label": "סרטוני הסבר",
-          "kind": "video"
+          "label": "סרטוני הסבר (7)",
+          "kind": "video",
+          "url": "lesson.html?pack=videos-electricity&id=vid13"
         },
         {
           "label": "תרגול ממבחנים (13 עמ׳)",

@@ -86,14 +86,14 @@
       "id": "vid0",
       "shortTitle": "סרטוני הסבר — פרק 0",
       "title": "סרטוני הסבר — פרק 0: נושאים בסיסיים בתורת החשמל",
-      "lead": "אוסף סרטוני YouTube נבחרים בעברית (כולל הרצאות של אבי יום טוב @yomtov7 ומרצים מובילים) המסודרים לפי סעיפי תכנית הלימודים 0.1–0.5.",
+      "lead": "סרטוני YouTube נבחרים בעברית מהערוצים המאושרים (אבי יום טוב, יוסי ישי, משה קופל, טל מקדש, BroHelpMe, משה מימון ועוד) עבור פרק 0.",
       "backHash": "#chapters",
       "badges": [
         {
-          "label": "פרק 0 · יסודות"
+          "label": "פרק 0 · נושאים בסיסיים בתורת החשמל"
         },
         {
-          "label": "13 סרטוני YouTube",
+          "label": "25 סרטוני YouTube",
           "accent": true
         }
       ],
@@ -102,115 +102,180 @@
           "label": "לדף השיעור המלא (פרק 0)",
           "url": "lesson.html?id=ch0",
           "kind": "lesson"
-        },
-        {
-          "label": "מצגת — מקורות אנרגיה DC (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_DC.pdf",
-          "kind": "pdf"
         }
       ],
       "sections": [
         {
-          "heading": "0.1 זרם חשמלי (I = Q/t) ויחידות מידה",
-          "paragraphs": [
-            "הגדרת הזרם החשמלי כקצב זרימת מטען, כיוון הזרם המוסכם לעומת תנועת אלקטרונים, ויחידות מידה (אמפר, מיליאמפר, קולון)."
-          ],
+          "heading": "0.1 זרם חשמלי (I = Q/t), מבנה האטום ויחידות מידה",
           "videos": [
             {
-              "title": "מבוא לתורת החשמל | הרצאה מס׳ 7 — מה זה זרם חשמלי?",
-              "url": "https://www.youtube.com/watch?v=B-LNJyghhKI",
+              "videoId": "hR3wt7o7GBM",
+              "url": "https://www.youtube.com/watch?v=hR3wt7o7GBM",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 1 — מבנה האטום, מוליך ומבודד, מטען חשמלי",
               "channel": "משה קופל (הדרכות חשמל)"
             },
             {
-              "title": "תורת החשמל 5 — זרם חשמלי",
-              "url": "https://www.youtube.com/watch?v=ntNQgSSVsTE",
+              "videoId": "B-LNJyghhKI",
+              "url": "https://www.youtube.com/watch?v=B-LNJyghhKI",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 7 — מה זה זרם חשמלי?",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "2bpNgluKeJ0",
+              "url": "https://www.youtube.com/watch?v=2bpNgluKeJ0",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 6 — מעגל חשמלי!",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "Jf9-gD50A40",
+              "url": "https://www.youtube.com/watch?v=Jf9-gD50A40",
+              "title": "תורת החשמל 1 — מבנה החומר",
               "channel": "BroHelpMe"
             },
             {
-              "title": "מטען, מתח, זרם והתנגדות — מבוא משולב",
-              "url": "https://www.youtube.com/watch?v=twi1ta3mN2s",
-              "channel": "מכטרוניקה"
+              "videoId": "ntNQgSSVsTE",
+              "url": "https://www.youtube.com/watch?v=ntNQgSSVsTE",
+              "title": "תורת החשמל 5 — זרם חשמלי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "gHHZvKSjdrA",
+              "url": "https://www.youtube.com/watch?v=gHHZvKSjdrA",
+              "title": "הקשר בין פיזיקה לחשמל — חלק א׳",
+              "channel": "יוסי ישי Yossi Yishai"
             }
           ]
         },
         {
           "heading": "0.2 מתח חשמלי והפרש פוטנציאלים (U = W/Q)",
-          "paragraphs": [
-            "מושג הפוטנציאל החשמלי, הפרש פוטנציאלים בין שתי נקודות והקשר בין עבודה, מטען ומתח."
-          ],
           "videos": [
             {
-              "title": "מבוא לתורת החשמל | הרצאה מס׳ 5 — הפרש פוטנציאלים (מתח!)",
-              "url": "https://www.youtube.com/watch?v=0XDfnbqeNB4",
+              "videoId": "rWpOIC4ltLI",
+              "url": "https://www.youtube.com/watch?v=rWpOIC4ltLI",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 4 — פוטנציאל חשמלי",
               "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "0XDfnbqeNB4",
+              "url": "https://www.youtube.com/watch?v=0XDfnbqeNB4",
+              "title": "מבוא לתורת החשמל | הרצאה מס׳ 5 — הפרש פוטנציאלים (מתח!)",
+              "channel": "משה קופל (הדרכות חשמל)"
+            },
+            {
+              "videoId": "twi1ta3mN2s",
+              "url": "https://www.youtube.com/watch?v=twi1ta3mN2s",
+              "title": "מטען, מתח, זרם והתנגדות — מבוא משולב",
+              "channel": "מכטרוניקה"
             }
           ]
         },
         {
           "heading": "0.3 התנגדות חשמלית של מוליך (R = ρ·ℓ/A) ותלות בטמפרטורה",
-          "paragraphs": [
-            "התנגדות מוליך לפי אורך, שטח חתך והתנגדות סגולית, קידומות הנדסיות ושינוי התנגדות בטמפרטורה."
-          ],
           "videos": [
             {
-              "title": "מבוא ויסודות תורת החשמל | פרמטרי התנגדות: אורך, שטח חתך, טמפרטורה והתנגדות סגולית (חלק 2)",
+              "videoId": "EFNkhbb-wn4",
               "url": "https://www.youtube.com/watch?v=EFNkhbb-wn4",
+              "title": "פרמטרי התנגדות: אורך, שטח חתך, טמפרטורה והתנגדות סגולית (חלק 2)",
               "channel": "Avi Yomtovian (@yomtov7)"
             },
             {
-              "title": "מבוא ויסודות תורת החשמל | התנגדות בתלות בטמפרטורה, קידומות הנדסיות ונוסחאות גאומטריות (חלק 3)",
+              "videoId": "NOCfch5TTDo",
               "url": "https://www.youtube.com/watch?v=NOCfch5TTDo",
+              "title": "התנגדות בתלות בטמפרטורה, קידומות הנדסיות ונוסחאות גאומטריות (חלק 3)",
               "channel": "Avi Yomtovian (@yomtov7)"
             },
             {
-              "title": "קָצָר וְלָעִנְיָן! | אורך, שטח חתך והתנגדות סגולית והקשר להתנגדות",
+              "videoId": "AURxIwunayo",
               "url": "https://www.youtube.com/watch?v=AURxIwunayo",
+              "title": "קָצָר וְלָעִנְיָן! | אורך, שטח חתך והתנגדות סגולית והקשר להתנגדות",
               "channel": "Avi Yomtovian (@yomtov7)"
+            },
+            {
+              "videoId": "Z1laMIGSfLI",
+              "url": "https://www.youtube.com/watch?v=Z1laMIGSfLI",
+              "title": "תורת החשמל 10 — הקשר שבין טמפרטורה להתנגדות של מוליך",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "8yLkBk_5trw",
+              "url": "https://www.youtube.com/watch?v=8yLkBk_5trw",
+              "title": "תורת החשמל 11 — הקשר שבין טמפרטורה להתנגדות (תרגיל 1)",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "Sbxwg3hAORo",
+              "url": "https://www.youtube.com/watch?v=Sbxwg3hAORo",
+              "title": "פתרון בגרות 845101 — התנגדות תיל, אורך התיל וההספק",
+              "channel": "Moshe Maimon"
             }
           ]
         },
         {
           "heading": "0.4 מוליכות חשמלית (G = 1/R) ומוליכות סגולית",
-          "paragraphs": [
-            "הגדרת המוליכות בסימנס (S), הקשר ההופכי להתנגדות והשוואה בין מוליכות סגולית להתנגדות סגולית."
-          ],
           "videos": [
             {
-              "title": "תורת החשמל 7 — התנגדות ומוליכות",
+              "videoId": "dYRIrgCuLI4",
               "url": "https://www.youtube.com/watch?v=dYRIrgCuLI4",
+              "title": "תורת החשמל 7 — התנגדות ומוליכות",
               "channel": "BroHelpMe"
             },
             {
-              "title": "מוליכות והתנגדות",
+              "videoId": "by2vhND3eYM",
+              "url": "https://www.youtube.com/watch?v=by2vhND3eYM",
+              "title": "תורת החשמל 6 — מוליכים ומבודדים",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "aFvgYvShQiU",
               "url": "https://www.youtube.com/watch?v=aFvgYvShQiU",
+              "title": "מוליכות והתנגדות",
               "channel": "KhanAcademyHebrew"
             }
           ]
         },
         {
           "heading": "0.5 חוק אוהם, הספק ואנרגיה בזרם ישר",
-          "paragraphs": [
-            "חוק אוהם (U = I·R), חישובי הספק חשמלי (P = U·I = I²·R = U²/R), אנרגיה, מאזן הספקים ונצילות."
-          ],
           "videos": [
             {
-              "title": "קָצָר וְלָעִנְיָן! | חוק אוהם",
+              "videoId": "zLKoR1s6Jg0",
               "url": "https://www.youtube.com/watch?v=zLKoR1s6Jg0",
+              "title": "קָצָר וְלָעִנְיָן! | חוק אוהם",
               "channel": "Avi Yomtovian (@yomtov7)"
             },
             {
-              "title": "חוק אוהם ומעגל טורי — עקרונות ונוסחאות יסוד (חשמל 2021 — חלק 1)",
+              "videoId": "Y47fn07coXA",
               "url": "https://www.youtube.com/watch?v=Y47fn07coXA",
+              "title": "חוק אוהם ומעגל טורי — עקרונות ונוסחאות יסוד (חשמל 2021 — חלק 1)",
               "channel": "Avi Yomtovian (@yomtov7)"
             },
             {
-              "title": "הספק, עבודה, אנרגיה, מאזן הספקים ונצילות (חשמל 2021 — חלק 5)",
+              "videoId": "jVThj8lcgv0",
               "url": "https://www.youtube.com/watch?v=jVThj8lcgv0",
+              "title": "הספק, עבודה, אנרגיה, מאזן הספקים ונצילות (חשמל 2021 — חלק 5)",
               "channel": "Avi Yomtovian (@yomtov7)"
             },
             {
-              "title": "חוק אוהם — הסבר והדגמה",
+              "videoId": "NpFrOnsza9E",
+              "url": "https://www.youtube.com/watch?v=NpFrOnsza9E",
+              "title": "תורת החשמל 13 — חוק אוהם",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "o27MiZZ3mac",
+              "url": "https://www.youtube.com/watch?v=o27MiZZ3mac",
+              "title": "תורת החשמל 64 — הספק חשמלי",
+              "channel": "BroHelpMe"
+            },
+            {
+              "videoId": "gfyFv0pJmGE",
+              "url": "https://www.youtube.com/watch?v=gfyFv0pJmGE",
+              "title": "המעגל החשמלי, חוק אוהם וחוק המתחים של קירכהוף",
+              "channel": "Moshe Maimon"
+            },
+            {
+              "videoId": "sORIXe_UQRM",
               "url": "https://www.youtube.com/watch?v=sORIXe_UQRM",
+              "title": "חוק אוהם — הסבר והדגמה",
               "channel": "Physics Department Bar Ilan"
             }
           ]
