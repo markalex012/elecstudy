@@ -1,7 +1,7 @@
 {
   "slug": "electricity",
   "title": "מבוא להנדסת חשמל",
-  "subtitle": "תורת החשמל — מגמת אלקטרוניקה ומחשבים (11.9001) + מגמת חשמל (33.9001 / י״ד)",
+  "subtitle": "תורת החשמל — מגמת אלקטרוניקה ומחשבים (11.9001 י״ג) + מגמת חשמל (33.9001 י״ג / 33.9011 י״ד)",
   "groupName": "נושאים בסיסיים",
   "meta": [
     {
@@ -678,7 +678,6 @@
       ]
     }
   ],
-  "labsCountLabel": "10",
   "labsLead": "מעבדה במבוא להנדסת חשמל (סמל מקצוע 11.9011): 8 ניסויי חובה ו-2 ניסויי בחירה של המרצה. ניתן לבצע עד שני ניסויים מתוך העשרה בהדמייה.",
   "labsBooklet": {
     "label": "חוברת ניסויים י״ג מעבדות (PDF)",
@@ -992,5 +991,127 @@
         "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf"
       }
     ]
-  }
+  },
+  "extraExams": [
+    {
+      "id": "exams-815381",
+      "tabLabel": "בגרות תיכון 815381 / 815201",
+      "code": "815381",
+      "heading": "בחינות בגרות תיכון (משרד החינוך) — שאלון 815381 (2016–2026) ושאלות רלוונטיות מ-815201 (2011–2018)",
+      "lead": "כל 12 שאלוני הבגרות הרשמיים של 815381 (2016–2026) וכן 4 שאלות תורת החשמל (רשתות RC) שסוננו מתוך שאלון 815201 שקדם לו.",
+      "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
+      "portalLabel": "מאגר משרד החינוך (bagmgr)",
+      "items": [
+        {
+          "year": 2026,
+          "session": "מועד קיץ תשפ״ו",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2025,
+          "session": "מועד קיץ תשפ״ה",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2025/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2024,
+          "session": "מועד קיץ תשפ״ד",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2024/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2023,
+          "session": "מועד קיץ תשפ״ג",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2023/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2022,
+          "session": "מועד קיץ תשפ״ב",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2022/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2021,
+          "session": "מועד קיץ תשפ״א",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2021/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2021,
+          "session": "מועד קיץ נבצרים תשפ״א",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2021/5/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2020,
+          "session": "מועד ספטמבר תש״ף",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2020/9/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2019,
+          "session": "מועד קיץ תשע״ט",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2019/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2018,
+          "session": "מועד קיץ תשע״ח",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2018/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2017,
+          "session": "מועד קיץ תשע״ז",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2017/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2016,
+          "session": "מועד קיץ תשע״ו",
+          "pdfUrl": "https://meyda.education.gov.il/sheeloney_bagrut/2016/6/HEB/815381.pdf",
+          "code": "815381"
+        },
+        {
+          "year": 2018,
+          "code": "815201",
+          "session": "קיץ תשע״ח (שאלה 2 — RC)",
+          "pdfUrl": "../../materials/electricity/exams/815201-2018-electricity.pdf"
+        },
+        {
+          "year": 2016,
+          "code": "815201",
+          "session": "קיץ תשע״ו (שאלה 2 — RC)",
+          "pdfUrl": "../../materials/electricity/exams/815201-2016-electricity.pdf"
+        },
+        {
+          "year": 2012,
+          "code": "815201",
+          "session": "קיץ תשע״ב (שאלה 2 — RC)",
+          "pdfUrl": "../../materials/electricity/exams/815201-2012-electricity.pdf"
+        },
+        {
+          "year": 2011,
+          "code": "815201",
+          "session": "קיץ תשע״א (שאלה 2 — RC)",
+          "pdfUrl": "../../materials/electricity/exams/815201-2011-electricity.pdf"
+        }
+      ],
+      "collectionUrl": "../../materials/electricity/exams/815201-electricity-collection.pdf",
+      "collectionLabel": "אוסף שאלות חשמל 815201 (PDF)"
+    },
+    {
+      "id": "exams-90711",
+      "tabLabel": "בחינות מה״ט 90711",
+      "code": "90711",
+      "heading": "בחינות חיצוניות של מה״ט — שאלון 90711",
+      "lead": "מאגר בחינות מה״ט לשאלון 90711. ניתן לפתוח ישירות את מנוע החיפוש הרשמי של מה״ט (דורש אימות Cloudflare בדפדפן).",
+      "portalUrl": "https://data.labor.gov.il/Mahat/mahat_tests_search.aspx",
+      "portalLabel": "חיפוש בחינות באתר מה״ט",
+      "emptyNotice": "כרטיסי השנים של מה״ט 90711 יתווספו מיד עם קבלת קבצי ה-PDF או קישורי ההורדה הרשמיים.",
+      "items": []
+    }
+  ]
 }

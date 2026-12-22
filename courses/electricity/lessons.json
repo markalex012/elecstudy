@@ -2436,62 +2436,83 @@
         {
           "id": "ch03-q01",
           "shortLabel": "שאלה 1",
-          "title": "שאלון 711001 (2021) — שאלה 5: מתחי צמתים והשפעת מפסק במקביל למקור מתח אידיאלי",
+          "title": "שאלון 711001 (2021) — שאלה 5: מתחי צמתים (E₁ בקוטביות הפוכה) והשפעת מפסק במקביל למקור מתח",
           "badge": "711001 · מתחי צמתים",
           "open": true,
           "blocks": [
             {
               "img": "../../materials/electricity/img/ch03-p01.png",
-              "caption": "תנאי השאלה המקוריים — שאלה 5, שאלון 711001 (2021)"
+              "caption": "תנאי השאלה המקוריים — שאלון 711001 (2021), שאלה 5."
             },
             {
-              "subheading": "סעיף א׳ — כתיבת מערכת משוואות בשיטת מתחי הצמתים (S פתוח, 8 נק׳)"
+              "subheading": "סעיף א׳ — כתיבת מערכת משוואות בשיטת מתחי הצמתים (8 נקודות)"
             },
             {
-              "text": "הצומת התחתון מוארק (פוטנציאל 0 V). בענף השמאלי הנגדים R_1 = 2 Ω ו-R_2 = 3 Ω מחוברים בטור למקור E_1 = 10 V (+ כלפי A), לכן התנגדות הענף היא 5 Ω. בין A ל-B מחוברים R_3 = 3 Ω ו-E_3 = 15 V (+ בצד A, − בצד B), ולכן הזרם מ-A ל-B הוא (U_A − U_B − 15)/3. נרשום משוואות KCL (סכום הזרמים היוצאים מהצומת שווה לזרמים הנכנסים):"
+              "text": "נבחן בקפידה את קוטביות כל מקור בסרטוט (הקו הארוך והדק הוא הקוטב החיובי +, הקו הקצר והעבה הוא −): מקור E₁ = 10 V מחובר עם הקוטב החיובי כלפי מטה (לאדמה!), לכן הפוטנציאל של צדו העליון הוא −10 V והתנגדות הענף השמאלי היא R₁ + R₂ = 2 + 3 = 5 Ω. מקור E₃ = 15 V מחובר עם (+) שמאלה לכיוון R₃, ומקור E₂ = 20 V מחובר עם (+) כלפי מעלה לכיוון R₄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת A:</mtext><mspace width=\"0.5em\"/><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>10</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>2</mn></mrow></math>"
+              "text": "נרשום את משוואת קירכהוף לזרמים (KCL) בצומת A (סכום הזרמים היוצאים שווה לזרם הנכנס I_S = 2 A):"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת B:</mtext><mspace width=\"0.5em\"/><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>20</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>10</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>2</mn></mrow></math>"
             },
             {
-              "subheading": "סעיף ב׳ — פתרון המערכת וחישוב U_A ו-U_B (5 נק׳)"
+              "text": "נכפיל את המשוואה ב-15 ונכנס איברים:"
             },
             {
-              "text": "נכפיל את המשוואה הראשונה ב-15 ואת השנייה ב-30 כדי לעבוד עם מקדמים שלמים:"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>3</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>10</mn><mo>)</mo></mrow><mo>+</mo><mn>5</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn><mo>)</mo></mrow><mo>=</mo><mn>30</mn><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><mn>8</mn><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>5</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>75</mn></mrow></math>"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mo>[</mo><mtable><mtr><mtd><mn>8</mn></mtd><mtd><mo>−</mo><mn>5</mn></mtd></mtr><mtr><mtd><mo>−</mo><mn>10</mn></mtd><mtd><mn>19</mn></mtd></mtr></mtable><mo>]</mo></mrow><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>U</mi><mi>A</mi></msub></mtd></mtr><mtr><mtd><msub><mi>U</mi><mi>B</mi></msub></mtd></mtr></mtable><mo>]</mo></mrow><mo>=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>135</mn></mtd></mtr><mtr><mtd><mo>−</mo><mn>30</mn></mtd></mtr></mtable><mo>]</mo></mrow></mrow></math>"
+              "text": "נרשום את משוואת KCL בצומת B (סכום הזרמים היוצאים שווה לאפס):"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mfrac><mrow><mn>805</mn></mrow><mrow><mn>34</mn></mrow></mfrac><mo>≈</mo><mn>23.676</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"1.2em\"/><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>185</mn></mrow><mrow><mn>17</mn></mrow></mfrac><mo>≈</mo><mn>10.882</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>20</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
             },
             {
-              "svg": "<svg viewBox=\"0 0 520 165\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"153\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"25\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מתחי הצמתים וזרם הענף R3</text><line x1=\"45\" y1=\"132\" x2=\"475\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"149\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">GND (0 V)</text><line x1=\"140\" y1=\"84\" x2=\"140\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><rect x=\"84\" y=\"44\" width=\"112\" height=\"40\" rx=\"9\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"140\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">U_A</text><text x=\"140\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f1630\">23.676 V</text><line x1=\"380\" y1=\"84\" x2=\"380\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><rect x=\"324\" y=\"44\" width=\"112\" height=\"40\" rx=\"9\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"380\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">U_B</text><text x=\"380\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f1630\">10.882 V</text><line x1=\"196\" y1=\"64\" x2=\"324\" y2=\"64\" stroke=\"#1565c0\" stroke-width=\"2.2\" marker-end=\"url(#ab)\"/><text x=\"260.0\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I_R3 = 0.735 A (B → A)</text></svg>",
-              "caption": "איור 1 — פוטנציאלי הצמתים A ו-B וכיוון הזרם הממשי בנגד R3"
+              "text": "נכפיל את המשוואה ב-30 ונכנס איברים:"
             },
             {
-              "subheading": "סעיף ג׳ — חישוב הזרם בנגד R_3 וכיוונו (4 נק׳)"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>10</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub><mo>)</mo></mrow><mo>+</mo><mn>6</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>20</mn><mo>)</mo></mrow><mo>+</mo><mn>3</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><mo>−</mo><mn>10</mn><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>19</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>30</mn></mrow></math>"
             },
             {
-              "text": "נציב את U_A ו-U_B בביטוי הזרם מ-A ל-B. התוצאה השלילית מעידה שהזרם זורם בפועל מ-B ל-A:"
+              "subheading": "סעיף ב׳ — פתרון המערכת וחישוב המתחים U_A ו-U_B (5 נקודות)"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R3</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>23.676</mn><mo>−</mo><mn>10.882</mn><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>25</mn></mrow><mrow><mn>34</mn></mrow></mfrac><mo>≈</mo><mn>−0.735</mn><mspace width=\"0.25em\"/><mi>A</mi></mrow></math>"
+              "text": "נפתור את שתי המשוואות הליניאריות (8·U_A − 5·U_B = 75 ו-−10·U_A + 19·U_B = −30) בעזרת דטרמיננטים:"
             },
             {
-              "subheading": "סעיף ד׳ — סגירת המפסק S (3 נק׳)"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><mo>=</mo><mn>8</mn><mo>×</mo><mn>19</mn><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo></mrow><mrow><mo>(</mo><mo>−</mo><mn>10</mn><mo>)</mo></mrow><mo>=</mo><mn>152</mn><mo>−</mo><mn>50</mn><mo>=</mo><mn>102</mn></mrow></math>"
             },
             {
-              "text": "לא יחול כל שינוי בערכי U_A, U_B ו-I_R3! כאשר סוגרים את S, הנגד R_6 = 8 Ω מתחבר ישירות במקביל למקור המתח האידיאלי E_3 = 15 V. מקור מתח אידיאלי שומר על הפרש פוטנציאלים קבוע של 15 V בין הדקיו ללא תלות בזרם הנצרך ממנו, ולכן הזרם הנוסף ב-R_6 (15/8 = 1.875 A) נסגר כולו בחוג הפנימי של E_3 ו-R_6 ואינו משפיע על שאר המעגל."
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mfrac><mrow><mn>75</mn><mo>×</mo><mn>19</mn><mo>−</mo><mn>150</mn></mrow><mrow><mn>102</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1275</mn></mrow><mrow><mn>102</mn></mrow></mfrac><mo>=</mo><mn>12.5</mn><mi> V</mi><mspace width=\"1.0em\"/><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>8</mn><mo>×</mo><mrow><mo>(</mo><mo>−</mo><mn>30</mn><mo>)</mo></mrow><mo>+</mo><mn>750</mn></mrow><mrow><mn>102</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>510</mn></mrow><mrow><mn>102</mn></mrow></mfrac><mo>=</mo><mn>5.0</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 540 210\" width=\"100%\" style=\"max-width:540px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs>\n<rect x=\"6\" y=\"6\" width=\"528\" height=\"198\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n<text x=\"270\" y=\"25\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">סכמת צמתים A ו-B — שים לב לקוטביות E₁ = 10 V (+ כלפי מטה לאדמה!)</text>\n<!-- Ground rail -->\n<line x1=\"60\" y1=\"168\" x2=\"480\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"255\" y1=\"168\" x2=\"255\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"242\" y1=\"180\" x2=\"268\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"248\" y1=\"185\" x2=\"262\" y2=\"185\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n<!-- Node A & B -->\n<circle cx=\"170\" cy=\"68\" r=\"5\" fill=\"#14804a\"/>\n<text x=\"170\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">U_A = 12.5 V</text>\n<circle cx=\"370\" cy=\"68\" r=\"5\" fill=\"#14804a\"/>\n<text x=\"370\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">U_B = 5.0 V</text>\n<!-- Left branch: R1+R2 = 5 ohm, E1 = 10 V (+ DOWN) -->\n<polyline points=\"170,68 78,68 78,168\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n<rect x=\"44\" y=\"84\" width=\"68\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n<text x=\"78\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">R₁+R₂=5Ω</text>\n<rect x=\"40\" y=\"122\" width=\"76\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/>\n<text x=\"78\" y=\"135\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">− E₁=10V +</text>\n<text x=\"78\" y=\"148\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#14804a\">(+ למטה)</text>\n<!-- Current source I_S = 2 A up into A -->\n<line x1=\"170\" y1=\"68\" x2=\"170\" y2=\"168\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n<circle cx=\"170\" cy=\"118\" r=\"16\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n<line x1=\"170\" y1=\"128\" x2=\"170\" y2=\"108\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/>\n<text x=\"192\" y=\"122\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">I_S = 2 A</text>\n<!-- Middle branch A-B: R3 = 3 ohm, E3 = 15 V (+ left) -->\n<line x1=\"170\" y1=\"68\" x2=\"370\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"202\" y=\"56\" width=\"54\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"229\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₃=3Ω</text>\n<rect x=\"276\" y=\"56\" width=\"68\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"310\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">+ 15V −</text>\n<!-- Current arrow I_R3 = 2.5 A from B to A -->\n<line x1=\"335\" y1=\"95\" x2=\"215\" y2=\"95\" stroke=\"#1565c0\" stroke-width=\"2.2\" marker-end=\"url(#ab)\"/>\n<text x=\"275\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_R3 = 2.5 A (מ-B ל-A)</text>\n<!-- Branch B to ground: R4=5 ohm + E2=20V (+ up) -->\n<line x1=\"370\" y1=\"68\" x2=\"370\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"342\" y=\"84\" width=\"56\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"370\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₄=5Ω</text>\n<rect x=\"336\" y=\"122\" width=\"68\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"370\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">+ 20V −</text>\n<!-- Right branch R5 = 10 ohm -->\n<polyline points=\"370,68 466,68 466,168\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"434\" y=\"102\" width=\"64\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"466\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₅=10Ω</text>\n</svg>",
+              "caption": "איור 1 — מתחי הצמתים המחושבים (בירוק) וכיוון הזרם האמיתי בנגד R₃ (בכחול)."
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב הזרם בנגד R₃ וכיוונו (4 נקודות)"
+            },
+            {
+              "text": "הפוטנציאל בצד השמאלי של המקור E₃ (ביציאה הימנית של R₃) הוא U_B + E₃ = 5 + 15 = 20 V. נחשב את הזרם בנגד R₃ לכיוון מ-A ל-B:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R3(A→B)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mrow><mo>(</mo><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><msub><mi>E</mi><mn>3</mn></msub><mo>)</mo></mrow></mrow><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12.5</mn><mo>−</mo><mn>20</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mn>2.5</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "text": "הסימן השלילי מעיד כי הזרם בנגד R₃ זורם בפועל מ-B אל A בעוצמה של 2.5 A."
+            },
+            {
+              "subheading": "סעיף ד׳ — סגירת המפסק S (3 נקודות)"
+            },
+            {
+              "text": "בעת סגירת המפסק S, הנגד R₆ = 8 Ω מתחבר במקביל ישירות למקור המתח האידיאלי E₃ = 15 V. מכיוון שמקור מתח אידיאלי שומר על הפרש מתחים קבוע של 15 V בין הדקיו ללא תלות בזרם הנצרך ממנו, המתח בין שני צידי הענף של E₃ אינו משתנה, ולכן U_A = 12.5 V, U_B = 5 V ו-I_R3 = 2.5 A (מ-B ל-A) אינם משתנים כלל."
             },
             {
               "verify": {
-                "title": "בדיקת KCL בצומת A ✓",
-                "text": "נבדוק כי סכום הזרמים היוצאים מצומת A שווה לזרם מקור הזרם הנכנס (2 A):",
-                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>23.676</mn><mo>−</mo><mn>10</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mrow><mo>(</mo><mn>−0.735</mn><mo>)</mo></mrow><mo>=</mo><mn>2.735</mn><mo>−</mo><mn>0.735</mn><mo>=</mo><mn>2.000</mn><mspace width=\"0.25em\"/><mi>A</mi><mspace width=\"0.4em\"/><mtext>✓</mtext></mrow></math>"
+                "title": "בדיקת התוצאה באמצעות KCL בשני הצמתים",
+                "text": "נבדוק את סכום הזרמים בצומת A ובצומת B עם המתחים U_A = 12.5 V ו-U_B = 5 V:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת A: </mtext><mfrac><mrow><mn>12.5</mn><mo>+</mo><mn>10</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>2.5</mn><mo>)</mo></mrow><mo>=</mo><mn>4.5</mn><mo>−</mo><mn>2.5</mn><mo>=</mo><mn>2.0</mn><mi> A</mi><mo>=</mo><msub><mi>I</mi><mi>S</mi></msub><mspace width=\"0.6em\"/><mi>✓</mi><mspace width=\"1.0em\"/><mtext>צומת B: </mtext><mn>2.5</mn><mo>+</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>20</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn><mo>−</mo><mn>3.0</mn><mo>+</mo><mn>0.5</mn><mo>=</mo><mn>0</mn><mspace width=\"0.6em\"/><mi>✓</mi></mrow></math>"
               }
             },
             {
@@ -2502,27 +2523,27 @@
                 ],
                 "rows": [
                   [
-                    "סעיף א׳",
+                    "א׳ (8 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">8U<sub>A</sub> − 5U<sub>B</sub> = 135 ; −10U<sub>A</sub> + 19U<sub>B</sub> = −30</bdi>"
+                      "html": "<bdi dir=\"ltr\">8·U<sub>A</sub> − 5·U<sub>B</sub> = 75 &nbsp;;&nbsp; −10·U<sub>A</sub> + 19·U<sub>B</sub> = −30</bdi>"
                     }
                   ],
                   [
-                    "סעיף ב׳",
+                    "ב׳ (5 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">U<sub>A</sub> = 23.676 V , U<sub>B</sub> = 10.882 V</bdi>"
+                      "html": "<bdi dir=\"ltr\">U<sub>A</sub> = 12.5 V &nbsp;,&nbsp; U<sub>B</sub> = 5 V</bdi>"
                     }
                   ],
                   [
-                    "סעיף ג׳",
+                    "ג׳ (4 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">I<sub>R3</sub> = 0.735 A (B → A)</bdi>"
+                      "html": "<bdi dir=\"ltr\">I<sub>R3</sub> = 2.5 A</bdi> מ-B ל-A (<bdi dir=\"ltr\">−2.5 A</bdi> לכיוון A→B)"
                     }
                   ],
                   [
-                    "סעיף ד׳",
+                    "ד׳ (3 נק׳)",
                     {
-                      "html": "לא משתנים (R₆ במקביל למקור מתח אידיאלי E₃)"
+                      "html": "לא משתנים כלל — <bdi dir=\"ltr\">R<sub>6</sub></bdi> מחובר במקביל למקור מתח אידיאלי <bdi dir=\"ltr\">E<sub>3</sub></bdi>"
                     }
                   ]
                 ]
@@ -2532,8 +2553,8 @@
               "tips": {
                 "title": "דגשים חשובים לתלמידים",
                 "items": [
-                  "שימו לב לקוטביות של E₃ בענף בין A ל-B: ההדק החיובי (+) בצד A ולכן המתח על R₃ הוא U_A − (U_B + 15).",
-                  "נגד המחובר במקביל למקור מתח אידיאלי לעולם אינו משנה מתחים וזרמים בשאר המעגל — כלל זהב בבגרויות!"
+                  "בדקו תמיד את קוטביות כל סוללה בסרטוט לפני כתיבת המשוואות! כאן E₁ מחובר הפוך (+ למטה), ולכן בענף A מופיע (U_A + 10) ולא (U_A − 10).",
+                  "נגד המחובר במקביל למקור מתח אידיאלי משנה רק את הזרם דרך אותו מקור מתח, ואינו משפיע על שאר הרשת."
                 ]
               }
             }
@@ -2542,59 +2563,84 @@
         {
           "id": "ch03-q02",
           "shortLabel": "שאלה 2",
-          "title": "שאלון 733001 (אביב תשפ״ג, 2023) — שאלה 1: מתחי צמתים והספק בנגד",
+          "title": "שאלון 733001 (אביב תשפ״ג, 2023) — שאלה 1: מתחי צמתים (E₄ בקוטביות הפוכה), זרם R₃ והספק R₅",
           "badge": "733001 · מתחי צמתים",
           "open": false,
           "blocks": [
             {
               "img": "../../materials/electricity/img/ch03-p02.png",
-              "caption": "תנאי השאלה המקוריים — שאלה 1, שאלון 733001 (2023)"
+              "caption": "תנאי השאלה המקוריים — שאלון 733001 (אביב תשפ״ג, 2023), שאלה 1."
             },
             {
-              "subheading": "סעיף א׳ — מערכת משוואות בשיטת מתחי הצמתים (5 נק׳)"
+              "subheading": "סעיף א׳ — כתיבת מערכת משוואות בשיטת מתחי הצמתים (5 נקודות)"
             },
             {
-              "text": "הפס התחתון מוארק (0 V). בין A ל-B יש שני ענפים: R_6 = 6 Ω, וכן R_3 = 3 Ω בטור ל-E_3 = 15 V (+ בצד B, − בצד A). לכן הזרם מ-A ל-B דרך R_3 הוא (U_A − U_B + 15)/3:"
+              "text": "נבחן בקפידה את קוטביות שלושת המקורות בסרטוט: E₁ = 15 V עם (+) כלפי מעלה (אל A), E₃ = 15 V עם (+) ימינה (אל B), ואילו E₄ = 18 V מחובר עם (+) כלפי מטה (לאדמה!), כך שהפוטנציאל בקצהו העליון הוא −18 V."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת A:</mtext><mspace width=\"0.4em\"/><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
+              "text": "משוואת KCL בצומת A:"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת B:</mtext><mspace width=\"0.4em\"/><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>10</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>18</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
             },
             {
-              "subheading": "סעיף ב׳ — חישוב המתחים U_A ו-U_B (5 נק׳)"
+              "text": "נכפיל ב-6 ונכנס איברים (הקבועים −30 ו-+30 מתקזזים!):"
             },
             {
-              "text": "נפשט את המשוואות (שימו לב שבצומת A איברי המקורות 15/3 − 15/3 מתקזזים ל-0!):"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>2</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>15</mn><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>)</mo></mrow><mo>+</mo><mn>2</mn><mrow><mo>(</mo><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>)</mo></mrow><mo>=</mo><mn>0</mn><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><mn>5</mn><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mn>3</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn></mrow></math>"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mo>[</mo><mtable><mtr><mtd><mfrac><mrow><mn>5</mn></mrow><mrow><mn>6</mn></mrow></mfrac></mtd><mtd><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mtd></mtr><mtr><mtd><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mtd><mtd><mfrac><mrow><mn>11</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mtd></mtr></mtable><mo>]</mo></mrow><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>U</mi><mi>A</mi></msub></mtd></mtr><mtr><mtd><msub><mi>U</mi><mi>B</mi></msub></mtd></mtr></mtable><mo>]</mo></mrow><mo>=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>14</mn></mtd></mtr></mtable><mo>]</mo></mrow></mrow></math>"
+              "text": "משוואת KCL בצומת B:"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mn>0.6</mn><msub><mi>U</mi><mi>B</mi></msub><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mn>17.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><mo>,</mo><mspace width=\"0.8em\"/><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mn>10.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><mn>15</mn><mo>−</mo><msub><mi>U</mi><mi>A</mi></msub></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub></mrow><mrow><mn>10</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>18</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></math>"
             },
             {
-              "svg": "<svg viewBox=\"0 0 520 165\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"153\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"25\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">פתרון צמתים A ו-B</text><line x1=\"45\" y1=\"132\" x2=\"475\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"149\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">GND (0 V)</text><line x1=\"140\" y1=\"84\" x2=\"140\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><rect x=\"84\" y=\"44\" width=\"112\" height=\"40\" rx=\"9\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"140\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">U_A</text><text x=\"140\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f1630\">10.5 V</text><line x1=\"380\" y1=\"84\" x2=\"380\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><rect x=\"324\" y=\"44\" width=\"112\" height=\"40\" rx=\"9\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"380\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">U_B</text><text x=\"380\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f1630\">17.5 V</text><line x1=\"196\" y1=\"64\" x2=\"324\" y2=\"64\" stroke=\"#1565c0\" stroke-width=\"2.2\" marker-end=\"url(#ab)\"/><text x=\"260.0\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I_R3 = 2.667 A (A → B)</text></svg>",
-              "caption": "איור 1 — פוטנציאלי הצמתים והזרם בנגד R3"
+              "text": "נכפיל ב-30 ונצמצם ב-3:"
             },
             {
-              "subheading": "סעיף ג׳ — הזרם בנגד R_3 וכיוונו (5 נק׳)"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>−</mo><mn>15</mn><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>33</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>120</mn><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><mo>−</mo><mn>5</mn><msub><mi>U</mi><mi>A</mi></msub><mo>+</mo><mn>11</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>40</mn></mrow></math>"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R3</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10.5</mn><mo>−</mo><mn>17.5</mn><mo>+</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>≈</mo><mn>2.667</mn><mspace width=\"0.25em\"/><mi>A</mi><mspace width=\"0.4em\"/><mtext>(מ-A ל-B)</mtext></mrow></math>"
+              "subheading": "סעיף ב׳ — חישוב המתחים U_A ו-U_B (5 נקודות)"
             },
             {
-              "subheading": "סעיף ד׳ — ההספק המתפתח בנגד R_5 (5 נק׳)"
+              "text": "נחבר את שתי המשוואות המצומצמות (5·U_A − 3·U_B = 0 ו-−5·U_A + 11·U_B = −40) ונמצא ישירות את U_B ו-U_A:"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>R5</mi></msub><mo>=</mo><mfrac><mrow><msubsup><mi>U</mi><mi>B</mi><mn>2</mn></msubsup></mrow><mrow><msub><mi>R</mi><mn>5</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>17.5</mi><mn>2</mn></msup></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>30.625</mn><mspace width=\"0.25em\"/><mi>W</mi></mrow></math>"
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>8</mn><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>40</mn><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>5</mn><mi> V</mi><mspace width=\"1.0em\"/><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac><msub><mi>U</mi><mi>B</mi></msub><mo>=</mo><mo>−</mo><mn>3</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 540 210\" width=\"100%\" style=\"max-width:540px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs>\n<rect x=\"6\" y=\"6\" width=\"528\" height=\"198\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n<text x=\"270\" y=\"25\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">סכמת צמתים A ו-B — שים לב לקוטביות E₄ = 18 V (+ כלפי מטה לאדמה!)</text>\n<!-- Ground rail -->\n<line x1=\"70\" y1=\"170\" x2=\"470\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"255\" y1=\"170\" x2=\"255\" y2=\"182\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"242\" y1=\"182\" x2=\"268\" y2=\"182\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<line x1=\"248\" y1=\"187\" x2=\"262\" y2=\"187\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n<!-- Top R6 = 6 ohm -->\n<polyline points=\"115,82 115,46 345,46 345,82\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"202\" y=\"34\" width=\"56\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"230\" y=\"49\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₆ = 6 Ω</text>\n<!-- Nodes A and B -->\n<circle cx=\"115\" cy=\"82\" r=\"5\" fill=\"#14804a\"/>\n<text x=\"72\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14804a\">U_A = −3 V</text>\n<circle cx=\"345\" cy=\"82\" r=\"5\" fill=\"#14804a\"/>\n<text x=\"386\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14804a\">U_B = −5 V</text>\n<!-- Left branch: E1=15V (+ up) + R1=3 ohm -->\n<line x1=\"115\" y1=\"82\" x2=\"115\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"81\" y=\"96\" width=\"68\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"115\" y=\"111\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">+ 15V −</text>\n<rect x=\"85\" y=\"132\" width=\"60\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"115\" y=\"147\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₁ = 3 Ω</text>\n<!-- Middle branch A-B: R3=3 ohm + E3=15V (+ right) -->\n<line x1=\"115\" y1=\"82\" x2=\"345\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"155\" y=\"70\" width=\"56\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"183\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₃=3Ω</text>\n<rect x=\"238\" y=\"70\" width=\"70\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"273\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">− 15V +</text>\n<!-- Current arrow I_R3 = 5.667 A from A to B -->\n<line x1=\"160\" y1=\"108\" x2=\"295\" y2=\"108\" stroke=\"#1565c0\" stroke-width=\"2.2\" marker-end=\"url(#ab)\"/>\n<text x=\"228\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_R3 = 17/3 ≈ 5.667 A (מ-A ל-B)</text>\n<!-- Branch B to ground: R5=10 ohm -->\n<line x1=\"345\" y1=\"82\" x2=\"345\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n<rect x=\"313\" y=\"114\" width=\"64\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n<text x=\"345\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R₅=10Ω</text>\n<!-- Right branch: R4=2 ohm + E4=18V (+ DOWN) -->\n<polyline points=\"345,82 452,82 452,170\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n<rect x=\"422\" y=\"94\" width=\"60\" height=\"22\" rx=\"5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n<text x=\"452\" y=\"109\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">R₄ = 2 Ω</text>\n<rect x=\"412\" y=\"128\" width=\"80\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/>\n<text x=\"452\" y=\"141\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">− E₄=18V +</text>\n<text x=\"452\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#14804a\">(+ למטה)</text>\n</svg>",
+              "caption": "איור 1 — מתחי הצמתים (בירוק) וכיוון הזרם האמיתי בנגד R₃ (בכחול).",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>R5</mi></msub><mo>=</mo><mfrac><mrow><msubsup><mi>U</mi><mi>B</mi><mn>2</mn></msubsup></mrow><mrow><msub><mi>R</mi><mn>5</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mrow><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>25</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב הזרם בנגד R₃ וכיוונו (5 נקודות)"
+            },
+            {
+              "text": "הפוטנציאל בצד השמאלי של המקור E₃ (הקוטב השלילי של 15 V) הוא U_B − 15 = −5 − 15 = −20 V. לכן הזרם בנגד R₃ מכיוון A אל B הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R3(A→B)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mi>A</mi></msub><mo>−</mo><mrow><mo>(</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><msub><mi>E</mi><mn>3</mn></msub><mo>)</mo></mrow></mrow><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>20</mn><mo>)</mo></mrow></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>17</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>≈</mo><mn>5.667</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "text": "התוצאה חיובית, ולכן הזרם בנגד R₃ זורם מ-A אל B בעוצמה 17/3 ≈ 5.667 A."
+            },
+            {
+              "subheading": "סעיף ד׳ — חישוב ההספק המתפתח בנגד R₅ (5 נקודות)"
+            },
+            {
+              "text": "הנגד R₅ = 10 Ω מחובר ישירות בין צומת B לאדמה, ולכן ההספק המתפתח בו הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>R5</mi></msub><mo>=</mo><mfrac><mrow><msup><msub><mi>U</mi><mi>B</mi></msub><mn>2</mn></msup></mrow><mrow><msub><mi>R</mi><mn>5</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo></mrow><msup><mrow></mrow><mn>2</mn></msup></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>25</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn><mi> W</mi></mrow></math>"
             },
             {
               "verify": {
-                "title": "בדיקת KCL בצומת A ✓",
-                "text": "נבדוק שסכום שלושת הזרמים היוצאים מצומת A מתאפס:",
-                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>10.5</mn><mo>−</mo><mn>15</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>10.5</mn><mo>−</mo><mn>17.5</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mn>1.5</mn><mo>−</mo><mn>1.167</mn><mo>+</mo><mn>2.667</mn><mo>=</mo><mn>0</mn><mspace width=\"0.4em\"/><mtext>✓</mtext></mrow></math>"
+                "title": "בדיקת התוצאה באמצעות KCL בשני הצמתים",
+                "text": "נציב U_A = −3 V ו-U_B = −5 V במשוואות הזרמים של צומת A וצומת B:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צומת A: </mtext><mfrac><mrow><mo>−</mo><mn>18</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>17</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mn>6</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn><mspace width=\"0.5em\"/><mi>✓</mi><mspace width=\"0.9em\"/><mtext>צומת B: </mtext><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>17</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>−</mo><mn>0.5</mn><mo>+</mo><mn>6.5</mn><mo>=</mo><mn>0</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
               }
             },
             {
@@ -2605,27 +2651,27 @@
                 ],
                 "rows": [
                   [
-                    "סעיף א׳",
+                    "א׳ (5 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">5U<sub>A</sub> − 3U<sub>B</sub> = 0 ; −5U<sub>A</sub> + 11U<sub>B</sub> = 140</bdi>"
+                      "html": "<bdi dir=\"ltr\">5·U<sub>A</sub> − 3·U<sub>B</sub> = 0 &nbsp;;&nbsp; −5·U<sub>A</sub> + 11·U<sub>B</sub> = −40</bdi>"
                     }
                   ],
                   [
-                    "סעיף ב׳",
+                    "ב׳ (5 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">U<sub>A</sub> = 10.5 V , U<sub>B</sub> = 17.5 V</bdi>"
+                      "html": "<bdi dir=\"ltr\">U<sub>A</sub> = −3 V &nbsp;,&nbsp; U<sub>B</sub> = −5 V</bdi>"
                     }
                   ],
                   [
-                    "סעיף ג׳",
+                    "ג׳ (5 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">I<sub>R3</sub> = 8/3 ≈ 2.667 A (A → B)</bdi>"
+                      "html": "<bdi dir=\"ltr\">I<sub>R3</sub> = 17/3 ≈ 5.667 A</bdi> מ-A ל-B"
                     }
                   ],
                   [
-                    "סעיף ד׳",
+                    "ד׳ (5 נק׳)",
                     {
-                      "html": "<bdi dir=\"ltr\">P<sub>R5</sub> = 30.625 W</bdi>"
+                      "html": "<bdi dir=\"ltr\">P<sub>R5</sub> = 2.5 W</bdi>"
                     }
                   ]
                 ]
@@ -2635,8 +2681,8 @@
               "tips": {
                 "title": "דגשים חשובים לתלמידים",
                 "items": [
-                  "אף ש-U_B = 17.5 V גבוה מ-U_A = 10.5 V, הזרם ב-R₃ זורם דווקא מ-A ל-B כי המקור E₃ = 15 V (הדק + ב-B) יוצר הפרש פוטנציאלים הפוך של 8 V על הנגד.",
-                  "הפוטנציאל מיד מימין ל-R₃ הוא U_B − 15 = 2.5 V, וזהו הטריק הבטוח ביותר להימנע משגיאות סימן."
+                  "שימו לב לקוטביות E₄ = 18 V: הקו הארוך (+) פונה למטה אל האדמה, ולכן הפוטנציאל בצד העליון שלו שלילי (−18 V) ובענף B מופיע (U_B + 18)/2.",
+                  "הספק בנגד תמיד חיובי גם כאשר מתח הצומת שלילי (U_B = −5 V ⇒ U_B² = +25 V²)."
                 ]
               }
             }

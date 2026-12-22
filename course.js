@@ -37,7 +37,16 @@
       .filter(Boolean)
       .join(" ");
     const icon = el("span", { className: "subpage-icon", innerHTML: ICONS[kind] || ICONS.lesson });
-    const label = el("span", {}, item.label);
+    let displayLabel = item.label;
+    if (item.url && typeof displayLabel === "string") {
+      const m = item.url.match(/id=(sol\d+)/);
+      if (m && lessonCounts[m[1]] !== undefined) {
+        displayLabel = /\(\d+\)/.test(displayLabel)
+          ? displayLabel.replace(/\(\d+\)/, `(${lessonCounts[m[1]]})`)
+          : `${displayLabel} (${lessonCounts[m[1]]})`;
+      }
+    }
+    const label = el("span", {}, displayLabel);
     if (item.url) {
       const openNew = /^https?:\/\//i.test(item.url) || /\.(pdf|mp4|pptx?|docx?)(\?|$)/i.test(item.url);
       return el(
@@ -55,10 +64,23 @@
   };
 
   let course;
+  let lessonCounts = {};
   try {
-    const res = await fetch(dataUrl);
+    const lessonsUrl = root.dataset.lessons || "lessons.json";
+    const [res, lRes] = await Promise.all([
+      fetch(dataUrl),
+      fetch(lessonsUrl).catch(() => null)
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     course = await res.json();
+    if (lRes && lRes.ok) {
+      const lData = await lRes.json();
+      (lData.items || []).forEach((it) => {
+        if (it.id && Array.isArray(it.questions) && it.questions.length) {
+          lessonCounts[it.id] = it.questions.length;
+        }
+      });
+    }
   } catch (err) {
     root.replaceChildren(
       el("div", { className: "course-error", role: "alert" }, `לא ניתן לטעון את נתוני הקורס (${err.message}).`)
@@ -86,7 +108,7 @@
     sections.push({
       id: "labs",
       label: "מעבדות",
-      count: course.labsCountLabel || course.labs.length,
+      count: course.labs.length,
       render: (goTab) => renderLabsCatalog(course, goTab)
     });
   }
@@ -106,6 +128,19 @@
       label: course.exams.tabLabel || "בחינות גמר",
       count: course.exams.items.length,
       render: () => renderExamsCatalog(course.exams)
+    });
+  }
+
+  if (Array.isArray(course.extraExams)) {
+    course.extraExams.forEach((ex, i) => {
+      if (!ex || !ex.tabLabel) return;
+      const items = Array.isArray(ex.items) ? ex.items : [];
+      sections.push({
+        id: ex.id || `exams-extra-${i + 1}`,
+        label: ex.tabLabel,
+        count: items.length,
+        render: () => renderExamsCatalog(ex)
+      });
     });
   }
 
@@ -412,27 +447,29 @@
       ]),
       el("div", { className: "section-card-body" }, [
         exams.lead ? el("p", { className: "section-lead" }, exams.lead) : null,
-        el(
-          "div",
-          { className: "exams-grid" },
-          exams.items.map((item) =>
-            el("article", { className: "exam-card" }, [
-              el("div", { className: "exam-card-top" }, [
-                el("span", { className: "exam-year" }, String(item.year)),
-                el("span", { className: "exam-session" }, item.session)
-              ]),
-              el("div", { className: "exam-actions" }, [
-                makeTileBtn({ label: `שאלון ${item.code || exams.code || ""} (PDF)`, url: item.pdfUrl, kind: "pdf", full: true }),
-                makeTileBtn({
-                  label: item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)",
-                  url: item.solutionUrl || null,
-                  kind: "practice",
-                  full: true
-                })
-              ])
-            ])
-          )
-        )
+        (exams.items && exams.items.length)
+          ? el(
+              "div",
+              { className: "exams-grid" },
+              exams.items.map((item) =>
+                el("article", { className: "exam-card" }, [
+                  el("div", { className: "exam-card-top" }, [
+                    el("span", { className: "exam-year" }, String(item.year)),
+                    el("span", { className: "exam-session" }, item.session)
+                  ]),
+                  el("div", { className: "exam-actions" }, [
+                    makeTileBtn({ label: `שאלון ${item.code || exams.code || ""} (PDF)`, url: item.pdfUrl, kind: "pdf", full: true }),
+                    makeTileBtn({
+                      label: item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)",
+                      url: item.solutionUrl || null,
+                      kind: "practice",
+                      full: true
+                    })
+                  ])
+                ])
+              )
+            )
+          : (exams.emptyNotice ? el("p", { className: "section-lead" }, exams.emptyNotice) : null)
       ])
     ]);
 
