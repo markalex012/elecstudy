@@ -431,19 +431,9 @@
   }
 
   function renderExamsCatalog(exams) {
-    const headActions = [
-      exams.collectionUrl
-        ? makeTileBtn({ label: exams.collectionLabel || "אוסף שאלות (PDF)", url: exams.collectionUrl, kind: "lesson" })
-        : null,
-      exams.portalUrl
-        ? makeTileBtn({ label: exams.portalLabel || "מאגר משרד החינוך (bagmgr)", url: exams.portalUrl, kind: "pdf" })
-        : null
-    ].filter(Boolean);
-
     const card = el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
-        el("h3", {}, exams.heading || "מאגר בחינות גמר לפי שנים"),
-        headActions.length ? el("div", { className: "section-head-actions" }, headActions) : null
+        el("h3", {}, exams.heading || "מאגר בחינות גמר לפי שנים")
       ]),
       el("div", { className: "section-card-body" }, [
         exams.lead ? el("p", { className: "section-lead" }, exams.lead) : null,
