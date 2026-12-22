@@ -50,7 +50,8 @@
         },
         {
           "label": "סיכום יסודות DC (PDF)",
-          "kind": "pdf"
+          "kind": "pdf",
+          "url": "../../materials/electricity/summary-dc-base.pdf"
         },
         {
           "label": "מצגת — מקורות אנרגיה DC (PDF)",
@@ -63,8 +64,14 @@
           "url": "lesson.html?pack=videos-electricity&id=vid0"
         },
         {
-          "label": "תרגול DC ממבחנים",
-          "kind": "practice"
+          "label": "תרגול יסודות DC (30 שאלות)",
+          "kind": "practice",
+          "url": "../../materials/electricity/practice/ch00-practice.pdf"
+        },
+        {
+          "label": "פתרון תרגילים — סגנון מייק (30)",
+          "kind": "solution",
+          "url": "lesson.html?pack=ch00-solutions&id=sol00"
         }
       ],
       "subtopics": [
@@ -96,14 +103,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid1"
         },
         {
-          "label": "תרגול ממבחנים (2 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch01-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (3)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol01"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -147,14 +148,8 @@
           "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4"
         },
         {
-          "label": "תרגול ממבחנים (2 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch02-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (2)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol02"
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (16)",
@@ -193,14 +188,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid3"
         },
         {
-          "label": "תרגול ממבחנים (38 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch03-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (45)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol03"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -241,14 +230,8 @@
           "url": "../../materials/electricity/summary-capacitors.pdf"
         },
         {
-          "label": "תרגול ממבחנים (4 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch04-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (4)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol04"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -288,14 +271,8 @@
           "url": "../../materials/electricity/summary-magnetic-circuits.pdf"
         },
         {
-          "label": "תרגול ממבחנים (7 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch05-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (7)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol05"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -330,9 +307,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid6"
         },
         {
-          "label": "תרגול פתור (פרק 6)",
           "kind": "practice",
-          "url": "lesson.html?id=practice6"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -363,20 +339,14 @@
           "url": "../../materials/electricity/summary-ac-rlc.pdf"
         },
         {
-          "label": "תרגול ממבחנים (30 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch07-practice.pdf"
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (13)",
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid7"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (34)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol07"
         }
       ],
       "subtopics": [
@@ -413,20 +383,14 @@
           "url": "../../materials/electricity/summary-ac-power.pdf"
         },
         {
-          "label": "תרגול ממבחנים (11 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch08-practice.pdf"
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (8)",
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid8"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (11)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol08"
         }
       ],
       "subtopics": [
@@ -458,20 +422,14 @@
           "url": "../../materials/electricity/summary-resonance.pdf"
         },
         {
-          "label": "תרגול ממבחנים (24 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch09-practice.pdf"
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (9)",
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid9"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (26)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol09"
         }
       ],
       "subtopics": [
@@ -503,14 +461,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid10"
         },
         {
-          "label": "תרגול ממבחנים (2 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch10-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (2)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol10"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -541,14 +493,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid11"
         },
         {
-          "label": "תרגול ממבחנים (13 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch11-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (12)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol11"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -578,8 +524,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid12"
         },
         {
-          "label": "תרגול מצב מתמיד",
-          "kind": "practice"
+          "kind": "practice",
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -609,14 +555,8 @@
           "url": "lesson.html?pack=videos-electricity&id=vid13"
         },
         {
-          "label": "תרגול ממבחנים (13 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch13-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (13)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol13"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -645,14 +585,8 @@
           "kind": "video"
         },
         {
-          "label": "תרגול ממבחנים (21 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch14-practice.pdf"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (21)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol14"
+          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -674,9 +608,8 @@
           "url": "lesson.html?id=ch15"
         },
         {
-          "label": "תרגול ממבחנים (12 עמ׳)",
           "kind": "practice",
-          "url": "../../materials/electricity/practice/ch15-practice.pdf"
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "מצגת (PDF)",
@@ -685,11 +618,6 @@
         {
           "label": "סרטוני הסבר",
           "kind": "video"
-        },
-        {
-          "label": "פתרון תרגילים — סגנון מייק (12)",
-          "kind": "solution",
-          "url": "lesson.html?id=sol15"
         }
       ],
       "subtopics": [

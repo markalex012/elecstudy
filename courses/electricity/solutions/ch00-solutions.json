@@ -1,0 +1,2124 @@
+{
+  "courseTitle": "מבוא להנדסת חשמל",
+  "items": [
+    {
+      "id": "sol00",
+      "shortTitle": "פתרון תרגילים — פרק 0",
+      "title": "פתרון 30 תרגילים — פרק 0: נושאים בסיסיים (סגנון מייק)",
+      "lead": "30 תרגילים מדורגים (6 לכל סעיף 0.1–0.5, מקל אל מתקדם) עם פתרון מלא בסגנון אלקטרו סטייל של מייק: שלבים, נוסחאות MathML ממורכזות, סרטוטים צבעוניים, בדיקת תוצאה, טבלת סיכום ודגשים לתלמידים.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 0 · נושאים בסיסיים"
+        },
+        {
+          "label": "30 שאלות · אלקטרו סטייל של מייק",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "חוברת 30 השאלות (PDF)",
+          "url": "../../materials/electricity/practice/ch00-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "סיכום יסודות DC (PDF)",
+          "url": "../../materials/electricity/summary-dc-base.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "חזרה לשיעור פרק 0",
+          "url": "lesson.html?id=ch0",
+          "kind": "lesson"
+        }
+      ],
+      "sections": [],
+      "questions": [
+        {
+          "id": "ch00-q01",
+          "shortLabel": "שאלה 1",
+          "title": "שאלה 1 (0.1 · קל) — חישוב זרם קבוע מתוך מטען וזמן",
+          "badge": "0.1 · קל",
+          "open": true,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: קל)"
+            },
+            {
+              "text": "דרך שטח חתך של מוליך עובר מטען חשמלי של Q = 180 C במשך t = 3 דקות. א. המירו את הזמן לשניות. ב. חשבו את הזרם החשמלי I באמפר ובמיליאמפר."
+            },
+            {
+              "subheading": "סעיף א׳ — המרת זמן לשניות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>t</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>180</mn><mi> s</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הזרם החשמלי"
+            },
+            {
+              "text": "נציב בנוסחת הגדרת הזרם I = Q / t:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mi>Q</mi></mrow><mrow><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>180</mn><mi> C</mi></mrow><mrow><mn>180</mn><mi> s</mi></mrow></mfrac><mo>=</mo><mn>1.0</mn><mi> A</mi><mo>=</mo><mn>1000</mn><mi> mA</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">זרימת מטען במוליך: I = Q / t</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">כניסה</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">יציאה</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">Q = 180 C</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">t = 180 s</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 1.0 A = 1000 mA</text></svg>",
+              "caption": "איור 1 — קשר בין מטען, זמן וזרם קבוע."
+            },
+            {
+              "verify": {
+                "title": "בדיקה הפוכה (Q = I·t)",
+                "text": "נכפיל את הזרם בזמן כדי לוודא קבלת המטען הנתון:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mn>1.0</mn><mo>×</mo><mn>180</mn><mo>=</mo><mn>180</mn><mi> C</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">t = 180 s</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 1.0 A = 1000 mA</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בנוסחת I = Q/t הזמן חייב להיות תמיד בשניות (s), לא בדקות!",
+                  "מעבר מאמפר למיליאמפר נעשה בהכפלה ב-1000."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q02",
+          "shortLabel": "שאלה 2",
+          "title": "שאלה 2 (0.1 · קל) — מטען כולל של סוללת טלפון בקולון וב-mAh",
+          "badge": "0.1 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: קל)"
+            },
+            {
+              "text": "סוללת טלפון מספקת זרם קבוע של I = 400 mA במשך 2.5 שעות. חשבו את המטען הכולל שיצא מהסוללה: א. ביחידות mAh. ב. ביחידות קולון (C)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב קיבולת מטען ב-mAh"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mi>I</mi><mo>·</mo><mi>t</mi><mo>=</mo><mn>400</mn><mi> mA</mi><mo>×</mo><mn>2.5</mn><mi> h</mi><mo>=</mo><mn>1000</mn><mi> mAh</mi><mo>=</mo><mn>1.0</mn><mi> Ah</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — המרה לקולון (C)"
+            },
+            {
+              "text": "נמיר I = 400 mA = 0.4 A ו-t = 2.5 × 3600 = 9000 s:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mn>0.4</mn><mi> A</mi><mo>×</mo><mn>9000</mn><mi> s</mi><mo>=</mo><mn>3600</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">פריקת סוללה בזרם קבוע</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">סוללה (+)</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">עומס (−)</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">I = 400 mA</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">t = 2.5 h</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Q = 1000 mAh = 3600 C</text></svg>",
+              "caption": "איור 1 — המרת mAh לקולון."
+            },
+            {
+              "verify": {
+                "title": "בדיקת יחס ההמרה (1 Ah = 3600 C)",
+                "text": "מכיוון ששעה אחת שווה 3600 שניות, 1 Ah שווה בדיוק 3600 C:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.0</mn><mi> Ah</mi><mo>×</mo><mn>3600</mn><mi> s/h</mi><mo>=</mo><mn>3600</mn><mi> C</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 1000 mAh = 1.0 Ah</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 3600 C</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "יחידת Ah / mAh היא יחידת מטען (ולא יחידת זרם!), כאשר 1 Ah = 3600 C."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q03",
+          "shortLabel": "שאלה 3",
+          "title": "שאלה 3 (0.1 · בינוני) — זרם של קרן אלקטרונים ממספר חלקיקים",
+          "badge": "0.1 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: בינוני)"
+            },
+            {
+              "text": "בקרן אלקטרונים עוברים N = 2.5 × 10¹⁹ אלקטרונים דרך חתך השפופרת במשך t = 8 שניות. א. חשבו את גודל המטען הכולל Q. ב. חשבו את עוצמת הזרם I."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב המטען הכולל"
+            },
+            {
+              "text": "מטען אלקטרון אחד הוא e = 1.6 × 10⁻¹⁹ C, ולכן:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mi>N</mi><mo>·</mo><mi>e</mi><mo>=</mo><mn>2.5</mn><mo>×</mo><msup><mi>10</mi><mn>19</mn></msup><mo>×</mo><mn>1.6</mn><mo>×</mo><msup><mi>10</mi><mn>−19</mn></msup><mo>=</mo><mn>4.0</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הזרם החשמלי"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mi>Q</mi></mrow><mrow><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.0</mn><mi> C</mi></mrow><mrow><mn>8</mn><mi> s</mi></mrow></mfrac><mo>=</mo><mn>0.5</mn><mi> A</mi><mo>=</mo><mn>500</mn><mi> mA</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">קרן אלקטרונים בשפופרת</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">קתודה (−)</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">אנודה (+)</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">N = 2.5×10¹⁹</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">Q = 4.0 C</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 0.5 A (הפוך לכיוון האלקטרונים)</text></svg>",
+              "caption": "איור 1 — קשר בין מספר אלקטרונים למטען וזרם."
+            },
+            {
+              "verify": {
+                "title": "בדיקה חוזרת של חזקות 10",
+                "text": "10¹⁹ × 10⁻¹⁹ = 10⁰ = 1, ו-2.5 × 1.6 = 4.0, ולכן 4 / 8 = 0.5 A:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.5</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>4.0</mn><mi> C</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 4.0 C</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 0.5 A = 500 mA</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "אלקטרונים נעים מ-(−) ל-(+), ואילו כיוון הזרם המוסכם הפוך — מ-(+) ל-(−)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q04",
+          "shortLabel": "שאלה 4",
+          "title": "שאלה 4 (0.1 · בינוני) — חישוב מספר אלקטרונים העוברים בחוט בדקה",
+          "badge": "0.1 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: בינוני)"
+            },
+            {
+              "text": "בחוט מוליך זורם זרם של I = 3.2 mA משמאל לימין. א. מהו המטען העובר בחתך החוט במשך דקה אחת? ב. כמה אלקטרונים עוברים בחתך זה בדקה ובאיזה כיוון הם נעים?"
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב המטען בדקה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mi>I</mi><mo>·</mo><mi>t</mi><mo>=</mo><mn>3.2</mn><mo>×</mo><msup><mi>10</mi><mn>−3</mn></msup><mo>×</mo><mn>60</mn><mo>=</mo><mn>0.192</mn><mi> C</mi><mo>=</mo><mn>192</mn><mi> mC</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מספר אלקטרונים וכיוון תנועתם"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>N</mi><mo>=</mo><mfrac><mrow><mi>Q</mi></mrow><mrow><mi>e</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.192</mn></mrow><mrow><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mn>−19</mn></msup></mrow></mfrac><mo>=</mo><mn>1.2</mn><mo>×</mo><msup><mi>10</mi><mn>18</mn></msup><mtext> אלקטרונים</mtext></mrow></math>"
+            },
+            {
+              "text": "מאחר שהזרם המוסכם זורם משמאל לימין, האלקטרונים (בעלי מטען שלילי) נעים בכיוון ההפוך — מימין לשמאל."
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">זרם מוסכם מול תנועת אלקטרונים</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">שמאל</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">ימין</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">I = 3.2 mA →</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">← e⁻ (1.2×10¹⁸/min)</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Q = 0.192 C בדקה</text></svg>",
+              "caption": "איור 1 — כיוונים מנוגדים של זרם מוסכם ואלקטרונים."
+            },
+            {
+              "verify": {
+                "title": "בדיקה הפוכה",
+                "text": "נכפיל N·e ונחלק ב-60 s:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>1.2</mn><mo>×</mo><msup><mn>10</mn><mn>18</mn></msup><mo>×</mo><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mn>−19</mn></msup></mrow><mrow><mn>60</mn></mrow></mfrac><mo>=</mo><mn>0.0032</mn><mi> A</mi><mo>=</mo><mn>3.2</mn><mi> mA</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 0.192 C = 192 mC</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">N = 1.2 × 10<sup>18</sup></bdi> אלקטרונים, מימין לשמאל"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "הקפידו להמיר mA ל-A (×10⁻³) ודקות לשניות (×60) לפני חלוקה ב-e."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q05",
+          "shortLabel": "שאלה 5",
+          "title": "שאלה 5 (0.1 · מתקדם) — מטען כולל וזרם ממוצע בפולס זרם דו-שלבי",
+          "badge": "0.1 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: מתקדם)"
+            },
+            {
+              "text": "מערכת טעינה פולסית מזרימה זרם I₁ = 2.4 A למשך t₁ = 50 ms, ומיד לאחריו זרם I₂ = 0.8 A למשך t₂ = 150 ms. א. חשבו את המטען הכולל Q_tot שעבר במערכת. ב. חשבו את הזרם הממוצע I_avg לאורך כל 200 ms."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב המטען בכל שלב והמטען הכולל"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><mn>2.4</mn><mo>×</mo><mn>0.05</mn><mo>=</mo><mn>0.12</mn><mi> C</mi><mspace width=\"1.0em\"/><msub><mi>Q</mi><mn>2</mn></msub><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>0.15</mn><mo>=</mo><mn>0.12</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>Q</mi><mi>tot</mi></msub><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub><mo>=</mo><mn>0.12</mn><mo>+</mo><mn>0.12</mn><mo>=</mo><mn>0.24</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הזרם הממוצע"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>avg</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>Q</mi><mi>tot</mi></msub></mrow><mrow><msub><mi>t</mi><mi>tot</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.24</mn><mi> C</mi></mrow><mrow><mn>0.20</mn><mi> s</mi></mrow></mfrac><mo>=</mo><mn>1.2</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">פולס זרם דו-שלבי (שטח מתחת לגרף I(t) = Q)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">t=0</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">t=200ms</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">שלב 1</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">2.4A × 50ms = 0.12C</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">שלב 2</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">0.8A × 150ms = 0.12C</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I_avg = 1.2 A</text></svg>",
+              "caption": "איור 1 — חישוב מטען כשטח מתחת לגרף הזרם בזמן."
+            },
+            {
+              "verify": {
+                "title": "בדיקת ממוצע משוקלל",
+                "text": "שימו לב שהזרם הממוצע אינו (2.4+0.8)/2 = 1.6 A אלא ממוצע משוקלל בזמן:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.2</mn><mi> A</mi><mo>×</mo><mn>0.20</mn><mi> s</mi><mo>=</mo><mn>0.24</mn><mi> C</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q<sub>tot</sub> = 0.24 C = 240 mC</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>avg</sub> = 1.2 A</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "כאשר משכי הזמן שונים, אסור לעשות ממוצע אריתמטי רגיל של הזרמים — חובה לסכום מטענים ולחלק בזמן הכולל!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q06",
+          "shortLabel": "שאלה 6",
+          "title": "שאלה 6 (0.1 · מתקדם) — חוק הזרמים בצומת (KCL) ומספר אלקטרונים בענף הנעלם",
+          "badge": "0.1 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.1 זרם חשמלי ויחידות מידה — רמה: מתקדם)"
+            },
+            {
+              "text": "אל צומת חשמלי מחוברים 4 מוליכים: I₁ = 1.8 A נכנס, I₂ = 650 mA נכנס, I₃ = 1.25 A יוצא. א. מצאו את גודלו וכיוונו של הזרם בענף הרביעי I₄. ב. כמה אלקטרונים עוברים בענף הרביעי במשך 10 שניות?"
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב I₄ לפי חוק הזרמים של קירכהוף (KCL)"
+            },
+            {
+              "text": "נמיר I₂ = 650 mA = 0.65 A. סכום הזרמים הנכנסים שווה לסכום הזרמים היוצאים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><msub><mi>I</mi><mn>3</mn></msub><mo>+</mo><msub><mi>I</mi><mn>4</mn></msub><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mn>4</mn></msub><mo>=</mo><mn>1.8</mn><mo>+</mo><mn>0.65</mn><mo>−</mo><mn>1.25</mn><mo>=</mo><mn>1.20</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "text": "מכיוון שסכום הנכנסים (2.45 A) גדול מ-I₃ (1.25 A), הזרם I₄ = 1.2 A יוצא מהצומת."
+            },
+            {
+              "subheading": "סעיף ב׳ — מספר האלקטרונים ב-10 שניות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mn>1.2</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>12</mn><mi> C</mi><mspace width=\"0.9em\"/><mi>N</mi><mo>=</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mn>−19</mn></msup></mrow></mfrac><mo>=</mo><mn>7.5</mn><mo>×</mo><msup><mi>10</mi><mn>19</mn></msup></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מאזן זרמים בצומת (KCL)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">נכנסים: 2.45 A</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">יוצאים: 2.45 A</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I₁+I₂</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">1.8 + 0.65 A</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">I₄ (יוצא)</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">1.20 A</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">∑I_in = ∑I_out = 2.45 A</text></svg>",
+              "caption": "איור 1 — שימור מטען בצומת חשמלי."
+            },
+            {
+              "verify": {
+                "title": "בדיקת KCL בצומת",
+                "text": "סכום הנכנסים שווה בדיוק לסכום היוצאים:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.8</mn><mo>+</mo><mn>0.65</mn><mo>=</mo><mn>2.45</mn><mi> A</mi><mo>=</mo><mn>1.25</mn><mo>+</mo><mn>1.20</mn><mi> A</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>4</sub> = 1.2 A</bdi> (יוצא מהצומת)"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">N = 7.5 × 10<sup>19</sup></bdi> אלקטרונים"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "איחדו תמיד יחידות (mA ← A) לפני חיבור זרמים בצומת!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q07",
+          "shortLabel": "שאלה 7",
+          "title": "שאלה 7 (0.2 · קל) — חישוב מתח חשמלי מעבודה ומטען",
+          "badge": "0.2 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: קל)"
+            },
+            {
+              "text": "כדי להעביר מטען של Q = 5 C בין שתי נקודות במעגל נדרשת עבודה חשמלית של W = 60 J. חשבו את המתח U בין שתי הנקודות."
+            },
+            {
+              "subheading": "שלב 1 — הצבה בנוסחת הגדרת המתח"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>U</mi><mo>=</mo><mfrac><mrow><mi>W</mi></mrow><mrow><mi>Q</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>60</mn><mi> J</mi></mrow><mrow><mn>5</mn><mi> C</mi></mrow></mfrac><mo>=</mo><mn>12</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">הגדרת המתח: U = W / Q</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">נקודה A</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">נקודה B</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">W = 60 J</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">Q = 5 C</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">U_AB = 12 V</text></svg>",
+              "caption": "איור 1 — עבודה ליחידת מטען מגדירה מתח."
+            },
+            {
+              "verify": {
+                "title": "בדיקה הפוכה",
+                "text": "נכפיל U·Q ונשווה לעבודה הנתונה:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>W</mi><mo>=</mo><mn>12</mn><mi> V</mi><mo>×</mo><mn>5</mn><mi> C</mi><mo>=</mo><mn>60</mn><mi> J</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "תשובה",
+                    {
+                      "html": "<bdi dir=\"ltr\">U = 12 V</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "וולט אחד מוגדר כג׳אול אחד לכל קולון: 1 V = 1 J / 1 C."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q08",
+          "shortLabel": "שאלה 8",
+          "title": "שאלה 8 (0.2 · קל) — הפרש פוטנציאלים בין פוטנציאל חיובי לשלילי",
+          "badge": "0.2 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: קל)"
+            },
+            {
+              "text": "במעגל חשמלי נתונים הפוטנציאלים ביחס לאדמה: φ_A = +15 V ו-φ_B = −9 V. חשבו את המתחים: א. U_AB. ב. U_BA."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב U_AB"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>AB</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>A</mi></msub><mo>−</mo><msub><mi>φ</mi><mi>B</mi></msub><mo>=</mo><mn>15</mn><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>9</mn><mo>)</mo></mrow><mo>=</mo><mn>24</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב U_BA"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>BA</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>B</mi></msub><mo>−</mo><msub><mi>φ</mi><mi>A</mi></msub><mo>=</mo><mo>−</mo><mn>9</mn><mo>−</mo><mn>15</mn><mo>=</mo><mo>−</mo><mn>24</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">הפרש פוטנציאלים (ציר מתחים)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">φ_B = −9 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">φ_A = +15 V</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">U_AB</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">+24 V</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">U_BA</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">−24 V</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">φ_A גבוה מ-φ_B ב-24 V</text></svg>",
+              "caption": "איור 1 — הפרש פוטנציאלים מעבר לאפס (אדמה)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת אנטי-סימטריה",
+                "text": "תמיד מתקיים U_AB + U_BA = 0:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>24</mn><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>24</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>AB</sub> = +24 V</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>BA</sub> = −24 V</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "היזהרו ממינוס כפול! 15 − (−9) = 15 + 9 = 24 V (ולא 6 V)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q09",
+          "shortLabel": "שאלה 9",
+          "title": "שאלה 9 (0.2 · בינוני) — חישוב מטען ועבודה חשמלית מסוללה 12 V",
+          "badge": "0.2 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: בינוני)"
+            },
+            {
+              "text": "סוללת 12 V מזינה נורה בזרם קבוע של I = 1.5 A במשך 4 דקות. א. חשבו את המטען Q שעבר בנורה. ב. חשבו את העבודה החשמלית W שביצעה הסוללה בג׳אול ובקילוג׳אול."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב המטען"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>t</mi><mo>=</mo><mn>4</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>240</mn><mi> s</mi><mspace width=\"0.9em\"/><mi>Q</mi><mo>=</mo><mi>I</mi><mo>·</mo><mi>t</mi><mo>=</mo><mn>1.5</mn><mo>×</mo><mn>240</mn><mo>=</mo><mn>360</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב העבודה החשמלית"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>W</mi><mo>=</mo><mi>U</mi><mo>·</mo><mi>Q</mi><mo>=</mo><mn>12</mn><mo>×</mo><mn>360</mn><mo>=</mo><mn>4320</mn><mi> J</mi><mo>=</mo><mn>4.32</mn><mi> kJ</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">סוללה המזינה נורה</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">12 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">נורה</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Q = 360 C</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">t = 240 s</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">W = 4.32 kJ</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">P = 18 W</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 1.5 A</text></svg>",
+              "caption": "איור 1 — המרת אנרגייה כימית בסוללה לעבודה חשמלית."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך הספק (W = P·t)",
+                "text": "הספק הנורה הוא P = U·I = 12 × 1.5 = 18 W:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>W</mi><mo>=</mo><mn>18</mn><mi> W</mi><mo>×</mo><mn>240</mn><mi> s</mi><mo>=</mo><mn>4320</mn><mi> J</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 360 C</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">W = 4320 J = 4.32 kJ</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "ניתן לחשב עבודה בשתי דרכים שקולות: W = U·Q או W = U·I·t."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q10",
+          "shortLabel": "שאלה 10",
+          "title": "שאלה 10 (0.2 · בינוני) — האצת אלקטרון דרך הפרש פוטנציאלים",
+          "badge": "0.2 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: בינוני)"
+            },
+            {
+              "text": "אלקטרון מואץ ממצב מנוחה בשפופרת ריק דרך הפרש פוטנציאלים של U = 500 V. א. מהי האנרגייה הקינטית שהאלקטרון רוכש בג׳אול (J)? ב. מהי אנרגייה זו באלקטרון-וולט (eV)?"
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב האנרגייה בג׳אול"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mi>e</mi><mo>·</mo><mi>U</mi><mo>=</mo><mn>1.6</mn><mo>×</mo><msup><mi>10</mi><mn>−19</mn></msup><mi> C</mi><mo>×</mo><mn>500</mn><mi> V</mi><mo>=</mo><mn>8.0</mn><mo>×</mo><msup><mi>10</mi><mn>−17</mn></msup><mi> J</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — המרה לאלקטרון-וולט (eV)"
+            },
+            {
+              "text": "1 eV מוגדר כאנרגייה של אלקטרון אחד המואץ במתח 1 V, ולכן עבור 500 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>E</mi><mi>k</mi></msub><mo>=</mo><mn>500</mn><mi> eV</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">האצת אלקטרון במתח U = 500 V</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">0 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">+500 V</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">e⁻ מואץ</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">E_k = 500 eV</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">W = 8.0 × 10⁻¹⁷ J</text></svg>",
+              "caption": "איור 1 — המרת אנרגייה חשמלית לאנרגייה קינטית של אלקטרון."
+            },
+            {
+              "verify": {
+                "title": "בדיקת המרת יחידות",
+                "text": "נחלק את התשובה בג׳אול ב-1.6×10⁻¹⁹ J/eV:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>8.0</mn><mo>×</mo><msup><mn>10</mn><mn>−17</mn></msup></mrow><mrow><mn>1.6</mn><mo>×</mo><msup><mn>10</mn><mn>−19</mn></msup></mrow></mfrac><mo>=</mo><mn>500</mn><mi> eV</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">E<sub>k</sub> = 8.0 × 10<sup>−17</sup> J</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">E<sub>k</sub> = 500 eV</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "יחידת eV (אלקטרון-וולט) נוחה במיוחד באלקטרוניקה ופיזיקה של מוליכים למחצה."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q11",
+          "shortLabel": "שאלה 11",
+          "title": "שאלה 11 (0.2 · מתקדם) — סולם פוטנציאלים במעגל עם נקודת ייחוס (אדמה)",
+          "badge": "0.2 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: מתקדם)"
+            },
+            {
+              "text": "במעגל נתונות 4 נקודות כאשר נקודה D מחוברת לאדמה (φ_D = 0 V). מדדו: U_CD = +6 V, U_BC = +9 V, ו-U_AB = −4 V. א. מצאו את הפוטנציאלים φ_C, φ_B, φ_A. ב. חשבו את העבודה הנדרשת להעברת מטען Q = 20 mC מנקודה C אל נקודה A."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב הפוטנציאלים בהדרגה מנקודת האדמה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>φ</mi><mi>C</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>D</mi></msub><mo>+</mo><msub><mi>U</mi><mi>CD</mi></msub><mo>=</mo><mn>0</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>6</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>φ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>C</mi></msub><mo>+</mo><msub><mi>U</mi><mi>BC</mi></msub><mo>=</mo><mn>6</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>15</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>φ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>B</mi></msub><mo>+</mo><msub><mi>U</mi><mi>AB</mi></msub><mo>=</mo><mn>15</mn><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>11</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב העבודה להעברת מטען מ-C ל-A"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>AC</mi></msub><mo>=</mo><msub><mi>φ</mi><mi>A</mi></msub><mo>−</mo><msub><mi>φ</mi><mi>C</mi></msub><mo>=</mo><mn>11</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>5</mn><mi> V</mi><mspace width=\"0.9em\"/><mi>W</mi><mo>=</mo><mi>Q</mi><mo>·</mo><msub><mi>U</mi><mi>AC</mi></msub><mo>=</mo><mn>0.02</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>0.10</mn><mi> J</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">סולם פוטנציאלים ביחס לאדמה (D = 0 V)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">D = 0V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">A = 11V</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"87.3\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"133.3\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">φ_C</text><text x=\"133.3\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">+6 V</text><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">φ_B</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">+15 V</text><rect x=\"340.7\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"386.7\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">φ_A</text><text x=\"386.7\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">+11 V</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">U_AC = +5 V ⇒ W = 0.10 J</text></svg>",
+              "caption": "איור 1 — מפל הפוטנציאלים לאורך הנקודות D → C → B → A."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סכום מתחים בלולאה פתוחה",
+                "text": "U_AC = U_AB + U_BC:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>AB</mi></msub><mo>+</mo><msub><mi>U</mi><mi>BC</mi></msub><mo>=</mo><mo>−</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>5</mn><mi> V</mi><mo>=</mo><msub><mi>U</mi><mi>AC</mi></msub><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">φ<sub>C</sub> = 6 V , φ<sub>B</sub> = 15 V , φ<sub>A</sub> = 11 V</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>AC</sub> = 5 V , W = 0.10 J</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "הסימן של U_AB = −4 V אומר שנקודה A נמוכה ב-4 V מנקודה B."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q12",
+          "shortLabel": "שאלה 12",
+          "title": "שאלה 12 (0.2 · מתקדם) — אנרגייה ומטען של סוללת אופניים חשמליים 48 V / 20 Ah",
+          "badge": "0.2 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.2 מתח חשמלי והפרש פוטנציאלים — רמה: מתקדם)"
+            },
+            {
+              "text": "לסוללת ליתיום של אופניים חשמליים מתח נומינלי U = 48 V וקיבולת 20 Ah. א. חשבו את סך המטען האגור בסוללה בקולון (C). ב. חשבו את האנרגייה הכוללת של הסוללה ב-Wh ובמגה-ג׳אול (MJ)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב סך המטען בקולון"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Q</mi><mo>=</mo><mn>20</mn><mi> Ah</mi><mo>×</mo><mn>3600</mn><mi> s/h</mi><mo>=</mo><mn>72000</mn><mi> C</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב האנרגייה ב-Wh וב-MJ"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>W</mi><mi>Wh</mi></msub><mo>=</mo><mi>U</mi><mo>·</mo><mi>Q</mi><mo>=</mo><mn>48</mn><mi> V</mi><mo>×</mo><mn>20</mn><mi> Ah</mi><mo>=</mo><mn>960</mn><mi> Wh</mi><mo>=</mo><mn>0.96</mn><mi> kWh</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>W</mi><mi>J</mi></msub><mo>=</mo><mn>48</mn><mi> V</mi><mo>×</mo><mn>72000</mn><mi> C</mi><mo>=</mo><mn>3.456</mn><mo>×</mo><msup><mi>10</mi><mn>6</mn></msup><mi> J</mi><mo>=</mo><mn>3.456</mn><mi> MJ</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">סוללת ליתיום 48 V · 20 Ah</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">48 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">20 Ah</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Q</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">72,000 C</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">W</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">960 Wh = 3.456 MJ</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">0.96 kWh × 3.6 MJ/kWh = 3.456 MJ</text></svg>",
+              "caption": "איור 1 — תכולת האנרגייה והמטען של סוללת 48 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך 1 kWh = 3.6 MJ",
+                "text": "נכפיל 0.96 kWh ב-3.6 MJ/kWh:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.96</mn><mo>×</mo><mn>3.6</mn><mo>=</mo><mn>3.456</mn><mi> MJ</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">Q = 72,000 C</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">W = 960 Wh = 0.96 kWh = 3.456 MJ</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "שתי דרכים מהירות לאנרגיית סוללה: W [Wh] = U [V] × Q [Ah], ולאחר מכן ×3600 לג׳אול."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q13",
+          "shortLabel": "שאלה 13",
+          "title": "שאלה 13 (0.3 · קל) — חישוב התנגדות של כבל נחושת",
+          "badge": "0.3 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: קל)"
+            },
+            {
+              "text": "חשבו את התנגדותו של כבל נחושת (ρ = 0.0175 Ω·mm²/m) באורך ℓ = 200 m ובשטח חתך A = 2.5 mm² בטמפרטורה של 20°C."
+            },
+            {
+              "subheading": "שלב 1 — הצבה ישירה בנוסחת התנגדות מוליך"
+            },
+            {
+              "text": "היחידות תואמות ישירות (ℓ במטר, A בממ״ר, ρ ב-Ω·mm²/m):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mi>ρ</mi><mo>·</mo><mfrac><mrow><mi>ℓ</mi></mrow><mrow><mi>A</mi></mrow></mfrac><mo>=</mo><mn>0.0175</mn><mo>×</mo><mfrac><mrow><mn>200</mn></mrow><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.0175</mn><mo>×</mo><mn>80</mn><mo>=</mo><mn>1.40</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">כבל נחושת: ℓ = 200 m, A = 2.5 mm²</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">התחלה</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">סוף</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">Cu (ρ=0.0175)</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">R = 1.40 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">ℓ/A = 80 m/mm²</text></svg>",
+              "caption": "איור 1 — חישוב התנגדות מוליך גלילי."
+            },
+            {
+              "verify": {
+                "title": "בדיקת יחידות וערך הפוך",
+                "text": "A = ρ·ℓ/R = 0.0175 × 200 / 1.4:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>0.0175</mn><mo>×</mo><mn>200</mn></mrow><mrow><mn>1.4</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn><mi> mm²</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "תשובה",
+                    {
+                      "html": "<bdi dir=\"ltr\">R = 1.40 Ω</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "כאשר ρ נתונה ב-Ω·mm²/m, מציבים את האורך במטרים (m) ואת שטח החתך בממ״ר (mm²) ללא צורך בהמרה למ״ר!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q14",
+          "shortLabel": "שאלה 14",
+          "title": "שאלה 14 (0.3 · קל) — תיל גוף חימום מכרום-ניקל לפי קוטר",
+          "badge": "0.3 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: קל)"
+            },
+            {
+              "text": "תיל חימום מכרום-ניקל (ρ = 1.1 Ω·mm²/m) הוא בעל קוטר d = 0.8 mm ואורך ℓ = 10 m. א. חשבו את שטח החתך A בממ״ר. ב. חשבו את התנגדות התיל R."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב שטח חתך עגול"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>π</mi><msup><mi>d</mi><mn>2</mn></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>π</mi><mo>×</mo><msup><mn>0.8</mn><mn>2</mn></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>≈</mo><mn>0.5027</mn><mi> mm²</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב התנגדות התיל"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mi>ρ</mi><mo>·</mo><mfrac><mrow><mi>ℓ</mi></mrow><mrow><mi>A</mi></mrow></mfrac><mo>=</mo><mn>1.1</mn><mo>×</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>0.5027</mn></mrow></mfrac><mo>≈</mo><mn>21.88</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">תיל כרום-ניקל (d = 0.8 mm, ℓ = 10 m)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">A</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">B</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">A = 0.503 mm²</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">ρ = 1.1</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">21.88 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">תיל גוף חימום</text></svg>",
+              "caption": "איור 1 — מעבר מקוטר לשטח חתך ולהתנגדות."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך רדיוס (r = 0.4 mm)",
+                "text": "π·(0.4)² = 0.50265 mm², ו-11 / 0.50265 = 21.88 Ω:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>21.88</mn><mo>×</mo><mn>0.5027</mn><mo>=</mo><mn>11.0</mn><mo>=</mo><mn>1.1</mn><mo>×</mo><mn>10</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">A ≈ 0.503 mm²</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R ≈ 21.88 Ω</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "היזהרו לא לבלבל בין קוטר d לרדיוס r! שטח חתך עגול הוא π·d²/4 (ולא π·d²)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q15",
+          "shortLabel": "שאלה 15",
+          "title": "שאלה 15 (0.3 · בינוני) — בחירת שטח חתך לכבל הזנה דו-גידי מאלומיניום",
+          "badge": "0.3 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: בינוני)"
+            },
+            {
+              "text": "קו הזנה דו-גידי מאלומיניום (ρ = 0.028 Ω·mm²/m) מחבר מקור לצרכן במרחק L = 150 m. מהו שטח החתך המינימלי של כל מוליך כך שההתנגדות הכוללת של הקו (הלוך וחזור) לא תעלה על 2.1 Ω?"
+            },
+            {
+              "subheading": "שלב 1 — קביעת אורך המוליך הכולל"
+            },
+            {
+              "text": "בקו דו-גידי הזרם זורם הלוך לצרכן וחוזר אל המקור, לכן האורך הכולל הוא כפול מהמרחק:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>ℓ</mi><mi>tot</mi></msub><mo>=</mo><mn>2</mn><mo>×</mo><mi>L</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>150</mn><mo>=</mo><mn>300</mn><mi> m</mi></mrow></math>"
+            },
+            {
+              "subheading": "שלב 2 — בידוד שטח החתך A"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>ρ</mi><mo>·</mo><msub><mi>ℓ</mi><mi>tot</mi></msub></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.028</mn><mo>×</mo><mn>300</mn></mrow><mrow><mn>2.1</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8.4</mn></mrow><mrow><mn>2.1</mn></mrow></mfrac><mo>=</mo><mn>4.0</mn><mi> mm²</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">קו הזנה דו-גידי מאלומיניום (L = 150 m ⇒ ℓ_tot = 300 m)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">מקור</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">צרכן</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">גיד הלוך + חזור</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">300 m · Al</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">A_min</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">4.0 mm²</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">R_line ≤ 2.1 Ω</text></svg>",
+              "caption": "איור 1 — הכפלת האורך בקו הזנה דו-גידי."
+            },
+            {
+              "verify": {
+                "title": "בדיקה הפוכה",
+                "text": "נציב A = 4.0 mm² בחזרה בנוסחת ההתנגדות:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mn>0.028</mn><mo>×</mo><mfrac><mrow><mn>300</mn></mrow><mrow><mn>4.0</mn></mrow></mfrac><mo>=</mo><mn>2.10</mn><mi> Ω</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "אורך כולל",
+                    {
+                      "html": "<bdi dir=\"ltr\">ℓ<sub>tot</sub> = 300 m</bdi>"
+                    }
+                  ],
+                  [
+                    "שטח חתך מינימלי",
+                    {
+                      "html": "<bdi dir=\"ltr\">A<sub>min</sub> = 4.0 mm²</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "טעות נפוצה מאוד בבחינות: לשכוח להכפיל פי 2 את המרחק בקו הזנה דו-גידי (הלוך + חזור)!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q16",
+          "shortLabel": "שאלה 16",
+          "title": "שאלה 16 (0.3 · בינוני) — שינוי התנגדות של סליל נחושת בעליית טמפרטורה",
+          "badge": "0.3 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: בינוני)"
+            },
+            {
+              "text": "לסליל נחושת (α = 0.00393 1/°C) התנגדות R₂₀ = 40 Ω בטמפרטורה של 20°C. בזמן עבודה הסליל מתחמם לטמפרטורה של 95°C. א. חשבו את תוספת ההתנגדות ΔR. ב. חשבו את ההתנגדות החמה R₉₅."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב הפרש הטמפרטורה ותוספת ההתנגדות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔT</mi><mo>=</mo><mn>95</mn><mo>−</mo><mn>20</mn><mo>=</mo><mn>75</mn><mi> °C</mi><mspace width=\"0.9em\"/><mi>ΔR</mi><mo>=</mo><msub><mi>R</mi><mn>20</mn></msub><mo>·</mo><mi>α</mi><mo>·</mo><mi>ΔT</mi><mo>=</mo><mn>40</mn><mo>×</mo><mn>0.00393</mn><mo>×</mo><mn>75</mn><mo>=</mo><mn>11.79</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב ההתנגדות החמה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mn>95</mn></msub><mo>=</mo><msub><mi>R</mi><mn>20</mn></msub><mo>+</mo><mi>ΔR</mi><mo>=</mo><mn>40</mn><mo>+</mo><mn>11.79</mn><mo>=</mo><mn>51.79</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">התחממות סליל נחושת (20°C → 95°C)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">T₀=20°C</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">T=95°C</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R₂₀</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">40.0 Ω</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R₉₅ (+29.5%)</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">51.79 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">ΔR = +11.79 Ω</text></svg>",
+              "caption": "איור 1 — עליית התנגדות מתכת עם עליית הטמפרטורה."
+            },
+            {
+              "verify": {
+                "title": "בדיקה בנוסחה המאוחדת",
+                "text": "R₉₅ = 40 · (1 + 0.00393 × 75) = 40 × 1.29475:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>40</mn><mo>×</mo><mn>1.29475</mn><mo>=</mo><mn>51.79</mn><mi> Ω</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">ΔR = 11.79 Ω</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R<sub>95</sub> = 51.79 Ω</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "במתכות α חיובי, ולכן חימום תמיד מגדיל את ההתנגדות (בנחושת כ-0.4% לכל מעלה)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q17",
+          "shortLabel": "שאלה 17",
+          "title": "שאלה 17 (0.3 · מתקדם) — מדידת טמפרטורת ליפוף מנוע לפי עליית ההתנגדות",
+          "badge": "0.3 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: מתקדם)"
+            },
+            {
+              "text": "התנגדות ליפוף נחושת (α = 0.00393 1/°C) במנוע חשמלי נמדדה כ-R₁ = 12 Ω בטמפרטורת חדר 20°C. לאחר שעה של עבודה נמדדה התנגדותו כ-R₂ = 15.3 Ω. א. חשבו את עליית הטמפרטורה ΔT. ב. מהי טמפרטורת העבודה T₂ של הליפוף?"
+            },
+            {
+              "subheading": "סעיף א׳ — חילוץ ΔT מתוך ΔR = R₁·α·ΔT"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔR</mi><mo>=</mo><mn>15.3</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>3.3</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔT</mi><mo>=</mo><mfrac><mrow><mi>ΔR</mi></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>·</mo><mi>α</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3.3</mn></mrow><mrow><mn>12</mn><mo>×</mo><mn>0.00393</mn></mrow></mfrac><mo>≈</mo><mn>69.97</mn><mi> °C</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — טמפרטורת העבודה הסופית"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><msub><mi>T</mi><mn>1</mn></msub><mo>+</mo><mi>ΔT</mi><mo>=</mo><mn>20</mn><mo>+</mo><mn>69.97</mn><mo>≈</mo><mn>89.97</mn><mi> °C</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מדידת טמפרטורת מנוע באמצעות התנגדות</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">12.0 Ω (20°C)</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">15.3 Ω (T₂)</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">ΔR = +3.3 Ω</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">ΔT = +70.0°C</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">T₂</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">≈ 90.0°C</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">שיטה תקנית לבדיקת התחממות מנועים</text></svg>",
+              "caption": "איור 1 — שימוש בליפוף נחושת כמד-טמפרטורה פנימי."
+            },
+            {
+              "verify": {
+                "title": "בדיקה חוזרת",
+                "text": "נציב ΔT = 69.97°C בחזרה לנוסחה:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>12</mn><mo>×</mo><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mn>0.00393</mn><mo>×</mo><mn>69.97</mn><mo>)</mo></mrow><mo>=</mo><mn>15.30</mn><mi> Ω</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">ΔT ≈ 70.0 °C</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">T<sub>2</sub> ≈ 90.0 °C</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "שיטת מדידת התנגדות הליפוף היא השיטה ההנדסית המקובלת לקביעת טמפרטורה פנימית במנועים ושנאים."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q18",
+          "shortLabel": "שאלה 18",
+          "title": "שאלה 18 (0.3 · מתקדם) — מתיחת תיל בנפח קבוע (הארכה פי 3)",
+          "badge": "0.3 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.3 התנגדות מוליך ותלות בטמפרטורה — רמה: מתקדם)"
+            },
+            {
+              "text": "תיל נחושת אחיד בעל התנגדות R₁ = 4 Ω נמתח בתהליך מכני כך שאורכו גדל פי 3 (ℓ₂ = 3·ℓ₁) תוך שמירה על נפח קבוע של החומר (V = A·ℓ = const). א. פי כמה משתנה שטח החתך A₂? ב. מהי ההתנגדות החדשה R₂?"
+            },
+            {
+              "subheading": "סעיף א׳ — שימור הנפח"
+            },
+            {
+              "text": "מכיוון שנפח התיל אינו משתנה (A₁·ℓ₁ = A₂·ℓ₂), כאשר האורך גדל פי 3 שטח החתך קטן פי 3:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>·</mo><msub><mi>ℓ</mi><mn>1</mn></msub></mrow><mrow><mn>3</mn><msub><mi>ℓ</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב ההתנגדות החדשה R₂"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mo>·</mo><mfrac><mrow><msub><mi>ℓ</mi><mn>2</mn></msub></mrow><mrow><msub><mi>A</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mi>ρ</mi><mo>·</mo><mfrac><mrow><mn>3</mn><msub><mi>ℓ</mi><mn>1</mn></msub></mrow><mrow><mfrac><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></mfrac><mo>=</mo><mn>9</mn><mo>·</mo><msub><mi>R</mi><mn>1</mn></msub><mo>=</mo><mn>9</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>36</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מתיחת תיל בנפח קבוע: ℓ × 3 ⇒ A ÷ 3 ⇒ R × 9</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">לפני: R₁=4Ω</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">אחרי: R₂=36Ω</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">ℓ₂ = 3·ℓ₁</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">A₂ = A₁ / 3</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R₂ = n²·R₁</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">9 × 4 = 36 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">יחס ריבועי (n² = 3² = 9)</text></svg>",
+              "caption": "איור 1 — במתיחה בנפח קבוע, ההתנגדות גדלה פי ריבוע יחס המתיחה (n²)."
+            },
+            {
+              "verify": {
+                "title": "בדיקה כללית לכל יחס n",
+                "text": "עבור כל מתיחה פי n בנפח קבוע מתקיים R₂ / R₁ = n²:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>36</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>9</mn><mo>=</mo><msup><mi>3</mi><mn>2</mn></msup><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">A<sub>2</sub> = A<sub>1</sub> / 3</bdi> (קטן פי 3)"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R<sub>2</sub> = 36 Ω</bdi> (גדל פי 9)"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "שאלת מוקש קלאסית! התשובה היא לא פי 3 אלא פי 9, כי גם האורך גדל פי 3 וגם שטח החתך קטן פי 3."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q19",
+          "shortLabel": "שאלה 19",
+          "title": "שאלה 19 (0.4 · קל) — מעבר מהתנגדות למוליכות בסימנס ובמיליסימנס",
+          "badge": "0.4 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: קל)"
+            },
+            {
+              "text": "נתון נגד שהתנגדותו R = 250 Ω. חשבו את המוליכות החשמלית שלו G: א. בסימנס (S). ב. במיליסימנס (mS)."
+            },
+            {
+              "subheading": "שלב 1 — חישוב המוליכות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>G</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>250</mn><mi> Ω</mi></mrow></mfrac><mo>=</mo><mn>0.004</mn><mi> S</mi><mo>=</mo><mn>4.0</mn><mi> mS</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">הקשר ההופכי בין התנגדות למוליכות</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">R = 250 Ω</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">G = 4 mS</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">G = 1 / R</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">0.004 S</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">1 S = 1000 mS</text></svg>",
+              "caption": "איור 1 — המרת אוהם לסימנס ומיליסימנס."
+            },
+            {
+              "verify": {
+                "title": "בדיקה הפוכה",
+                "text": "נכפיל R · G — המכפלה חייבת להיות 1:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>·</mo><mi>G</mi><mo>=</mo><mn>250</mn><mo>×</mo><mn>0.004</mn><mo>=</mo><mn>1.0</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G = 0.004 S</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G = 4.0 mS</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "ככל שההתנגדות גדולה יותר — המוליכות קטנה יותר (יחס הפוך)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q20",
+          "shortLabel": "שאלה 20",
+          "title": "שאלה 20 (0.4 · קל) — חוק אוהם באמצעות מוליכות (I = G·U)",
+          "badge": "0.4 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: קל)"
+            },
+            {
+              "text": "לרכיב אוהמי מוליכות G = 12.5 mS, והוא מחובר למקור מתח ישר U = 24 V. א. חשבו את התנגדות הרכיב R. ב. חשבו את הזרם הזורם דרכו."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב ההתנגדות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>G</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>0.0125</mn><mi> S</mi></mrow></mfrac><mo>=</mo><mn>80</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הזרם ישירות מ-I = G·U"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mi>G</mi><mo>·</mo><mi>U</mi><mo>=</mo><mn>0.0125</mn><mi> S</mi><mo>×</mo><mn>24</mn><mi> V</mi><mo>=</mo><mn>0.30</mn><mi> A</mi><mo>=</mo><mn>300</mn><mi> mA</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">חוק אוהם בצורת מוליכות: I = G·U</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">U = 24 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">G = 12.5 mS</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R = 80 Ω</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">I = 0.30 A</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">300 mA</text></svg>",
+              "caption": "איור 1 — שימוש ישיר במוליכות לחישוב זרם."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך I = U / R",
+                "text": "24 V / 80 Ω:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>24</mn></mrow><mrow><mn>80</mn></mrow></mfrac><mo>=</mo><mn>0.30</mn><mi> A</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R = 80 Ω</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 0.30 A = 300 mA</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "צורת המוליכות של חוק אוהם (I = G·U) היא הבסיס לשיטת מתחי הצמתים בפרק 3!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q21",
+          "shortLabel": "שאלה 21",
+          "title": "שאלה 21 (0.4 · בינוני) — חישוב מוליכות כבל נחושת ממוליכות סגולית",
+          "badge": "0.4 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: בינוני)"
+            },
+            {
+              "text": "נתון כבל נחושת בעל מוליכות סגולית γ = 57.1 m/(Ω·mm²), אורך ℓ = 50 m ושטח חתך A = 1.5 mm². א. חשבו את המוליכות G של הכבל. ב. חשבו את התנגדותו R."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב המוליכות G = γ·A/ℓ"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>G</mi><mo>=</mo><mi>γ</mi><mo>·</mo><mfrac><mrow><mi>A</mi></mrow><mrow><mi>ℓ</mi></mrow></mfrac><mo>=</mo><mn>57.1</mn><mo>×</mo><mfrac><mrow><mn>1.5</mn></mrow><mrow><mn>50</mn></mrow></mfrac><mo>=</mo><mn>1.713</mn><mi> S</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב ההתנגדות R = 1/G"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>G</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1.713</mn></mrow></mfrac><mo>≈</mo><mn>0.584</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מוליך נחושת (γ = 57.1, A = 1.5 mm², ℓ = 50 m)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">A</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">B</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">G = 1.713 S</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">R = 0.584 Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">γ = 1 / ρ</text></svg>",
+              "caption": "איור 1 — חישוב מוליכות ישירות ממוליכות סגולית."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך ρ = 1/57.1 ≈ 0.01751",
+                "text": "R = 0.01751 × 50 / 1.5:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.01751</mn><mo>×</mo><mfrac><mrow><mn>50</mn></mrow><mrow><mn>1.5</mn></mrow></mfrac><mo>≈</mo><mn>0.584</mn><mi> Ω</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G = 1.713 S</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R ≈ 0.584 Ω</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בנוסחת המוליכות שטח החתך A נמצא במונה והאורך ℓ במכנה — בדיוק הפוך מנוסחת ההתנגדות."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q22",
+          "shortLabel": "שאלה 22",
+          "title": "שאלה 22 (0.4 · בינוני) — חיבור נגדים במקביל באמצעות חיבור מוליכויות",
+          "badge": "0.4 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: בינוני)"
+            },
+            {
+              "text": "שלושה נגדים מחוברים במקביל: R₁ = 20 Ω, R₂ = 40 Ω, R₃ = 80 Ω. א. חשבו את המוליכות של כל נגד ב-mS. ב. חשבו את המוליכות השקולה G_T ואת ההתנגדות השקולה R_T."
+            },
+            {
+              "subheading": "סעיף א׳ — המוליכות של כל ענף"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>G</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>20</mn></mrow></mfrac><mo>=</mo><mn>50</mn><mi> mS</mi><mspace width=\"0.8em\"/><msub><mi>G</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>40</mn></mrow></mfrac><mo>=</mo><mn>25</mn><mi> mS</mi><mspace width=\"0.8em\"/><msub><mi>G</mi><mn>3</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>80</mn></mrow></mfrac><mo>=</mo><mn>12.5</mn><mi> mS</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — סכום מוליכויות במקביל והתנגדות שקולה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>G</mi><mi>T</mi></msub><mo>=</mo><msub><mi>G</mi><mn>1</mn></msub><mo>+</mo><msub><mi>G</mi><mn>2</mn></msub><mo>+</mo><msub><mi>G</mi><mn>3</mn></msub><mo>=</mo><mn>50</mn><mo>+</mo><mn>25</mn><mo>+</mo><mn>12.5</mn><mo>=</mo><mn>87.5</mn><mi> mS</mi><mo>=</mo><mn>0.0875</mn><mi> S</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>G</mi><mi>T</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>0.0875</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>80</mn></mrow><mrow><mn>7</mn></mrow></mfrac><mo>≈</mo><mn>11.43</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">שלושה ענפים במקביל: G_T = G₁ + G₂ + G₃</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">A</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">B</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"87.3\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"133.3\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">G₁=50mS</text><text x=\"133.3\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">R₁=20Ω</text><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">G₂=25mS</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">R₂=40Ω</text><rect x=\"340.7\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"386.7\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">G₃=12.5mS</text><text x=\"386.7\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">R₃=80Ω</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">G_T = 87.5 mS ⇒ R_T = 11.43 Ω</text></svg>",
+              "caption": "איור 1 — בחיבור מקבילי המוליכויות פשוט מתחברות."
+            },
+            {
+              "verify": {
+                "title": "בדיקת גבול פיזיקלי",
+                "text": "בחיבור מקבילי ההתנגדות השקולה תמיד קטנה מהנגד הקטן ביותר (11.43 Ω < 20 Ω):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>11.429</mn><mi> Ω</mi><mo>&lt;</mo><mn>20</mn><mi> Ω</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G<sub>1</sub> = 50 mS , G<sub>2</sub> = 25 mS , G<sub>3</sub> = 12.5 mS</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G<sub>T</sub> = 87.5 mS , R<sub>T</sub> ≈ 11.43 Ω</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בחיבור מקבילי מרובה ענפים, עבודה עם מוליכויות (G_T = ∑G_i) הרבה יותר מהירה ונקייה משברים."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q23",
+          "shortLabel": "שאלה 23",
+          "title": "שאלה 23 (0.4 · מתקדם) — השוואת שטח חתך בין כבל נחושת לכבל אלומיניום שווה-מוליכות",
+          "badge": "0.4 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: מתקדם)"
+            },
+            {
+              "text": "לכבל נחושת (γ_Cu = 57.1 m/(Ω·mm²)) באורך ℓ = 100 m יש שטח חתך A_Cu = 2.5 mm². מעוניינים להחליף אותו בכבל אלומיניום (γ_Al = 35.7 m/(Ω·mm²)) באותו אורך כך שתתקבל אותה מוליכות בדיוק. א. חשבו את מוליכות כבל הנחושת G. ב. מצאו את שטח החתך הנדרש A_Al."
+            },
+            {
+              "subheading": "סעיף א׳ — מוליכות כבל הנחושת"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>G</mi><mo>=</mo><msub><mi>γ</mi><mi>Cu</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>A</mi><mi>Cu</mi></msub></mrow><mrow><mi>ℓ</mi></mrow></mfrac><mo>=</mo><mn>57.1</mn><mo>×</mo><mfrac><mrow><mn>2.5</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>1.428</mn><mi> S</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — שטח החתך הנדרש לאלומיניום"
+            },
+            {
+              "text": "משוויון המוליכויות γ_Cu·A_Cu = γ_Al·A_Al:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>Al</mi></msub><mo>=</mo><msub><mi>A</mi><mi>Cu</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>γ</mi><mi>Cu</mi></msub></mrow><mrow><msub><mi>γ</mi><mi>Al</mi></msub></mrow></mfrac><mo>=</mo><mn>2.5</mn><mo>×</mo><mfrac><mrow><mn>57.1</mn></mrow><mrow><mn>35.7</mn></mrow></mfrac><mo>≈</mo><mn>4.00</mn><mi> mm²</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">החלפת Cu ב-Al תוך שמירה על G = 1.428 S</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">נחושת</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">אלומיניום</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Cu (γ=57.1)</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">A = 2.5 mm²</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">Al (γ=35.7)</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">A ≈ 4.0 mm²</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">יחס שטחי חתך = 1.60</text></svg>",
+              "caption": "איור 1 — כבל אלומיניום דורש שטח חתך גדול פי ~1.6 מנחושת לאותה מוליכות."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שוויון מוליכויות",
+                "text": "G_Al = 35.7 × 4.00 / 100:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>G</mi><mi>Al</mi></msub><mo>=</mo><mn>35.7</mn><mo>×</mo><mfrac><mrow><mn>4.00</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>1.428</mn><mi> S</mi><mo>=</mo><msub><mi>G</mi><mi>Cu</mi></msub><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G = 1.428 S</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">A<sub>Al</sub> ≈ 4.00 mm²</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "בזכות צפיפותו הנמוכה של האלומיניום, גם עם שטח חתך גדול פי 1.6 כבל האלומיניום עדיין קל וזול יותר מכבל נחושת!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q24",
+          "shortLabel": "שאלה 24",
+          "title": "שאלה 24 (0.4 · מתקדם) — פתרון מעגל מעורב כולו בשפת מוליכויות",
+          "badge": "0.4 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.4 מוליכות חשמלית ומוליכות סגולית — רמה: מתקדם)"
+            },
+            {
+              "text": "רכיב בעל מוליכות G₁ = 20 mS מחובר בטור לחיבור מקבילי של שני רכיבים G₂ = 30 mS ו-G₃ = 30 mS. המעגל מוזן ממתח ישר U = 40 V. א. חשבו את המוליכות השקולה G_T. ב. חשבו את הזרם הכללי I ואת המתח על כל חלק (U₁ ו-U₂₃)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב G_23 ו-G_T"
+            },
+            {
+              "text": "במקביל המוליכויות מתחברות; בטור המוליכויות מתחברות כמו נגדים במקביל (מכפלה חלקי סכום):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>G</mi><mn>23</mn></msub><mo>=</mo><mn>30</mn><mo>+</mo><mn>30</mn><mo>=</mo><mn>60</mn><mi> mS</mi><mspace width=\"0.9em\"/><msub><mi>G</mi><mi>T</mi></msub><mo>=</mo><mfrac><mrow><mn>20</mn><mo>×</mo><mn>60</mn></mrow><mrow><mn>20</mn><mo>+</mo><mn>60</mn></mrow></mfrac><mo>=</mo><mn>15</mn><mi> mS</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — זרם כללי ומתחים"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><msub><mi>G</mi><mi>T</mi></msub><mo>·</mo><mi>U</mi><mo>=</mo><mn>0.015</mn><mo>×</mo><mn>40</mn><mo>=</mo><mn>0.60</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mi>I</mi></mrow><mrow><msub><mi>G</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.60</mn></mrow><mrow><mn>0.020</mn></mrow></mfrac><mo>=</mo><mn>30</mn><mi> V</mi><mspace width=\"0.9em\"/><msub><mi>U</mi><mn>23</mn></msub><mo>=</mo><mfrac><mrow><mi>I</mi></mrow><mrow><msub><mi>G</mi><mn>23</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.60</mn></mrow><mrow><mn>0.060</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מעגל מעורב במוליכויות (U = 40 V)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">40 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">GND</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">G₁ = 20 mS</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">U₁ = 30 V</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">G₂∥G₃ = 60 mS</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">U₂₃ = 10 V</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">G_T = 15 mS ⇒ I = 0.60 A</text></svg>",
+              "caption": "איור 1 — שילוב טורי ומקבילי של מוליכויות."
+            },
+            {
+              "verify": {
+                "title": "בדיקת KVL",
+                "text": "סכום המתחים שווה למתח המקור:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>+</mo><msub><mi>U</mi><mn>23</mn></msub><mo>=</mo><mn>30</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>40</mn><mi> V</mi><mo>=</mo><mi>U</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">G<sub>T</sub> = 15 mS (R<sub>T</sub> = 66.67 Ω)</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 0.60 A , U<sub>1</sub> = 30 V , U<sub>23</sub> = 10 V</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "כללי חיבור מוליכויות הפוכים בדיוק לכללי חיבור נגדים: במקביל מחברים, ובטור מכפלה חלקי סכום."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q25",
+          "shortLabel": "שאלה 25",
+          "title": "שאלה 25 (0.5 · קל) — חוק אוהם והספק בנגד בודד",
+          "badge": "0.5 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: קל)"
+            },
+            {
+              "text": "נגד בעל התנגדות R = 120 Ω מחובר למקור מתח ישר U = 24 V. א. חשבו את הזרם I הזורם בנגד. ב. חשבו את ההספק P המתפתח בנגד."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב הזרם לפי חוק אוהם"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mi>U</mi></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>24</mn><mi> V</mi></mrow><mrow><mn>120</mn><mi> Ω</mi></mrow></mfrac><mo>=</mo><mn>0.20</mn><mi> A</mi><mo>=</mo><mn>200</mn><mi> mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב ההספק"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>P</mi><mo>=</mo><mi>U</mi><mo>·</mo><mi>I</mi><mo>=</mo><mn>24</mn><mo>×</mo><mn>0.20</mn><mo>=</mo><mn>4.80</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מעגל בסיסי: U = 24 V, R = 120 Ω</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">+</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">−</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R = 120 Ω</text><text x=\"260.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">P = 4.80 W</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 0.20 A</text></svg>",
+              "caption": "איור 1 — חוק אוהם והספק בנגד."
+            },
+            {
+              "verify": {
+                "title": "בדיקה בשתי נוסחאות ההספק הנוספות",
+                "text": "P = I²·R ו-P = U²/R:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msup><mi>0.2</mi><mn>2</mn></msup><mo>×</mo><mn>120</mn><mo>=</mo><mfrac><mrow><msup><mi>24</mi><mn>2</mn></msup></mrow><mrow><mn>120</mn></mrow></mfrac><mo>=</mo><mn>4.80</mn><mi> W</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 0.20 A = 200 mA</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">P = 4.80 W</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "תמיד כדאי לאמת הספק באמצעות נוסחה שנייה (למשל U²/R אחרי U·I) — זה תופס מיד שגיאות חישוב."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q26",
+          "shortLabel": "שאלה 26",
+          "title": "שאלה 26 (0.5 · קל) — קומקום חשמלי — זרם, התנגדות וצריכת אנרגייה",
+          "badge": "0.5 · קל",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: קל)"
+            },
+            {
+              "text": "על קומקום חשמלי רשום: 220 V / 2200 W. הקומקום פועל במשך 6 דקות להרתחת מים. א. חשבו את הזרם I ואת התנגדות גוף החימום R. ב. חשבו את האנרגייה שנצרכה ב-kWh וב-kJ."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב זרם והתנגדות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mi>P</mi></mrow><mrow><mi>U</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2200</mn></mrow><mrow><mn>220</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mi> A</mi><mspace width=\"0.9em\"/><mi>R</mi><mo>=</mo><mfrac><mrow><mi>U</mi></mrow><mrow><mi>I</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>220</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>22</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב האנרגייה"
+            },
+            {
+              "text": "6 דקות = 0.1 שעה = 360 שניות; 2200 W = 2.2 kW:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>W</mi><mi>kWh</mi></msub><mo>=</mo><mn>2.2</mn><mi> kW</mi><mo>×</mo><mn>0.1</mn><mi> h</mi><mo>=</mo><mn>0.22</mn><mi> kWh</mi><mspace width=\"0.9em\"/><msub><mi>W</mi><mi>kJ</mi></msub><mo>=</mo><mn>2.2</mn><mi> kW</mi><mo>×</mo><mn>360</mn><mi> s</mi><mo>=</mo><mn>792</mn><mi> kJ</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">קומקום 220 V / 2200 W (6 דקות)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">220 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">R = 22 Ω</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 10 A</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">P = 2.2 kW</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">W</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">0.22 kWh = 792 kJ</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">המרת אנרגייה חשמלית לחום</text></svg>",
+              "caption": "איור 1 — נתוני הספק ואנרגייה של מכשיר ביתי."
+            },
+            {
+              "verify": {
+                "title": "בדיקת המרה (1 kWh = 3600 kJ)",
+                "text": "0.22 kWh × 3600 kJ/kWh:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.22</mn><mo>×</mo><mn>3600</mn><mo>=</mo><mn>792</mn><mi> kJ</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 10 A , R = 22 Ω</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">W = 0.22 kWh = 792 kJ</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "כדי להמיר מ-kWh ל-kJ פשוט מכפילים ב-3600!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q27",
+          "shortLabel": "שאלה 27",
+          "title": "שאלה 27 (0.5 · בינוני) — זרם ומתח מרביים מותרים בנגד לפי הספק נקוב",
+          "badge": "0.5 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: בינוני)"
+            },
+            {
+              "text": "על נגד פחם רשומים הנתונים: R = 470 Ω, הספק מרבי מותר P_max = 0.5 W. א. מהו הזרם המרבי I_max שמותר להזרים בנגד מבלי שיישרף? ב. מהו המתח המרבי U_max שמותר לחבר עליו?"
+            },
+            {
+              "subheading": "סעיף א׳ — חילוץ הזרם המרבי מ-P = I²·R"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>max</mi></msub><mo>=</mo><msqrt><mrow><mfrac><mrow><msub><mi>P</mi><mi>max</mi></msub></mrow><mrow><mi>R</mi></mrow></mfrac></mrow></msqrt><mo>=</mo><msqrt><mrow><mfrac><mrow><mn>0.5</mn></mrow><mrow><mn>470</mn></mrow></mfrac></mrow></msqrt><mo>≈</mo><mn>0.03262</mn><mi> A</mi><mo>=</mo><mn>32.62</mn><mi> mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חילוץ המתח המרבי מ-P = U²/R"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>max</mi></msub><mo>=</mo><msqrt><mrow><msub><mi>P</mi><mi>max</mi></msub><mo>·</mo><mi>R</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>0.5</mn><mo>×</mo><mn>470</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>235</mn></mrow></msqrt><mo>≈</mo><mn>15.33</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">גבולות עבודה בטוחים של נגד 470 Ω / 0.5 W</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">U_max</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">I_max</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I_max</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">32.62 mA</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">U_max</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">15.33 V</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">P_max = 0.50 W</text></svg>",
+              "caption": "איור 1 — חישוב ערכי תקרה בטוחים לרכיב."
+            },
+            {
+              "verify": {
+                "title": "בדיקה דרך U_max · I_max",
+                "text": "נכפיל את שני הערכים המרביים שמצאנו:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>15.33</mn><mi> V</mi><mo>×</mo><mn>0.03262</mn><mi> A</mi><mo>=</mo><mn>0.500</mn><mi> W</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I<sub>max</sub> ≈ 32.62 mA</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>max</sub> ≈ 15.33 V</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "במעבדה ובתכנון מעגלים נהוג לבחור נגד בעל הספק נקוב כפול לפחות מההספק המחושב (מקדם ביטחון ×2)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q28",
+          "shortLabel": "שאלה 28",
+          "title": "שאלה 28 (0.5 · בינוני) — התאמת נורה 12 V / 36 W למקור 20 V באמצעות נגד טורי",
+          "badge": "0.5 · בינוני",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: בינוני)"
+            },
+            {
+              "text": "רוצים להפעיל נורה בעלת נתונים נקובים 12 V / 36 W ממקור מתח ישר E = 20 V באמצעות חיבור נגד מגביל R_s בטור לנורה. א. חשבו את הזרם הנקוב בנורה ואת ערך הנגד R_s. ב. חשבו את ההספק המתבזבז בנגד R_s ואת נצילות המעגל η."
+            },
+            {
+              "subheading": "סעיף א׳ — זרם נקוב ונגד טורי R_s"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>L</mi></msub></mrow><mrow><msub><mi>U</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>36</mn></mrow><mrow><mn>12</mn></mrow></mfrac><mo>=</mo><mn>3.0</mn><mi> A</mi><mspace width=\"0.9em\"/><msub><mi>U</mi><mi>Rs</mi></msub><mo>=</mo><mi>E</mi><mo>−</mo><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>8.0</mn><mi> V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mi>Rs</mi></msub></mrow><mrow><mi>I</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>≈</mo><mn>2.667</mn><mi> Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הספק הנגד ונצילות המעגל"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Rs</mi></msub><mo>=</mo><msub><mi>U</mi><mi>Rs</mi></msub><mo>·</mo><mi>I</mi><mo>=</mo><mn>8</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>24</mn><mi> W</mi><mspace width=\"0.9em\"/><mi>η</mi><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>L</mi></msub></mrow><mrow><msub><mi>P</mi><mi>in</mi></msub></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mfrac><mrow><mn>36</mn></mrow><mrow><mn>60</mn></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>60</mn><mo>%</mo></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מקור 20 V ← נגד טורי R_s ← נורה 12 V / 36 W</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">E = 20 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">GND</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">R_s = 2.67 Ω</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">8 V | 24 W</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">נורה</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">12 V | 36 W</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 3.0 A | η = 60%</text></svg>",
+              "caption": "איור 1 — הפחתת מתח באמצעות נגד טורי."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן הספקים",
+                "text": "P_source = E·I = 20 × 3 = 60 W = P_L + P_Rs:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>36</mn><mi> W</mi><mo>+</mo><mn>24</mn><mi> W</mi><mo>=</mo><mn>60</mn><mi> W</mi><mo>=</mo><mn>20</mn><mo>×</mo><mn>3</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">I = 3.0 A , R<sub>s</sub> = 8/3 ≈ 2.667 Ω</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">P<sub>Rs</sub> = 24 W , η = 60%</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "הורדת מתח בעזרת נגד טורי פשוטה אך בזבזנית (40% הפסד חום); לכן במערכות הספק משתמשים בממיר ממותג (Buck)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q29",
+          "shortLabel": "שאלה 29",
+          "title": "שאלה 29 (0.5 · מתקדם) — נצילות מנוע DC, הפסדי חום ועלות חשמל חודשית",
+          "badge": "0.5 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: מתקדם)"
+            },
+            {
+              "text": "מנוע DC מוזן ממתח U = 48 V, צורך זרם I = 12.5 A ומספק על צירו הספק מכני P_out = 510 W. א. חשבו את ההספק החשמלי הנצרך P_in, את הפסדי ההספק ΔP ואת הנצילות η. ב. המנוע פועל 8 שעות ביום במשך 30 יום בחודש. חשבו את צריכת האנרגייה החודשית ב-kWh ואת העלות בתעריף 0.62 ₪ לקוט״ש."
+            },
+            {
+              "subheading": "סעיף א׳ — הספק כניסה, הפסדים ונצילות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>in</mi></msub><mo>=</mo><mi>U</mi><mo>·</mo><mi>I</mi><mo>=</mo><mn>48</mn><mo>×</mo><mn>12.5</mn><mo>=</mo><mn>600</mn><mi> W</mi><mspace width=\"0.9em\"/><mi>ΔP</mi><mo>=</mo><mn>600</mn><mo>−</mo><mn>510</mn><mo>=</mo><mn>90</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>η</mi><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>out</mi></msub></mrow><mrow><msub><mi>P</mi><mi>in</mi></msub></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mfrac><mrow><mn>510</mn></mrow><mrow><mn>600</mn></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>85</mn><mo>%</mo></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — אנרגייה חודשית ועלות"
+            },
+            {
+              "text": "זמן פעולה חודשי: t = 8 × 30 = 240 שעות; הספק כניסה: 600 W = 0.6 kW:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>W</mi><mo>=</mo><mn>0.6</mn><mi> kW</mi><mo>×</mo><mn>240</mn><mi> h</mi><mo>=</mo><mn>144</mn><mi> kWh</mi><mspace width=\"0.9em\"/><mtext>עלות = </mtext><mn>144</mn><mo>×</mo><mn>0.62</mn><mo>=</mo><mn>89.28</mn><mi> ₪</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מאזן אנרגייה במנוע DC (η = 85%)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">P_in = 600 W</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">P_out = 510 W</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">הפסדי חום ΔP</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">90 W (15%)</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">עלות חודשית</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">144 kWh → 89.28 ₪</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">48 V · 12.5 A</text></svg>",
+              "caption": "איור 1 — זרימת הספק ונצילות במנוע DC."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן",
+                "text": "P_out + ΔP = 510 + 90 = 600 W = P_in:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>510</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>600</mn><mi> W</mi><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">P<sub>in</sub> = 600 W , ΔP = 90 W , η = 85%</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">W = 144 kWh , Cost = 89.28 ₪</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "חישוב עלות חשמל מתבצע תמיד לפי הספק הכניסה (P_in מהרשת), לא לפי ההספק המכני P_out!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch00-q30",
+          "shortLabel": "שאלה 30",
+          "title": "שאלה 30 (0.5 · מתקדם) — שאלה מסכמת (0.1–0.5): הזנת צרכן דרך כבל נחושת ארוך",
+          "badge": "0.5 · מתקדם",
+          "open": false,
+          "blocks": [
+            {
+              "subheading": "תנאי השאלה (0.5 חוק אוהם, הספק ואנרגיה ב-DC — רמה: מתקדם)"
+            },
+            {
+              "text": "מקור מתח ישר E = 100 V מזין צרכן בעל התנגדות R_L = 18 Ω באמצעות כבל נחושת דו-גידי (ρ = 0.0175 Ω·mm²/m) באורך מסלול L = 100 m (אורך כולל 200 m) ובשטח חתך A = 1.75 mm². א. חשבו את התנגדות הקו R_line ואת הזרם במעגל I. ב. חשבו את המתח על הצרכן U_L, את ההספק בצרכן P_L, את הפסד ההספק בקו P_line ואת נצילות ההעברה η."
+            },
+            {
+              "subheading": "סעיף א׳ — התנגדות הקו והזרם הכללי"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>line</mi></msub><mo>=</mo><mn>0.0175</mn><mo>×</mo><mfrac><mrow><mn>200</mn></mrow><mrow><mn>1.75</mn></mrow></mfrac><mo>=</mo><mn>2.0</mn><mi> Ω</mi><mspace width=\"0.9em\"/><mi>I</mi><mo>=</mo><mfrac><mrow><mi>E</mi></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>+</mo><msub><mi>R</mi><mi>line</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn></mrow><mrow><mn>18</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>5.0</mn><mi> A</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מתח צרכן, הספקים ונצילות"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><mi>I</mi><mo>·</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>18</mn><mo>=</mo><mn>90</mn><mi> V</mi><mspace width=\"0.9em\"/><msub><mi>P</mi><mi>L</mi></msub><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>25</mn><mo>×</mo><mn>18</mn><mo>=</mo><mn>450</mn><mi> W</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>line</mi></msub><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><msub><mi>R</mi><mi>line</mi></msub><mo>=</mo><mn>25</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>50</mn><mi> W</mi><mspace width=\"0.9em\"/><mi>η</mi><mo>=</mo><mfrac><mrow><mn>450</mn></mrow><mrow><mn>500</mn></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>90</mn><mo>%</mo></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 520 145\" width=\"100%\" style=\"max-width:520px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"508\" height=\"133\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">הזנת צרכן דרך כבל נחושת (E = 100 V)</text><circle cx=\"48\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"34\" y=\"82\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">E = 100 V</text><circle cx=\"472\" cy=\"78\" r=\"4\" fill=\"#1f1630\"/><text x=\"486\" y=\"82\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1f1630\">R_L = 18 Ω</text><line x1=\"48\" y1=\"78\" x2=\"472\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"119.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"165.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">R_line = 2 Ω</text><text x=\"165.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">ΔU = 10 V | 50 W</text><rect x=\"309.0\" y=\"58\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"355.0\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">צרכן R_L</text><text x=\"355.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1f1630\">90 V | 450 W</text><line x1=\"165\" y1=\"118\" x2=\"355\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#ab)\"/><text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">I = 5.0 A | η = 90%</text></svg>",
+              "caption": "איור 1 — שילוב התנגדות מוליך, חוק אוהם ומאזן הספקים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן מתחים והספקים",
+                "text": "E = U_L + ΔU_line = 90 + 10 = 100 V, ו-P_source = 100 × 5 = 500 W = 450 + 50 W:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>450</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>500</mn><mi> W</mi><mo>=</mo><mn>100</mn><mo>×</mo><mn>5</mn><mspace width=\"0.5em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "table": {
+                "headers": [
+                  "סעיף",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">R<sub>line</sub> = 2.0 Ω , I = 5.0 A</bdi>"
+                    }
+                  ],
+                  [
+                    "ב׳",
+                    {
+                      "html": "<bdi dir=\"ltr\">U<sub>L</sub> = 90 V , P<sub>L</sub> = 450 W , P<sub>line</sub> = 50 W , η = 90%</bdi>"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "דגשים חשובים לתלמידים",
+                "items": [
+                  "שאלה מסכמת מושלמת לפרק 0: מחברת יחד התנגדות מוליך, קו דו-גידי, חוק אוהם, מפל מתח ונצילות."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
