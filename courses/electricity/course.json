@@ -1186,73 +1186,85 @@
           "year": 2020,
           "code": "90711",
           "session": "קיץ מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-b"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "קיץ מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-a"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "אביב מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-b"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "אביב מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-a"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "קיץ מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-b"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "קיץ מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-a"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "אביב מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-b"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "אביב מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-a"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "קיץ מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-b"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "קיץ מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-a"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "אביב מועד ב׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-b.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-b.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-b"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "אביב מועד א׳",
-          "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-a.pdf"
+          "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-a.pdf",
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-a"
         }
       ]
     }

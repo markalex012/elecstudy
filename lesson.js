@@ -8,7 +8,7 @@
   const requestedId = params.get("id") || "ch1";
   const packParam = params.get("pack") || "";
   const dataUrl = packParam && /^[a-z0-9_-]+$/i.test(packParam)
-    ? `solutions/${packParam}.json?v=1`
+    ? `solutions/${packParam}.json?v=2`
     : (root.dataset.lessons || "lessons.json");
 
   const formatRichText = (text) => {
