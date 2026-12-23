@@ -60,12 +60,12 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מבוא למושגים בחשמל",
+          "label": "מצגת: מבוא למושגים בחשמל",
           "url": "https://gamma.app/docs/nhug014lw335pnj"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מבוא לתורת חשמל",
+          "label": "מצגת: מבוא לתורת חשמל",
           "url": "https://gamma.app/docs/nn9smcgk7cqnvdw"
         },
         {
@@ -109,17 +109,17 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מקורות מתח וזרם (אידאליים ומעשיים)",
+          "label": "מצגת: מקורות מתח וזרם (אידאליים ומעשיים)",
           "url": "https://gamma.app/docs/3lpnmupbqmcn0kt"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מקורות אנרגיה בזרם ישר",
+          "label": "מצגת: מקורות אנרגיה בזרם ישר",
           "url": "https://gamma.app/docs/q623qk0mnt3hlp0"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מקורות אנרגיה DC",
+          "label": "מצגת: מקורות אנרגיה DC",
           "url": "https://gamma.app/docs/29upszf0h89mlce"
         },
         {
@@ -159,22 +159,22 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מעגלים מעורבים בזרם ישר",
+          "label": "מצגת: מעגלים מעורבים בזרם ישר",
           "url": "https://gamma.app/docs/yl3sh8j5m5bmko7"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: נגדים בטור (מערך שיעור)",
+          "label": "מצגת: נגדים בטור (מערך שיעור)",
           "url": "https://gamma.app/docs/fzxv4lrpqd7p4cp"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: נגדים בטור (הבנה עמוקה)",
+          "label": "מצגת: נגדים בטור (הבנה עמוקה)",
           "url": "https://gamma.app/docs/vr1hlv3af75f2jm"
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: נגדים במקביל",
+          "label": "מצגת: נגדים במקביל",
           "url": "https://gamma.app/docs/qugrua3r5zhd3q2"
         },
         {
@@ -229,7 +229,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: שיטות ומשפטי רשת",
+          "label": "מצגת: שיטות ומשפטי רשת",
           "url": "https://gamma.app/docs/q9v3gfswbvo9t5j"
         },
         {
@@ -271,7 +271,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: אלקטרוסטטיקה וקיבול",
+          "label": "מצגת: אלקטרוסטטיקה וקיבול",
           "url": "https://gamma.app/docs/ldjvekzzkkiawhh"
         },
         {
@@ -312,7 +312,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: אלקטרומגנטיות והשראות (15 שקפים)",
+          "label": "מצגת: אלקטרומגנטיות והשראות",
           "url": "https://gamma.app/docs/ndss1jva3fvnfru"
         },
         {
@@ -363,7 +363,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מספרים מרוכבים",
+          "label": "מצגת: מספרים מרוכבים",
           "url": "https://gamma.app/docs/sp4pa201375wmjb"
         },
         {
@@ -400,7 +400,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מעגלי זרם חילופין",
+          "label": "מצגת: מעגלי זרם חילופין",
           "url": "https://gamma.app/docs/02i0l0kbr9b5pxh"
         },
         {
@@ -449,7 +449,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: הספקים במעגלי AC",
+          "label": "מצגת: הספקים במעגלי AC",
           "url": "https://gamma.app/docs/ni1uefxld1jb1r3"
         },
         {
@@ -493,7 +493,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: מעגלי תהודה",
+          "label": "מצגת: מעגלי תהודה",
           "url": "https://gamma.app/docs/g2k5wjicg5l4bap"
         },
         {
@@ -532,7 +532,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: יסודות במדידות חשמליות (15 שקפים)",
+          "label": "מצגת: יסודות במדידות חשמליות",
           "url": "https://gamma.app/docs/azh708sw23bbex6"
         },
         {
@@ -570,7 +570,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת Gamma: תופעות מעבר RC/RL (15 שקפים)",
+          "label": "מצגת: תופעות מעבר RC/RL",
           "url": "https://gamma.app/docs/112tuw956qr4177"
         },
         {
@@ -697,12 +697,13 @@
           "url": "lesson.html?id=ch15"
         },
         {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
+          "kind": "pdf",
+          "label": "מצגת: רשתות זוגיים",
+          "url": "https://gamma.app/docs/z5u7xj2aa1oqq0t"
         },
         {
-          "label": "מצגת (PDF)",
-          "kind": "pdf"
+          "kind": "practice",
+          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר",
