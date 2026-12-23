@@ -531,6 +531,11 @@
           "url": "lesson.html?id=ch10"
         },
         {
+          "kind": "pdf",
+          "label": "מצגת Gamma: יסודות במדידות חשמליות (15 שקפים)",
+          "url": "https://gamma.app/docs/azh708sw23bbex6"
+        },
+        {
           "label": "סיכום מדידות (PDF)",
           "kind": "pdf",
           "url": "../../materials/electricity/summary-measurements.pdf"
