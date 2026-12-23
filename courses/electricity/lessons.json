@@ -1571,85 +1571,93 @@
     },
     {
       "id": "lab1",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 1: נגדים ב-DC",
-      "title": "ניסוי 1 — מעגלי זרם ישר: חיבור נגדים במקביל ובמעורב",
-      "lead": "דף הנחיות מעבדה (סילבוס 11.9011) — מדידת התנגדות שקולה, מתח וזרם וחישוב שגיאות מדידה מוחלטת ויחסית.",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 1 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 1 — מדריך הכנה ופתרון תיאורטי (מעגלי זרם ישר)",
+      "lead": "דף הכנה אינטראקטיבי לניסוי 1: חיבור נגדים במקביל ובמעורב. כולל חישוב תיאורטי מלא להשוואה מול Multisim ומול המדידות המעשיות על המטריצה, תרשים חיבור מכשירי מדידה וטיפים למניעת שגיאות.",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-01-dc-resistors.pdf",
+          "primary": true
         },
         {
-          "label": "ניסוי חובה 1",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "חוברת ניסויים י״ג (PDF)",
-          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
-          "kind": "pdf"
+          "label": "חוברת ניסויים מלאה (PDF)",
+          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf"
         }
       ],
       "sections": [
         {
-          "heading": "מטרות הניסוי וציוד נדרש",
-          "bullets": [
-            "מדידת התנגדות שקולה R_T בחיבור מקבילי ומעורב בעזרת אוהם-מטר (ללא מתח!).",
-            "מדידת מתחים וזרמים בכל ענף והשוואה לערכים מחושבים.",
-            "חישוב שגיאה מוחלטת ΔX = |X_מדוד − X_מחושב| ושגיאה יחסית δ% = (ΔX / X_מחושב) · 100%.",
-            "ציוד: ספק DC 0–15V, רב-מודד דיגיטלי (DMM), מטריצה (Breadboard), נגדים: 1kΩ, 2.2kΩ, 4.7kΩ."
+          "heading": "1. תרשים חיבור מכשירי המדידה (בטיחות ומניעת שריפת פיוז)",
+          "text": "לפני הרכבת המעגל על המטריצה או ב-Multisim, ודאו כי האמפרמטר מחובר תמיד בטור (בתוך הענף הפתוח) והוולטמטר מחובר תמיד במקביל לנגד הנמדד. מדידת התנגדות (Ω) מתבצעת אך ורק כשהספק מנותק!",
+          "svg": "\n<svg viewBox=\"0 0 560 128\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:6px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrMG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/>\n    </marker>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"124\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <!-- Left: Ammeter in Series -->\n  <text x=\"142\" y=\"20\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">אמפרמטר (A) — חיבור בטור בלבד!</text>\n  <line x1=\"28\" y1=\"68\" x2=\"78\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"98\" cy=\"68\" r=\"18\" fill=\"#eaf8f0\" stroke=\"#14804a\" stroke-width=\"2.4\"/>\n  <text x=\"98\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14804a\">A</text>\n  <line x1=\"116\" y1=\"68\" x2=\"156\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"156\" y=\"56\" width=\"58\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"214\" y1=\"68\" x2=\"255\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"36\" y1=\"53\" x2=\"68\" y2=\"53\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#arrMG)\"/>\n  <text x=\"48\" y=\"47\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">I</text>\n  <text x=\"142\" y=\"109\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#4b3e62\">פותחים את הענף ומשחילים את האמפרמטר בטור לנגד</text>\n  <!-- Divider -->\n  <line x1=\"280\" y1=\"14\" x2=\"280\" y2=\"114\" stroke=\"#d8cce8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <!-- Right: Voltmeter in Parallel -->\n  <text x=\"420\" y=\"20\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">וולטמטר (V) — חיבור במקביל בלבד!</text>\n  <line x1=\"315\" y1=\"82\" x2=\"386\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"386\" y=\"70\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"419\" y=\"86\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"452\" y1=\"82\" x2=\"525\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Parallel branch to V -->\n  <circle cx=\"362\" cy=\"82\" r=\"3.2\" fill=\"#1565c0\"/>\n  <circle cx=\"476\" cy=\"82\" r=\"3.2\" fill=\"#1565c0\"/>\n  <polyline points=\"362,82 362,46 401,46\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <polyline points=\"476,82 476,46 437,46\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <circle cx=\"419\" cy=\"46\" r=\"16\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"419\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1565c0\">V</text>\n  <text x=\"420\" y=\"109\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#4b3e62\">מחברים את שני פרובי הוולטמטר משני צדי הנגד ללא ניתוק</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. פתרון תיאורטי — מעגל א׳ (חיבור מקבילי, U = 12 V)",
+          "text": "נתונים: U = 12 V, R₁ = 1 kΩ, R₂ = 2.2 kΩ, R₃ = 4.7 kΩ.",
+          "formulas": [
+            {
+              "label": "התנגדות שקולה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>R</mi><mrow><mi>e</mi><mi>q</mi><mo>,</mo><mi>A</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mfrac><mn>1</mn><mn>1000</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2200</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4700</mn></mfrac></mrow></mfrac><mo>≈</mo><mn>599.8</mn><mi> Ω</mi></math>"
+            },
+            {
+              "label": "זרמי הענפים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>12.00</mn><mi> mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>5.45</mn><mi> mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>2.55</mn><mi> mA</mi></math>"
+            },
+            {
+              "label": "זרם כולל (KCL)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><mo>+</mo><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>20.01</mn><mi> mA</mi></math>"
+            }
           ]
         },
         {
-          "heading": "טבלת תוצאות ושגיאות לדוח מעבדה",
+          "heading": "3. פתרון תיאורטי — מעגל ב׳ (חיבור מעורב, U = 12 V)",
+          "text": "נתונים: R₁ = 1 kΩ בטור למקביל של R₂ = 2.2 kΩ ו-(R₃ = 1 kΩ + R₄ = 1.2 kΩ).",
+          "formulas": [
+            {
+              "label": "צמצום ענפים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>R</mi><mn>34</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>1.2</mn><mo>=</mo><mn>2.2</mn><mi> kΩ</mi><mspace width=\"0.8em\"/><msub><mi>R</mi><mn>234</mn></msub><mo>=</mo><mn>2.2</mn><mo>‖</mo><mn>2.2</mn><mo>=</mo><mn>1.1</mn><mi> kΩ</mi></math>"
+            },
+            {
+              "label": "התנגדות שקולה וזרם ראשי",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>R</mi><mrow><mi>e</mi><mi>q</mi><mo>,</mo><mi>B</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>1.1</mn><mo>=</mo><mn>2.10</mn><mi> kΩ</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><mfrac><mn>12</mn><mn>2.1</mn></mfrac><mo>=</mo><mn>5.71</mn><mi> mA</mi></math>"
+            },
+            {
+              "label": "זרמי ענפים ומתחים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><msub><mi>I</mi><mn>34</mn></msub><mo>=</mo><mn>2.86</mn><mi> mA</mi><mspace width=\"0.8em\"/><msub><mi>U</mi><mrow><mi>R</mi><mn>1</mn></mrow></msub><mo>=</mo><mn>5.71</mn><mi> V</mi><mspace width=\"0.8em\"/><msub><mi>U</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><mn>6.29</mn><mi> V</mi></math>"
+            },
+            {
+              "label": "מפלי מתח על R₃ ו-R₄",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>U</mi><mrow><mi>R</mi><mn>3</mn></mrow></msub><mo>=</mo><mn>2.86</mn><mi> V</mi><mspace width=\"0.8em\"/><msub><mi>U</mi><mrow><mi>R</mi><mn>4</mn></mrow></msub><mo>=</mo><mn>3.43</mn><mi> V</mi><mspace width=\"0.6em\"/><mo>(</mo><mn>5.71</mn><mo>+</mo><mn>2.86</mn><mo>+</mo><mn>3.43</mn><mo>=</mo><mn>12.00</mn><mi> V ✓</mi><mo>)</mo></math>"
+            }
+          ]
+        },
+        {
+          "heading": "4. טבלת בדיקה מהירה לשינוי מתח הספק (טבלה 4)",
           "table": {
             "headers": [
-              "גודל נמדד",
-              "ערך מחושב",
-              "ערך מדוד",
-              "שגיאה מוחלטת Δ",
-              "שגיאה יחסית %"
+              "מתח ספק U [V]",
+              "I_T צפוי [mA]",
+              "U_AB צפוי [V]"
             ],
             "rows": [
               [
-                "R_T [Ω]",
-                "",
-                "",
-                "",
-                ""
+                "6.0 V",
+                "2.86 mA",
+                "3.14 V"
               ],
               [
-                "I_T [mA]",
-                "",
-                "",
-                "",
-                ""
+                "12.0 V",
+                "5.71 mA",
+                "6.29 V"
               ],
               [
-                "U_R1 [V]",
-                "",
-                "",
-                "",
-                ""
-              ],
-              [
-                "I_R2 [mA]",
-                "",
-                "",
-                "",
-                ""
-              ],
-              [
-                "I_R3 [mA]",
-                "",
-                "",
-                "",
-                ""
+                "15.0 V",
+                "7.14 mA",
+                "7.86 V"
               ]
             ]
-          }
+          },
+          "note": "טיפ לניתוח שגיאות: נגדי פחם הם בעלי טולרנס ±5%, ולכן שגיאה יחסית של 1%–4% בין החישוב התיאורטי למדידה על המטריצה היא תקינה לחלוטין! אם תציבו בנוסחאות את ערכי הנגדים האמיתיים שמדדתם בטבלה 1, השגיאה תרד מתחת ל-0.5%."
         }
       ]
     },

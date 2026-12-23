@@ -654,13 +654,14 @@
       "chapterRef": "פרק 2",
       "items": [
         {
-          "label": "דף הנחיות מלא",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab1"
+          "url": "../../materials/electricity/lab-01-dc-resistors.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab1"
         }
       ],
       "tasks": [
@@ -673,13 +674,14 @@
       "chapterRef": "פרק 2",
       "items": [
         {
-          "label": "דף הנחיות מלא",
+          "label": "דף הנחיות (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab2"
+          "url": "../../materials/electricity/lab-02-kirchhoff.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "תבנית דוח להגשה (DOCX)",
+          "kind": "practice",
+          "url": "../../materials/electricity/lab-02-kirchhoff-report.docx"
         }
       ],
       "tasks": [
