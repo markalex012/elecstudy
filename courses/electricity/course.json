@@ -633,8 +633,9 @@
           "url": "lesson.html?id=ch13"
         },
         {
-          "label": "מצגת (PDF)",
-          "kind": "pdf"
+          "kind": "pdf",
+          "label": "מצגת: ניתוח רשתות חשמליות במטריצות",
+          "url": "https://gamma.app/docs/2dgh2p8qgao238y"
         },
         {
           "label": "סרטוני הסבר (7)",
