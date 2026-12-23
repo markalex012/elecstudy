@@ -665,8 +665,9 @@
           "url": "lesson.html?id=ch14"
         },
         {
-          "label": "מצגת (PDF)",
-          "kind": "pdf"
+          "kind": "pdf",
+          "label": "מצגת: מעגלים תלת-מופעיים",
+          "url": "https://gamma.app/docs/1w0069jgcr2av6b"
         },
         {
           "label": "סרטוני הסבר",
