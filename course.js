@@ -311,13 +311,17 @@
 
         const cardCls = [
           "topic-card",
+          "topic-card-fold",
           ch.fullWidth ? "full-span" : "",
           ch.track ? "track-electrical" : ""
         ].filter(Boolean).join(" ");
 
-        return el("article", { className: cardCls }, [
-          el("div", { className: "topic-card-head" }, [
-            el("h3", {}, `${ch.number}. ${ch.title}`),
+        return el("details", { className: cardCls }, [
+          el("summary", { className: "topic-card-head" }, [
+            el("span", { className: "topic-head-title" }, [
+              el("span", { className: "topic-chevron", "aria-hidden": "true" }, "⌄"),
+              el("h3", {}, `${ch.number}. ${ch.title}`)
+            ]),
             badges.length ? el("div", { className: "topic-badges" }, badges) : null
           ]),
           el("div", { className: "topic-card-body" }, [

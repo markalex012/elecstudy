@@ -220,15 +220,54 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
-  padding: 7px 11px;
+  gap: 8px;
+  padding: 10px 12px;
   background: #ffffff;
   border-bottom: 1px solid var(--line);
 }
 
+.topic-card-fold > summary.topic-card-head {
+  list-style: none;
+  cursor: pointer;
+  border-bottom-color: transparent;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.topic-card-fold > summary.topic-card-head::-webkit-details-marker {
+  display: none;
+}
+
+.topic-card-fold > summary.topic-card-head:hover {
+  background: #faf7ff;
+}
+
+.topic-card-fold[open] > summary.topic-card-head {
+  border-bottom-color: var(--line);
+}
+
+.topic-head-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.topic-chevron {
+  flex-shrink: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #6a3b96;
+  transition: transform 0.18s ease;
+}
+
+.topic-card-fold[open] .topic-chevron {
+  transform: rotate(180deg);
+}
+
 .topic-card-head h3 {
   margin: 0;
-  font-size: clamp(1rem, 1.2vw, 1.16rem);
+  font-size: clamp(0.98rem, 1.15vw, 1.12rem);
   line-height: 1.25;
   color: var(--ink);
 }
@@ -262,7 +301,8 @@
   border-color: #9ecad4;
 }
 
-.topic-card.track-electrical .topic-card-head {
+.topic-card.track-electrical[open] > summary.topic-card-head,
+.topic-card.track-electrical:not(.topic-card-fold) .topic-card-head {
   border-bottom-color: #c7e2e8;
 }
 
