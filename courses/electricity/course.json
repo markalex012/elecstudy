@@ -54,19 +54,9 @@
           "url": "../../materials/electricity/summary-dc-base.pdf"
         },
         {
-          "label": "מצגת — מקורות אנרגיה DC (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_DC.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מבוא למושגים בחשמל",
-          "url": "https://gamma.app/docs/nhug014lw335pnj"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מבוא לתורת חשמל",
-          "url": "https://gamma.app/docs/nn9smcgk7cqnvdw"
+          "label": "מצגת — נושאים בסיסיים (PDF)",
+          "url": "../../materials/electricity/presentations/ch00.pdf"
         },
         {
           "label": "סרטוני הסבר (25)",
@@ -103,24 +93,9 @@
           "url": "lesson.html?id=ch1"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מקורות מתח וזרם (אידאליים ומעשיים)",
-          "url": "https://gamma.app/docs/3lpnmupbqmcn0kt"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מקורות אנרגיה בזרם ישר",
-          "url": "https://gamma.app/docs/q623qk0mnt3hlp0"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מקורות אנרגיה DC",
-          "url": "https://gamma.app/docs/29upszf0h89mlce"
+          "label": "מצגת — מקורות אנרגיה DC (PDF)",
+          "url": "../../materials/electricity/presentations/ch01.pdf"
         },
         {
           "label": "סרטוני הסבר (8)",
@@ -153,29 +128,9 @@
           "url": "lesson.html?id=ch2"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מעגלים מעורבים בזרם ישר",
-          "url": "https://gamma.app/docs/yl3sh8j5m5bmko7"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: נגדים בטור (מערך שיעור)",
-          "url": "https://gamma.app/docs/fzxv4lrpqd7p4cp"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: נגדים בטור (הבנה עמוקה)",
-          "url": "https://gamma.app/docs/vr1hlv3af75f2jm"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: נגדים במקביל",
-          "url": "https://gamma.app/docs/qugrua3r5zhd3q2"
+          "label": "מצגת — מעגלים מעורבים DC (PDF)",
+          "url": "../../materials/electricity/presentations/ch02.pdf"
         },
         {
           "label": "נגדים בטור ובמקביל",
@@ -223,14 +178,9 @@
           "url": "lesson.html?id=ch3"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: שיטות ומשפטי רשת",
-          "url": "https://gamma.app/docs/q9v3gfswbvo9t5j"
+          "label": "מצגת — שיטות ומשפטי רשת (PDF)",
+          "url": "../../materials/electricity/presentations/ch03.pdf"
         },
         {
           "label": "סרטוני הסבר (21)",
@@ -265,14 +215,9 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: אלקטרוסטטיקה וקיבול",
-          "url": "https://gamma.app/docs/ldjvekzzkkiawhh"
+          "label": "מצגת — אלקטרוסטטיקה וקיבול (PDF)",
+          "url": "../../materials/electricity/presentations/ch04.pdf"
         },
         {
           "label": "סרטוני הסבר (9)",
@@ -312,8 +257,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: אלקטרומגנטיות והשראות",
-          "url": "https://gamma.app/docs/ndss1jva3fvnfru"
+          "label": "מצגת — אלקטרומגנטיות והשראות (PDF)",
+          "url": "../../materials/electricity/presentations/ch05.pdf"
         },
         {
           "label": "השראות וסלילים (PDF)",
@@ -357,14 +302,9 @@
           "url": "lesson.html?id=ch6"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מספרים מרוכבים",
-          "url": "https://gamma.app/docs/sp4pa201375wmjb"
+          "label": "מצגת — מספרים מרוכבים (PDF)",
+          "url": "../../materials/electricity/presentations/ch06.pdf"
         },
         {
           "label": "סרטוני הסבר (4)",
@@ -394,14 +334,9 @@
           "url": "lesson.html?id=ch7"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מעגלי זרם חילופין",
-          "url": "https://gamma.app/docs/02i0l0kbr9b5pxh"
+          "label": "מצגת — מעגלי זרם חילופין (AC) (PDF)",
+          "url": "../../materials/electricity/presentations/ch07.pdf"
         },
         {
           "label": "סיכום RL / RC / RLC",
@@ -443,14 +378,9 @@
           "url": "lesson.html?id=ch8"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: הספקים במעגלי AC",
-          "url": "https://gamma.app/docs/ni1uefxld1jb1r3"
+          "label": "מצגת — הספקים בזרם חילופין (PDF)",
+          "url": "../../materials/electricity/presentations/ch08.pdf"
         },
         {
           "label": "סיכום הספקים P, Q, S",
@@ -487,14 +417,9 @@
           "url": "lesson.html?id=ch9"
         },
         {
-          "label": "מצגת (PDF)",
           "kind": "pdf",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת: מעגלי תהודה",
-          "url": "https://gamma.app/docs/g2k5wjicg5l4bap"
+          "label": "מצגת — מעגלי תהודה (PDF)",
+          "url": "../../materials/electricity/presentations/ch09.pdf"
         },
         {
           "label": "סיכום תהודה (PDF)",
@@ -532,8 +457,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: יסודות במדידות חשמליות",
-          "url": "https://gamma.app/docs/azh708sw23bbex6"
+          "label": "מצגת — יסודות במדידות (PDF)",
+          "url": "../../materials/electricity/presentations/ch10.pdf"
         },
         {
           "label": "סיכום מדידות (PDF)",
@@ -570,8 +495,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: תופעות מעבר RC/RL",
-          "url": "https://gamma.app/docs/112tuw956qr4177"
+          "label": "מצגת — תופעות מעבר עם קבלים או סלילים (PDF)",
+          "url": "../../materials/electricity/presentations/ch11.pdf"
         },
         {
           "label": "סרטוני הסבר (7)",
@@ -602,8 +527,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: מצב מתמיד ב-DC עם קבלים וסלילים",
-          "url": "https://gamma.app/docs/gzpupzo7q74odnx"
+          "label": "מצגת — מצב מתמיד ב-DC עם קבלים וסלילים (PDF)",
+          "url": "../../materials/electricity/presentations/ch12.pdf"
         },
         {
           "label": "סרטוני הסבר (4)",
@@ -634,8 +559,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: ניתוח רשתות חשמליות במטריצות",
-          "url": "https://gamma.app/docs/2dgh2p8qgao238y"
+          "label": "מצגת — ניתוח רשתות חשמליות במטריצות (PDF)",
+          "url": "../../materials/electricity/presentations/ch13.pdf"
         },
         {
           "label": "סרטוני הסבר (7)",
@@ -666,8 +591,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: מעגלים תלת-מופעיים",
-          "url": "https://gamma.app/docs/1w0069jgcr2av6b"
+          "label": "מצגת — מעגלים תלת-מופעיים סימטריים ולא סימטריים (PDF)",
+          "url": "../../materials/electricity/presentations/ch14.pdf"
         },
         {
           "label": "סרטוני הסבר",
@@ -698,8 +623,8 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת: רשתות זוגיים",
-          "url": "https://gamma.app/docs/z5u7xj2aa1oqq0t"
+          "label": "מצגת — רשתות זוגיים (PDF)",
+          "url": "../../materials/electricity/presentations/ch15.pdf"
         },
         {
           "kind": "practice",
