@@ -149,7 +149,13 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול ממבחנים"
+          "label": "תרגול מעגלים מעורבים DC (20 שאלות)",
+          "url": "../../materials/electricity/practice/ch02-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — סגנון מייק (20)",
+          "url": "lesson.html?pack=ch02-solutions&id=sol02"
         },
         {
           "label": "סרטוני הסבר (16)",
