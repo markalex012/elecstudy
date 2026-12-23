@@ -311,6 +311,11 @@
           "url": "lesson.html?id=ch5"
         },
         {
+          "kind": "pdf",
+          "label": "מצגת Gamma: אלקטרומגנטיות והשראות (15 שקפים)",
+          "url": "https://gamma.app/docs/ndss1jva3fvnfru"
+        },
+        {
           "label": "השראות וסלילים (PDF)",
           "kind": "pdf",
           "url": "../../materials/electricity/summary-inductance.pdf"
