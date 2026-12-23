@@ -601,8 +601,9 @@
           "url": "lesson.html?id=ch12"
         },
         {
-          "label": "מצגת (PDF)",
-          "kind": "pdf"
+          "kind": "pdf",
+          "label": "מצגת: מצב מתמיד ב-DC עם קבלים וסלילים",
+          "url": "https://gamma.app/docs/gzpupzo7q74odnx"
         },
         {
           "label": "סרטוני הסבר (4)",
