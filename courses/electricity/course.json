@@ -674,14 +674,14 @@
       "chapterRef": "פרק 2",
       "items": [
         {
-          "label": "דף הנחיות (PDF)",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
           "url": "../../materials/electricity/lab-02-kirchhoff.pdf"
         },
         {
-          "label": "תבנית דוח להגשה (DOCX)",
+          "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
-          "url": "../../materials/electricity/lab-02-kirchhoff-report.docx"
+          "url": "lesson.html?id=lab2"
         }
       ],
       "tasks": [
@@ -694,13 +694,14 @@
       "chapterRef": "פרק 3",
       "items": [
         {
-          "label": "דף הנחיות מלא",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab3"
+          "url": "../../materials/electricity/lab-03-network-theorems.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
         }
       ],
       "tasks": [
@@ -713,13 +714,14 @@
       "chapterRef": "פרק 7",
       "items": [
         {
-          "label": "דף הנחיות מלא",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab4"
+          "url": "../../materials/electricity/lab-04-rl-ac.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab4"
         }
       ],
       "tasks": [
@@ -732,13 +734,14 @@
       "chapterRef": "פרק 7",
       "items": [
         {
-          "label": "דף הנחיות (PDF)",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
           "url": "../../materials/electricity/lab-05-rc-ac.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab5"
         }
       ],
       "tasks": [
@@ -751,13 +754,14 @@
       "chapterRef": "פרק 7",
       "items": [
         {
-          "label": "דף הנחיות (PDF)",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
           "url": "../../materials/electricity/lab-06-rlc-ac.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab6"
         }
       ],
       "tasks": [
@@ -770,13 +774,14 @@
       "chapterRef": "פרק 7",
       "items": [
         {
-          "label": "דף הנחיות מלא",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab7"
+          "url": "../../materials/electricity/lab-07-rlc-parallel-ac.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
         }
       ],
       "tasks": [
@@ -789,13 +794,14 @@
       "chapterRef": "פרק 9",
       "items": [
         {
-          "label": "דף הנחיות (PDF)",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
           "url": "../../materials/electricity/lab-08-resonance-series.pdf"
         },
         {
-          "label": "הדמייה / דוח",
-          "kind": "practice"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab8"
         }
       ],
       "tasks": [
@@ -804,23 +810,24 @@
       ]
     },
     {
-      "title": "ניסויים 9–10 — בחירת המרצה",
+      "title": "ניסוי 9 (בחירה) — שיפור גורם הספק cos φ",
       "items": [
         {
-          "label": "ניסוי 9 (הדמייה)",
+          "label": "דף מעבדה להדפסה (PDF)",
           "kind": "lab",
-          "url": "lesson.html?id=lab9"
+          "url": "../../materials/electricity/lab-09-pfc-cos-phi.pdf"
         },
         {
-          "label": "ניסוי 10 (תהודה מקבילית)",
-          "kind": "lab",
-          "url": "lesson.html?id=lab10"
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab9"
         }
       ],
       "tasks": [
-        "שני ניסויים נוספים באישור הפיקוח במשרד החינוך.",
-        "ניתן לבצע עד שני ניסויים מתוך העשרה בהדמייה."
-      ]
+        "מדידת זרם קו וגורם הספק בעומס השראי לפני ואחרי הוספת קבל תיקון במקביל.",
+        "איתור הקיבול האופטימלי (cos φ ≈ 1) וזיהוי תופעת תיקון-יתר."
+      ],
+      "chapterRef": "פרק 8"
     }
   ],
   "formulas": {

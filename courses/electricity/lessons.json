@@ -1663,68 +1663,68 @@
     },
     {
       "id": "lab2",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 2: חוקי קירכהוף",
-      "title": "ניסוי 2 — אימות ניסויי של חוקי קירכהוף (KVL / KCL)",
-      "lead": "דף הנחיות מעבדה (סילבוס 11.9011) — בדיקת חוק המתחים בלולאה סגורה וחוק הזרמים בצומת.",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 2 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 2 — מדריך הכנה ופתרון תיאורטי (חוקי קירכהוף)",
+      "lead": "דף הכנה אינטראקטיבי לניסוי 2: אימות חוקי KVL ו-KCL במעגל דו-מקורי (E₁ = 12 V, E₂ = 6 V) כולל היפוך קוטביות E₂.",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-02-kirchhoff.pdf",
+          "primary": true
         },
         {
-          "label": "ניסוי חובה 2",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "חוברת ניסויים י״ג (PDF)",
-          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
-          "kind": "pdf"
+          "label": "חוברת ניסויים מלאה (PDF)",
+          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf"
         }
       ],
       "sections": [
         {
-          "heading": "מהלך הניסוי",
-          "bullets": [
-            "הרכב מעגל דו-חוגי עם מקור 12V ושלושה נגדים (למשל R₁ = 1kΩ, R₂ = 2.2kΩ, R₃ = 3.3kΩ).",
-            "בדיקת KVL: מדוד את מפלי המתח על כל רכיב בלולאה תוך שמירה על קוטביות קבועה וודא ש-ΣU ≈ 0.",
-            "בדיקת KCL: מדוד את הזרם הנכנס לצומת ואת הזרמים היוצאים ממנו וודא ש-I_in ≈ I₁ + I₂.",
-            "הסבר בדוח את מקור הסטייה הקטנה (סבילות נגדים ±5% והתנגדות פנימית של מכשירי המדידה)."
-          ]
+          "heading": "1. תרשים חיבור מכשירי המדידה (A בטור, V במקביל)",
+          "text": "חברו תחילה את שתי האדמות (הדק −) של שני ערוצי הספק לאדמה משותפת B במטריצה.",
+          "svg": "\n<svg viewBox=\"0 0 560 124\" style=\"width:100%;max-width:510px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><marker id=\"arrMG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs>\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"120\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"142\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#14804a\">אמפרמטר (A) — חיבור בטור בלבד!</text>\n  <line x1=\"28\" y1=\"66\" x2=\"78\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"98\" cy=\"66\" r=\"17\" fill=\"#eaf8f0\" stroke=\"#14804a\" stroke-width=\"2.4\"/>\n  <text x=\"98\" y=\"71\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#14804a\">A</text>\n  <line x1=\"115\" y1=\"66\" x2=\"156\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"156\" y=\"54\" width=\"58\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"214\" y1=\"66\" x2=\"255\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"36\" y1=\"51\" x2=\"68\" y2=\"51\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#arrMG)\"/>\n  <text x=\"48\" y=\"45\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">I</text>\n  <text x=\"142\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">פותחים את הענף ומחברים אמפרמטר בטור לנגד</text>\n  <line x1=\"280\" y1=\"14\" x2=\"280\" y2=\"110\" stroke=\"#d8cce8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"420\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#1565c0\">וולטמטר (V) — חיבור במקביל בלבד!</text>\n  <line x1=\"315\" y1=\"80\" x2=\"386\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"386\" y=\"68\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"419\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"452\" y1=\"80\" x2=\"525\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"362\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/><circle cx=\"476\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/>\n  <polyline points=\"362,80 362,45 403,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <polyline points=\"476,80 476,45 435,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <circle cx=\"419\" cy=\"45\" r=\"15.5\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"419\" y=\"50\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#1565c0\">V</text>\n  <text x=\"420\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">מחברים את שני פרובי הוולטמטר במקביל ללא ניתוק</text>\n</svg>\n"
         },
         {
-          "heading": "טבלת אימות KVL / KCL",
+          "heading": "2. פתרון תיאורטי — מצב רגיל (E₁ = 12 V, E₂ = +6 V)",
+          "text": "משוואת צומת A: (U_A − 12)/1 + U_A/1.2 + (U_A − 6)/2.2 = 0.",
+          "formulas": [
+            {
+              "label": "פוטנציאל צומת A",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>U</mi><mi>A</mi></msub><mo>=</mo><msub><mi>U</mi><mrow><mi>R</mi><mn>3</mn></mrow></msub><mo>=</mo><mn>6.437</mn><mi> V</mi></math>"
+            },
+            {
+              "label": "זרמי הענפים (KCL)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>5.563</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>0.199</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>5.364</mn><mi> mA</mi></math>"
+            },
+            {
+              "label": "בדיקת KVL",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>U</mi><mrow><mi>R</mi><mn>1</mn></mrow></msub><mo>=</mo><mn>5.563</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mrow><mi>R</mi><mn>2</mn></mrow></msub><mo>=</mo><mn>0.437</mn><mi> V</mi><mspace width=\"0.7em\"/><mn>5.563</mn><mo>+</mo><mn>6.437</mn><mo>=</mo><mn>12.00</mn><mi> V ✓</mi></math>"
+            }
+          ],
+          "note": "שימו לב: I₂ שלילי (−0.20 mA) כי U_A = 6.44 V > E₂ = 6 V — לכן הזרם זורם מ-A אל תוך E₂ (מקור E₂ נטען)!"
+        },
+        {
+          "heading": "3. פתרון תיאורטי — היפוך קוטביות (E₂ = −6 V)",
           "table": {
             "headers": [
-              "בדיקה",
-              "סכום מחושב",
-              "סכום מדוד",
-              "הפרש",
-              "מסקנה"
+              "גודל",
+              "ערך צפוי (E₂ = −6 V)"
             ],
             "rows": [
               [
-                "KVL — לולאה 1",
-                "0 V",
-                "",
-                "",
-                ""
+                "U_A",
+                "4.053 V"
               ],
               [
-                "KVL — לולאה 2",
-                "0 V",
-                "",
-                "",
-                ""
+                "I₁ (נכנס ל-A)",
+                "7.947 mA"
               ],
               [
-                "KCL — צומת A",
-                "I_in = I₁ + I₂",
-                "",
-                "",
-                ""
+                "I₃ (דרך R₃)",
+                "3.377 mA"
+              ],
+              [
+                "I₂ (יוצא אל E₂)",
+                "4.570 mA (בדיקה: 3.377 + 4.570 = 7.947 ✓)"
               ]
             ]
           }
@@ -1733,181 +1733,136 @@
     },
     {
       "id": "lab3",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 3: משפטי רשת",
-      "title": "ניסוי 3 — משפטי רשת (הרכבה, תבנין והעברת הספק מרבי)",
-      "lead": "דף הנחיות מעבדה (סילבוס 11.9011) — שימוש מעשי במשפט ההרכבה, בניית שקול תבנין ובדיקת P_max.",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 3 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 3 — מדריך הכנה ופתרון תיאורטי (משפטי רשת)",
+      "lead": "חישוב תיאורטי מלא לאימות משפט ההרכבה, שקול תבנין והעברת הספק מרבי לעומס.",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
-        },
-        {
-          "label": "ניסוי חובה 3",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "חוברת ניסויים י״ג (PDF)",
-          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
-          "kind": "pdf"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-03-network-theorems.pdf",
+          "primary": true
         }
       ],
       "sections": [
         {
-          "heading": "שלושת חלקי הניסוי",
-          "bullets": [
-            "חלק א׳ (הרכבה): במעגל עם שני מקורות E₁, E₂ מדוד זרם בענף המרכזי עם שני המקורות, ואז עם כל מקור בנפרד (השני מקוצר) ובדוק ש-I = I' + I''.",
-            "חלק ב׳ (תבנין): נתק את R_L, מדוד U_th עם וולטמטר, כבה מקורות ומדוד R_th עם אוהם-מטר, ובנה מעגל שקול תבנין — ודא זהות זרם ומתח על R_L.",
-            "חלק ג׳ (הספק מרבי): שנה פוטנציומטר R_L סביב R_th (למשל מ-0.2·R_th עד 3·R_th), חשב P_L = U_L² / R_L וסרטט גרף P_L(R_L)."
-          ]
+          "heading": "1. תרשים חיבור מכשירי המדידה",
+          "text": "לניטרול מקור בניסוי — נתקו תמיד את הספק מהמטריצה וחברו תיל קצר במקומו (לעולם אל תקצרו את הספק עצמו!).",
+          "svg": "\n<svg viewBox=\"0 0 560 124\" style=\"width:100%;max-width:510px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><marker id=\"arrMG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs>\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"120\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"142\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#14804a\">אמפרמטר (A) — חיבור בטור בלבד!</text>\n  <line x1=\"28\" y1=\"66\" x2=\"78\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"98\" cy=\"66\" r=\"17\" fill=\"#eaf8f0\" stroke=\"#14804a\" stroke-width=\"2.4\"/>\n  <text x=\"98\" y=\"71\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#14804a\">A</text>\n  <line x1=\"115\" y1=\"66\" x2=\"156\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"156\" y=\"54\" width=\"58\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"214\" y1=\"66\" x2=\"255\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"36\" y1=\"51\" x2=\"68\" y2=\"51\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#arrMG)\"/>\n  <text x=\"48\" y=\"45\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">I</text>\n  <text x=\"142\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">פותחים את הענף ומחברים אמפרמטר בטור לנגד</text>\n  <line x1=\"280\" y1=\"14\" x2=\"280\" y2=\"110\" stroke=\"#d8cce8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"420\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#1565c0\">וולטמטר (V) — חיבור במקביל בלבד!</text>\n  <line x1=\"315\" y1=\"80\" x2=\"386\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"386\" y=\"68\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"419\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"452\" y1=\"80\" x2=\"525\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"362\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/><circle cx=\"476\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/>\n  <polyline points=\"362,80 362,45 403,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <polyline points=\"476,80 476,45 435,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <circle cx=\"419\" cy=\"45\" r=\"15.5\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"419\" y=\"50\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#1565c0\">V</text>\n  <text x=\"420\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">מחברים את שני פרובי הוולטמטר במקביל ללא ניתוק</text>\n</svg>\n"
         },
         {
-          "heading": "טבלת מדידת הספק כפונקציה של R_L",
-          "table": {
-            "headers": [
-              "R_L [Ω]",
-              "U_L [V]",
-              "I_L [mA]",
-              "P_L = U_L · I_L [mW]"
-            ],
-            "rows": [
-              [
-                "0.25 · R_th",
-                "",
-                "",
-                ""
-              ],
-              [
-                "0.5 · R_th",
-                "",
-                "",
-                ""
-              ],
-              [
-                "1.0 · R_th (שיא)",
-                "",
-                "",
-                ""
-              ],
-              [
-                "1.5 · R_th",
-                "",
-                "",
-                ""
-              ],
-              [
-                "2.5 · R_th",
-                "",
-                "",
-                ""
-              ]
-            ]
-          }
+          "heading": "2. משפט ההרכבה (R_L = 1 kΩ) ושקול תבנין",
+          "formulas": [
+            {
+              "label": "משפט ההרכבה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msubsup><mi>I</mi><mi>L</mi><mo>′</mo></msubsup><mo>=</mo><mn>4.889</mn><mi> mA</mi><mspace width=\"0.7em\"/><msubsup><mi>I</mi><mi>L</mi><mo>″</mo></msubsup><mo>=</mo><mn>1.111</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mn>6.000</mn><mi> mA ✓</mi></math>"
+            },
+            {
+              "label": "שקול תבנין",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>U</mi><mrow><mi>T</mi><mi>h</mi></mrow></msub><mo>=</mo><mn>10.125</mn><mi> V</mi><mspace width=\"0.8em\"/><msub><mi>R</mi><mrow><mi>T</mi><mi>h</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>‖</mo><mn>2.2</mn><mo>=</mo><mn>687.5</mn><mi> Ω</mi></math>"
+            },
+            {
+              "label": "הספק מרבי",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>P</mi><mrow><mi>L</mi><mo>,</mo><mi>max</mi></mrow></msub><mo>=</mo><mfrac><msup><mn>10.125</mn><mn>2</mn></msup><mrow><mn>4</mn><mo>×</mo><mn>687.5</mn></mrow></mfrac><mo>=</mo><mn>37.28</mn><mi> mW</mi><mspace width=\"0.5em\"/><mo>(</mo><msub><mi>R</mi><mi>L</mi></msub><mo>≈</mo><mn>680</mn><mi> Ω</mi><mo>)</mo></math>"
+            }
+          ]
         }
       ]
     },
     {
       "id": "lab4",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 4: RL טורי ב-AC",
-      "title": "ניסוי 4 — מעגל RL טורי בזרם חילופין",
-      "lead": "דף הנחיות מעבדה (סילבוס 11.9011) — מדידת זרם, זווית פאזור, מתחי רכיבים וסרטוט דיאגרמת פאזורים.",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 4 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 4 — מדריך הכנה ופתרון תיאורטי (מעגל RL טורי ב-AC)",
+      "lead": "חישוב תיאורטי של מעגל RL טורי (U = 5 Vrms, f = 1 kHz, R = 1 kΩ, L = 100 mH) והנחיית חיבור אוסצילוסקופ בטוח.",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
-        },
-        {
-          "label": "ניסוי חובה 4",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "חוברת ניסויים י״ג (PDF)",
-          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
-          "kind": "pdf"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-04-rl-ac.pdf",
+          "primary": true
         }
       ],
       "sections": [
         {
-          "heading": "מהלך הניסוי",
-          "bullets": [
-            "חבר נגד R וסליל L בטור למחולל אותות סינוסואידלי (למשל U = 5V_rms, f = 1kHz).",
-            "מדוד באמצעות משקף תנודות (אוסצילוסקופ) את המתח הכללי U, את U_R (המייצג את מופע הזרם I = U_R / R) ואת הפרש המופע Δt ביניהם.",
-            "חשב את זווית המופע φ = (Δt / T) · 360°, מדוד את |U_L| וודא ש-√(U_R² + U_L²) ≈ U (בהנחת סליל אידאלי; התייחס להתנגדות הסליל r_L).",
-            "סרטט דיאגרמת פאזורים בקנה מידה של U_R, U_L ו-U."
+          "heading": "1. חיבור אוסצילוסקופ ללא קצר אדמות",
+          "text": "חברו תמיד את כל קרוקודילי האדמה לנקודה אחת מתחת לנגד R.",
+          "svg": "\n<svg viewBox=\"0 0 560 132\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"128\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#3f1c66\">חיבור אוסצילוסקופ (CH1 + CH2) עם אדמה משותפת (GND) למדידת זווית פאזה φ</text>\n  <!-- AC Generator -->\n  <circle cx=\"52\" cy=\"70\" r=\"18\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <path d=\"M43 70 c3,-7 6,-7 9,0 c3,7 6,7 9,0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"52\" y=\"102\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1565c0\">AC Gen</text>\n  <!-- Circuit: Z_reactive -> R -> GND -->\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"128\" y=\"27\" width=\"66\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"161\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">L / C</text>\n  <line x1=\"194\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"262\" y1=\"38\" x2=\"262\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"250\" y=\"54\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"234\" y=\"80\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"262\" y1=\"98\" x2=\"262\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"88\" x2=\"52\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"112\" x2=\"368\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Common GND symbol -->\n  <circle cx=\"262\" cy=\"112\" r=\"3.4\" fill=\"#c62828\"/>\n  <text x=\"305\" y=\"124\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#c62828\">אדמה משותפת (GND) לכל הקרוקודילים!</text>\n  <!-- CH1 probe to Gen+ -->\n  <circle cx=\"88\" cy=\"38\" r=\"3.5\" fill=\"#1565c0\"/>\n  <polyline points=\"88,38 88,24 384,24 384,48\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- CH2 probe to R top (in phase with I) -->\n  <circle cx=\"262\" cy=\"44\" r=\"3.5\" fill=\"#14804a\"/>\n  <polyline points=\"262,44 368,44 368,72 384,72\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- Scope box -->\n  <rect x=\"384\" y=\"34\" width=\"158\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#55267d\" stroke-width=\"2\"/>\n  <text x=\"463\" y=\"51\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">CH1: מתח מקור U_in</text>\n  <text x=\"463\" y=\"68\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#14804a\">CH2: מתח על R (בפאזה עם I)</text>\n  <text x=\"463\" y=\"86\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#3f1c66\">φ = 360° · f · Δt</text>\n  <text x=\"463\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#5b4c73\">GND משותף ל-CH1, CH2 ולמחולל</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (f = 1 kHz, U = 5 Vrms)",
+          "formulas": [
+            {
+              "label": "היגב ועכבה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>628.3</mn><mi> Ω</mi><mspace width=\"0.7em\"/><mo>|</mo><mi>Z</mi><mo>|</mo><mo>=</mo><mn>1181</mn><mi> Ω</mi><mspace width=\"0.7em\"/><mi>φ</mi><mo>=</mo><mo>+</mo><mn>32.1</mn><mo>°</mo></math>"
+            },
+            {
+              "label": "זרם ומתחים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>I</mi><mo>=</mo><mn>4.23</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>R</mi></msub><mo>=</mo><mn>4.23</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><mn>2.66</mn><mi> V</mi><mspace width=\"0.7em\"/><mi>Δ</mi><mi>t</mi><mo>≈</mo><mn>89.3</mn><mi> μs</mi></math>"
+            }
           ]
         }
       ]
     },
     {
       "id": "lab7",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 7: RLC מקבילי",
-      "title": "ניסוי 7 — מעגל RLC מקבילי בזרם חילופין",
-      "lead": "דף הנחיות מעבדה (סילבוס 11.9011) — מדידת זרמי ענפים, זוויות פאזור, זרם שקול וסרטוט תרשים פאזורי של זרמים.",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 7 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 7 — מדריך הכנה ופתרון תיאורטי (מעגל RLC מקבילי)",
+      "lead": "חישוב תיאורטי של זרמי הענפים והזרם הראשי במעגל RLC מקבילי (5 Vrms, 1 kHz).",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
-        },
-        {
-          "label": "ניסוי חובה 7",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "חוברת ניסויים י״ג (PDF)",
-          "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
-          "kind": "pdf"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-07-rlc-parallel-ac.pdf",
+          "primary": true
         }
       ],
       "sections": [
         {
-          "heading": "מהלך הניסוי",
-          "bullets": [
-            "חבר במקביל ענף R, ענף L וענף C אל מחולל אותות סינוסואידלי.",
-            "מדוד את הזרם בכל ענף (I_R, I_L, I_C) ואת הזרם השקול I_T (ניתן למדוד דרך נגד חישה קטן r_s = 10Ω בכל ענף).",
-            "חשב את הזרם השקול תאורטית: I_T = √(I_R² + (I_C − I_L)²) והשווה לערך המדוד.",
-            "סרטט תרשים פאזורי של זרמי המעגל כאשר המתח U נמצא על הציר הממשי (זווית 0°)."
+          "heading": "1. בטיחות מדידת זרמי ענפים",
+          "text": "למדידת כל זרם ענף פתחו את הענף וחברו אמפרמטר AC בטור בלבד.",
+          "svg": "\n<svg viewBox=\"0 0 560 124\" style=\"width:100%;max-width:510px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><marker id=\"arrMG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs>\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"120\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"142\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#14804a\">אמפרמטר (A) — חיבור בטור בלבד!</text>\n  <line x1=\"28\" y1=\"66\" x2=\"78\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"98\" cy=\"66\" r=\"17\" fill=\"#eaf8f0\" stroke=\"#14804a\" stroke-width=\"2.4\"/>\n  <text x=\"98\" y=\"71\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#14804a\">A</text>\n  <line x1=\"115\" y1=\"66\" x2=\"156\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"156\" y=\"54\" width=\"58\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"214\" y1=\"66\" x2=\"255\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"36\" y1=\"51\" x2=\"68\" y2=\"51\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#arrMG)\"/>\n  <text x=\"48\" y=\"45\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">I</text>\n  <text x=\"142\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">פותחים את הענף ומחברים אמפרמטר בטור לנגד</text>\n  <line x1=\"280\" y1=\"14\" x2=\"280\" y2=\"110\" stroke=\"#d8cce8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"420\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#1565c0\">וולטמטר (V) — חיבור במקביל בלבד!</text>\n  <line x1=\"315\" y1=\"80\" x2=\"386\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"386\" y=\"68\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"419\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"452\" y1=\"80\" x2=\"525\" y2=\"80\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <circle cx=\"362\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/><circle cx=\"476\" cy=\"80\" r=\"3.2\" fill=\"#1565c0\"/>\n  <polyline points=\"362,80 362,45 403,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <polyline points=\"476,80 476,45 435,45\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <circle cx=\"419\" cy=\"45\" r=\"15.5\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"419\" y=\"50\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#1565c0\">V</text>\n  <text x=\"420\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"#4b3e62\">מחברים את שני פרובי הוולטמטר במקביל ללא ניתוק</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (f = 1 kHz, U = 5 Vrms)",
+          "formulas": [
+            {
+              "label": "זרמי ענפים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mi>R</mi></msub><mo>=</mo><mn>5.00</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mn>7.96</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mn>3.14</mn><mi> mA</mi></math>"
+            },
+            {
+              "label": "זרם ראשי (KCL פאזורי)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><msqrt><msup><mn>5.00</mn><mn>2</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mn>3.14</mn><mo>−</mo><mn>7.96</mn><mo>)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mn>6.94</mn><mi> mA</mi><mspace width=\"0.5em\"/><mo>(</mo><mi>φ</mi><mo>=</mo><mo>−</mo><mn>43.9</mn><mo>°</mo><mo>)</mo></math>"
+            }
           ]
         }
       ]
     },
     {
       "id": "lab9",
-      "group": "labs",
-      "backHash": "#labs",
-      "shortTitle": "ניסוי 9: הדמיית מעגלים",
-      "title": "ניסוי 9 (בחירת המרצה) — הדמיית מעגלי DC ו-AC ב-MultiSim / ElectricLab",
-      "lead": "ניסוי הדמייה מאושר במסגרת 2 ניסויי הבחירה (סילבוס 11.9011 — ניתן לבצע עד שני ניסויים בהדמייה).",
-      "badges": [
+      "badge": "מעבדה 11.9011 · ניסוי 9 (בחירה · Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 9 — מדריך הכנה ופתרון תיאורטי (שיפור גורם הספק cos φ)",
+      "lead": "חישוב קבל התיקון האופטימלי לעומס השראי RL והדגמת ירידת זרם הקו ותופעת תיקון-יתר.",
+      "actions": [
         {
-          "label": "מעבדה 11.9011"
-        },
-        {
-          "label": "ניסוי בחירה 9 · הדמייה",
-          "accent": true
-        }
-      ],
-      "links": [
-        {
-          "label": "ElectricLab 2036 סימולטור",
-          "url": "https://markalex012.github.io/electrolab-he/electriclab2036/index.html",
-          "kind": "lesson"
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-09-pfc-cos-phi.pdf",
+          "primary": true
         }
       ],
       "sections": [
         {
-          "heading": "משימות הניסוי בהדמייה",
-          "bullets": [
-            "בנה בסימולטור גשר וויטסטון לא מאוזן ומדוד את הזרם בענף הגשר; בצע המרת Δ→Y ואמת את התוצאה.",
-            "בנה מעגל RLC טורי והפעל סריקת תדרים (AC Sweep) כדי לאתר את f₀, f₁, f₂ ו-BW ישירות מהגרף.",
-            "השווה את תוצאות ההדמייה לחישוב הידני והגש דוח הכולל צילומי סכמה וגרפים."
+          "heading": "1. חיבור אוסצילוסקופ",
+          "text": "צפו בצמצום הפרש הפאזה φ ככל שמתקרבים ל-C_opt = 71.7 nF (קבל תקני 68 nF).",
+          "svg": "\n<svg viewBox=\"0 0 560 132\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"128\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#3f1c66\">חיבור אוסצילוסקופ (CH1 + CH2) עם אדמה משותפת (GND) למדידת זווית פאזה φ</text>\n  <!-- AC Generator -->\n  <circle cx=\"52\" cy=\"70\" r=\"18\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <path d=\"M43 70 c3,-7 6,-7 9,0 c3,7 6,7 9,0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"52\" y=\"102\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1565c0\">AC Gen</text>\n  <!-- Circuit: Z_reactive -> R -> GND -->\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"128\" y=\"27\" width=\"66\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"161\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">L / C</text>\n  <line x1=\"194\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"262\" y1=\"38\" x2=\"262\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"250\" y=\"54\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"234\" y=\"80\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"262\" y1=\"98\" x2=\"262\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"88\" x2=\"52\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"112\" x2=\"368\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Common GND symbol -->\n  <circle cx=\"262\" cy=\"112\" r=\"3.4\" fill=\"#c62828\"/>\n  <text x=\"305\" y=\"124\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#c62828\">אדמה משותפת (GND) לכל הקרוקודילים!</text>\n  <!-- CH1 probe to Gen+ -->\n  <circle cx=\"88\" cy=\"38\" r=\"3.5\" fill=\"#1565c0\"/>\n  <polyline points=\"88,38 88,24 384,24 384,48\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- CH2 probe to R top (in phase with I) -->\n  <circle cx=\"262\" cy=\"44\" r=\"3.5\" fill=\"#14804a\"/>\n  <polyline points=\"262,44 368,44 368,72 384,72\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- Scope box -->\n  <rect x=\"384\" y=\"34\" width=\"158\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#55267d\" stroke-width=\"2\"/>\n  <text x=\"463\" y=\"51\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">CH1: מתח מקור U_in</text>\n  <text x=\"463\" y=\"68\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#14804a\">CH2: מתח על R (בפאזה עם I)</text>\n  <text x=\"463\" y=\"86\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#3f1c66\">φ = 360° · f · Δt</text>\n  <text x=\"463\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#5b4c73\">GND משותף ל-CH1, CH2 ולמחולל</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (U = 5 Vrms, f = 1 kHz, R = 1 kΩ, L = 100 mH)",
+          "formulas": [
+            {
+              "label": "לפני תיקון (C = 0)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mrow><mi>l</mi><mi>o</mi><mi>a</mi><mi>d</mi></mrow></msub><mo>=</mo><mn>4.23</mn><mi> mA</mi><mspace width=\"0.7em\"/><mi>cos</mi><msub><mi>φ</mi><mn>1</mn></msub><mo>=</mo><mn>0.847</mn><mspace width=\"0.7em\"/><mi>P</mi><mo>=</mo><mn>17.92</mn><mi> mW</mi></math>"
+            },
+            {
+              "label": "קבל אופטימלי ל-cos φ = 1",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>C</mi><mrow><mi>o</mi><mi>p</mi><mi>t</mi></mrow></msub><mo>=</mo><mn>71.7</mn><mi> nF</mi><mspace width=\"0.5em\"/><mo>(</mo><mn>68</mn><mi> nF תקני</mi><mo>)</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mrow><mi>l</mi><mi>i</mi><mi>n</mi><mi>e</mi><mo>,</mo><mi>min</mi></mrow></msub><mo>=</mo><mn>3.59</mn><mi> mA</mi></math>"
+            }
           ]
         }
       ]
@@ -21540,6 +21495,110 @@
                   "בשרטוט מעגל התמורה של שנאי, אל תשכחו לסמן תג (') על רכיבי הצד המשני המשוקפים לצד הראשוני."
                 ]
               }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lab5",
+      "badge": "מעבדה 11.9011 · ניסוי 5 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 5 — מדריך הכנה ופתרון תיאורטי (מעגל RC טורי ב-AC)",
+      "lead": "חישוב תיאורטי של מעגל RC טורי (U = 5 Vrms, f = 1 kHz, R = 1 kΩ, C = 100 nF) כולל תדר הברך f_c.",
+      "actions": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-05-rc-ac.pdf",
+          "primary": true
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. חיבור אוסצילוסקופ",
+          "text": "במעגל קיבולי הזרם (CH2 על R) מקדים את המתח הראשי (CH1).",
+          "svg": "\n<svg viewBox=\"0 0 560 132\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"128\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#3f1c66\">חיבור אוסצילוסקופ (CH1 + CH2) עם אדמה משותפת (GND) למדידת זווית פאזה φ</text>\n  <!-- AC Generator -->\n  <circle cx=\"52\" cy=\"70\" r=\"18\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <path d=\"M43 70 c3,-7 6,-7 9,0 c3,7 6,7 9,0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"52\" y=\"102\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1565c0\">AC Gen</text>\n  <!-- Circuit: Z_reactive -> R -> GND -->\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"128\" y=\"27\" width=\"66\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"161\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">L / C</text>\n  <line x1=\"194\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"262\" y1=\"38\" x2=\"262\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"250\" y=\"54\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"234\" y=\"80\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"262\" y1=\"98\" x2=\"262\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"88\" x2=\"52\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"112\" x2=\"368\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Common GND symbol -->\n  <circle cx=\"262\" cy=\"112\" r=\"3.4\" fill=\"#c62828\"/>\n  <text x=\"305\" y=\"124\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#c62828\">אדמה משותפת (GND) לכל הקרוקודילים!</text>\n  <!-- CH1 probe to Gen+ -->\n  <circle cx=\"88\" cy=\"38\" r=\"3.5\" fill=\"#1565c0\"/>\n  <polyline points=\"88,38 88,24 384,24 384,48\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- CH2 probe to R top (in phase with I) -->\n  <circle cx=\"262\" cy=\"44\" r=\"3.5\" fill=\"#14804a\"/>\n  <polyline points=\"262,44 368,44 368,72 384,72\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- Scope box -->\n  <rect x=\"384\" y=\"34\" width=\"158\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#55267d\" stroke-width=\"2\"/>\n  <text x=\"463\" y=\"51\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">CH1: מתח מקור U_in</text>\n  <text x=\"463\" y=\"68\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#14804a\">CH2: מתח על R (בפאזה עם I)</text>\n  <text x=\"463\" y=\"86\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#3f1c66\">φ = 360° · f · Δt</text>\n  <text x=\"463\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#5b4c73\">GND משותף ל-CH1, CH2 ולמחולל</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (f = 1 kHz, U = 5 Vrms)",
+          "formulas": [
+            {
+              "label": "היגב ועכבה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>X</mi><mi>C</mi></msub><mo>=</mo><mn>1591.5</mn><mi> Ω</mi><mspace width=\"0.7em\"/><mo>|</mo><mi>Z</mi><mo>|</mo><mo>=</mo><mn>1880</mn><mi> Ω</mi><mspace width=\"0.7em\"/><mi>φ</mi><mo>=</mo><mo>−</mo><mn>57.9</mn><mo>°</mo></math>"
+            },
+            {
+              "label": "זרם, מתחים ותדר ברך",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>I</mi><mo>=</mo><mn>2.66</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>R</mi></msub><mo>=</mo><mn>2.66</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><mn>4.23</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>f</mi><mi>c</mi></msub><mo>=</mo><mn>1592</mn><mi> Hz</mi></math>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lab6",
+      "badge": "מעבדה 11.9011 · ניסוי 6 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 6 — מדריך הכנה ופתרון תיאורטי (מעגל RLC טורי ב-AC)",
+      "lead": "חישוב תיאורטי של מעגל RLC טורי ב-1 kHz, בתדר התהודה 1.59 kHz וב-2.5 kHz.",
+      "actions": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-06-rlc-ac.pdf",
+          "primary": true
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. חיבור אוסצילוסקופ",
+          "text": "מדדו את U_L ו-U_C ב-DMM צף, ואת זווית הפאזה φ באוסצילוסקופ (CH1 מקור, CH2 מעל R).",
+          "svg": "\n<svg viewBox=\"0 0 560 132\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"128\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#3f1c66\">חיבור אוסצילוסקופ (CH1 + CH2) עם אדמה משותפת (GND) למדידת זווית פאזה φ</text>\n  <!-- AC Generator -->\n  <circle cx=\"52\" cy=\"70\" r=\"18\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <path d=\"M43 70 c3,-7 6,-7 9,0 c3,7 6,7 9,0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"52\" y=\"102\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1565c0\">AC Gen</text>\n  <!-- Circuit: Z_reactive -> R -> GND -->\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"128\" y=\"27\" width=\"66\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"161\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">L / C</text>\n  <line x1=\"194\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"262\" y1=\"38\" x2=\"262\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"250\" y=\"54\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"234\" y=\"80\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"262\" y1=\"98\" x2=\"262\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"88\" x2=\"52\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"112\" x2=\"368\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Common GND symbol -->\n  <circle cx=\"262\" cy=\"112\" r=\"3.4\" fill=\"#c62828\"/>\n  <text x=\"305\" y=\"124\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#c62828\">אדמה משותפת (GND) לכל הקרוקודילים!</text>\n  <!-- CH1 probe to Gen+ -->\n  <circle cx=\"88\" cy=\"38\" r=\"3.5\" fill=\"#1565c0\"/>\n  <polyline points=\"88,38 88,24 384,24 384,48\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- CH2 probe to R top (in phase with I) -->\n  <circle cx=\"262\" cy=\"44\" r=\"3.5\" fill=\"#14804a\"/>\n  <polyline points=\"262,44 368,44 368,72 384,72\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- Scope box -->\n  <rect x=\"384\" y=\"34\" width=\"158\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#55267d\" stroke-width=\"2\"/>\n  <text x=\"463\" y=\"51\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">CH1: מתח מקור U_in</text>\n  <text x=\"463\" y=\"68\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#14804a\">CH2: מתח על R (בפאזה עם I)</text>\n  <text x=\"463\" y=\"86\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#3f1c66\">φ = 360° · f · Δt</text>\n  <text x=\"463\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#5b4c73\">GND משותף ל-CH1, CH2 ולמחולל</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (f = 1 kHz, U = 5 Vrms)",
+          "formulas": [
+            {
+              "label": "עכבה ופאזה",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>Z</mi><mo>=</mo><mn>1000</mn><mo>−</mo><mi>j</mi><mn>963.2</mn><mi> Ω</mi><mo>=</mo><mn>1388.5</mn><mo>∠</mo><mo>−</mo><mn>43.9</mn><mo>°</mo></math>"
+            },
+            {
+              "label": "זרם ומתחים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>I</mi><mo>=</mo><mn>3.60</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>R</mi></msub><mo>=</mo><mn>3.60</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><mn>2.26</mn><mi> V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><mn>5.73</mn><mi> V</mi></math>"
+            }
+          ],
+          "note": "שימו לב: כבר ב-1 kHz מתח הקבל (5.73 V) גדול ממתח המקור (5 V) בזכות הקיזוז ההפוך עם U_L!"
+        }
+      ]
+    },
+    {
+      "id": "lab8",
+      "badge": "מעבדה 11.9011 · ניסוי 8 (Hardware: Multisim + Breadboard)",
+      "title": "ניסוי 8 — מדריך הכנה ופתרון תיאורטי (מעגל תהודה טורי)",
+      "lead": "חישוב תיאורטי מלא של תדר התהודה, גורם הטיב Q, הגברת המתח, רוחב הפס ותדרי חצי ההספק.",
+      "actions": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/electricity/lab-08-resonance-series.pdf",
+          "primary": true
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. איתור התהודה באוסצילוסקופ",
+          "text": "בתהודה CH1 ו-CH2 נפגשים בדיוק באותה פאזה (φ = 0°) ו-U_R מגיע לשיאו!",
+          "svg": "\n<svg viewBox=\"0 0 560 132\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:5px auto;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"2\" y=\"2\" width=\"556\" height=\"128\" rx=\"10\" fill=\"#fbfaff\" stroke=\"#d8cce8\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"19\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#3f1c66\">חיבור אוסצילוסקופ (CH1 + CH2) עם אדמה משותפת (GND) למדידת זווית פאזה φ</text>\n  <!-- AC Generator -->\n  <circle cx=\"52\" cy=\"70\" r=\"18\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <path d=\"M43 70 c3,-7 6,-7 9,0 c3,7 6,7 9,0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"52\" y=\"102\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1565c0\">AC Gen</text>\n  <!-- Circuit: Z_reactive -> R -> GND -->\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"128\" y=\"27\" width=\"66\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"161\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">L / C</text>\n  <line x1=\"194\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"262\" y1=\"38\" x2=\"262\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <rect x=\"250\" y=\"54\" width=\"24\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <text x=\"234\" y=\"80\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R</text>\n  <line x1=\"262\" y1=\"98\" x2=\"262\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"88\" x2=\"52\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <line x1=\"52\" y1=\"112\" x2=\"368\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.2\"/>\n  <!-- Common GND symbol -->\n  <circle cx=\"262\" cy=\"112\" r=\"3.4\" fill=\"#c62828\"/>\n  <text x=\"305\" y=\"124\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#c62828\">אדמה משותפת (GND) לכל הקרוקודילים!</text>\n  <!-- CH1 probe to Gen+ -->\n  <circle cx=\"88\" cy=\"38\" r=\"3.5\" fill=\"#1565c0\"/>\n  <polyline points=\"88,38 88,24 384,24 384,48\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- CH2 probe to R top (in phase with I) -->\n  <circle cx=\"262\" cy=\"44\" r=\"3.5\" fill=\"#14804a\"/>\n  <polyline points=\"262,44 368,44 368,72 384,72\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <!-- Scope box -->\n  <rect x=\"384\" y=\"34\" width=\"158\" height=\"72\" rx=\"8\" fill=\"#ffffff\" stroke=\"#55267d\" stroke-width=\"2\"/>\n  <text x=\"463\" y=\"51\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">CH1: מתח מקור U_in</text>\n  <text x=\"463\" y=\"68\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#14804a\">CH2: מתח על R (בפאזה עם I)</text>\n  <text x=\"463\" y=\"86\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#3f1c66\">φ = 360° · f · Δt</text>\n  <text x=\"463\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#5b4c73\">GND משותף ל-CH1, CH2 ולמחולל</text>\n</svg>\n"
+        },
+        {
+          "heading": "2. ערכים צפויים (R = 100 Ω, L = 10 mH, C = 100 nF, U = 5 Vrms)",
+          "formulas": [
+            {
+              "label": "תדר תהודה וגורם טיב",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>f</mi><mn>0</mn></msub><mo>=</mo><mn>5033</mn><mi> Hz</mi><mspace width=\"0.7em\"/><msub><mi>X</mi><mn>0</mn></msub><mo>=</mo><mn>316.2</mn><mi> Ω</mi><mspace width=\"0.7em\"/><mi>Q</mi><mo>=</mo><mn>3.16</mn></math>"
+            },
+            {
+              "label": "זרם והגברת מתחים",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>I</mi><mn>0</mn></msub><mo>=</mo><mn>50.0</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mrow><mi>L</mi><mn>0</mn></mrow></msub><mo>=</mo><msub><mi>U</mi><mrow><mi>C</mi><mn>0</mn></mrow></msub><mo>=</mo><mn>15.81</mn><mi> V</mi></math>"
+            },
+            {
+              "label": "רוחב פס ותדרי חצי הספק",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>B</mi><mi>W</mi><mo>=</mo><mn>1592</mn><mi> Hz</mi><mspace width=\"0.7em\"/><msub><mi>f</mi><mn>1</mn></msub><mo>≈</mo><mn>4299</mn><mi> Hz</mi><mspace width=\"0.7em\"/><msub><mi>f</mi><mn>2</mn></msub><mo>≈</mo><mn>5891</mn><mi> Hz</mi></math>"
             }
           ]
         }
