@@ -248,8 +248,33 @@
 .topic-head-title {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   min-width: 0;
+}
+
+.topic-icon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(150deg, #f5eeff, #eae0fa);
+  border: 1px solid #d9c6f0;
+  color: #55267d;
+}
+
+.topic-icon svg {
+  width: 19px;
+  height: 19px;
+  display: block;
+}
+
+.topic-card.track-electrical .topic-icon {
+  background: linear-gradient(150deg, #e8f6f9, #d7edf2);
+  border-color: #a9d3dc;
+  color: #145968;
 }
 
 .topic-chevron {

@@ -15,6 +15,25 @@
     lab: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/></svg>'
   };
 
+  const CHAPTER_ICONS = {
+    0: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H12L11 22L19.5 10.5H12L13 2Z"/></svg>',
+    1: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h6M16 12h6"/><path d="M8 6v12"/><path d="M12 9v6" stroke-width="2.6"/><path d="M16 6v12"/><path d="M4.5 8.5h2M5.5 7.5v2"/></svg>',
+    2: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l1.5-4 3 8 3-8 3 8 1.5-4H22"/></svg>',
+    3: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="19" r="2.2"/><path d="M6.8 10.5L10.5 6.8M13.5 6.8l3.7 3.7M6.8 13.5l3.7 3.7M13.5 17.2l3.7-3.7M7.2 12h9.6"/></svg>',
+    4: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h7.5M14.5 12H22"/><path d="M9.5 5v14M14.5 5v14"/><path d="M4.5 8h2M5.5 7v2M17.5 8h2"/></svg>',
+    5: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14h2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0H22"/><path d="M5 7h14M16 4.5L19 7l-3 2.5"/></svg>',
+    6: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M5 20V4"/><path d="M5 19L17 7"/><path d="M12.5 7H17v4.5"/><path d="M9.5 19a4.5 4.5 0 0 0-1.3-3.2"/></svg>',
+    7: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6.5 12c1.4-4 4.1-4 5.5 0s4.1 4 5.5 0"/></svg>',
+    8: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16V6L4 19Z"/><path d="M16.5 19v-3.5H20"/><path d="M8.5 19a4.5 4.5 0 0 0-1.1-2.9"/></svg>',
+    9: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18"/><path d="M4 18c4 0 5.5-13 8-13s4 13 8 13"/><path d="M12 5v14" stroke-dasharray="2 2.5"/></svg>',
+    10: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l3.8-3.8"/><circle cx="12" cy="13" r="1.2" fill="currentColor"/><path d="M8 10.5a5 5 0 0 1 8 0"/></svg>',
+    11: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M4 19V5"/><path d="M4 19C6.5 9.5 11.5 7 20 6.8"/><path d="M4 6.8h16" stroke-dasharray="2.5 2.5"/></svg>',
+    12: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h6M15 8h6"/><circle cx="9.5" cy="8" r="1.3"/><circle cx="14.5" cy="8" r="1.3"/><path d="M3 16h18"/><circle cx="12" cy="16" r="1.6" fill="currentColor"/></svg>',
+    13: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H4v16h3M17 4h3v16h-3"/><circle cx="9.5" cy="9" r="1.2" fill="currentColor"/><circle cx="14.5" cy="9" r="1.2" fill="currentColor"/><circle cx="9.5" cy="15" r="1.2" fill="currentColor"/><circle cx="14.5" cy="15" r="1.2" fill="currentColor"/></svg>',
+    14: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.4" fill="currentColor"/><path d="M12 12V3.5M9.8 5.8L12 3.5l2.2 2.3"/><path d="M12 12l7.2 4.5M19.4 13.7l-.2 2.8-2.8-.2"/><path d="M12 12l-7.2 4.5M4.6 13.7l.2 2.8 2.8-.2"/></svg>',
+    15: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="11" height="14" rx="2"/><path d="M2.5 8.5h4M2.5 15.5h4M17.5 8.5h4M17.5 15.5h4"/><path d="M9.5 12h5M12.5 10l2 2-2 2"/></svg>'
+  };
+
   const el = (tag, props = {}, children = []) => {
     const node = document.createElement(tag);
     for (const [k, v] of Object.entries(props)) {
@@ -316,10 +335,13 @@
           ch.track ? "track-electrical" : ""
         ].filter(Boolean).join(" ");
 
+        const chIconSvg = CHAPTER_ICONS[ch.icon !== undefined ? ch.icon : ch.number] || CHAPTER_ICONS[0];
+
         return el("details", { className: cardCls }, [
           el("summary", { className: "topic-card-head" }, [
             el("span", { className: "topic-head-title" }, [
               el("span", { className: "topic-chevron", "aria-hidden": "true" }, "⌄"),
+              el("span", { className: "topic-icon", innerHTML: chIconSvg }),
               el("h3", {}, `${ch.number}. ${ch.title}`)
             ]),
             badges.length ? el("div", { className: "topic-badges" }, badges) : null
