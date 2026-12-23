@@ -569,8 +569,9 @@
           "url": "lesson.html?id=ch11"
         },
         {
-          "label": "מצגת (PDF)",
-          "kind": "pdf"
+          "kind": "pdf",
+          "label": "מצגת Gamma: תופעות מעבר RC/RL (15 שקפים)",
+          "url": "https://gamma.app/docs/112tuw956qr4177"
         },
         {
           "label": "סרטוני הסבר (7)",
