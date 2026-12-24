@@ -44,11 +44,11 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   padding: 4px;
 }
 .hero {
-  min-height: clamp(158px, 13vw, 224px);
+  min-height: clamp(128px, 10.6vw, 184px);
   border-radius: 14px;
 }
-.hero-copy { max-width: 48%; padding: 10px 14px; }
-.hero h1 { font-size: clamp(29px, 3.6vw, 61px); line-height: 1.06; }
+.hero-copy { max-width: 48%; padding: 8px 14px; }
+.hero h1 { font-size: clamp(26px, 3.2vw, 52px); line-height: 1.06; }
 .catalog { margin-top: 8px; gap: 8px; }
 .group { border-radius: 18px; }
 .group h2 { padding: 4px 3px; line-height: 1.25; font-size: clamp(19px, 2.05vw, 33px); }
@@ -93,7 +93,55 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 @media (max-width: 740px) {
   .layout { grid-template-columns: 1fr; padding: 6px; }
   .layout > aside { min-height: 0; }
+  .hero { min-height: 148px; }
   .hero-copy { max-width: 60%; }
+  .sidebar-toggle { display: none; }
+}
+
+/* Collapsible Sidebar (DF-001 desktop toggle) */
+.sidebar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.sidebar-head .brand {
+  flex: 1;
+  padding: 6px 0 8px;
+}
+.sidebar-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #f6effd;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  flex: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+.sidebar-toggle:hover {
+  background: #eadcf8;
+  border-color: var(--purple);
+}
+.sidebar-toggle:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 2px;
+}
+.layout.sidebar-collapsed {
+  grid-template-columns: minmax(0, 1fr) 46px;
+}
+.layout.sidebar-collapsed > aside {
+  padding: 6px 4px;
+  justify-items: center;
+}
+.layout.sidebar-collapsed > aside > :not(.sidebar-head),
+.layout.sidebar-collapsed .sidebar-head .brand {
+  display: none;
 }
 
 .tile:has(img.ready) { aspect-ratio: 2.62; }

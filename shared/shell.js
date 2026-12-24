@@ -11,7 +11,10 @@
     const parts = [];
 
     parts.push(
-      `<a class="brand" dir="ltr" href="${base}"><img src="${base}${s.brandIcon}" alt="" width="48" height="48">${s.brandTitle}</a>`
+      `<div class="sidebar-head">` +
+      `<a class="brand" dir="ltr" href="${base}"><img src="${base}${s.brandIcon}" alt="" width="48" height="48">${s.brandTitle}</a>` +
+      `<button type="button" class="sidebar-toggle" aria-label="כווץ או הרחב תפריט צד" title="כווץ / הרחב תפריט צד">»</button>` +
+      `</div>`
     );
     parts.push(
       `<a class="featured" href="${s.featured.href}"><i aria-hidden="true">${s.featured.icon}</i><strong dir="ltr">${s.featured.title}</strong><span>${s.featured.subtitle}</span></a>`
@@ -38,6 +41,27 @@
 
     parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi>PayPal</bdi></span>`);
     aside.innerHTML = parts.join("");
+
+    const layout = aside.closest(".layout");
+    const toggleBtn = aside.querySelector(".sidebar-toggle");
+    if (layout && toggleBtn) {
+      const STORAGE_KEY = "elecstudy_sidebar_collapsed";
+      const applyState = (collapsed) => {
+        layout.classList.toggle("sidebar-collapsed", collapsed);
+        toggleBtn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+        toggleBtn.textContent = collapsed ? "«" : "»";
+      };
+      try {
+        applyState(localStorage.getItem(STORAGE_KEY) === "1");
+      } catch (_) {
+        applyState(false);
+      }
+      toggleBtn.addEventListener("click", () => {
+        const next = !layout.classList.contains("sidebar-collapsed");
+        applyState(next);
+        try { localStorage.setItem(STORAGE_KEY, next ? "1" : "0"); } catch (_) {}
+      });
+    }
   }
 
   function renderFooter() {

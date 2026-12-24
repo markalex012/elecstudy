@@ -249,6 +249,38 @@
     }
   });
 
+  const searchInput = el("input", {
+    type: "search",
+    className: "course-search-input",
+    placeholder: "חיפוש מהיר בפרקים, מעבדות, נוסחאות ובחינות…",
+    "aria-label": "חיפוש בתוכן הקורס"
+  });
+  const searchStatus = el("span", { className: "course-search-status", "aria-live": "polite" });
+
+  const applySearch = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    const activePanel = panelsWrap.querySelector('[role="tabpanel"]:not([hidden])');
+    if (!activePanel) return;
+    const cards = Array.from(activePanel.querySelectorAll(".topic-card, .exam-card, .formula-card, .doc-link"));
+    if (!q) {
+      cards.forEach((c) => { c.style.display = ""; });
+      searchStatus.textContent = "";
+      return;
+    }
+    let shown = 0;
+    cards.forEach((c) => {
+      const hit = c.textContent.toLowerCase().includes(q);
+      c.style.display = hit ? "" : "none";
+      if (hit) shown += 1;
+    });
+    searchStatus.textContent = shown ? `נמצאו ${shown} התאמות` : "לא נמצאו התאמות בלשונית זו";
+  };
+  searchInput.addEventListener("input", applySearch);
+
+  const hasPending = (course.chapters || []).some((ch) =>
+    (ch.items || []).some((it) => !it.url)
+  );
+
   const courseBar = el("section", { className: "course-bar", "aria-label": course.title }, [
     el("div", { className: "course-bar-top" }, [
       el("nav", { className: "breadcrumbs", "aria-label": "מיקום באתר" }, [
@@ -265,7 +297,7 @@
           ...(course.meta || []).map((m) =>
             el("span", { className: `meta-pill${m.accent ? " accent" : ""}` }, m.label)
           ),
-          el("span", { className: "legend-pending" }, "חסר / להשלמה")
+          hasPending ? el("span", { className: "legend-pending" }, "חסר / להשלמה") : null
         ]
       )
     ]),
@@ -273,8 +305,14 @@
       el("h2", {}, course.title),
       course.subtitle ? el("p", { className: "course-subtitle" }, course.subtitle) : null
     ]),
+    course.heroSummary ? el("p", { className: "course-summary" }, course.heroSummary) : null,
+    el("div", { className: "course-search-row" }, [searchInput, searchStatus]),
     tablist
   ]);
+
+  tablist.addEventListener("click", () => {
+    if (searchInput.value.trim()) applySearch();
+  });
 
   root.replaceChildren(courseBar, panelsWrap);
 

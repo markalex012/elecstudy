@@ -30,9 +30,9 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  font-size: 0.86rem;
-  font-weight: 650;
-  color: #5b3180;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #441d66;
 }
 
 .breadcrumbs a {
@@ -89,9 +89,51 @@
 
 .course-subtitle {
   margin: 0;
-  font-size: 0.92rem;
-  color: #4f2a70;
-  font-weight: 550;
+  font-size: 0.94rem;
+  color: #3a1959;
+  font-weight: 600;
+}
+
+.course-summary {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: #2f1448;
+  line-height: 1.45;
+}
+
+.course-search-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.course-search-input {
+  flex: 1 1 240px;
+  max-width: 420px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid #c3ace0;
+  background: #faf7fe;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.course-search-input::placeholder {
+  color: #5a3a78;
+}
+
+.course-search-input:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 1px;
+  background: #ffffff;
+}
+
+.course-search-status {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #441d66;
 }
 
 /* Section Filter Tabs (single row, scrollable on mobile) */
@@ -118,7 +160,7 @@
   border-radius: 10px;
   border: 1px solid transparent;
   background: transparent;
-  color: #4f2b70;
+  color: #3a1a59;
   font: inherit;
   font-size: 0.94rem;
   font-weight: 750;
@@ -158,10 +200,10 @@
   height: 20px;
   padding: 0 6px;
   border-radius: 999px;
-  background: #e6d8f5;
-  color: var(--ink);
-  font-size: 0.76rem;
-  font-weight: 800;
+  background: #dcc8f2;
+  color: #260c42;
+  font-size: 0.78rem;
+  font-weight: 850;
 }
 
 .tablist [role="tab"][aria-selected="true"] .tab-count {
