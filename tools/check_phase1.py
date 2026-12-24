@@ -29,18 +29,18 @@ for rel in HTML_FILES:
     if "shared/site-config.js" not in txt or "shared/shell.js" not in txt:
         errors.append(f"{rel}: missing shared shell scripts")
 
-# 2. Homepage local tiles & Electricity link
+# 2. Homepage DF-001 catalog: ONLY Electricity link active, zero old elecstudy.org links
 home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 if "elecstudy.org/wp-content/" in home:
     errors.append("index.html: still hotlinks elecstudy.org/wp-content/")
-if 'href="courses/electricity/#chapters"' not in home:
-    errors.append("index.html: Electricity tile does not point to courses/electricity/#chapters")
-tiles = re.findall(r'src="(assets/tiles/[^"]+)"', home)
-if len(tiles) != 22:
-    errors.append(f"index.html: expected 22 local tiles, found {len(tiles)}")
-for t in tiles:
-    if not os.path.exists(os.path.join(ROOT, t)):
-        errors.append(f"index.html: missing local tile file {t}")
+catalog_match = re.search(r'<nav[^>]+id="catalog"[^>]*>(.*?)</nav>', home, re.S)
+if not catalog_match:
+    errors.append("index.html: missing #catalog nav")
+else:
+    cat_links = re.findall(r'<a[^>]+href="([^"]+)"', catalog_match.group(1))
+    if cat_links != ["courses/electricity/#chapters"]:
+        errors.append(f"index.html: #catalog must have ONLY courses/electricity/#chapters link, found {cat_links}")
+tiles = []
 
 # 3. Electricity course.json button cleanup
 cjson = json.load(open(os.path.join(ROOT, "courses/electricity/course.json"), encoding="utf-8"))
