@@ -400,6 +400,16 @@
           "label": "סרטוני הסבר (4)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid6"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מספרים מרוכבים ופאזורים",
+          "url": "../../materials/electricity/practice/ch06-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מספרים מרוכבים ופאזורים",
+          "url": "lesson.html?pack=ch06-solutions&id=sol06"
         }
       ],
       "subtopics": [
@@ -434,6 +444,26 @@
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid7"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול גלים מחזוריים, ממוצע ויעיל (RMS)",
+          "url": "../../materials/electricity/practice/ch07-waveforms-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים גלים מחזוריים ו-RMS",
+          "url": "lesson.html?pack=ch07-waveforms-solutions&id=sol07-wav"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מעגלי RL, RC ו-RLC",
+          "url": "../../materials/electricity/practice/ch07-rlc-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מעגלי RL, RC ו-RLC",
+          "url": "lesson.html?pack=ch07-rlc-solutions&id=sol07-rlc"
         }
       ],
       "subtopics": [
@@ -474,6 +504,16 @@
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid8"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול הספקים P, Q, S ושיפור גורם הספק",
+          "url": "../../materials/electricity/practice/ch08-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים הספקים ושיפור גורם הספק",
+          "url": "lesson.html?pack=ch08-solutions&id=sol08"
         }
       ],
       "subtopics": [
@@ -509,6 +549,16 @@
           "kind": "video",
           "full": true,
           "url": "lesson.html?pack=videos-electricity&id=vid9"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מעגלי תהודה טורית ומקבילית",
+          "url": "../../materials/electricity/practice/ch09-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מעגלי תהודה",
+          "url": "lesson.html?pack=ch09-solutions&id=sol09"
         }
       ],
       "subtopics": [
@@ -638,6 +688,16 @@
           "label": "סרטוני הסבר (7)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid13"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול משפטי רשת בזרם חילופין (AC)",
+          "url": "../../materials/electricity/practice/ch13-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים משפטי רשת ב-AC",
+          "url": "lesson.html?pack=ch13-solutions&id=sol13"
         }
       ],
       "subtopics": [
