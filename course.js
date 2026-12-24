@@ -403,7 +403,7 @@
       data.labsLead || data.labsBooklet
         ? el("section", { className: "section-card" }, [
             el("div", { className: "section-card-head" }, [
-              el("h3", {}, "מעבדה במבוא להנדסת חשמל (11.9011)"),
+              el("h3", {}, data.labsTitle || "מעבדה במבוא להנדסת חשמל (11.9011)"),
               data.labsBooklet
                 ? makeTileBtn({ label: data.labsBooklet.label, url: data.labsBooklet.url, kind: "pdf" })
                 : null

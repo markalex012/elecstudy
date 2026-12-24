@@ -26,6 +26,15 @@
     },
     groups: [
       {
+        title: "מגמות לימוד",
+        icon: "🎓",
+        links: [
+          { label: "הנדסת אלקטרוניקה ומחשבים", href: "./" },
+          { label: "הנדסת חשמל (בקרוב)", href: "#electrical-track" },
+          { label: "הנדסת מכטרוניקה (בקרוב)", href: "#mechatronics-track" }
+        ]
+      },
+      {
         title: "קורסי AI",
         icon: "AI",
         links: [

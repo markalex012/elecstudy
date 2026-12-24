@@ -1,15 +1,18 @@
 {
   "slug": "analog",
   "title": "אלקטרוניקה תקבילית",
-  "subtitle": "אלקטרוניקה תקבילית א׳ (11.9003 י״ג · 96 שעות) + השלמות תקבילית מאלקטרוניקה ב׳ (33.9012 י״ד · מגמת חשמל)",
-  "heroSummary": "קורס יסוד באלקטרוניקה תקבילית (11.9003 י״ג + 33.9012): דיודות וזנר, טרנזיסטורי BJT, JFET ו-MOSFET, מגברי שרת ומגברי מכשור, תיריסטורים, בקרת הספק וספקי כוח מיוצבים — כולל בחינות גמר 711001 ופתרונות מלאים.",
+  "subtitle": "אלקטרוניקה תקבילית א׳ (סמל 11.9003 · כיתה י״ג · 96 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
+  "heroSummary": "קורס יסוד באלקטרוניקה תקבילית (11.9003 י״ג): דיודות וזנר, טרנזיסטורי BJT, JFET ו-MOSFET, מגברי שרת ומגברי מכשור, תיריסטורים, בקרת הספק וספקי כוח מיוצבים — כולל 7 מעבדות 11.9007, בחינות גמר 711001 ופתרונות מלאים.",
   "groupName": "נושאים בסיסיים",
   "meta": [
     {
-      "label": "י״ג — 11.9003 (96 שעות)"
+      "label": "כיתה י״ג"
     },
     {
-      "label": "מגמת חשמל — 33.9012"
+      "label": "סמל 11.9003 · 96 שעות"
+    },
+    {
+      "label": "מעבדה 11.9007"
     },
     {
       "label": "שאלון 711001",
@@ -20,11 +23,6 @@
     {
       "label": "תכנית לימודים — אלקטרוניקה תקבילית א׳ (11.9003 י״ג, PDF)",
       "url": "../../materials/analog/docs/TakbilitA_11.9003.pdf",
-      "primary": true
-    },
-    {
-      "label": "תכנית לימודים — אלקטרוניקה ב׳ (33.9012 י״ד — מגמת חשמל, PDF)",
-      "url": "../../materials/analog/docs/ElectrB_33.9012.pdf",
       "primary": true
     },
     {
@@ -48,6 +46,11 @@
       "hours": 8,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — מבוא למוליכים למחצה",
@@ -79,6 +82,11 @@
       "hours": 18,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M4 12h5M9 8v8M9 10l6-4v-2M9 14l6 4v2M13 17l2 1-1-2\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch2"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — טרנזיסטור דו-נושאי (BJT) — מבוא",
@@ -113,6 +121,11 @@
       "hours": 15,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15h5V7M11 6v3M11 10.5v3M11 15v3M11 7.5h6V3M11 16.5h6V21M11 12h6v4.5\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — טרנזיסטור JFET אפיק N",
@@ -150,6 +163,11 @@
       "hours": 20,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4l14 8-14 8V4zM2 9h3M2 15h3M19 12h3M7 9h2M7 15h2M8 14v2\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — תכונות מגבר שרת אידיאלי",
@@ -192,6 +210,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10M16 15l3 4h2\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch5"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — תיריסטורים: SCR, TRIAC ו-DIAC",
           "url": "../../materials/analog/presentations/ch05.pdf"
@@ -211,6 +234,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 15h4l2-8c2 0 4 3 4 8h4l2-8c2 0 4 3 4 8\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — בקרת הספק במעגלי AC ו-DC",
           "url": "../../materials/analog/presentations/ch06.pdf"
@@ -229,6 +257,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.5\"/><path d=\"M6 12h3M15 12h3M16.5 10.5v3M7 9c1.5-2 3-2 4.5 0\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — ספק כוח מיוצב",
           "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
@@ -240,28 +273,6 @@
         "7.3 מיישר חד-דרכי ומיישר דו-דרכי (גשר דיודות) ומסנן קיבולי (גליות ומתח ממוצע).",
         "7.4 מקדמי יציבות (dVo/dVi, dVo/dIi) ומעגלי ייצוב עם דיודת זנר.",
         "7.5 מייצב מתח משתנה (זנר, מגבר שרת, טרנזיסטור והגבלת זרם) ומייצבים ממשפחת 78XX."
-      ]
-    },
-    {
-      "number": 8,
-      "title": "יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
-      "hours": 24,
-      "track": "electrical",
-      "trackLabel": "מגמת חשמל · 33.9012",
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/></svg>",
-      "items": [
-        {
-          "kind": "pdf",
-          "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
-          "url": "../../materials/analog/presentations/ch13.pdf"
-        }
-      ],
-      "subtopics": [
-        "8.1 מגבר סוכם (אינטגרטור) ומגבר גוזר — תגובה לסינוס ולגל ריבועי.",
-        "8.2 גלאי שיא, מיישר חד-דרכי מדויק ומיישר דו-דרכי מדויק.",
-        "8.3 מגבר לוגריתמי ואנטי-לוגריתמי (מכפל ומחלק אנלוגי) ומד-טמפרטורה.",
-        "8.4 ממירי עכבה (מדמה סליל/קבל) ומגברי שרת לתדרים גבוהים.",
-        "8.5 מסננים אקטיביים (LPF, HPF), מסנן Butterworth ומימוש Sallen-Key (VCVS)."
       ]
     }
   ],
@@ -320,5 +331,153 @@
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
       }
     ]
-  }
+  },
+  "labsTitle": "מעבדת אלקטרוניקה תקבילית א׳ (סמל 11.9007)",
+  "labsLead": "7 ניסויי חומרה רשמיים לפי סילבוס 11.9007 (סוג 1 — Hardware): כל ניסוי כולל הדמיה ב-Multisim + הרכבה מעשית על מטריצה (Breadboard), שרטוטי חיבור אוסצילוסקופ/מכשירי מדידה, לפחות 6 מדידות וטבלת השוואת שגיאות (Δ / ε%).",
+  "labsBooklet": {
+    "label": "סילבוס מעבדה 11.9007 (PDF)",
+    "url": "../../materials/analog/docs/Lab_Electr_11.9007.pdf"
+  },
+  "labs": [
+    {
+      "title": "ניסוי 1 — מאפייני דיודת צומת, דיודת זנר ומיישר חד-דרכי",
+      "chapterRef": "פרק 1",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-01-diodes-zener.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab1"
+        }
+      ],
+      "tasks": [
+        "סרטוט אופיין זרם–מתח של דיודת צומת (1N4148/1N4007) ודיודת זנר (5.1V) וחישוב V_DON, R_DC ו-r_d.",
+        "הצגת אופיין I-V באוסצילוסקופ (מצב X-Y), מימוש מיישר חד-דרכי ובדיקת השפעת התדר (100Hz–50kHz)."
+      ]
+    },
+    {
+      "title": "ניסוי 2 — טרנזיסטור BJT (2N2222) ב-DC ובמגבר פולט משותף (CE)",
+      "chapterRef": "פרק 2",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-02-bjt-ce.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab2"
+        }
+      ],
+      "tasks": [
+        "מדידת נקודת עבודה ויציבות תרמית/החלפת טרנזיסטור עם ובלי נגד פולט R_E.",
+        "מדידת הגבר מתח A_v, הגבר זרם A_i, הפרש מופע (180°), השפעת C_E ו-R_C ועקום היענות תדר (f_L, f_H)."
+      ]
+    },
+    {
+      "title": "ניסוי 3 — טרנזיסטור תוצא-שדה (JFET 2N5457 / MOSFET 2N7000) ב-DC ובמגבר CS",
+      "chapterRef": "פרק 3",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-03-fet-cs.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
+        }
+      ],
+      "tasks": [
+        "מדידת פרמטרי I_DSS ו-V_P, קביעת נקודת העבודה (Q-Point) ובדיקת השפעת R_D על V_DS ו-I_D.",
+        "מדידת הגבר מתח A_v במגבר מקור משותף (CS) עם/בלי C_S, הפרש מופע (180°) ועקום היענות תדר."
+      ]
+    },
+    {
+      "title": "ניסוי 4 — מגבר שרת מהפך (LM358/TL081) עם ספק יחיד (+12V)",
+      "chapterRef": "פרק 4",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-04-opamp-single-supply.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab4"
+        }
+      ],
+      "tasks": [
+        "מימוש מגבר מהפך בספק יחיד (+12V), מירכוז רמת DC (V_ref = 6V) ושינויה ל-4V ו-8V.",
+        "מדידת מתח מוצא מרבי ללא עיוותים (קטימה), הגבר מתח A_v = −10, הפרש מופע ועקום היענות (f_L, f_H)."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — מגבר מכשור (3 מגברי שרת / AD620), CMRR וגשר חיישן (NTC/LDR)",
+      "chapterRef": "פרק 4",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-05-instrumentation-amp.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab5"
+        }
+      ],
+      "tasks": [
+        "מימוש מגבר מכשור מ-3 מגברי שרת (או AD620), מדידת Ad, Ac, חישוב CMRR וויסות הגבר באמצעות R_G.",
+        "חיבור חיישן טמפרטורה NTC (או LDR) בגשר וויטסטון למגבר המכשור וקבלת אופיין כיול."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — רכיבי בקרת הספק: SCR (BT151), TRIAC (BT136) ומצמד אופטי MOC3021",
+      "chapterRef": "פרקים 5–6",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-06-scr-triac.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab6"
+        }
+      ],
+      "tasks": [
+        "בדיקת תנאי הצתה והחזקה של SCR ו-TRIAC, והפעלת TRIAC באמצעות מצמד אופטי MOC3021 בבידוד גלווני.",
+        "מימוש בקרת הספק פאזית במתח בטיחות נמוך (12 V_rms AC): מדידת זווית הצתה α ומתח יעיל V_L,rms (חצי-גל וגל-שלם)."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — מייצב מתח ליניארי 7805 — מקדמי יציבות והגנת זרם קצר",
+      "chapterRef": "פרק 7",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-07-78xx-regulator.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "מדידת מתח מוצא V_o כתלות במתח הכניסה V_in (זיהוי Dropout Voltage ו-Line Regulation).",
+        "מדידת מקדם יציבות העומס (Load Regulation / R_o = |ΔV_o/ΔI_L|), נצילות, פיזור חום ובדיקת הגנת זרם קצר."
+      ]
+    }
+  ]
 }

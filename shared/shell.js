@@ -22,7 +22,10 @@
 
     for (const g of s.groups) {
       const linksHtml = g.links
-        .map((l) => `<a href="${l.href}">${l.label}<span aria-hidden="true">‹</span></a>`)
+        .map((l) => {
+          const href = l.href === "./" ? base : l.href;
+          return `<a href="${href}">${l.label}<span aria-hidden="true">‹</span></a>`;
+        })
         .join("");
       parts.push(
         `<details class="side-group"><summary><span class="side-icon" aria-hidden="true">${g.icon}</span>${g.title}</summary>${linksHtml}</details>`
