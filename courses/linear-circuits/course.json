@@ -1,0 +1,209 @@
+{
+  "slug": "linear-circuits",
+  "title": "מעגלים ליניאריים",
+  "subtitle": "אלקטרוניקה תקבילית ב׳ (סמל 11.9011 · כיתה י״ד · 132 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
+  "heroSummary": "קורס מתקדם במעגלים ליניאריים ואנלוגיים לכיתה י״ד (11.9011): היענות תדר של BJT, מקורות זרם, מגברים רב-דרגתיים, מגברי הפרש, מגברי הספק ופיזור חום, מסננים אקטיביים, מתנדים, משוב שלילי ומייצבי מתח ממותגים.",
+  "groupName": "נושאים מתקדמים",
+  "meta": [
+    {
+      "label": "כיתה י״ד"
+    },
+    {
+      "label": "סמל 11.9011 · 132 שעות"
+    },
+    {
+      "label": "מגמת אלקטרוניקה ומחשבים",
+      "accent": true
+    }
+  ],
+  "officialDocs": [
+    {
+      "label": "תכנית לימודים — אלקטרוניקה תקבילית ב׳ (11.9011 י״ד, PDF)",
+      "url": "../../materials/linear-circuits/docs/TakbilitB_11.9011.pdf",
+      "primary": true
+    },
+    {
+      "label": "אתר תכניות הלימודים להנדסאים (משרד החינוך)",
+      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%94%D7%A0%D7%93%D7%A1%D7%90%D7%99%D7%9D-%D7%99%D7%93"
+    },
+    {
+      "label": "מאגר הבחינות (bagmgr)",
+      "url": "https://meyda.education.gov.il/bagmgr/default.html#/"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "היענות תדר של טרנזיסטור BJT",
+      "hours": 12,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 19h18M4 17l3-9h10l3 9M7 8v11M17 8v11\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — היענות תדר של טרנזיסטור BJT",
+          "url": "../../materials/linear-circuits/presentations/ch01.pdf"
+        }
+      ],
+      "subtopics": [
+        "1.1 הגדרת תדרי חצי הספק (fL, fH) ורוחב פס (BW) — מגברים רחבי סרט וצרי סרט.",
+        "1.2 השפעת קבלי צימוד ועקיפה בתדרים נמוכים וחישוב מקורב של fL.",
+        "1.3 מעגל תמורה היברידי-π לתדרים גבוהים בחיבור פולט משותף (CE).",
+        "1.4 משפט מילר והמרת קיבול טפילי בין מבוא למוצא לחישוב מקורב של fH."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "מקורות זרם — עקרונות ויישומים",
+      "hours": 10,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M12 2v3M12 19v3M12 16V8M9 11l3-3 3 3\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מקורות זרם: ראי זרם ווילסון",
+          "url": "../../materials/linear-circuits/presentations/ch02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "סיכום ותרגול — מקורות זרם (PDF)",
+          "url": "../../materials/linear-circuits/presentations/ch02-current-sources-notes.pdf"
+        }
+      ],
+      "subtopics": [
+        "2.1 תכונות מקור זרם: התנגדות מוצא גבוהה ואי-תלות בעומס.",
+        "2.2 מקורות זרם בסיסיים מבוססי טרנזיסטורים (Source / Sink).",
+        "2.3 ראי זרם (Current Mirror) ומקור זרם וילסון (Wilson Current Mirror).",
+        "2.4 מקורות זרם מבוססי מגבר שרת לעומס צף ולעומס מאורק."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "מגברי טרנזיסטורים רב-דרגתיים",
+      "hours": 10,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7l7 5-7 5V7zM13 7l7 5-7 5V7zM10 12h3M20 12h2M1 12h2\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי טרנזיסטורים רב-דרגתיים ודרלינגטון",
+          "url": "../../materials/linear-circuits/presentations/ch03.pdf"
+        }
+      ],
+      "subtopics": [
+        "3.1 ניתוח DC ו-AC של מגבר דו-דרגתי מבוסס BJT.",
+        "3.2 ניתוח מעגלים רב-דרגתיים מבוססי FET.",
+        "3.3 חיבור משולב FET + BJT (מגבר BIFET).",
+        "3.4 ניתוח מגבר דרלינגטון ב-DC וב-AC."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "מגברי הפרש טרנזיסטוריים",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4v10M17 4v10M7 14l5 3 5-3M12 17v4M4 9h3M17 9h3\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי הפרש טרנזיסטוריים",
+          "url": "../../materials/linear-circuits/presentations/ch04.pdf"
+        }
+      ],
+      "subtopics": [
+        "4.1 מגבר הפרש מבוסס BJT ומקור זרם — נקודת עבודה, Ad, Ac ו-CMRR.",
+        "4.2 מגבר הפרש מבוסס FET ומקור זרם — נקודת עבודה, Ad, Ac ו-CMRR."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "מגברי הספק ופיזור חום",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 18V6M8 18V8M12 18V6M16 18V8M20 18V6M3 18h18\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי הספק (Class A, B, AB) ופיזור חום",
+          "url": "../../materials/linear-circuits/presentations/ch05.pdf"
+        }
+      ],
+      "subtopics": [
+        "5.1 סיווג מגברים: Class A, Class B ו-Class AB.",
+        "5.2 מגבר Class A: הספק מוצא, פיזור, מבוא ונצילות.",
+        "5.3 מגבר דחסף משלים Class B ונצילות מרבית, ועיוותי מעבר.",
+        "5.4 מגבר Class AB עם דיודות מיקדם, דרגת קדם-מגבר (מגבר שרת) + מגבר הספק, ו-Power MOSFET.",
+        "5.5 שיקולים תרמיים, סכמת תמורה תרמית ותכנון גוף קירור (Heat Sink)."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
+      "hours": 35,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
+          "url": "../../materials/linear-circuits/presentations/ch06.pdf"
+        }
+      ],
+      "subtopics": [
+        "6.1 מגבר סוכם (אינטגרטור) ומגבר גוזר — תגובה לסינוס ולגל ריבועי.",
+        "6.2 גלאי שיא, מיישר חד-דרכי מדויק ומיישר דו-דרכי מדויק.",
+        "6.3 מגבר לוגריתמי ואנטי-לוגריתמי (מכפל ומחלק אנלוגי) ומד-טמפרטורה.",
+        "6.4 ממירי עכבה (מדמה סליל/קבל) ומגברי שרת לתדרים גבוהים.",
+        "6.5 מסננים אקטיביים (LPF, HPF), מסנן Butterworth ומימוש Sallen-Key (VCVS)."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "מתנדים לתדר נמוך",
+      "hours": 10,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0 2 3 2 0\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מתנדים לתדר נמוך: ברקהאוזן, RC ו-RLC",
+          "url": "../../materials/linear-circuits/presentations/ch07.pdf"
+        }
+      ],
+      "subtopics": [
+        "7.1 עקרון יצירת תנודות סינוסואידליות וקריטריון ברקהאוזן.",
+        "7.2 היווצרות תנודות ושמירה על תנופה קבועה.",
+        "7.3 מתנדי RC ומתנדי RLC באמצעות מגבר שרת — חישוב תדר תנודות והגבר דרוש."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "מגברים עם משוב שלילי",
+      "hours": 10,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9h14l-3-3M20 15H6l3 3M18 9v6M6 15V9\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מערכות הגברה עם משוב שלילי",
+          "url": "../../materials/linear-circuits/presentations/ch08.pdf"
+        }
+      ],
+      "subtopics": [
+        "8.1 פיתוח משוואת הגבר בחוג סגור: AOL, β, Aβ ו-ACL.",
+        "8.2 ניתוח תרשים מלבנים של ארבע התצורות הבסיסיות של משוב שלילי.",
+        "8.3 השפעת משוב שלילי על הגבר, רוחב פס, התנגדויות מבוא/מוצא ועיוותים."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "מייצבי מתח ממותגים (Buck / Boost)",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h4V8h4v8h4V8h4v8h4\"/></svg>",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מייצבי מתח ממותגים: Buck ו-Boost",
+          "url": "../../materials/linear-circuits/presentations/ch09.pdf"
+        }
+      ],
+      "subtopics": [
+        "9.1 השוואה בין מייצב ממותג למייצב ליניארי (מבנה, נצילות ושימושים).",
+        "9.2 ממיר Step-Down (Buck) וממיר Step-Up (Boost) — עקרון פעולה, צורות גלים וחישובים.",
+        "9.3 מייצב מתח ממותג משולב (IC) והבנת מאפיינים מדפי נתונים."
+      ]
+    }
+  ]
+}
