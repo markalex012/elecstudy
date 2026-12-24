@@ -477,17 +477,18 @@
 .mike-q-card > summary {
   list-style: none;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 14px 18px;
+  gap: 12px;
+  padding: 13px 18px;
   background: #faf6ff;
   border-bottom: 1px solid transparent;
   cursor: pointer;
   font-weight: 800;
   color: var(--ink);
-  font-size: 1.05rem;
+  font-size: 1.04rem;
+  text-align: right;
 }
 
 .mike-q-card[open] > summary {
@@ -498,16 +499,64 @@
   display: none;
 }
 
-.mike-q-card > summary::before {
-  content: "▸";
-  display: inline-block;
-  margin-inline-end: 8px;
-  color: #672f9a;
-  transition: transform 0.15s ease;
+.mike-q-title {
+  flex: 1 1 auto;
+  text-align: right;
+  min-width: 0;
 }
 
-.mike-q-card[open] > summary::before {
-  transform: rotate(90deg);
+.mike-q-meta {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mike-q-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #efe5fb;
+  color: #55267d;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1;
+  transition: transform 0.18s ease, background 0.15s ease;
+}
+
+.mike-q-card[open] .mike-q-arrow {
+  transform: rotate(180deg);
+  background: #672f9a;
+  color: #ffffff;
+}
+
+.diff-badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.diff-badge.easy {
+  background: #e8f7ee;
+  color: #136538;
+  border: 1px solid #a9dfc0;
+}
+
+.diff-badge.medium {
+  background: #fff4e5;
+  color: #9a4b00;
+  border: 1px solid #f2ca94;
+}
+
+.diff-badge.hard {
+  background: #fdecee;
+  color: #9e1c2b;
+  border: 1px solid #f0b3bc;
 }
 
 .mike-q-body {

@@ -8,7 +8,7 @@
   const requestedId = params.get("id") || "ch1";
   const packParam = params.get("pack") || "";
   const dataUrl = packParam && /^[a-z0-9_-]+$/i.test(packParam)
-    ? `solutions/${packParam}.json?v=2`
+    ? `solutions/${packParam}.json?v=3`
     : (root.dataset.lessons || "lessons.json");
 
   const formatRichText = (text) => {
@@ -314,10 +314,21 @@
     lesson.questions.forEach((q, idx) => {
       const qId = q.id || `q-${idx + 1}`;
       const qBodyChildren = [];
+      if (q.statement) {
+        qBodyChildren.push(el("p", { className: "lesson-lead" }, formatRichText(q.statement)));
+      }
       renderBlocks(q.blocks, qBodyChildren);
+      const badgeTxt = q.badge || q.difficulty || "";
+      const diffCls = badgeTxt === "קל" ? "diff-badge easy"
+        : badgeTxt === "בינוני" ? "diff-badge medium"
+        : badgeTxt === "מתקדם" ? "diff-badge hard"
+        : "topic-badge";
       const sum = el("summary", {}, [
-        el("span", {}, q.title || `שאלה ${idx + 1}`),
-        q.badge ? el("span", { className: "topic-badge" }, q.badge) : null
+        el("span", { className: "mike-q-title" }, q.title || `שאלה ${idx + 1}`),
+        el("span", { className: "mike-q-meta" }, [
+          badgeTxt ? el("span", { className: diffCls }, badgeTxt) : null,
+          el("span", { className: "mike-q-arrow", "aria-hidden": "true" }, "⌄")
+        ])
       ]);
       const det = el("details", { className: "mike-q-card", id: qId }, [
         sum,
