@@ -1,0 +1,823 @@
+{
+  "project_id": "005",
+  "generated_at": "2026-12-24T14:15:00+02:00",
+  "git_baseline": {
+    "branch": "main",
+    "sha": "7322ec82ea34431dda6eb6e0c1e2908d9d4b0a34",
+    "working_tree": "clean_before_phase0_docs"
+  },
+  "summary": {
+    "new_site_files": 525,
+    "new_site_mb": 153.43,
+    "orig_archive_files": 2796,
+    "orig_archive_mb": 4602.71,
+    "onedrive_archive_files": 2796,
+    "elecstudy_dir_files": 2043,
+    "elecstudy_dir_mb": 1397.6,
+    "my_books_engineering_files": 169258,
+    "vibecoding_discovered_projects": 24
+  },
+  "new_site_audit": {
+    "html_files": [
+      "courses/electricity/index.html",
+      "courses/electricity/lesson.html",
+      "index.html"
+    ],
+    "js_files": [
+      "course.js",
+      "lesson.js",
+      "tiles.js"
+    ],
+    "css_files": [
+      "course.css",
+      "lesson.css",
+      "style.css"
+    ],
+    "json_files": [
+      "courses/electricity/course.json",
+      "courses/electricity/lessons.json",
+      "courses/electricity/solutions/ch00-solutions.json",
+      "courses/electricity/solutions/ch01-solutions.json",
+      "courses/electricity/solutions/ch02-power-solutions.json",
+      "courses/electricity/solutions/ch02-solutions.json",
+      "courses/electricity/solutions/ch03-mesh-solutions.json",
+      "courses/electricity/solutions/ch03-nodal-solutions.json",
+      "courses/electricity/solutions/ch03-star-delta-solutions.json",
+      "courses/electricity/solutions/ch03-superposition-solutions.json",
+      "courses/electricity/solutions/ch03-thevenin-norton-solutions.json",
+      "courses/electricity/solutions/ch04-solutions.json",
+      "courses/electricity/solutions/ch05-inductance-solutions.json",
+      "courses/electricity/solutions/ch05-magnetic-solutions.json",
+      "courses/electricity/solutions/ch10-solutions.json",
+      "courses/electricity/solutions/exams-711001.json",
+      "courses/electricity/solutions/exams-815381.json",
+      "courses/electricity/solutions/exams-90711.json",
+      "courses/electricity/solutions/videos-electricity.json"
+    ],
+    "pdf_count": 109,
+    "pdf_by_dir": {
+      "materials/electricity": 22,
+      "materials/electricity/exams": 49,
+      "materials/electricity/practice": 22,
+      "materials/electricity/presentations": 16
+    },
+    "other_docs": [],
+    "cs001_html": {
+      "exact": [],
+      "partial_copyright": [],
+      "missing": [
+        "index.html",
+        "courses/electricity/index.html",
+        "courses/electricity/lesson.html"
+      ]
+    },
+    "youtube_urls_in_code": [
+      "https://www.youtube.com/@markalex012",
+      "https://www.youtube.com/playlist?list=PLMa2NUdlhnJo",
+      "https://www.youtube.com/playlist?list=PLPJnhz5n9Mw0",
+      "https://www.youtube.com/playlist?list=PLQ1oeADlBeFQ",
+      "https://www.youtube.com/playlist?list=PLZZS51y0NFIE",
+      "https://www.youtube.com/playlist?list=PLfOLrvQnsct0dEGU56QtcDeNhKl-VH5Hd",
+      "https://www.youtube.com/playlist?list=PLfOLrvQnsct1Th6fPx2s_sbluvTxhecI9",
+      "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ferR-mnLwaVYHDRpZrD3C",
+      "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ggig2II5_RCJMCl_34Jy0"
+    ],
+    "electricity_course_json": {
+      "chapters": 16,
+      "labs": 9,
+      "officialDocs": 4,
+      "formulas": 4,
+      "exams_keys": {
+        "exams": "dict",
+        "extraExams": 2
+      }
+    }
+  },
+  "orig_archive": {
+    "total_files": 2796,
+    "total_mb": 4602.71,
+    "folders": {
+      "(root)": {
+        "files": 2,
+        "size_mb": 0.31,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".xlsx": 1,
+          ".rar": 1
+        }
+      },
+      "Microcontrollers": {
+        "files": 2523,
+        "size_mb": 707.79,
+        "subdirs_count": 4,
+        "subdirs_sample": [
+          "Arduino",
+          "C8051F380",
+          "ESP32_ArduinoIDE",
+          "ESP32_uPython"
+        ],
+        "top_ext": {
+          ".ino": 1087,
+          ".py": 714,
+          ".c": 298,
+          ".pdf": 110,
+          ".md": 98,
+          ".docx": 78
+        }
+      },
+      "MultiSim": {
+        "files": 44,
+        "size_mb": 14.23,
+        "subdirs_count": 1,
+        "subdirs_sample": [
+          "Diodes"
+        ],
+        "top_ext": {
+          ".ms14": 21,
+          ".docx": 7,
+          ".pdf": 7,
+          ".rar": 6,
+          ".ms14 (security copy)": 3
+        }
+      },
+      "Proteus": {
+        "files": 78,
+        "size_mb": 14.51,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".lib": 78
+        }
+      },
+      "Scratch": {
+        "files": 3,
+        "size_mb": 287.1,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".mp4": 3
+        }
+      },
+      "אל-קה_ספרתית": {
+        "files": 36,
+        "size_mb": 1126.49,
+        "subdirs_count": 6,
+        "subdirs_sample": [
+          "01_מעגלי_דפקים",
+          "02_משווים_אנלוגיים",
+          "03_רבי_רטט",
+          "04_ממירים_ADC_DAC",
+          "05-מעגל_טרנזיסטורי",
+          "06_משפחות_לוגיות"
+        ],
+        "top_ext": {
+          ".pdf": 18,
+          ".pptx": 17,
+          ".mp4": 1
+        }
+      },
+      "אל-קה_תקבילית": {
+        "files": 51,
+        "size_mb": 1473.04,
+        "subdirs_count": 6,
+        "subdirs_sample": [
+          "01_דיודות",
+          "02_טרנזיסטור_ביפולארי",
+          "03_טרנזיסטור_FET",
+          "04_מערכת_הגברה_עם_משוב",
+          "05_מגברי_שרת",
+          "06_ספק_מיוצב"
+        ],
+        "top_ext": {
+          ".pdf": 19,
+          ".pptx": 18,
+          ".mp4": 10,
+          ".jpg": 4
+        }
+      },
+      "מעגלים מעניינים": {
+        "files": 2,
+        "size_mb": 0.22,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".docx": 1,
+          ".pdf": 1
+        }
+      },
+      "מעגלים_ליניאריים": {
+        "files": 5,
+        "size_mb": 0.81,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".ms14": 2,
+          ".rar": 1,
+          ".docx": 1,
+          ".pdf": 1
+        }
+      },
+      "מערכות_ספרתיות": {
+        "files": 10,
+        "size_mb": 83.26,
+        "subdirs_count": 10,
+        "subdirs_sample": [
+          "01_מבוא",
+          "02_שיטות_ספירה_וקודים",
+          "03_יסודות_אלגברה_בוליאנית",
+          "04_פונקציות_ופישוטים",
+          "05_תכן_לוגי",
+          "06_מערכות_צירופיות_אריטמטיות",
+          "07_ניתוב_וקידוד_ופינוח_מידע",
+          "08_התקני_זיכרון",
+          "09_תזמון_FF",
+          "10_אוגרים_ומונים"
+        ],
+        "top_ext": {
+          ".pdf": 10
+        }
+      },
+      "פרוקטים": {
+        "files": 2,
+        "size_mb": 181.02,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".mp4": 2
+        }
+      },
+      "רכיבים_לפרויקטים": {
+        "files": 1,
+        "size_mb": 0.01,
+        "subdirs_count": 10,
+        "subdirs_sample": [
+          "חיישנים",
+          "מנועים_ובקרים",
+          "פרוטוקולים",
+          "ריכיבי_קול_ומוזיקה",
+          "רכיבי_1Wire",
+          "רכיבי_I2C",
+          "רכיבי_SPI",
+          "רכיבי_הפעלה",
+          "רכיבים_מיוחדים",
+          "תצוגה"
+        ],
+        "top_ext": {
+          ".docx": 1
+        }
+      },
+      "שפות_תכנות": {
+        "files": 19,
+        "size_mb": 356.16,
+        "subdirs_count": 1,
+        "subdirs_sample": [
+          "שפתC"
+        ],
+        "top_ext": {
+          ".mp4": 19
+        }
+      },
+      "תורת_חשמל": {
+        "files": 20,
+        "size_mb": 357.75,
+        "subdirs_count": 8,
+        "subdirs_sample": [
+          "01_מקורות_אנרגיהDC",
+          "02_מעגלים_מעורבים_DC",
+          "03_משפטי_רשת",
+          "04_אלקטרוסטטיקה_וקיבול",
+          "05_מספרים_מרוכבים",
+          "06_מעגלי_AC",
+          "07_הספקים_AC",
+          "08_מעגלי תהודה"
+        ],
+        "top_ext": {
+          ".pdf": 9,
+          ".pptx": 8,
+          ".mp4": 3
+        }
+      }
+    },
+    "audit_docs": [
+      "Microcontrollers\\Arduino\\Arduino_Uno_AUDIT.md",
+      "Microcontrollers\\Arduino\\Ch01_Basics\\README.md",
+      "Microcontrollers\\Arduino\\Ch02_Digital_Input_Output\\README.md",
+      "Microcontrollers\\Arduino\\Ch03_PWM\\README.md",
+      "Microcontrollers\\Arduino\\Ch04_ADC\\README.md",
+      "Microcontrollers\\Arduino\\Ch05_Interrupts\\README.md",
+      "Microcontrollers\\Arduino\\Ch06_UART_Serial\\README.md",
+      "Microcontrollers\\Arduino\\Ch07_SPI\\README.md",
+      "Microcontrollers\\Arduino\\Ch08_I2C\\README.md",
+      "Microcontrollers\\Arduino\\Ch09_OneWire\\README.md",
+      "Microcontrollers\\C8051F380\\C8051F380_AUDIT.md",
+      "Microcontrollers\\C8051F380\\Ch01_Basics_C8051F380\\README.md",
+      "Microcontrollers\\C8051F380\\Ch02_Digital_Input_Output\\README.md",
+      "Microcontrollers\\C8051F380\\Ch03_Interrupts\\README.md",
+      "Microcontrollers\\C8051F380\\Ch04_Timers\\Ch04_1_Simple_Corrected\\README_RU.md",
+      "Microcontrollers\\C8051F380\\Ch04_Timers\\Ch04_2_Average_Corrected\\README_EN.md",
+      "Microcontrollers\\C8051F380\\Ch04_Timers\\Ch04_3_Advanced_Corrected\\README_EN.md",
+      "Microcontrollers\\C8051F380\\Ch04_Timers\\README.md",
+      "Microcontrollers\\C8051F380\\Ch05_ADC\\README.md",
+      "Microcontrollers\\C8051F380\\Ch06_PCA_PWM\\README.md",
+      "Microcontrollers\\C8051F380\\Ch07_UART_Serial\\README.md",
+      "Microcontrollers\\C8051F380\\Ch08_I2C\\Ch08_I2C_4_Devices\\README.md",
+      "Microcontrollers\\C8051F380\\Ch08_I2C\\README.md",
+      "Microcontrollers\\C8051F380\\Ch09_SPI\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\Ch10_Displays_4_OLED\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\Ch10_Displays_5_DotMatrix_Parallel\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\Ch10_Displays_6_DotMatrix_Serial\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\Ch10_Displays_7_TM1637\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\Ch10_Displays_8_TFT_SPI\\README.md",
+      "Microcontrollers\\C8051F380\\Ch10_Displays\\README.md",
+      "Microcontrollers\\C8051F380\\Ch11_Final_Projects\\README.md",
+      "Microcontrollers\\C8051F380\\Ch12_OneWire\\Ch12_OneWire_1_Simple\\README.md",
+      "Microcontrollers\\C8051F380\\Ch12_OneWire\\Ch12_OneWire_2_Average\\README.md",
+      "Microcontrollers\\C8051F380\\Ch12_OneWire\\Ch12_OneWire_3_Advanced\\README.md",
+      "Microcontrollers\\C8051F380\\Ch12_OneWire\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch01_Basics_ESP32\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch02_Digital_Input_Output\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch03_PWM_LEDC\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch04_ADC\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch05_Interrupts\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch06_UART_Serial\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch07_SPI\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch08_I2C\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch09_OneWire\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch10_DAC\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch11_Touch_Pins\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch12_WiFi\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch13_WebServer\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch14_Bluetooth_Classic\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch15_BLE\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch16_Preferences_EEPROM_NVS\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch17_ESP_NOW\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch18_FreeRTOS_Dual_Core\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch19_Sleep_Wakeup\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch20_Final_Projects\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch21_RTC_BuiltIn\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Ch22_I2S\\README.md",
+      "Microcontrollers\\ESP32_ArduinoIDE\\Course_Map.txt",
+      "Microcontrollers\\ESP32_ArduinoIDE\\ESP32_WROOM_AUDIT.md",
+      "Microcontrollers\\ESP32_uPython\\Ch01_Basics_REPL_boot_main\\README.md"
+    ]
+  },
+  "elecstudy_dir": {
+    "total_files": 2043,
+    "total_mb": 1397.6,
+    "folders": {
+      "(root)": {
+        "files": 6,
+        "size_mb": 5.17,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".docx": 2,
+          ".jpg": 2,
+          ".pdf": 2
+        }
+      },
+      "CodeAndHardware": {
+        "files": 433,
+        "size_mb": 356.26,
+        "subdirs_count": 10,
+        "subdirs_sample": [
+          "8051",
+          "ASM8086",
+          "Arduino",
+          "C#",
+          "ESP",
+          "STM32",
+          "SfatElit",
+          "SiLabs",
+          "TI",
+          "VHDL"
+        ],
+        "top_ext": {
+          ".pdf": 183,
+          ".docx": 87,
+          ".ppt": 35,
+          ".pptx": 20,
+          ".cpp": 19,
+          ".h": 10
+        }
+      },
+      "Electricity": {
+        "files": 101,
+        "size_mb": 64.84,
+        "subdirs_count": 5,
+        "subdirs_sample": [
+          "Hashmal",
+          "Hespec",
+          "LABS",
+          "LabsIosi",
+          "PikudVeBakara"
+        ],
+        "top_ext": {
+          ".pdf": 55,
+          ".docx": 16,
+          ".pptx": 12,
+          ".doc": 9,
+          ".ppt": 8,
+          ".rar": 1
+        }
+      },
+      "Electronics": {
+        "files": 425,
+        "size_mb": 373.73,
+        "subdirs_count": 10,
+        "subdirs_sample": [
+          "Bakara",
+          "DSP",
+          "Hashmal",
+          "Labs",
+          "Medidot",
+          "Mitug",
+          "Sifratit",
+          "Takam",
+          "Takbilit",
+          "Tikshoret"
+        ],
+        "top_ext": {
+          ".pdf": 229,
+          ".docx": 100,
+          ".jpg": 29,
+          ".pptx": 24,
+          ".doc": 18,
+          ".ms13": 13
+        }
+      },
+      "Exams": {
+        "files": 60,
+        "size_mb": 155.69,
+        "subdirs_count": 8,
+        "subdirs_sample": [
+          "ID_Electr711003",
+          "ID_Electr711913",
+          "ID_Hashmal733003",
+          "ID_Hashmal733913",
+          "IG_Electr711001",
+          "IG_Electr711911",
+          "IG_Hashmal733001",
+          "IG_Hashmal733911"
+        ],
+        "top_ext": {
+          ".docx": 32,
+          ".pdf": 26,
+          ".tmp": 2
+        }
+      },
+      "Interesting": {
+        "files": 50,
+        "size_mb": 6.88,
+        "subdirs_count": 3,
+        "subdirs_sample": [
+          "Photoes",
+          "Technolodies",
+          "Tips"
+        ],
+        "top_ext": {
+          ".jpg": 46,
+          ".docx": 2,
+          ".pdf": 2
+        }
+      },
+      "Laron": {
+        "files": 10,
+        "size_mb": 11.51,
+        "subdirs_count": 0,
+        "subdirs_sample": [],
+        "top_ext": {
+          ".pdf": 10
+        }
+      },
+      "MathPhys": {
+        "files": 16,
+        "size_mb": 31.08,
+        "subdirs_count": 1,
+        "subdirs_sample": [
+          "Jeka"
+        ],
+        "top_ext": {
+          ".pdf": 6,
+          ".docx": 5,
+          ".djvu": 4,
+          ".jpg": 1
+        }
+      },
+      "MatiDavid": {
+        "files": 59,
+        "size_mb": 8.43,
+        "subdirs_count": 1,
+        "subdirs_sample": [
+          "Takbilit"
+        ],
+        "top_ext": {
+          ".pdf": 59
+        }
+      },
+      "MotyMatsa": {
+        "files": 36,
+        "size_mb": 21.91,
+        "subdirs_count": 1,
+        "subdirs_sample": [
+          "רכיבים"
+        ],
+        "top_ext": {
+          ".pdf": 22,
+          ".doc": 6,
+          ".docx": 3,
+          ".jpg": 2,
+          ".rar": 2,
+          ".png": 1
+        }
+      },
+      "Projects": {
+        "files": 436,
+        "size_mb": 187.44,
+        "subdirs_count": 4,
+        "subdirs_sample": [
+          "Arduino",
+          "Hashmal",
+          "Mechanics",
+          "Progs"
+        ],
+        "top_ext": {
+          ".download": 82,
+          ".jpg": 60,
+          ".pdf": 44,
+          ".png": 41,
+          ".docx": 39,
+          ".html": 32
+        }
+      },
+      "Pupko": {
+        "files": 29,
+        "size_mb": 16.76,
+        "subdirs_count": 2,
+        "subdirs_sample": [
+          "Sifr",
+          "Takb"
+        ],
+        "top_ext": {
+          ".pdf": 29
+        }
+      },
+      "Silabuses": {
+        "files": 51,
+        "size_mb": 6.87,
+        "subdirs_count": 4,
+        "subdirs_sample": [
+          "HandesaiElectr",
+          "HandesaiHashmal",
+          "TechnaiElectr",
+          "TechnaiHashmal"
+        ],
+        "top_ext": {
+          ".pdf": 48,
+          ".docx": 3
+        }
+      },
+      "Teachers": {
+        "files": 45,
+        "size_mb": 24.26,
+        "subdirs_count": 7,
+        "subdirs_sample": [
+          "Handesaim",
+          "IlanaTr",
+          "IlyaFuchs",
+          "JAN LARON",
+          "MotyMeir",
+          "OrtalMenashe",
+          "ZvikaRozenshein"
+        ],
+        "top_ext": {
+          ".pdf": 18,
+          ".jpg": 12,
+          ".docx": 9,
+          ".doc": 5,
+          ".png": 1
+        }
+      },
+      "ebooks": {
+        "files": 5,
+        "size_mb": 6.8,
+        "subdirs_count": 2,
+        "subdirs_sample": [
+          "Arduino",
+          "MatLab"
+        ],
+        "top_ext": {
+          ".pdf": 5
+        }
+      },
+      "תרגילים בבקרים": {
+        "files": 281,
+        "size_mb": 119.98,
+        "subdirs_count": 8,
+        "subdirs_sample": [
+          "F.A.O",
+          "bakarplc",
+          "counters מונים",
+          "איציק",
+          "טיימרים",
+          "יצאות (set ,reset ) וממסרים פנימיים",
+          "משווים",
+          "עבודה 1"
+        ],
+        "top_ext": {
+          ".pdf": 73,
+          ".zm2": 54,
+          ".vlp": 43,
+          ".bmp": 26,
+          ".tz2": 26,
+          ".txt": 17
+        }
+      }
+    },
+    "audit_docs": [
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_0.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_1.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_2.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_3.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_4.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\ENU\\Lang\\Readme_5.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_0.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_1.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_2.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_3.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_4.txt",
+      "תרגילים בבקרים\\bakarplc\\התקנת תוכנת זליו\\ZelioSoft2 V4.3\\Lang\\Readme_5.txt"
+    ]
+  },
+  "vibecoding_projects": {
+    "electriclab-2036": {
+      "files": 7,
+      "has_index_html": true,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": null
+    },
+    "electriclab-github": {
+      "files": 88,
+      "has_index_html": true,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": "(permission_denied)"
+    },
+    "electriclab-web-2036": {
+      "files": 5,
+      "has_index_html": true,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": null
+    },
+    "espnow-electric-lab": {
+      "files": 36,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": "(permission_denied)"
+    },
+    "academic-reading-lab": {
+      "files": 294,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "academic-writing-lab": {
+      "files": 44,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "data-analysis-lab": {
+      "files": 290,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "research-gap-lab": {
+      "files": 35,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "ai-for-design": {
+      "files": 2,
+      "has_index_html": false,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": "(permission_denied)"
+    },
+    "prompt-engineering-business": {
+      "files": 31,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "prompt-engineering-electrical": {
+      "files": 37,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "prompt-engineering-lab": {
+      "files": 100,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "elecstudy-global-banner": {
+      "files": 4,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": true,
+      "git_remote": null
+    },
+    "elecstudy-membership-newsletter": {
+      "files": 6,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": true,
+      "git_remote": null
+    },
+    "elecstudy-project-showcase": {
+      "files": 5,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": true,
+      "git_remote": null
+    },
+    "elecstudy-resistor-color-calculator": {
+      "files": 3,
+      "has_index_html": false,
+      "has_readme": false,
+      "has_php": true,
+      "git_remote": null
+    },
+    "elecstudy-resource-buttons": {
+      "files": 5,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": true,
+      "git_remote": null
+    },
+    "c8051f380-wordpress-configurator": {
+      "files": 5,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": true,
+      "git_remote": null
+    },
+    "python_book_learning_site": {
+      "files": 1,
+      "has_index_html": true,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": null
+    },
+    "resistor-networks": {
+      "files": 45,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "sensor_book_atlas": {
+      "files": 613,
+      "has_index_html": true,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "servo_anatomy": {
+      "files": 19,
+      "has_index_html": true,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": null
+    },
+    "multisim_555_astable": {
+      "files": 2,
+      "has_index_html": false,
+      "has_readme": true,
+      "has_php": false,
+      "git_remote": null
+    },
+    "NewElecstudy": {
+      "files": 101,
+      "has_index_html": true,
+      "has_readme": false,
+      "has_php": false,
+      "git_remote": null
+    }
+  }
+}

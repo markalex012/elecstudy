@@ -64,12 +64,12 @@
           "url": "lesson.html?pack=videos-electricity&id=vid0"
         },
         {
-          "label": "תרגול יסודות DC (30 שאלות)",
+          "label": "תרגול יסודות DC",
           "kind": "practice",
           "url": "../../materials/electricity/practice/ch00-practice.pdf"
         },
         {
-          "label": "פתרון תרגילים — סגנון מייק (30)",
+          "label": "פתרון תרגילים יסודות DC",
           "kind": "solution",
           "url": "lesson.html?pack=ch00-solutions&id=sol00"
         }
@@ -104,17 +104,13 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול מקורות אנרגיה וחיבור תאים (20 שאלות)",
+          "label": "תרגול מקורות אנרגיה וחיבור תאים",
           "url": "../../materials/electricity/practice/ch01-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון מקורות ותאים — סגנון מייק (20)",
+          "label": "פתרון תרגילים מקורות אנרגיה וחיבור תאים",
           "url": "lesson.html?pack=ch01-solutions&id=sol01"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -159,12 +155,12 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול מעגלים מעורבים DC (20 שאלות)",
+          "label": "תרגול מעגלים מעורבים DC",
           "url": "../../materials/electricity/practice/ch02-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים — סגנון מייק (20)",
+          "label": "פתרון תרגילים מעגלים מעורבים DC",
           "url": "lesson.html?pack=ch02-solutions&id=sol02"
         },
         {
@@ -174,12 +170,12 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול הספק ואנרגיה ב-DC (20 שאלות)",
+          "label": "תרגול הספק ואנרגיה ב-DC",
           "url": "../../materials/electricity/practice/ch02-power-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון הספק ואנרגיה — סגנון מייק (20)",
+          "label": "פתרון תרגילים הספק ואנרגיה ב-DC",
           "url": "lesson.html?pack=ch02-power-solutions&id=sol02-pow"
         }
       ],
@@ -215,57 +211,53 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול זרמי חוגים (20 שאלות)",
+          "label": "תרגול זרמי חוגים",
           "url": "../../materials/electricity/practice/ch03-mesh-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון זרמי חוגים — סגנון מייק (20)",
+          "label": "פתרון תרגילים זרמי חוגים",
           "url": "lesson.html?pack=ch03-mesh-solutions&id=sol03-mesh"
         },
         {
           "kind": "practice",
-          "label": "תרגול מתחי צמתים (20 שאלות)",
+          "label": "תרגול מתחי צמתים",
           "url": "../../materials/electricity/practice/ch03-nodal-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון מתחי צמתים — סגנון מייק (20)",
+          "label": "פתרון תרגילים מתחי צמתים",
           "url": "lesson.html?pack=ch03-nodal-solutions&id=sol03-nodal"
         },
         {
           "kind": "practice",
-          "label": "תרגול סופרפוזיציה והפיכת מקורות (20 שאלות)",
+          "label": "תרגול סופרפוזיציה והפיכת מקורות",
           "url": "../../materials/electricity/practice/ch03-superposition-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון סופרפוזיציה — סגנון מייק (20)",
+          "label": "פתרון תרגילים סופרפוזיציה והפיכת מקורות",
           "url": "lesson.html?pack=ch03-superposition-solutions&id=sol03-sup"
         },
         {
           "kind": "practice",
-          "label": "תרגול תבנין, נורטון והספק מרבי (20 שאלות)",
+          "label": "תרגול תבנין, נורטון והספק מרבי",
           "url": "../../materials/electricity/practice/ch03-thevenin-norton-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תבנין ונורטון — סגנון מייק (20)",
+          "label": "פתרון תרגילים תבנין, נורטון והספק מרבי",
           "url": "lesson.html?pack=ch03-thevenin-norton-solutions&id=sol03-th"
         },
         {
           "kind": "practice",
-          "label": "תרגול כוכב–משולש וגשר וויטסטון (20 שאלות)",
+          "label": "תרגול כוכב–משולש וגשר וויטסטון",
           "url": "../../materials/electricity/practice/ch03-star-delta-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון כוכב–משולש — סגנון מייק (20)",
+          "label": "פתרון תרגילים כוכב–משולש וגשר וויטסטון",
           "url": "lesson.html?pack=ch03-star-delta-solutions&id=sol03-star"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -307,17 +299,13 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול אלקטרוסטטיקה וקבלים (20 שאלות)",
+          "label": "תרגול אלקטרוסטטיקה וקבלים",
           "url": "../../materials/electricity/practice/ch04-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון קבלים — סגנון מייק (20)",
+          "label": "פתרון תרגילים אלקטרוסטטיקה וקבלים",
           "url": "lesson.html?pack=ch04-solutions&id=sol04"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -363,27 +351,23 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול מעגלים מגנטיים (20 שאלות)",
+          "label": "תרגול מעגלים מגנטיים",
           "url": "../../materials/electricity/practice/ch05-magnetic-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון מעגלים מגנטיים — סגנון מייק (20)",
+          "label": "פתרון תרגילים מעגלים מגנטיים",
           "url": "lesson.html?pack=ch05-magnetic-solutions&id=sol05-mag"
         },
         {
           "kind": "practice",
-          "label": "תרגול כא״מ מושרה והשראות (20 שאלות)",
+          "label": "תרגול כא״מ מושרה והשראות",
           "url": "../../materials/electricity/practice/ch05-inductance-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון השראות — סגנון מייק (20)",
+          "label": "פתרון תרגילים כא״מ מושרה והשראות",
           "url": "lesson.html?pack=ch05-inductance-solutions&id=sol05-ind"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -416,10 +400,6 @@
           "label": "סרטוני הסבר (4)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid6"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -448,10 +428,6 @@
           "label": "סיכום RL / RC / RLC",
           "kind": "lesson",
           "url": "../../materials/electricity/summary-ac-rlc.pdf"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (13)",
@@ -494,10 +470,6 @@
           "url": "../../materials/electricity/summary-ac-power.pdf"
         },
         {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
-        },
-        {
           "label": "סרטוני הסבר (8)",
           "kind": "video",
           "full": true,
@@ -531,10 +503,6 @@
           "label": "סיכום תהודה (PDF)",
           "kind": "lesson",
           "url": "../../materials/electricity/summary-resonance.pdf"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר (9)",
@@ -578,17 +546,13 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול מכשירי מדידה ודיוק (20 שאלות)",
+          "label": "תרגול מכשירי מדידה ודיוק",
           "url": "../../materials/electricity/practice/ch10-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון מדידות — סגנון מייק (20)",
+          "label": "פתרון תרגילים מכשירי מדידה ודיוק",
           "url": "lesson.html?pack=ch10-solutions&id=sol10"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -618,10 +582,6 @@
           "label": "סרטוני הסבר (7)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid11"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -650,10 +610,6 @@
           "label": "סרטוני הסבר (4)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid12"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -682,10 +638,6 @@
           "label": "סרטוני הסבר (7)",
           "kind": "video",
           "url": "lesson.html?pack=videos-electricity&id=vid13"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -713,10 +665,6 @@
         {
           "label": "סרטוני הסבר",
           "kind": "video"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         }
       ],
       "subtopics": [
@@ -741,10 +689,6 @@
           "kind": "pdf",
           "label": "מצגת — רשתות זוגיים (PDF)",
           "url": "../../materials/electricity/presentations/ch15.pdf"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול ממבחנים"
         },
         {
           "label": "סרטוני הסבר",

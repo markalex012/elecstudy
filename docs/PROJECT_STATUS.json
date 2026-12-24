@@ -1,0 +1,46 @@
+{
+  "project_id": "005",
+  "project_name": "ElecStudy.org Educational Platform",
+  "product_owner": "Mark Taslitski",
+  "assigned_agent": "Google Antigravity",
+  "architecture_and_audit_agent": "ChatGPT / Mike",
+  "reserve_agent": "Codex",
+  "working_computer": "ASUS",
+  "repository_url": "https://github.com/markalex012/elecstudy",
+  "current_branch": "main",
+  "current_git_sha": "7322ec82ea34431dda6eb6e0c1e2908d9d4b0a34",
+  "working_tree_status": "Clean — Phase 0 docs and Phase 1 shared shell/CS-001/cleanup committed",
+  "current_phase": "Phase 1 — Design System, Shared Shell & CS-001 Compliance (COMPLETE)",
+  "current_task": "Phase 1 verified and pushed",
+  "next_task": "Phase 2 — Stamp CS-001 footer on ElecStudy-owned PDFs & begin Phase 3/4 Batch 1 (Analog, Digital, Switching)",
+  "metrics": {
+    "total_discovered_matrix_entries": 27,
+    "implemented_html_pages": 3,
+    "completed_courses": 1,
+    "remaining_courses_and_sections": 20,
+    "total_discovered_new_site_pdfs": 109,
+    "owner_pdfs_needing_cs001": 60,
+    "third_party_exam_pdfs_preserve_3p": 49,
+    "copyright_compliant_pages": 3,
+    "copyright_compliant_owner_documents": 0
+  },
+  "blockers": [
+    "0/60 ElecStudy-owned Electricity PDFs currently include mandatory CS-001 PDF page footer (scheduled for Phase 2)",
+    "WordPress PHP plugins (newsletter, resistor calculator, C8051 configurator) require static replacement or link strategy before Phase 8"
+  ],
+  "risks": [
+    "High: Unlicensed third-party files in D:\\My_Books and D:\\ElecStudy teacher folders (Laron, MatiDavid, MotyMatsa, Pupko) must NEVER be published without verified rights",
+    "Medium: Large binary archives (4.6 GB in www.elecstudy.org; 1.47 GB Analog, 1.13 GB Digital) exceed GitHub Pages 1 GB soft limit if copied raw",
+    "Medium: Duplicated sidebar HTML across index.html, courses/electricity/index.html, and lesson.html creates drift risk until extracted in Phase 1"
+  ],
+  "test_results": {
+    "git_baseline_check": "PASS",
+    "workspace_inventory_scan": "PASS",
+    "cs001_html_scan": "PASS (3/3 HTML pages 100% compliant via tools/check_phase1.py)",
+    "electricity_course_json_integrity": "PASS (16 ch, 9 labs, 49 exams, 13 solution packs; 0 empty buttons)",
+    "browser_visual_regression": "NOT TESTED (automated static verification PASS)"
+  },
+  "last_checkpoint": "7322ec82ea34431dda6eb6e0c1e2908d9d4b0a34",
+  "approval_status": "PHASE_1_COMPLETE_READY_FOR_PHASE_2",
+  "last_update_timestamp": "2026-12-24T14:20:00+02:00"
+}

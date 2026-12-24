@@ -127,3 +127,57 @@ body { background: #ffffff; }
 .side-group a:hover, .featured:hover, .youtube:hover { background: #f5effb; }
 
 .tile img.ready { position: absolute; inset: 0; height: 100%; width: 100%; }
+
+/* Global CS-001 Copyright Footer (DF-001 white & purple identity, LTR, print-safe) */
+.site-footer {
+  max-width: 1720px;
+  margin: 12px auto 8px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--ink);
+  direction: ltr;
+  text-align: center;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.site-footer-text {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.site-footer a {
+  color: var(--purple);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.site-footer a:hover {
+  color: var(--ink);
+}
+.site-footer a:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+@media (max-width: 740px) {
+  .site-footer {
+    font-size: 0.78rem;
+    padding: 10px 10px;
+  }
+}
+@media print {
+  .site-footer {
+    display: block !important;
+    border-top: 1px solid #999;
+    color: #000;
+    background: #fff;
+    font-size: 9pt;
+    page-break-inside: avoid;
+    margin-top: 14pt;
+    padding: 6pt 0 0;
+  }
+  .site-footer a {
+    color: #000;
+    text-decoration: none;
+  }
+}

@@ -1,0 +1,72 @@
+import json, os, re
+
+ROOT = r"D:\Development\elecstudy"
+HTML_FILES = [
+    "index.html",
+    "courses/electricity/index.html",
+    "courses/electricity/lesson.html",
+]
+
+errors = []
+
+# 1. CS-001 compliance on all HTML pages
+for rel in HTML_FILES:
+    fp = os.path.join(ROOT, rel)
+    txt = open(fp, encoding="utf-8").read()
+    plain = re.sub(r"<[^>]+>", "", txt)
+    plain = re.sub(r"\s+", " ", plain)
+    required_str = "Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark markalex012@gmail.com WhatsApp 050-7612239"
+    if required_str not in plain:
+        errors.append(f"{rel}: missing exact CS-001 string")
+    if 'href="mailto:markalex012@gmail.com"' not in txt:
+        errors.append(f"{rel}: missing mailto:markalex012@gmail.com link")
+    if 'href="https://wa.me/972507612239"' not in txt:
+        errors.append(f"{rel}: missing WhatsApp link")
+    if 'class="site-footer" dir="ltr"' not in txt:
+        errors.append(f"{rel}: footer missing dir='ltr'")
+    if "data-shell-sidebar" not in txt:
+        errors.append(f"{rel}: missing reusable sidebar mount")
+    if "shared/site-config.js" not in txt or "shared/shell.js" not in txt:
+        errors.append(f"{rel}: missing shared shell scripts")
+
+# 2. Homepage local tiles & Electricity link
+home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+if "elecstudy.org/wp-content/" in home:
+    errors.append("index.html: still hotlinks elecstudy.org/wp-content/")
+if 'href="courses/electricity/#chapters"' not in home:
+    errors.append("index.html: Electricity tile does not point to courses/electricity/#chapters")
+tiles = re.findall(r'src="(assets/tiles/[^"]+)"', home)
+if len(tiles) != 22:
+    errors.append(f"index.html: expected 22 local tiles, found {len(tiles)}")
+for t in tiles:
+    if not os.path.exists(os.path.join(ROOT, t)):
+        errors.append(f"index.html: missing local tile file {t}")
+
+# 3. Electricity course.json button cleanup
+cjson = json.load(open(os.path.join(ROOT, "courses/electricity/course.json"), encoding="utf-8"))
+for ch in cjson["chapters"]:
+    for it in ch["items"]:
+        lbl = it.get("label", "")
+        if lbl == "תרגול ממבחנים" and not it.get("url"):
+            errors.append(f"Ch{ch['number']}: empty תרגול ממבחנים still present")
+        for bad in ("סגנון מייק", "20 שאלות", "30 שאלות"):
+            if bad in lbl:
+                errors.append(f"Ch{ch['number']}: unwanted label token '{bad}' in '{lbl}'")
+        if it.get("kind") == "solution" and re.search(r"\(\d+\)", lbl):
+            errors.append(f"Ch{ch['number']}: numeric count in solution label '{lbl}'")
+        url = it.get("url", "")
+        if url.startswith("../../materials/"):
+            local_target = os.path.normpath(os.path.join(ROOT, "courses/electricity", url))
+            if not os.path.exists(local_target):
+                errors.append(f"Ch{ch['number']}: broken local link {url}")
+
+# 4. Shared files exist
+for sf in ("shared/site-config.js", "shared/shell.js"):
+    if not os.path.exists(os.path.join(ROOT, sf)):
+        errors.append(f"Missing {sf}")
+
+print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(tiles)} local tiles, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
+for e in errors:
+    print("FAIL:", e)
+assert not errors, "Phase 1 verification failed!"
+print("ALL PHASE 1 CHECKS PASSED!")
