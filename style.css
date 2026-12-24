@@ -58,7 +58,7 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 .tile.new i { font-style: normal; margin-right: .5em; }
 .layout > aside {
   gap: 10px;
-  min-height: calc(100vh - 8px);
+  min-height: 0;
   align-content: start;
   padding: 6px;
   background:
@@ -103,11 +103,19 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
+  gap: 4px;
+  min-width: 0;
 }
 .sidebar-head .brand {
   flex: 1;
-  padding: 6px 0 8px;
+  min-width: 0;
+  padding: 4px 0 6px;
+  font-size: clamp(19px, 1.75vw, 28px);
+  gap: 5px;
+}
+.sidebar-head .brand img {
+  width: 32px;
+  height: 32px;
 }
 .sidebar-toggle {
   display: inline-grid;
@@ -144,13 +152,13 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   display: none;
 }
 
-/* Unified DF-001 Homepage Portal Bar & Course Groups */
+/* Unified DF-001 Homepage Portal Bar & Compact Single-Screen Course Grid */
 .portal-bar {
   display: grid;
-  gap: 8px;
-  margin-top: 8px;
-  padding: 12px 16px;
-  border-radius: 18px;
+  gap: 5px;
+  margin-top: 6px;
+  padding: 8px 14px;
+  border-radius: 14px;
   border: 1px solid var(--line);
   background: #ffffff;
   box-shadow: 0 2px 8px #39165e0d;
@@ -160,34 +168,34 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
 }
 .portal-bar h2 {
   margin: 0;
-  font-size: clamp(21px, 2vw, 30px);
+  font-size: clamp(18px, 1.6vw, 24px);
   line-height: 1.15;
   color: var(--ink);
 }
 .portal-subtitle {
   margin: 0;
-  font-size: 0.94rem;
+  font-size: 0.85rem;
   color: #3a1959;
   font-weight: 550;
 }
 .portal-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
 }
 .portal-pill {
   display: inline-flex;
   align-items: center;
-  padding: 3px 10px;
+  padding: 2px 9px;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: #f7f2fd;
   color: var(--ink);
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 750;
 }
 .portal-pill.accent {
@@ -202,15 +210,15 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   flex-wrap: wrap;
 }
 .portal-search-input {
-  flex: 1 1 240px;
-  max-width: 420px;
-  padding: 6px 12px;
-  border-radius: 10px;
+  flex: 1 1 220px;
+  max-width: 360px;
+  padding: 4px 10px;
+  border-radius: 9px;
   border: 1px solid #c3ace0;
   background: #faf7fe;
   color: var(--ink);
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.84rem;
 }
 .portal-search-input::placeholder {
   color: #5a3a78;
@@ -221,7 +229,7 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   background: #ffffff;
 }
 .portal-search-status {
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: #441d66;
 }
@@ -229,15 +237,16 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 .portal-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin-top: 10px;
-  align-items: start;
+  gap: 8px;
+  margin-top: 8px;
+  align-items: stretch;
 }
 .portal-card {
   display: grid;
-  gap: 8px;
-  padding: 12px;
-  border-radius: 16px;
+  align-content: start;
+  gap: 6px;
+  padding: 9px 10px;
+  border-radius: 14px;
   border: 1px solid var(--line);
   background: #ffffff;
   box-shadow: 0 2px 8px #39165e0d;
@@ -246,64 +255,68 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding-bottom: 8px;
+  gap: 6px;
+  padding-bottom: 5px;
   border-bottom: 1px solid #eadff7;
 }
 .portal-card-title {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   margin: 0;
-  font-size: 1.08rem;
+  font-size: 0.98rem;
   font-weight: 800;
   color: var(--ink);
 }
 .portal-card-icon {
   display: inline-grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
   background: #f3eafc;
   color: var(--purple);
-  font-size: 1rem;
+  font-size: 0.88rem;
   flex: none;
 }
 .portal-card-count {
   display: inline-grid;
   place-items: center;
-  min-width: 24px;
-  height: 22px;
-  padding: 0 7px;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
   border-radius: 999px;
   background: #ece0f9;
   color: #2b0f47;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 800;
 }
 .portal-list {
   display: grid;
-  gap: 6px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
 }
 .home-course-link,
 .home-course-item {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 9px 11px;
-  border-radius: 11px;
+  gap: 5px;
+  padding: 6px 8px;
+  border-radius: 9px;
   border: 1px solid #e6daf5;
-  font-size: 0.92rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
+  min-height: 36px;
 }
 .home-course-link.is-active {
+  grid-column: 1 / -1;
   background: linear-gradient(150deg, #7e41ab, #51217a);
   border-color: transparent;
   color: #ffffff;
-  box-shadow: 0 4px 12px #51217a36;
+  padding: 7px 10px;
+  box-shadow: 0 3px 10px #51217a33;
   transition: transform 0.15s, filter 0.15s;
 }
 .home-course-link.is-active:hover {
@@ -312,22 +325,22 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 }
 .home-course-main {
   display: grid;
-  gap: 2px;
+  gap: 1px;
 }
 .home-course-meta {
-  font-size: 0.76rem;
+  font-size: 0.72rem;
   font-weight: 550;
   opacity: 0.92;
 }
 .home-badge-live {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  padding: 2px 9px;
+  gap: 3px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: #ffffff29;
   color: #ffffff;
-  font-size: 0.76rem;
+  font-size: 0.72rem;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -336,15 +349,19 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
   color: #493164;
   cursor: default;
 }
+.home-course-item.is-pending:last-child:nth-child(odd),
+.portal-card:first-child .home-course-item.is-pending:last-child {
+  grid-column: 1 / -1;
+}
 .home-badge-soon {
   display: inline-flex;
   align-items: center;
-  padding: 2px 8px;
+  padding: 1px 6px;
   border-radius: 999px;
   border: 1px solid #dfd2f0;
   background: #ffffff;
   color: #6b4f87;
-  font-size: 0.74rem;
+  font-size: 0.68rem;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -353,6 +370,7 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 }
 @media (max-width: 740px) {
   .portal-grid { grid-template-columns: 1fr; }
+  .portal-list { grid-template-columns: 1fr; }
 }
 
 .tile:has(img.ready) { aspect-ratio: 2.62; }
@@ -390,8 +408,8 @@ body { background: #ffffff; }
 /* Global CS-001 Copyright Footer (DF-001 white & purple identity, LTR, print-safe) */
 .site-footer {
   max-width: 1720px;
-  margin: 12px auto 8px;
-  padding: 10px 16px;
+  margin: 4px auto 4px;
+  padding: 6px 14px;
   border-top: 1px solid var(--line);
   background: #ffffff;
   color: var(--ink);
