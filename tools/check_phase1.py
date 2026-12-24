@@ -5,6 +5,8 @@ HTML_FILES = [
     "index.html",
     "courses/electricity/index.html",
     "courses/electricity/lesson.html",
+    "courses/analog/index.html",
+    "courses/analog/lesson.html",
 ]
 
 errors = []
@@ -38,8 +40,8 @@ if not catalog_match:
     errors.append("index.html: missing #catalog nav")
 else:
     cat_links = re.findall(r'<a[^>]+href="([^"]+)"', catalog_match.group(1))
-    if cat_links != ["courses/electricity/#chapters"]:
-        errors.append(f"index.html: #catalog must have ONLY courses/electricity/#chapters link, found {cat_links}")
+    if cat_links != ["courses/electricity/#chapters", "courses/analog/#chapters"]:
+        errors.append(f"index.html: #catalog active links mismatch, found {cat_links}")
 tiles = []
 
 # 3. Electricity course.json button cleanup

@@ -132,11 +132,13 @@
     });
   }
 
-  if (course.formulas && Array.isArray(course.formulas.pages) && course.formulas.pages.length) {
+  const hasFormulaPages = course.formulas && Array.isArray(course.formulas.pages) && course.formulas.pages.length;
+  const hasOfficialDocs = Array.isArray(course.officialDocs) && course.officialDocs.length;
+  if (hasFormulaPages || hasOfficialDocs) {
     sections.push({
       id: "formulas",
-      label: "נוסחאון ומסמכים",
-      count: course.formulas.pages.length,
+      label: hasFormulaPages ? "נוסחאון ומסמכים" : "מסמכים ותכניות לימוד",
+      count: hasFormulaPages ? course.formulas.pages.length : course.officialDocs.length,
       render: (goTab) => renderDocsAndFormulas(course, goTab)
     });
   }
@@ -373,7 +375,7 @@
           ch.track ? "track-electrical" : ""
         ].filter(Boolean).join(" ");
 
-        const chIconSvg = CHAPTER_ICONS[ch.icon !== undefined ? ch.icon : ch.number] || CHAPTER_ICONS[0];
+        const chIconSvg = ch.iconSvg || CHAPTER_ICONS[ch.icon !== undefined ? ch.icon : ch.number] || CHAPTER_ICONS[0];
 
         return el("details", { className: cardCls }, [
           el("summary", { className: "topic-card-head" }, [
@@ -461,9 +463,9 @@
         : null;
 
     const f = data.formulas;
-    const formulasCard = el("section", { className: "section-card" }, [
+    const formulasCard = f && Array.isArray(f.pages) && f.pages.length ? el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
-        el("h3", {}, "מיפוי נוסחאון 711001 לפי עמודים"),
+        el("h3", {}, f.title || "מיפוי נוסחאון 711001 לפי עמודים"),
         f.pdfUrl
           ? makeTileBtn({ label: f.pdfLabel || "פתיחת הנוסחאון (PDF)", url: f.pdfUrl, kind: "pdf" })
           : null
@@ -489,7 +491,7 @@
           )
         )
       ])
-    ]);
+    ]) : null;
 
     return [docsCard, formulasCard];
   }
