@@ -300,7 +300,7 @@
         {
           "id": "ch02-q05",
           "label": "שאלה 5 (קל)",
-          "title": "שאלה 5 — מעגל מעורב בן 5 נגדים (מקור: תרגיל 3)",
+          "title": "שאלה 5 — מעגל מעורב בן 5 נגדים",
           "statement": "במעגל הנתון E = 12 V, R₁ = 1 Ω, R₂ = 3 Ω, R₃ = 40 Ω, R₄ = 6 Ω, R₅ = 4 Ω. א. חשב R_T. ב. חשב I₁..I₅. ג. חשב U₁..U₅ ואמת מאזן הספקים.",
           "blocks": [
             {
@@ -370,7 +370,7 @@
         {
           "id": "ch02-q06",
           "label": "שאלה 6 (קל)",
-          "title": "שאלה 6 — התנגדות שקולה ברשתות סולם (מקור: תרגיל 1)",
+          "title": "שאלה 6 — התנגדות שקולה ברשתות סולם",
           "statement": "בארבע הרשתות (R = 10 kΩ) מצא את ההתנגדות השקולה R_AB בין ההדקים A ו-B.",
           "blocks": [
             {
@@ -450,7 +450,7 @@
         {
           "id": "ch02-q07",
           "label": "שאלה 7 (בינוני)",
-          "title": "שאלה 7 — רשת נגדים — התנגדות שקולה בין 5 זוגות צמתים (מקור: תרגיל 2)",
+          "title": "שאלה 7 — רשת נגדים — התנגדות שקולה בין 5 זוגות צמתים",
           "statement": "נתונה רשת בעלת 7 נגדים R₁..R₇ ו-6 צמתים A–F. מצא את ההתנגדות השקולה בין הזוגות: A–B, A–D, A–C, C–D, E–D.",
           "blocks": [
             {
@@ -533,7 +533,7 @@
         {
           "id": "ch02-q08",
           "label": "שאלה 8 (בינוני)",
-          "title": "שאלה 8 — מעגל מעורב דו-אגפי עם מקור מתח מרכזי (מקור: תרגיל 4)",
+          "title": "שאלה 8 — מעגל מעורב דו-אגפי עם מקור מתח מרכזי",
           "statement": "מקור E = 12 V מחובר בין אגף שמאל (R₁ = 4 kΩ) לאגף ימין (R₂ = 1.5 kΩ, R₃ = 3 kΩ, R₄ = 6 kΩ, R₅ = 12 kΩ, R₆ = 6 kΩ). מצא את כל הזרמים, המתחים וזרם המקור.",
           "blocks": [
             {
@@ -602,7 +602,7 @@
         {
           "id": "ch02-q09",
           "label": "שאלה 9 (בינוני)",
-          "title": "שאלה 9 — מעגל מעורב דו-אגפי עם מקור זרם מרכזי (מקור: תרגיל 5)",
+          "title": "שאלה 9 — מעגל מעורב דו-אגפי עם מקור זרם מרכזי",
           "statement": "מקור זרם I_s = 1 mA מזין אגף שמאל (R₁=10 kΩ, R₂=20 kΩ, R₃=15 kΩ, R₄=10 kΩ) ואגף ימין (R₅=15 kΩ, R₆=5 kΩ). מצא כל הזרמים ואת U_s.",
           "blocks": [
             {
@@ -671,7 +671,7 @@
         {
           "id": "ch02-q10",
           "label": "שאלה 10 (בינוני)",
-          "title": "שאלה 10 — מעגל מעורב עם מקור זרם אופקי (מקור: תרגיל 6)",
+          "title": "שאלה 10 — מעגל מעורב עם מקור זרם אופקי",
           "statement": "מקור זרם I_s = 24 mA מחובר אופקית ברשת בת 5 נגדים (R₁=6.6 kΩ, R₂=3 kΩ, R₃=6 kΩ, R₄=1 kΩ, R₅=3 kΩ). מצא כל הזרמים ואת U_s.",
           "blocks": [
             {
@@ -699,7 +699,7 @@
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>6</mn><mo>·</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>2.4</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mn>4</mn></msub><mo>=</mo><msub><mi>I</mi><mn>5</mn></msub><mo>=</mo><mn>6</mn><mo>·</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>3.6</mn><mi> mA</mi></mrow></math>"
             },
             {
-              "svg": "<svg viewBox=\"0 0 420 170\" style=\"width:100%;max-width:700px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker></defs><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"60\" y1=\"28\" x2=\"124.5\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"170.5\" y1=\"28\" x2=\"235\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"124.5\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"147.5\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₁=6.6kΩ</text><line x1=\"60\" y1=\"88\" x2=\"132.5\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"162.5\" y1=\"88\" x2=\"235\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"147.5\" cy=\"88\" r=\"15\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"139.5\" y1=\"88\" x2=\"155.5\" y2=\"88\" stroke=\"#1565c0\" stroke-width=\"2.1\" marker-end=\"url(#aB)\"/><text x=\"147.5\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_s=24mA</text><circle cx=\"60\" cy=\"88\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"235\" cy=\"88\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"60\" y1=\"146\" x2=\"124.5\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"170.5\" y1=\"146\" x2=\"235\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"124.5\" y=\"138\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"147.5\" y=\"164\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₂=3kΩ</text><line x1=\"235\" y1=\"28\" x2=\"235\" y2=\"65.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"235\" y1=\"109.0\" x2=\"235\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"227\" y=\"65.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"248\" y=\"85.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₃</text><text x=\"248\" y=\"98.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">6kΩ</text><circle cx=\"235\" cy=\"28\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"235\" cy=\"146\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"235\" y1=\"28\" x2=\"274.5\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"320.5\" y1=\"28\" x2=\"360\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"274.5\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"297.5\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₄=1kΩ</text><line x1=\"235\" y1=\"146\" x2=\"274.5\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"320.5\" y1=\"146\" x2=\"360\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"274.5\" y=\"138\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"297.5\" y=\"164\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₅=3kΩ</text><line x1=\"360\" y1=\"28\" x2=\"360\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2.1\"/></svg>",
+              "svg": "<svg viewBox=\"0 0 420 175\" style=\"width:100%;max-width:700px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker></defs><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"60\" y1=\"28\" x2=\"124.5\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"170.5\" y1=\"28\" x2=\"235\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"124.5\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"147.5\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₁=6.6kΩ</text><line x1=\"60\" y1=\"116\" x2=\"132.5\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"162.5\" y1=\"116\" x2=\"235\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"147.5\" cy=\"116\" r=\"15\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"139.5\" y1=\"116\" x2=\"155.5\" y2=\"116\" stroke=\"#1565c0\" stroke-width=\"2.1\" marker-end=\"url(#aB)\"/><text x=\"147.5\" y=\"97\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_s=24mA</text><circle cx=\"60\" cy=\"116\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"235\" cy=\"116\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"60\" y1=\"152\" x2=\"124.5\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"170.5\" y1=\"152\" x2=\"235\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"124.5\" y=\"144\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"147.5\" y=\"170\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₂=3kΩ</text><line x1=\"235\" y1=\"28\" x2=\"235\" y2=\"50.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"235\" y1=\"94.0\" x2=\"235\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"227\" y=\"50.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"248\" y=\"70.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₃</text><text x=\"248\" y=\"83.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">6kΩ</text><line x1=\"235\" y1=\"116\" x2=\"235\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"235\" cy=\"28\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"235\" cy=\"152\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"235\" y1=\"28\" x2=\"274.5\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"320.5\" y1=\"28\" x2=\"360\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"274.5\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"297.5\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₄=1kΩ</text><line x1=\"235\" y1=\"152\" x2=\"274.5\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"320.5\" y1=\"152\" x2=\"360\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"274.5\" y=\"144\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"297.5\" y=\"170\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₅=3kΩ</text><line x1=\"360\" y1=\"28\" x2=\"360\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.1\"/></svg>",
               "caption": "איור 1 — מעגל עם מקור זרם אופקי I_s = 24 mA."
             },
             {
@@ -740,7 +740,7 @@
         {
           "id": "ch02-q11",
           "label": "שאלה 11 (בינוני)",
-          "title": "שאלה 11 — מעגל מעורב בן 6 נגדים עם מקור זרם (מקור: תרגיל 7)",
+          "title": "שאלה 11 — מעגל מעורב בן 6 נגדים עם מקור זרם",
           "statement": "מקור זרם I_s = 5 mA מזין 6 נגדים (R₁=15 kΩ, R₂=5 kΩ, R₃=0.5 kΩ, R₄=20 kΩ, R₅=5 kΩ, R₆=0.5 kΩ). מצא כל הזרמים ואת U_s.",
           "blocks": [
             {
@@ -765,7 +765,7 @@
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mn>4</mn></msub><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>25</mn></mrow></mfrac><mo>=</mo><mn>0.8</mn><mi> mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mn>5</mn></msub><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mrow><mn>20</mn></mrow><mrow><mn>25</mn></mrow></mfrac><mo>=</mo><mn>3.2</mn><mi> mA</mi></mrow></math>"
             },
             {
-              "svg": "<svg viewBox=\"0 0 420 195\" style=\"width:100%;max-width:700px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker></defs><line x1=\"65\" y1=\"28\" x2=\"177.0\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"223.0\" y1=\"28\" x2=\"335\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"177.0\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"200.0\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₁=15kΩ</text><line x1=\"65\" y1=\"28\" x2=\"65\" y2=\"38.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"82.0\" x2=\"65\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"57\" y=\"38.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"78\" y=\"58.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₂</text><text x=\"78\" y=\"71.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">5kΩ</text><circle cx=\"65\" cy=\"92\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"92\" x2=\"65\" y2=\"111.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"155.0\" x2=\"65\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"57\" y=\"111.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"52\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₃</text><text x=\"52\" y=\"144.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#4b3e62\">0.5kΩ</text><line x1=\"215\" y1=\"28\" x2=\"215\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"215\" cy=\"28\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"92\" x2=\"125.0\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"155.0\" y1=\"92\" x2=\"215\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"140.0\" cy=\"92\" r=\"15\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"148.0\" y1=\"92\" x2=\"132.0\" y2=\"92\" stroke=\"#1565c0\" stroke-width=\"2.1\" marker-end=\"url(#aB)\"/><text x=\"140.0\" y=\"73\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_s=5mA</text><line x1=\"335\" y1=\"28\" x2=\"335\" y2=\"63.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"335\" y1=\"107.0\" x2=\"335\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"327\" y=\"63.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"348\" y=\"83.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₆</text><text x=\"348\" y=\"96.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">0.5kΩ</text><circle cx=\"335\" cy=\"142\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"142\" x2=\"177.0\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"223.0\" y1=\"142\" x2=\"335\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"177.0\" y=\"134\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"200.0\" y=\"132\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₄=20kΩ</text><circle cx=\"65\" cy=\"142\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"174\" x2=\"177.0\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"223.0\" y1=\"174\" x2=\"335\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"177.0\" y=\"166\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"200.0\" y=\"192\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₅=5kΩ</text><line x1=\"335\" y1=\"142\" x2=\"335\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2.1\"/></svg>",
+              "svg": "<svg viewBox=\"0 0 430 208\" style=\"width:100%;max-width:700px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker></defs><line x1=\"65\" y1=\"28\" x2=\"122.0\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"168.0\" y1=\"28\" x2=\"225\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"122.0\" y=\"20\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"145.0\" y=\"17\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₁=15kΩ</text><line x1=\"225\" y1=\"28\" x2=\"350\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"245\" cy=\"28\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"28\" x2=\"65\" y2=\"36.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"80.0\" x2=\"65\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"57\" y=\"36.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"78\" y=\"56.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₂</text><text x=\"78\" y=\"69.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">5kΩ</text><circle cx=\"65\" cy=\"88\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"88\" x2=\"65\" y2=\"96.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"140.0\" x2=\"65\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"57\" y=\"96.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"52\" y=\"116.0\" text-anchor=\"end\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₃</text><text x=\"52\" y=\"129.0\" text-anchor=\"end\" font-size=\"10\" fill=\"#4b3e62\">0.5kΩ</text><circle cx=\"65\" cy=\"148\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"245\" y1=\"28\" x2=\"245\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"88\" x2=\"140.0\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"170.0\" y1=\"88\" x2=\"245\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><circle cx=\"155.0\" cy=\"88\" r=\"15\" fill=\"#eef5ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"163.0\" y1=\"88\" x2=\"147.0\" y2=\"88\" stroke=\"#1565c0\" stroke-width=\"2.1\" marker-end=\"url(#aB)\"/><text x=\"155.0\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">I_s=5mA</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"66.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"350\" y1=\"110.0\" x2=\"350\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"342\" y=\"66.0\" width=\"16\" height=\"44\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"363\" y=\"86.0\" text-anchor=\"start\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₆</text><text x=\"363\" y=\"99.0\" text-anchor=\"start\" font-size=\"10\" fill=\"#4b3e62\">0.5kΩ</text><circle cx=\"350\" cy=\"148\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"65\" y1=\"148\" x2=\"184.5\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"230.5\" y1=\"148\" x2=\"350\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"184.5\" y=\"140\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"207.5\" y=\"138\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₄=20kΩ</text><line x1=\"65\" y1=\"148\" x2=\"65\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"350\" y1=\"148\" x2=\"350\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"65\" y1=\"188\" x2=\"184.5\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"230.5\" y1=\"188\" x2=\"350\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><rect x=\"184.5\" y=\"180\" width=\"46\" height=\"16\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"207.5\" y=\"205\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1f1630\">R₅=5kΩ</text></svg>",
               "caption": "איור 1 — מעגל 6 נגדים עם מקור זרם I_s = 5 mA."
             },
             {
@@ -806,7 +806,7 @@
         {
           "id": "ch02-q12",
           "label": "שאלה 12 (בינוני)",
-          "title": "שאלה 12 — מעגל מעורב בן 6 נגדים — E = 72 V (מקור: תרגיל 8)",
+          "title": "שאלה 12 — מעגל מעורב בן 6 נגדים — E = 72 V",
           "statement": "במעגל הנתון E = 72 V, R₁=16 Ω, R₂=6 Ω, R₃=12 Ω, R₄=3 Ω, R₅=8 Ω, R₆=4 Ω. חשב R_T ואת הזרם בכל נגד.",
           "blocks": [
             {
@@ -869,7 +869,7 @@
         {
           "id": "ch02-q13",
           "label": "שאלה 13 (בינוני)",
-          "title": "שאלה 13 — רשת סימטרית בת 8 נגדים — E = 210 V (מקור: תרגיל 12)",
+          "title": "שאלה 13 — רשת סימטרית בת 8 נגדים — E = 210 V",
           "statement": "מקור E = 210 V מזין 8 נגדים (R₁=R₆=250 Ω, R₂=R₇=125 Ω, R₃=R₈=77 Ω, R₄=100 Ω, R₅=150 Ω). מצא את כל הזרמים במעגל.",
           "blocks": [
             {
@@ -938,7 +938,7 @@
         {
           "id": "ch02-q14",
           "label": "שאלה 14 (מתקדם)",
-          "title": "שאלה 14 — פתרון לאחור — מציאת מתח מקור מזרם ענף (מקור: תרגיל 9)",
+          "title": "שאלה 14 — פתרון לאחור — מציאת מתח מקור מזרם ענף",
           "statement": "נתון I₅ = 48 mA דרך R₅ = 2.5 Ω. מצא את כל הזרמים, המתחים ואת מתח המקור E.",
           "blocks": [
             {
@@ -1007,7 +1007,7 @@
         {
           "id": "ch02-q15",
           "label": "שאלה 15 (מתקדם)",
-          "title": "שאלה 15 — פתרון לאחור — מציאת מתח מקור וקוטביותו (מקור: תרגיל 10)",
+          "title": "שאלה 15 — פתרון לאחור — מציאת מתח מקור וקוטביותו",
           "statement": "ידוע כי I = 1 mA זורם כלפי מטה דרך R₆ = 3 kΩ. מצא את מתח המקור E וסמן את קוטביותו.",
           "blocks": [
             {
@@ -1079,7 +1079,7 @@
         {
           "id": "ch02-q16",
           "label": "שאלה 16 (מתקדם)",
-          "title": "שאלה 16 — פתרון לאחור והחלפת מקור זרם במקור מתח (מקור: תרגיל 11)",
+          "title": "שאלה 16 — פתרון לאחור והחלפת מקור זרם במקור מתח",
           "statement": "ידוע כי הזרם דרך R₂ = 4 kΩ הוא 1 mA. א. מצא I_s. ב. מצא U_s. ג. מה ערך מקור המתח E שיוחלף במקום I_s להכפלת כל הזרמים והמתחים פי 2?",
           "blocks": [
             {
@@ -1155,7 +1155,7 @@
         {
           "id": "ch02-q17",
           "label": "שאלה 17 (מתקדם)",
-          "title": "שאלה 17 — פתרון לאחור וזרם במוליך קצר AB (מקור: תרגיל 13)",
+          "title": "שאלה 17 — פתרון לאחור וזרם במוליך קצר AB",
           "statement": "נתון I₄ = 4 mA דרך R₄ = 9.6 kΩ. חשב את כל הזרמים והמתחים, את הזרם במוליך AB, ואת I ו-U של המקור.",
           "blocks": [
             {
@@ -1231,7 +1231,7 @@
         {
           "id": "ch02-q18",
           "label": "שאלה 18 (מתקדם)",
-          "title": "שאלה 18 — פתרון לאחור — כא״מ וקוטביות (מקור: תרגיל 14)",
+          "title": "שאלה 18 — פתרון לאחור — כא״מ וקוטביות",
           "statement": "ידוע I₂ = 2 mA שמאלה דרך R₂ = 4 kΩ. מצא את ערך וכיוון הכא״מ E ואת הזרם בכל נגד.",
           "blocks": [
             {
@@ -1300,7 +1300,7 @@
         {
           "id": "ch02-q19",
           "label": "שאלה 19 (מתקדם)",
-          "title": "שאלה 19 — פתרון לאחור — מעגל 8 נגדים (מקור: תרגיל 15)",
+          "title": "שאלה 19 — פתרון לאחור — מעגל 8 נגדים",
           "statement": "ידוע I₈ = 2 mA כלפי מטה דרך R₈ = 4 kΩ. מצא את ערך וכיוון הכא״מ E ואת כל הזרמים.",
           "blocks": [
             {
@@ -1369,7 +1369,7 @@
         {
           "id": "ch02-q20",
           "label": "שאלה 20 (מתקדם)",
-          "title": "שאלה 20 — פתרון לאחור — מקור זרם ממתח נתון U₄ (מקור: תרגיל 16)",
+          "title": "שאלה 20 — פתרון לאחור — מקור זרם ממתח נתון U₄",
           "statement": "ידוע כי המתח על הנגד R₄ = 5 kΩ הוא U₄ = 15 V. מצא את כל הזרמים במעגל ואת I_s.",
           "blocks": [
             {
