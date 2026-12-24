@@ -5,9 +5,16 @@
   "heroSummary": "קורס מלא במעגלים אנלוגיים לרמת טכנאים (י״ג) והנדסאים (י״ד): מדיודות וטרנזיסטורי BJT/FET, דרך מגברי שרת, תיריסטורים וספקי כוח מיוצבים, ועד היענות תדר, מגברי הפרש, מגברי הספק, מסננים אקטיביים, מתנדים וממירים ממותגים.",
   "groupName": "נושאים בסיסיים",
   "meta": [
-    { "label": "י״ג — 11.9003 (96 שעות)" },
-    { "label": "י״ד — 11.9011 (132 שעות)" },
-    { "label": "מגמת אלקטרוניקה ומחשבים", "accent": true }
+    {
+      "label": "י״ג — 11.9003 (96 שעות)"
+    },
+    {
+      "label": "י״ד — 11.9011 (132 שעות)"
+    },
+    {
+      "label": "מגמת אלקטרוניקה ומחשבים",
+      "accent": true
+    }
   ],
   "officialDocs": [
     {
@@ -35,7 +42,23 @@
       "title": "דיודה ודיודת זנר",
       "hours": 8,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מבוא למוליכים למחצה",
+          "url": "../../materials/analog/presentations/ch01-semiconductors.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מבוא לדיודות ואופיין",
+          "url": "../../materials/analog/presentations/ch01-diodes-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — דיודה במתח חילופין ויישומים",
+          "url": "../../materials/analog/presentations/ch01-diodes-02.pdf"
+        }
+      ],
       "subtopics": [
         "1.1 תיאור הדיודה כרכיב לא ליניארי ומשוואת זרם/מתח של דיודת צומת.",
         "1.2 אופיין זרם/מתח של דיודה.",
@@ -50,7 +73,28 @@
       "title": "טרנזיסטור דו-נושאי (BJT)",
       "hours": 18,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M4 12h5M9 8v8M9 10l6-4v-2M9 14l6 4v2M13 17l2 1-1-2\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור דו-נושאי (BJT) — מבוא",
+          "url": "../../materials/analog/presentations/ch02-bjt-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — נקודת עבודה בטרנזיסטור BJT",
+          "url": "../../materials/analog/presentations/ch02-bjt-02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — תרשים תמורה למגברי CE ו-CC",
+          "url": "../../materials/analog/presentations/ch02-bjt-ce-cc.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — קו עבודה DC ו-AC",
+          "url": "../../materials/analog/presentations/ch02-bjt-dc-ac.pdf"
+        }
+      ],
       "subtopics": [
         "2.1 מבנה בסיסי, עקרון פעולה, פרמטרים ואופיינים של טרנזיסטור BJT מסוג NPN ומסוג PNP.",
         "2.2 חישובי DC וחישוב נקודת העבודה (Q-Point) של הטרנזיסטור.",
@@ -63,7 +107,28 @@
       "title": "טרנזיסטור תוצא שדה (JFET ו-MOSFET)",
       "hours": 15,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15h5V7M11 6v3M11 10.5v3M11 15v3M11 7.5h6V3M11 16.5h6V21M11 12h6v4.5\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור JFET אפיק N",
+          "url": "../../materials/analog/presentations/ch03-jfet-n.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור MOSFET אפיק N",
+          "url": "../../materials/analog/presentations/ch03-mosfet-n.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — חישוב נקודת עבודה ב-FET",
+          "url": "../../materials/analog/presentations/ch03-fet-qpoint.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — ניתוח DC ואות קטן AC ב-FET",
+          "url": "../../materials/analog/presentations/ch03-fet-ac-dc.pdf"
+        }
+      ],
       "subtopics": [
         "3.1 מבנה ועקרון פעולה של JFET עם אפיק מסוג N ואפיק מסוג P.",
         "3.2 אופיינים סטטיים: ID=f(VDS) ו-ID=f(VGS).",
@@ -79,7 +144,33 @@
       "title": "מגברי שרת",
       "hours": 20,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4l14 8-14 8V4zM2 9h3M2 15h3M19 12h3M7 9h2M7 15h2M8 14v2\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — תכונות מגבר שרת אידיאלי",
+          "url": "../../materials/analog/presentations/ch04-opamp-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — יישומים של מגבר שרת",
+          "url": "../../materials/analog/presentations/ch04-opamp-02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מערכות הגברה עם מגברי שרת",
+          "url": "../../materials/analog/presentations/ch04-opamp-03.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגבר הפרש ומגבר מכשור",
+          "url": "../../materials/analog/presentations/ch04-opamp-04.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגבר מכשור AD620",
+          "url": "../../materials/analog/presentations/ch04-ad620.pdf"
+        }
+      ],
       "subtopics": [
         "4.1 תכונות של מגבר שרת אידיאלי (הגבר, התנגדות מבוא, רוחב פס, התנגדות מוצא).",
         "4.2 מאפיינים מעשיים: זרמי ומתחי היסט (Offset), סחיפה (Drift), והעמסה מרבית.",
@@ -94,7 +185,13 @@
       "title": "תיריסטורים — SCR, TRIAC ו-DIAC",
       "hours": 8,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10M16 15l3 4h2\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — תיריסטורים: SCR, TRIAC ו-DIAC",
+          "url": "../../materials/analog/presentations/ch05.pdf"
+        }
+      ],
       "subtopics": [
         "5.1 מבנה, סימול ואופיינים סטטיים של SCR, TRIAC ו-DIAC.",
         "5.2 תנאי הצתה וכיבוי, מגבלות dv/dt ו-di/dt.",
@@ -107,7 +204,13 @@
       "title": "בקרת הספק",
       "hours": 15,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 15h4l2-8c2 0 4 3 4 8h4l2-8c2 0 4 3 4 8\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — בקרת הספק במעגלי AC ו-DC",
+          "url": "../../materials/analog/presentations/ch06.pdf"
+        }
+      ],
       "subtopics": [
         "6.1 בקרת הספק חצי גל וגל שלם בזרם חילופין עם SCR ו-TRIAC וסרטוט צורות גלים.",
         "6.2 חישוב אנליטי וגרפי של זווית הצתה, מתח יעיל (VRMS) והספק.",
@@ -119,7 +222,13 @@
       "title": "ספק כוח מיוצב",
       "hours": 12,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.5\"/><path d=\"M6 12h3M15 12h3M16.5 10.5v3M7 9c1.5-2 3-2 4.5 0\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — ספק כוח מיוצב",
+          "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
+        }
+      ],
       "subtopics": [
         "7.1 תרשים מלבנים של ספק כוח מיוצב וצורות גלים בכל דרגה.",
         "7.2 שנאי: תפקיד, יחס כריכות, יחס מתחים ויחס זרמים.",
@@ -135,7 +244,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 19h18M4 17l3-9h10l3 9M7 8v11M17 8v11\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — היענות תדר של טרנזיסטור BJT",
+          "url": "../../materials/analog/presentations/ch08.pdf"
+        }
+      ],
       "subtopics": [
         "8.1 הגדרת תדרי חצי הספק (fL, fH) ורוחב פס (BW) — מגברים רחבי סרט וצרי סרט.",
         "8.2 השפעת קבלי צימוד ועקיפה בתדרים נמוכים וחישוב מקורב של fL.",
@@ -150,7 +265,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M12 2v3M12 19v3M12 16V8M9 11l3-3 3 3\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מקורות זרם: ראי זרם ווילסון",
+          "url": "../../materials/analog/presentations/ch09.pdf"
+        }
+      ],
       "subtopics": [
         "9.1 תכונות מקור זרם: התנגדות מוצא גבוהה ואי-תלות בעומס.",
         "9.2 מקורות זרם בסיסיים מבוססי טרנזיסטורים (Source / Sink).",
@@ -165,7 +286,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7l7 5-7 5V7zM13 7l7 5-7 5V7zM10 12h3M20 12h2M1 12h2\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי טרנזיסטורים רב-דרגתיים ודרלינגטון",
+          "url": "../../materials/analog/presentations/ch10.pdf"
+        }
+      ],
       "subtopics": [
         "10.1 ניתוח DC ו-AC של מגבר דו-דרגתי מבוסס BJT.",
         "10.2 ניתוח מעגלים רב-דרגתיים מבוססי FET.",
@@ -180,7 +307,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4v10M17 4v10M7 14l5 3 5-3M12 17v4M4 9h3M17 9h3\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי הפרש טרנזיסטוריים",
+          "url": "../../materials/analog/presentations/ch11.pdf"
+        }
+      ],
       "subtopics": [
         "11.1 מגבר הפרש מבוסס BJT ומקור זרם — נקודת עבודה, Ad, Ac ו-CMRR.",
         "11.2 מגבר הפרש מבוסס FET ומקור זרם — נקודת עבודה, Ad, Ac ו-CMRR."
@@ -193,7 +326,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 18V6M8 18V8M12 18V6M16 18V8M20 18V6M3 18h18\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגברי הספק (Class A, B, AB) ופיזור חום",
+          "url": "../../materials/analog/presentations/ch12.pdf"
+        }
+      ],
       "subtopics": [
         "12.1 סיווג מגברים: Class A, Class B ו-Class AB.",
         "12.2 מגבר Class A: הספק מוצא, פיזור, מבוא ונצילות.",
@@ -209,7 +348,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
+          "url": "../../materials/analog/presentations/ch13.pdf"
+        }
+      ],
       "subtopics": [
         "13.1 מגבר סוכם (אינטגרטור) ומגבר גוזר — תגובה לסינוס ולגל ריבועי.",
         "13.2 גלאי שיא, מיישר חד-דרכי מדויק ומיישר דו-דרכי מדויק.",
@@ -225,7 +370,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0 2 3 2 0\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מתנדים לתדר נמוך: ברקהאוזן, RC ו-RLC",
+          "url": "../../materials/analog/presentations/ch14.pdf"
+        }
+      ],
       "subtopics": [
         "14.1 עקרון יצירת תנודות סינוסואידליות וקריטריון ברקהאוזן.",
         "14.2 היווצרות תנודות ושמירה על תנופה קבועה.",
@@ -239,7 +390,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9h14l-3-3M20 15H6l3 3M18 9v6M6 15V9\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מערכות הגברה עם משוב שלילי",
+          "url": "../../materials/analog/presentations/ch15-feedback.pdf"
+        }
+      ],
       "subtopics": [
         "15.1 פיתוח משוואת הגבר בחוג סגור: AOL, β, Aβ ו-ACL.",
         "15.2 ניתוח תרשים מלבנים של ארבע התצורות הבסיסיות של משוב שלילי.",
@@ -253,7 +410,13 @@
       "track": "electrical",
       "trackLabel": "תקבילית ב׳ · י״ד",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h4V8h4v8h4V8h4v8h4\"/></svg>",
-      "items": [],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת — מייצבי מתח ממותגים: Buck ו-Boost",
+          "url": "../../materials/analog/presentations/ch16.pdf"
+        }
+      ],
       "subtopics": [
         "16.1 השוואה בין מייצב ממותג למייצב ליניארי (מבנה, נצילות ושימושים).",
         "16.2 ממיר Step-Down (Buck) וממיר Step-Up (Boost) — עקרון פעולה, צורות גלים וחישובים.",
