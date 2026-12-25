@@ -116,6 +116,16 @@
           "kind": "pdf",
           "label": "מצגת — קו עבודה DC ו-AC",
           "url": "../../materials/analog/presentations/ch02-bjt-dc-ac.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול טרנזיסטור דו-נושאי (BJT)",
+          "url": "../../materials/analog/practice/ch02-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים טרנזיסטור דו-נושאי (BJT)",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-an-02"
         }
       ],
       "subtopics": [
@@ -155,6 +165,16 @@
           "kind": "pdf",
           "label": "מצגת — ניתוח DC ואות קטן AC ב-FET",
           "url": "../../materials/analog/presentations/ch03-fet-ac-dc.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול טרנזיסטור תוצא שדה (JFET ו-MOSFET)",
+          "url": "../../materials/analog/practice/ch03-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים טרנזיסטור תוצא שדה (FET)",
+          "url": "lesson.html?pack=ch03-solutions&id=sol-an-03"
         }
       ],
       "subtopics": [
@@ -202,6 +222,16 @@
           "kind": "pdf",
           "label": "מצגת — מגבר מכשור AD620",
           "url": "../../materials/analog/presentations/ch04-ad620.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברי שרת ומגברי מכשור",
+          "url": "../../materials/analog/practice/ch04-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברי שרת ומגברי מכשור",
+          "url": "lesson.html?pack=ch04-solutions&id=sol-an-04"
         }
       ],
       "subtopics": [
