@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="מודולים מעניינים לפרויקטים — הלחמה לתרגול, ערכות LED ואור-צליל, קנון אלקטרומגנטי, Peltier, חיישנים, מסכים, מנועים וספקי כוח ל-Arduino ול-ESP32 עם תמונות וקישורי AliExpress — ElecStudy.">
+<title>מודולים מעניינים לפרויקטים | ציוד ומכשור | ElecStudy</title>
+<link rel="icon" href="../../Icon.jpg">
+<link rel="stylesheet" href="../../style.css?v=10">
+<link rel="stylesheet" href="../../course.css?v=11">
+<style>
+.mod-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 16px; border-radius: 14px; background: #faf8ff;
+  border: 1.5px solid #e5ddf7; margin-bottom: 16px;
+}
+.mod-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.mod-filter-btn {
+  border: 1.5px solid #d9cdf5; background: #fff; color: #3b246b; font: inherit;
+  font-size: .86rem; font-weight: 700; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.mod-filter-btn:hover { border-color: #6d28d9; background: #f5f0ff; }
+.mod-filter-btn.is-active { background: #5b21b6; border-color: #5b21b6; color: #fff; }
+.mod-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.mod-search {
+  padding: 7px 12px; border: 1.5px solid #d9cdf5; border-radius: 10px;
+  font: inherit; font-size: .88rem; min-width: 220px; background: #fff;
+}
+.mod-search:focus { outline: none; border-color: #6d28d9; box-shadow: 0 0 0 3px rgba(109,40,217,.14); }
+.mod-btn {
+  border: 1.5px solid #5b21b6; background: #5b21b6; color: #fff; font: inherit;
+  font-size: .86rem; font-weight: 700; padding: 7px 14px; border-radius: 10px; cursor: pointer;
+}
+.mod-btn:hover { background: #4c1d95; }
+.mod-quick {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  margin-bottom: 16px; padding: 10px 14px; border-radius: 12px;
+  background: #fdfbff; border: 1.5px dashed #d9cdf5;
+}
+.mod-quick-label { font-size: .82rem; font-weight: 800; color: #5b21b6; margin-inline-end: 4px; }
+.mod-quick-link {
+  font-size: .8rem; font-weight: 700; color: #4c1d95; text-decoration: none;
+  padding: 4px 10px; border-radius: 999px; background: #f3ecff; border: 1px solid #d9cdf5;
+}
+.mod-quick-link:hover { background: #5b21b6; color: #fff; border-color: #5b21b6; }
+.mod-cat { margin-bottom: 26px; }
+.mod-cat-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 16px; border-radius: 14px;
+  background: linear-gradient(135deg, #f8f5ff, #f1e9fe);
+  border: 1.5px solid #e5ddf7; margin-bottom: 14px;
+}
+.mod-cat-head h2 { margin: 0; font-size: 1.08rem; color: #241446; display: flex; align-items: center; gap: 8px; }
+.mod-cat-desc { margin: 4px 0 0; font-size: .84rem; color: #524869; }
+.mod-cat-count {
+  font-size: .8rem; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+  background: #fff; color: #5b21b6; border: 1px solid #d9cdf5; white-space: nowrap;
+}
+.mod-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+.mod-card {
+  display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  background: #fff; border: 1.5px solid #e5ddf7;
+  box-shadow: 0 2px 10px rgba(74,38,138,.06);
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.mod-card:hover {
+  transform: translateY(-2px); border-color: #6d28d9;
+  box-shadow: 0 8px 22px rgba(109,40,217,.14);
+}
+.mod-media {
+  position: relative; aspect-ratio: 4 / 3; background: #f5f0ff;
+  display: grid; place-items: center; overflow: hidden;
+}
+.mod-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mod-media-ph {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  width: 100%; height: 100%; color: #6d28d9; background:
+    radial-gradient(circle at 25% 25%, #efe6ff 0%, transparent 55%),
+    radial-gradient(circle at 75% 75%, #e6f7f5 0%, transparent 55%), #f5f0ff;
+  font-size: .9rem; font-weight: 800;
+}
+.mod-media-ph span { font-size: 2rem; line-height: 1; }
+.mod-platform {
+  position: absolute; top: 10px; inset-inline-start: 10px;
+  font-size: .72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+  background: rgba(91,33,182,.92); color: #fff; backdrop-filter: blur(4px);
+}
+.mod-platform.is-esp32 { background: rgba(13,148,136,.92); }
+.mod-platform.is-both { background: rgba(180,83,9,.92); }
+.mod-body { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; flex: 1; }
+.mod-title { margin: 0; font-size: .98rem; font-weight: 800; color: #1e1238; line-height: 1.38; }
+.mod-spec { margin: 0; font-size: .84rem; color: #2d2344; line-height: 1.5; }
+.mod-notes { margin: 0; font-size: .8rem; color: #5b5272; line-height: 1.5; }
+.mod-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.mod-tag {
+  font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: #f3ecff; color: #5b21b6; white-space: nowrap;
+}
+.mod-tag.level { background: #eff6ff; color: #1d4ed8; }
+.mod-tag.hot { background: #fef3c7; color: #92400e; }
+.mod-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-top: auto; padding-top: 8px; border-top: 1px dashed #e5ddf7;
+}
+.mod-prices { display: flex; flex-direction: column; gap: 2px; }
+.mod-price { font-size: 1rem; font-weight: 800; color: #5b21b6; }
+.mod-sold { font-size: .74rem; font-weight: 700; color: #6b7280; }
+.mod-buy {
+  display: inline-block; font-size: .82rem; font-weight: 800; color: #fff;
+  text-decoration: none; padding: 7px 13px; border-radius: 10px;
+  background: #5b21b6; white-space: nowrap; transition: background .15s;
+}
+.mod-buy:hover { background: #4c1d95; }
+.mod-note {
+  margin-bottom: 18px; padding: 12px 16px; border-radius: 12px;
+  background: #fffbeb; border: 1.5px solid #fde68a; color: #78350f;
+  font-size: .85rem; line-height: 1.55;
+}
+.mod-note a { color: #92400e; font-weight: 800; }
+.mod-empty { text-align: center; padding: 30px; color: #5b5272; font-weight: 700; }
+@media print {
+  .layout > aside, .hero, .mod-toolbar, .mod-quick, .mod-buy { display: none !important; }
+  .layout { display: block !important; }
+  .course-shell { padding: 0 !important; box-shadow: none !important; }
+  .mod-card { break-inside: avoid; box-shadow: none !important; border-color: #bbb !important; }
+  .site-footer { display: block !important; margin-top: 18px !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#mod-root">לקטלוג המודולים</a>
+<div class="layout">
+<main>
+<header class="hero">
+<div class="hero-copy"><h1>אלקטרוניקה<br>בגישה מעשית</h1></div>
+</header>
+
+<div class="course-shell" id="mod-root">
+  <nav class="crumbs" aria-label="פירורי לחם">
+    <a href="../../index.html">ראשי</a>
+    <span aria-hidden="true">/</span>
+    <span>פרויקטים</span>
+    <span aria-hidden="true">/</span>
+    <a href="index.html">ציוד ומכשור</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">מודולים מעניינים לפרויקטים</span>
+  </nav>
+
+  <header class="course-head">
+    <div class="course-head-main">
+      <h1 id="mod-title">מודולים מעניינים לפרויקטים</h1>
+      <p class="course-sub" id="mod-subtitle">קטלוג מודולים ורכיבים ל-Arduino ול-ESP32 — עם תמונות וקישורי AliExpress.</p>
+    </div>
+    <div class="course-meta">
+      <span class="meta-pill accent">Arduino + ESP32</span>
+      <span class="meta-pill" id="mod-total-pill">טוען מודולים…</span>
+      <span class="meta-pill">קישורי AliExpress</span>
+    </div>
+  </header>
+
+  <div class="mod-toolbar" role="region" aria-label="סינון וחיפוש מודולים">
+    <div class="mod-filters" id="mod-filters"></div>
+    <div class="mod-actions">
+      <input type="search" id="mod-search" class="mod-search" placeholder="חיפוש מודול (למשל Peltier, OLED, סרוו, לייזר, הלחמה)…" aria-label="חיפוש מודול">
+      <button type="button" class="mod-btn" id="mod-print-btn">🖨️ הדפסה / PDF</button>
+    </div>
+  </div>
+
+  <div class="mod-quick" id="mod-quick" aria-label="חיפושים מהירים ב-AliExpress"></div>
+
+  <div class="mod-note">
+    💡 <strong>איך משתמשים בקטלוג המודולים?</strong> כל כרטיס מציג מודול או רכיב מעניין לפרויקטים: מה הוא עושה, לאיזה לוח מתאים ורמת קושי. הקישורים מהרשימה שלך מופיעים בראש הקטגוריות עם תמונה מקומית. לחיפוש רחב יותר ב-AliExpress השתמשו בחיפושים המהירים או בכפתור על כל כרטיס. ערכות מלאות נמצאות ב<a href="diy-projects.html">פרויקטים שלמים להרכבה עצמית</a>, וכלי עבודה ב<a href="projects-kit.html">ציוד לפרויקטים</a> וב<a href="electronics-lab-kit.html">ציוד למעבדות חשמל ואלקטרוניקה</a>.
+  </div>
+
+  <div id="mod-categories">
+    <div class="course-loading">טוען את קטלוג המודולים…</div>
+  </div>
+</div>
+</main>
+<aside aria-label="אתרים נוספים" data-shell-sidebar data-base-path="../../"></aside>
+</div>
+<footer class="site-footer" dir="ltr" lang="en" role="contentinfo">
+<p class="site-footer-text">Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark <a href="mailto:markalex012@gmail.com">markalex012@gmail.com</a> <a href="https://wa.me/972507612239" target="_blank" rel="noopener">WhatsApp 050-7612239</a></p>
+</footer>
+<script src="../../shared/site-config.js?v=1" defer></script>
+<script src="../../shared/shell.js?v=2" defer></script>
+<script>
+(function () {
+  let data = null;
+  let activePlatform = "all";
+  let query = "";
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function platformClass(p) {
+    if (p === "ESP32") return "is-esp32";
+    if (p.includes("/")) return "is-both";
+    return "";
+  }
+
+  function matchesPlatform(item) {
+    if (activePlatform === "all") return true;
+    return (item.platform || "").includes(activePlatform);
+  }
+
+  function matchesQuery(item) {
+    if (!query) return true;
+    const hay = `${item.name} ${item.spec} ${item.notes} ${item.platform} ${item.level} ${(item.tags || []).join(" ")}`.toLowerCase();
+    return hay.includes(query);
+  }
+
+  function updateTotal() {
+    if (!data) return;
+    const total = data.categories.reduce((s, c) => s + c.items.length, 0);
+    document.getElementById("mod-total-pill").textContent = `${total} מודולים ב-${data.categories.length} קטגוריות`;
+  }
+
+  function renderFilters() {
+    const host = document.getElementById("mod-filters");
+    const opts = [
+      { id: "all", label: "הכל" },
+      { id: "Arduino", label: "Arduino" },
+      { id: "ESP32", label: "ESP32" },
+    ];
+    host.innerHTML = opts.map((o) => `
+      <button type="button" class="mod-filter-btn${o.id === activePlatform ? " is-active" : ""}" data-platform="${esc(o.id)}">${esc(o.label)}</button>
+    `).join("");
+    host.querySelectorAll(".mod-filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activePlatform = btn.dataset.platform;
+        renderFilters();
+        renderCategories();
+      });
+    });
+  }
+
+  function renderQuick() {
+    const host = document.getElementById("mod-quick");
+    if (!data.quickSearch || !data.quickSearch.length) { host.style.display = "none"; return; }
+    host.innerHTML = `<span class="mod-quick-label">חיפושים מהירים ב-AliExpress:</span>` +
+      data.quickSearch.map((q) => `<a class="mod-quick-link" href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.label)} ↗</a>`).join("");
+  }
+
+  function renderCard(it) {
+    const tags = [];
+    if (it.level) tags.push(`<span class="mod-tag level">רמה: ${esc(it.level)}</span>`);
+    (it.tags || []).forEach((t) => {
+      const cls = (t === "מומלץ" || t === "חובה" || t === "קלאסיקה" || t === "מהקישורים שלך") ? "mod-tag hot" : "mod-tag";
+      tags.push(`<span class="${cls}">${esc(t)}</span>`);
+    });
+    const badge = `<span class="mod-platform ${platformClass(it.platform)}">${esc(it.platform)}</span>`;
+    const media = it.image
+      ? `<div class="mod-media"><img src="${esc(it.image)}" alt="${esc(it.name)}" loading="lazy" onerror="this.style.display='none';"><span class="mod-media-ph"><span aria-hidden="true">🧩</span>${esc(it.name)}</span>${badge}</div>`
+      : `<div class="mod-media"><span class="mod-media-ph"><span aria-hidden="true">🧩</span>${esc(it.name)}</span>${badge}</div>`;
+    const isSearch = (it.link || "").includes("/wholesale?");
+    const btnLabel = isSearch ? "חיפוש ב-AliExpress ↗" : "לצפייה ב-AliExpress ↗";
+    return `
+      <article class="mod-card" data-id="${esc(it.id)}">
+        ${media}
+        <div class="mod-body">
+          <h3 class="mod-title">${esc(it.name)}</h3>
+          <p class="mod-spec">${esc(it.spec)}</p>
+          <p class="mod-notes">${esc(it.notes)}</p>
+          <div class="mod-tags">${tags.join("")}</div>
+          <div class="mod-foot">
+            <div class="mod-prices">
+              ${it.price ? `<span class="mod-price">${esc(it.price)}</span>` : ""}
+              ${it.sold ? `<span class="mod-sold">${esc(it.sold)}</span>` : ""}
+            </div>
+            <a class="mod-buy" href="${esc(it.link)}" target="_blank" rel="noopener">${btnLabel}</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderCategories() {
+    const host = document.getElementById("mod-categories");
+    let shownTotal = 0;
+    const html = data.categories.map((cat) => {
+      const visible = cat.items.filter((it) => matchesPlatform(it) && matchesQuery(it));
+      if (!visible.length) return "";
+      shownTotal += visible.length;
+      return `
+        <section class="mod-cat" id="cat-${esc(cat.id)}">
+          <div class="mod-cat-head">
+            <div>
+              <h2><span aria-hidden="true">${esc(cat.icon)}</span> ${esc(cat.title)}</h2>
+              ${cat.description ? `<p class="mod-cat-desc">${esc(cat.description)}</p>` : ""}
+            </div>
+            <span class="mod-cat-count">${visible.length} מודולים</span>
+          </div>
+          <div class="mod-grid">${visible.map(renderCard).join("")}</div>
+        </section>
+      `;
+    }).join("");
+    host.innerHTML = shownTotal ? html : `<div class="mod-empty">לא נמצאו מודולים התואמים לחיפוש.</div>`;
+  }
+
+  document.getElementById("mod-search").addEventListener("input", (e) => {
+    query = e.target.value.trim().toLowerCase();
+    renderCategories();
+  });
+  document.getElementById("mod-print-btn").addEventListener("click", () => window.print());
+
+  fetch("interesting-modules.json?v=1")
+    .then((r) => r.json())
+    .then((json) => {
+      data = json;
+      document.getElementById("mod-title").textContent = data.title;
+      document.getElementById("mod-subtitle").textContent = data.subtitle;
+      renderFilters();
+      renderQuick();
+      renderCategories();
+      updateTotal();
+    })
+    .catch(() => {
+      document.getElementById("mod-categories").innerHTML = `<div class="mod-empty">שגיאה בטעינת קטלוג המודולים.</div>`;
+    });
+})();
+</script>
+</body>
+</html>

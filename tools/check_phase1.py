@@ -13,6 +13,7 @@ HTML_FILES = [
     "projects/equipment/electronics-lab-kit.html",
     "projects/equipment/projects-kit.html",
     "projects/equipment/diy-projects.html",
+    "projects/equipment/interesting-modules.html",
 ]
 
 errors = []
@@ -156,7 +157,37 @@ if "פרויקטים שלמים להרכבה עצמית" not in diy_html:
 for q in diy_json.get("quickSearch", []):
     if not q.get("url", "").startswith("https://www.aliexpress.com/"):
         errors.append(f"diy quickSearch: unexpected url {q.get('url')!r}")
-print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(pk_items)} project kit items, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
+
+# 8. Interesting modules catalog (interesting-modules.html / interesting-modules.json)
+mod_path = os.path.join(ROOT, "projects/equipment/interesting-modules.json")
+mod_json = json.load(open(mod_path, encoding="utf-8"))
+mod_items = [it for cat in mod_json.get("categories", []) for it in cat.get("items", [])]
+mod_ids = set()
+for it in mod_items:
+    iid = it.get("id", "")
+    if not iid or iid in mod_ids:
+        errors.append(f"module {iid!r}: missing or duplicate id")
+    mod_ids.add(iid)
+    img = it.get("image", "")
+    if img:
+        img_path = os.path.normpath(os.path.join(ROOT, "projects/equipment", img))
+        if not os.path.exists(img_path):
+            errors.append(f"module {iid}: broken image {img}")
+    link = it.get("link", "")
+    if not link or not (link.startswith("https://he.aliexpress.com/item/") or link.startswith("https://www.aliexpress.com/wholesale?")):
+        errors.append(f"module {iid}: unexpected link {link!r}")
+mod_html = open(os.path.join(ROOT, "projects/equipment/interesting-modules.html"), encoding="utf-8").read()
+for tok in ("סגנון מייק", "20 שאלות", "(20)", "מקור:", "שאלת יסוד"):
+    if tok in mod_html or tok in json.dumps(mod_json, ensure_ascii=False):
+        errors.append(f"modules: forbidden token '{tok}'")
+if "מודולים מעניינים לפרויקטים" not in mod_html:
+    errors.append("interesting-modules.html: missing required heading")
+if 'href="interesting-modules.html"' not in hub_txt:
+    errors.append("projects/equipment/index.html: missing link to interesting-modules.html")
+for q in mod_json.get("quickSearch", []):
+    if not q.get("url", "").startswith("https://www.aliexpress.com/"):
+        errors.append(f"modules quickSearch: unexpected url {q.get('url')!r}")
+print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(pk_items)} project kit items, {len(diy_items)} diy projects, {len(mod_items)} modules, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
 for e in errors:
     print("FAIL:", e)
 assert not errors, "Phase 1 verification failed!"

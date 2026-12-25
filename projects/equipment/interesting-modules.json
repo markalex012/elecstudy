@@ -1,0 +1,837 @@
+{
+  "title": "מודולים מעניינים לפרויקטים",
+  "subtitle": "קטלוג מודולים ורכיבים מגניבים ל-Arduino ול-ESP32: הלחמה, אור וצליל, אלקטרומגנטים, Peltier, חיישנים, מסכים, מנועים וספקי כוח — עם תמונות וקישורי AliExpress.",
+  "updated": "2026-12-25",
+  "quickSearch": [
+    {
+      "label": "ערכות הלחמה לתרגול",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=soldering+practice+kit"
+    },
+    {
+      "label": "שואב עשן הלחמה",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=soldering+fume+extractor+kits"
+    },
+    {
+      "label": "ערכות LED צבעוניות",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=LED+soldering+kit"
+    },
+    {
+      "label": "קנון אלקטרומגנטי / סליל טסלה",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=electromagnetic+coil+gun+kit"
+    },
+    {
+      "label": "Peltier / מקרר תרמואלקטרי",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=peltier+cooler+kit"
+    },
+    {
+      "label": "חיישן לייזר VL53L0X",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=VL53L0X+laser+distance+sensor"
+    },
+    {
+      "label": "מסך OLED I2C",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=SSD1306+OLED+I2C+module"
+    },
+    {
+      "label": "מנועי סרוו MG996R",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=MG996R+servo"
+    },
+    {
+      "label": "דרייבר L298N / TB6612",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=L298N+motor+driver"
+    },
+    {
+      "label": "מודול RFID RC522",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=RC522+RFID+module"
+    },
+    {
+      "label": "מצלמת ESP32-CAM",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=ESP32-CAM+OV2640"
+    }
+  ],
+  "categories": [
+    {
+      "id": "soldering-learning",
+      "icon": "🛠️",
+      "title": "הלחמה, הלחמה מעשית ואימון",
+      "description": "ערכות אימון הלחמה, לוחות תרגול וכלי עזר למי שרוצה ללמוד הלחמה ולשפר את הטכניקה בבית.",
+      "items": [
+        {
+          "id": "1005010123324566",
+          "name": "ערכת אימון הלחמה DIY — מודול PLC 14x11 ס\"מ",
+          "spec": "לוח תרגול הלחמה (SMD + Through-hole), PCB דו-צדדי, 14x11x2 ס\"מ, עם חלקים לדוגמה ותרשים",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "מהקישורים שלך",
+            "הלחמה"
+          ],
+          "notes": "הערכה ששלחת: לוח אימון הלחמה ידידותי למתחילים. כדאי להזמין 2–3 לוחות לתרגול חוזר.",
+          "price": "",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005010123324566.html",
+          "image": "../../assets/projects/modules/1005010123324566.webp"
+        },
+        {
+          "id": "smd-practice-board",
+          "name": "לוח אימון הלחמה SMD — 0201 / 0402 / 0603 / 0805 + Through-Hole",
+          "spec": "PCB עם מאות רכיבי SMD בגדלים שונים, נגדים, קבלים, IC ו-LED לתרגול",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "הלחמה",
+            "זול"
+          ],
+          "notes": "לוח פופולרי לתרגול הלחמה. מומלץ להזמין יחד עם פינצטה ופלוקס.",
+          "price": "₪15–35",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9C%D7%95%D7%97+%D7%90%D7%99%D7%9E%D7%95%D7%9F+%D7%94%D7%9C%D7%97%D7%9E%D7%94+SMD+%E2%80%94+0201+%2F+0402+%2F+0603+%2F+0805+%2B+Through-Hole",
+          "image": ""
+        },
+        {
+          "id": "soldering-practice-kit",
+          "name": "ערכת תרגול הלחמה מלאה — לוח PCB + רכיבים + הוראות",
+          "spec": "לוח תרגול, נגדים, קבלים, LED, IC, חוט בדיל ומדריך",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "הלחמה"
+          ],
+          "notes": "ערכה נוחה למתחילים: לוח, רכיבים והוראות בקופסה אחת.",
+          "price": "₪25–60",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%AA%D7%A8%D7%92%D7%95%D7%9C+%D7%94%D7%9C%D7%97%D7%9E%D7%94+%D7%9E%D7%9C%D7%90%D7%94+%E2%80%94+%D7%9C%D7%95%D7%97+PCB+%2B+%D7%A8%D7%9B%D7%99%D7%91%D7%99%D7%9D+%2B+%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA",
+          "image": ""
+        },
+        {
+          "id": "sn42bi58-low-temp-solder",
+          "name": "בדיל הלחמה בטמפרטורה נמוכה Sn42Bi58 (138°C)",
+          "spec": "סגסוגת ביסמוט 138°C, גליל 100 גרם, מתאים ל-SMD ולפלסטיק רגיש",
+          "platform": "עצמאי / כל לוח",
+          "level": "בינוני",
+          "tags": [
+            "הלחמה"
+          ],
+          "notes": "טיפ: בדיל ביסמוטי נמס ב-138°C — מקל על תלמידים ומפחית סיכון לשריפת רכיבים.",
+          "price": "₪25–45",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%91%D7%93%D7%99%D7%9C+%D7%94%D7%9C%D7%97%D7%9E%D7%94+%D7%91%D7%98%D7%9E%D7%A4%D7%A8%D7%98%D7%95%D7%A8%D7%94+%D7%A0%D7%9E%D7%95%D7%9B%D7%94+Sn42Bi58+%28138%C2%B0C%29",
+          "image": ""
+        },
+        {
+          "id": "soldering-iron-60w-kit",
+          "name": "ערכת מלחמה 60W — מלחם + ספוג + מעמד + בדיל",
+          "spec": "מלחם 60W עם טמפרטורה מתכווננת, מעמד, ספוג, 5 קצוות, בדיל 60/40",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "הלחמה",
+            "כלי עבודה"
+          ],
+          "notes": "ערכת פתיחה טובה לעמדת הלחמה ביתית. לפרויקטים תכופים עדיפה תחנת הלחמה דיגיטלית.",
+          "price": "₪60–120",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9E%D7%9C%D7%97%D7%9E%D7%94+60W+%E2%80%94+%D7%9E%D7%9C%D7%97%D7%9D+%2B+%D7%A1%D7%A4%D7%95%D7%92+%2B+%D7%9E%D7%A2%D7%9E%D7%93+%2B+%D7%91%D7%93%D7%99%D7%9C",
+          "image": ""
+        },
+        {
+          "id": "solder-sucker-wick-flux",
+          "name": "סט עזרי הלחמה — שואב בדיל, סרט נחושת (wick), פלוקס ופינצטה",
+          "spec": "Solder sucker, סרט נחושת, פלוקס משחה, פינצטה ESD, מקלף חוטים",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "הלחמה",
+            "עזרים"
+          ],
+          "notes": "בלי עזרים אלו קשה לתקן הלחמות — סט חובה לכל עמדת עבודה.",
+          "price": "₪30–80",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A1%D7%98+%D7%A2%D7%96%D7%A8%D7%99+%D7%94%D7%9C%D7%97%D7%9E%D7%94+%E2%80%94+%D7%A9%D7%95%D7%90%D7%91+%D7%91%D7%93%D7%99%D7%9C%2C+%D7%A1%D7%A8%D7%98+%D7%A0%D7%97%D7%95%D7%A9%D7%AA+%28wick%29%2C+%D7%A4%D7%9C%D7%95%D7%A7%D7%A1+%D7%95%D7%A4%D7%99%D7%A0%D7%A6%D7%98%D7%94",
+          "image": ""
+        },
+        {
+          "id": "pcb-holder-helping-hands",
+          "name": "מחזיק PCB עם זכוכית מגדלת וידיים (\"ידיים עוזרות\")",
+          "spec": "בסיס מתכתי, 2 ידיים גמישות עם תפסנים, זכוכית מגדלת 2.5x/5x, מגנטים",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "הלחמה",
+            "עזרים"
+          ],
+          "notes": "מחזיק את הלוח ואת החוטים בזמן ההלחמה — משפר דיוק ומפחית כוויות.",
+          "price": "₪35–70",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%97%D7%96%D7%99%D7%A7+PCB+%D7%A2%D7%9D+%D7%96%D7%9B%D7%95%D7%9B%D7%99%D7%AA+%D7%9E%D7%92%D7%93%D7%9C%D7%AA+%D7%95%D7%99%D7%93%D7%99%D7%99%D7%9D+%28%22%D7%99%D7%93%D7%99%D7%99%D7%9D+%D7%A2%D7%95%D7%96%D7%A8%D7%95%D7%AA%22%29",
+          "image": ""
+        },
+        {
+          "id": "fume-extractor-diy",
+          "name": "שואב עשן הלחמה DIY — מאוורר 12V + פחם פעיל",
+          "spec": "מאוורר 80/120 מ\"מ, מסנן פחם פעיל, צינור גמיש, ספק 12V",
+          "platform": "עצמאי / כל לוח",
+          "level": "בינוני",
+          "tags": [
+            "הלחמה",
+            "בטיחות"
+          ],
+          "notes": "פרויקט DIY שימושי ומלמד: סופג את עשן ההלחמה ליד המלחם.",
+          "price": "₪40–90",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A9%D7%95%D7%90%D7%91+%D7%A2%D7%A9%D7%9F+%D7%94%D7%9C%D7%97%D7%9E%D7%94+DIY+%E2%80%94+%D7%9E%D7%90%D7%95%D7%95%D7%A8%D7%A8+12V+%2B+%D7%A4%D7%97%D7%9D+%D7%A4%D7%A2%D7%99%D7%9C",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "kits-welding-atmos",
+      "icon": "🚦",
+      "title": "ערכות הלחמה יצירתיות: אור, צליל ואטמוספירה",
+      "description": "ערכות הרכבה מהנות שמשלבות הלחמה, LED, רמקול ותאורה — פרויקטים מרשימים להראות בכיתה.",
+      "items": [
+        {
+          "id": "1005010423637010",
+          "name": "ערכת אור סיגנל תנועה DIY — LED, רמקול ותאורת אטמוספירה",
+          "spec": "מודול רמזור/אור סיגנל עם LED-ים, רמקול, תאורת אטמוספירה, PCB להרכבה",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "מהקישורים שלך",
+            "מומלץ"
+          ],
+          "notes": "הערכה ששלחת: פרויקט הלחמה יפה עם אור וצליל — מעולה לשיעור מבוא בהלחמה.",
+          "price": "",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005010423637010.html",
+          "image": "../../assets/projects/modules/1005010423637010.webp"
+        },
+        {
+          "id": "traffic-light-kit-diy",
+          "name": "ערכת רמזור LED להרכבה (DIY Soldering Kit)",
+          "spec": "12 LED (אדום/צהוב/ירוק), מודול טיימר/בקר, PCB, תרשים ומדריך",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתחילים",
+          "tags": [
+            "LED",
+            "הלחמה"
+          ],
+          "notes": "פרויקט קלאסי בשיעורי הלחמה — פשוט, ויזואלי ומלמד.",
+          "price": "₪15–35",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%A8%D7%9E%D7%96%D7%95%D7%A8+LED+%D7%9C%D7%94%D7%A8%D7%9B%D7%91%D7%94+%28DIY+Soldering+Kit%29",
+          "image": ""
+        },
+        {
+          "id": "spinning-led-stick-kit",
+          "name": "ערכת מקל LED מסתובב (POV / Spinning LED)",
+          "spec": "מנוע, זרוע PCB עם LED-ים, מיקרובקר/טיימר, סוללה — אפקט תמונה נעה",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתחילים",
+          "tags": [
+            "LED",
+            "הלחמה"
+          ],
+          "notes": "אפקט ויזואלי מרשים: נוצר טקסט/ציור באוויר. פופולרי מאוד בקרב תלמידים.",
+          "price": "₪20–45",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9E%D7%A7%D7%9C+LED+%D7%9E%D7%A1%D7%AA%D7%95%D7%91%D7%91+%28POV+%2F+Spinning+LED%29",
+          "image": ""
+        },
+        {
+          "id": "led-flashing-heart-kit",
+          "name": "ערכת לב LED מהבהב — פרויקט הלחמה רומנטי",
+          "spec": "PCB בצורת לב, 10–20 LED, מיקרובקר, סוללת מטבע",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתחילים",
+          "tags": [
+            "LED",
+            "מתנה"
+          ],
+          "notes": "פרויקט הלחמה מהיר, זול ומרשים — מתנה מושלמת.",
+          "price": "₪10–25",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9C%D7%91+LED+%D7%9E%D7%94%D7%91%D7%94%D7%91+%E2%80%94+%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98+%D7%94%D7%9C%D7%97%D7%9E%D7%94+%D7%A8%D7%95%D7%9E%D7%A0%D7%98%D7%99",
+          "image": ""
+        },
+        {
+          "id": "elevator-model-kit",
+          "name": "ערכת מודל מעלית חכם להרכבה (Soldering Kit)",
+          "spec": "מנוע, חיישנים, LED, לוח בקרה, מבנה קרטון/אקריל",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "בינוני",
+          "tags": [
+            "מכני",
+            "הלחמה"
+          ],
+          "notes": "פרויקט מכני-אלקטרוני מלמד: מנוע + חיישנים + לוגיקה.",
+          "price": "₪30–70",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9E%D7%95%D7%93%D7%9C+%D7%9E%D7%A2%D7%9C%D7%99%D7%AA+%D7%97%D7%9B%D7%9D+%D7%9C%D7%94%D7%A8%D7%9B%D7%91%D7%94+%28Soldering+Kit%29",
+          "image": ""
+        },
+        {
+          "id": "fm-radio-soldering-kit",
+          "name": "ערכת מקלט רדיו FM להרכבה (Soldering Kit)",
+          "spec": "מקלט FM, רמקול, אנטנה, PCB, סוללה — קליטה 88–108MHz",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "בינוני",
+          "tags": [
+            "רדיו",
+            "הלחמה"
+          ],
+          "notes": "פרויקט הלחמה קלאסי שמלמד RF ואנטנות.",
+          "price": "₪25–50",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9E%D7%A7%D7%9C%D7%98+%D7%A8%D7%93%D7%99%D7%95+FM+%D7%9C%D7%94%D7%A8%D7%9B%D7%91%D7%94+%28Soldering+Kit%29",
+          "image": ""
+        },
+        {
+          "id": "digital-clock-kit-4digit",
+          "name": "ערכת שעון דיגיטלי 4 ספרות LED להרכבה",
+          "spec": "4 ספרות 7-segment, מיקרובקר, RTC או טיימר, PCB",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "בינוני",
+          "tags": [
+            "שעון",
+            "הלחמה"
+          ],
+          "notes": "ערכה טובה לתרגול הלחמה מדויקת — הרבה רגליים צפופות.",
+          "price": "₪25–55",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%A9%D7%A2%D7%95%D7%9F+%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99+4+%D7%A1%D7%A4%D7%A8%D7%95%D7%AA+LED+%D7%9C%D7%94%D7%A8%D7%9B%D7%91%D7%94",
+          "image": ""
+        },
+        {
+          "id": "plasma-lighter-kit",
+          "name": "ערכת High Voltage — מבער פלזמה DIY",
+          "spec": "סליל הצתה, טרנזיסטור/PCB, סוללה — קשת חשמלית ויזואלית",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתקדם",
+          "tags": [
+            "מתח גבוה",
+            "בטיחות"
+          ],
+          "notes": "פרויקט מרשים על מתח גבוה — לזהירות ובפיקוח מורה בלבד.",
+          "price": "₪20–45",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+High+Voltage+%E2%80%94+%D7%9E%D7%91%D7%A2%D7%A8+%D7%A4%D7%9C%D7%96%D7%9E%D7%94+DIY",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "em-peltier",
+      "icon": "⚡",
+      "title": "אלקטרומגנט, מתח גבוה ואלמנטי Peltier",
+      "description": "מודולים פיזיקליים: אלקטרומגנט, קנון אלקטרומגנטי, מקרר תרמואלקטרי — משלבים פיזיקה ואלקטרוניקה.",
+      "items": [
+        {
+          "id": "1005007449630791",
+          "name": "קנון אלקטרומגנטי + משדר DC 3V — ערכת DIY",
+          "spec": "סליל, קבלים/ממיר מתח, מודול טעינה, קליע מתכתי — ערכת הרכבה",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "בינוני",
+          "tags": [
+            "מהקישורים שלך",
+            "אלקטרומגנט"
+          ],
+          "notes": "הערכה ששלחת: קנון אלקטרומגנטי קטן שממחיש שדה מגנטי ואנרגיה אגורה.",
+          "price": "",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005007449630791.html",
+          "image": "../../assets/projects/modules/1005007449630791.webp"
+        },
+        {
+          "id": "em-coil-induction-kit",
+          "name": "ערכת ניסוי אלקטרומגנט — סליל נחושת + ליבת ברזל",
+          "spec": "סליל נחושת מבודד, ליבת ברזל, סוללה/מתג, מסמרים ופסי מתכת",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "אלקטרומגנט"
+          ],
+          "notes": "ניסוי פיזיקה בסיסי: לימוד שדה מגנטי, זרם והשראות.",
+          "price": "₪15–30",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%A0%D7%99%D7%A1%D7%95%D7%99+%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%9E%D7%92%D7%A0%D7%98+%E2%80%94+%D7%A1%D7%9C%D7%99%D7%9C+%D7%A0%D7%97%D7%95%D7%A9%D7%AA+%2B+%D7%9C%D7%99%D7%91%D7%AA+%D7%91%D7%A8%D7%96%D7%9C",
+          "image": ""
+        },
+        {
+          "id": "tesla-coil-mini-kit",
+          "name": "ערכת סליל טסלה מיני (Solid State Tesla Coil) DIY",
+          "spec": "PCB, טרנזיסטור MOSFET, סליל, שנאי/ממיר — קשתות זוהרות",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתקדם",
+          "tags": [
+            "מתח גבוה",
+            "בטיחות"
+          ],
+          "notes": "פרויקט מרשים מאוד — עם אזהרת בטיחות (מתח גבוה, לא בבתי תלמידים בלי השגחה).",
+          "price": "₪30–80",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%A1%D7%9C%D7%99%D7%9C+%D7%98%D7%A1%D7%9C%D7%94+%D7%9E%D7%99%D7%A0%D7%99+%28Solid+State+Tesla+Coil%29+DIY",
+          "image": ""
+        },
+        {
+          "id": "flyback-transformer-driver",
+          "name": "מודול ממיר Flyback + שנאי ליצירת קשתות במתח גבוה",
+          "spec": "שנאי Flyback, דרייבר MOSFET, ספק 12–24V, טרנזיסטור",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתקדם",
+          "tags": [
+            "מתח גבוה",
+            "בטיחות"
+          ],
+          "notes": "בסיס לניסויי מתח גבוה ופרויקטי פלזמה — להפעלה בזהירות.",
+          "price": "₪25–50",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%9E%D7%9E%D7%99%D7%A8+Flyback+%2B+%D7%A9%D7%A0%D7%90%D7%99+%D7%9C%D7%99%D7%A6%D7%99%D7%A8%D7%AA+%D7%A7%D7%A9%D7%AA%D7%95%D7%AA+%D7%91%D7%9E%D7%AA%D7%97+%D7%92%D7%91%D7%95%D7%94",
+          "image": ""
+        },
+        {
+          "id": "1005005443643965",
+          "name": "מקרר תרמואלקטרי Peltier — מערכת קירור 144W 12V",
+          "spec": "יחידת Peltier 144W, גוף קירור (Heatsink), מאווררים, ספק 12V",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "מתקדם",
+          "tags": [
+            "מהקישורים שלך",
+            "Peltier"
+          ],
+          "notes": "הערכה ששלחת: מקרר/מזגן חצי-מוליך — פרויקט על אפקט Peltier והעברת חום.",
+          "price": "",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005005443643965.html",
+          "image": "../../assets/projects/modules/1005005443643965.webp"
+        },
+        {
+          "id": "peltier-tec1-12706",
+          "name": "מודול Peltier TEC1-12706 — 12V 6A",
+          "spec": "אלמנט קירור/חימום תרמואלקטרי, 40x40 מ\"מ, 57W",
+          "platform": "עצמאי / Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "Peltier"
+          ],
+          "notes": "המודול הזול והנפוץ ביותר: צד אחד קר, צד שני חם.",
+          "price": "₪8–20",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+Peltier+TEC1-12706+%E2%80%94+12V+6A",
+          "image": ""
+        },
+        {
+          "id": "peltier-cooler-kit-basic",
+          "name": "ערכת מקרר Peltier DIY — גוף קירור + מאוורר + PID",
+          "spec": "Peltier, 2 גופי קירור, 2 מאווררים, בקר PID/תרמוסטט, חיישן NTC",
+          "platform": "עצמאי / Arduino",
+          "level": "בינוני",
+          "tags": [
+            "Peltier"
+          ],
+          "notes": "ערכת מקרר שלמה עם בקרת טמפרטורה — מתאימה לפרויקט גמר.",
+          "price": "₪70–130",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A2%D7%A8%D7%9B%D7%AA+%D7%9E%D7%A7%D7%A8%D7%A8+Peltier+DIY+%E2%80%94+%D7%92%D7%95%D7%A3+%D7%A7%D7%99%D7%A8%D7%95%D7%A8+%2B+%D7%9E%D7%90%D7%95%D7%95%D7%A8%D7%A8+%2B+PID",
+          "image": ""
+        },
+        {
+          "id": "thermoelectric-generator-teg",
+          "name": "גנרטור תרמואלקטרי TEG — מייצר חשמל מחום (Seebeck)",
+          "spec": "מודול Peltier-Effect Generator, 2–5W, גוף קירור",
+          "platform": "עצמאי / מיקרו-בקר",
+          "level": "בינוני",
+          "tags": [
+            "אנרגיה",
+            "Peltier"
+          ],
+          "notes": "ההיפך מהמקרר: מחממים צד אחד ומקבלים מתח — פרויקט מדהים להדגמת אנרגיה.",
+          "price": "₪15–35",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%92%D7%A0%D7%A8%D7%98%D7%95%D7%A8+%D7%AA%D7%A8%D7%9E%D7%95%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%99+TEG+%E2%80%94+%D7%9E%D7%99%D7%99%D7%A6%D7%A8+%D7%97%D7%A9%D7%9E%D7%9C+%D7%9E%D7%97%D7%95%D7%9D+%28Seebeck%29",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sensors-displays",
+      "icon": "📟",
+      "title": "חיישנים, מסכים ומודולי תקשורת",
+      "description": "מודולים זולים ורב-תכליתיים שכל פרויקט Arduino/ESP32 צריך: חיישני מרחק, טמפרטורה, OLED, RFID, WiFi.",
+      "items": [
+        {
+          "id": "vl53l0x-tof-sensor",
+          "name": "חיישן מרחק לייזר ToF — VL53L0X / VL53L1X",
+          "spec": "מדידה 2 ס\"מ–2 מ' (VL53L0X) או עד 4 מ' (VL53L1X), ממשק I2C, 3.3–5V",
+          "platform": "Arduino / ESP32",
+          "level": "בינוני",
+          "tags": [
+            "לייזר",
+            "חיישן"
+          ],
+          "notes": "חיישן לייזר מדויק וזול — קל יותר מאולטרסוני לפרויקטי רובוטיקה.",
+          "price": "₪15–35",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%97%D7%99%D7%99%D7%A9%D7%9F+%D7%9E%D7%A8%D7%97%D7%A7+%D7%9C%D7%99%D7%99%D7%96%D7%A8+ToF+%E2%80%94+VL53L0X+%2F+VL53L1X",
+          "image": ""
+        },
+        {
+          "id": "aht20-bme280",
+          "name": "חיישן טמפרטורה, לחות ולחץ — AHT20 / BME280 / DHT22",
+          "spec": "BME280: טמפרטורה, לחות, לחץ אוויר; DHT22: טמפ' ולחות; ממשק I2C/חוט אחד",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מזג אוויר"
+          ],
+          "notes": "BME280 הוא הטוב ביותר לפרויקטי תחנת מזג אוויר — מדויק וזול.",
+          "price": "₪10–35",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%97%D7%99%D7%99%D7%A9%D7%9F+%D7%98%D7%9E%D7%A4%D7%A8%D7%98%D7%95%D7%A8%D7%94%2C+%D7%9C%D7%97%D7%95%D7%AA+%D7%95%D7%9C%D7%97%D7%A5+%E2%80%94+AHT20+%2F+BME280+%2F+DHT22",
+          "image": ""
+        },
+        {
+          "id": "mpu6050-gyro",
+          "name": "חיישן תנועה 6 צירים — MPU6050 / MPU9250",
+          "spec": "גירוסקופ + אקסלרומטר, I2C, 3.3–5V",
+          "platform": "Arduino / ESP32",
+          "level": "בינוני",
+          "tags": [
+            "תנועה"
+          ],
+          "notes": "לב של כל רובוט מאוזן, ג׳ויסטיק קליטה או מייצב טיסה.",
+          "price": "₪8–20",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%97%D7%99%D7%99%D7%A9%D7%9F+%D7%AA%D7%A0%D7%95%D7%A2%D7%94+6+%D7%A6%D7%99%D7%A8%D7%99%D7%9D+%E2%80%94+MPU6050+%2F+MPU9250",
+          "image": ""
+        },
+        {
+          "id": "oled-ssd1306-i2c",
+          "name": "מסך OLED 0.96\" — SSD1306 I2C (128x64)",
+          "spec": "מונוכרום או צבעוני (SSD1306 / SH1106), I2C, 3.3–5V, 4 פינים",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מסך"
+          ],
+          "notes": "המסך הפופולרי ביותר לתצוגת טקסט/גרפים בפרויקטים.",
+          "price": "₪12–25",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%A1%D7%9A+OLED+0.96%22+%E2%80%94+SSD1306+I2C+%28128x64%29",
+          "image": ""
+        },
+        {
+          "id": "lcd1602-i2c",
+          "name": "מסך LCD 16x2 עם מתאם I2C",
+          "spec": "תצוגת 2 שורות x 16 תווים, תאורה אחורית, מתאם I2C",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מסך"
+          ],
+          "notes": "קלאסיקה לפרויקטי מבוא — זול ונוח (רק 4 חוטים).",
+          "price": "₪10–20",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%A1%D7%9A+LCD+16x2+%D7%A2%D7%9D+%D7%9E%D7%AA%D7%90%D7%9D+I2C",
+          "image": ""
+        },
+        {
+          "id": "hc-sr04-pir-is",
+          "name": "סט חיישנים בסיסי: HC-SR04 (מרחק), PIR (תנועה), IR (קו)",
+          "spec": "HC-SR04 אולטרסוני 2–400 ס\"מ, PIR, חיישני IR, LDR, ג'ויסטיק",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "חיישן"
+          ],
+          "notes": "כל פרויקט רובוטיקה מתחיל כאן — סט משולב וזול.",
+          "price": "₪15–35",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A1%D7%98+%D7%97%D7%99%D7%99%D7%A9%D7%A0%D7%99%D7%9D+%D7%91%D7%A1%D7%99%D7%A1%D7%99%3A+HC-SR04+%28%D7%9E%D7%A8%D7%97%D7%A7%29%2C+PIR+%28%D7%AA%D7%A0%D7%95%D7%A2%D7%94%29%2C+IR+%28%D7%A7%D7%95%29",
+          "image": ""
+        },
+        {
+          "id": "rfid-rc522",
+          "name": "מודול RFID / NFC — RC522 13.56MHz",
+          "spec": "כרטיסים + צ'יפים, SPI, 3.3V, טווח ~3 ס\"מ",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "RFID"
+          ],
+          "notes": "פרויקט מנעול חכם / נוכחות — פופולרי מאוד בבתי ספר.",
+          "price": "₪8–18",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+RFID+%2F+NFC+%E2%80%94+RC522+13.56MHz",
+          "image": ""
+        },
+        {
+          "id": "esp32-cam-module",
+          "name": "מצלמת ESP32-CAM — OV2640 WiFi + כרטיס SD",
+          "spec": "ESP32-CAM, מצלמה OV2640/OV3660, WiFi, כרטיס microSD, 5V",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה",
+            "WiFi"
+          ],
+          "notes": "מודול זול (₪20–35) לבניית מצלמת אבטחה או רכב רובוט עם וידאו חי.",
+          "price": "₪20–35",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%A6%D7%9C%D7%9E%D7%AA+ESP32-CAM+%E2%80%94+OV2640+WiFi+%2B+%D7%9B%D7%A8%D7%98%D7%99%D7%A1+SD",
+          "image": ""
+        },
+        {
+          "id": "esp32-s3-devkit",
+          "name": "לוח ESP32-S3 DevKitC-1 — WiFi + BT + PSRAM (N16R8)",
+          "spec": "ESP32-S3, 16MB Flash, 8MB PSRAM, 44 פינים, USB Type-C",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "ESP32"
+          ],
+          "notes": "הלוח המומלץ כיום לפרויקטי ESP32 חדשים — תמיכה ב-Arduino, MicroPython ו-AI.",
+          "price": "₪25–45",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9C%D7%95%D7%97+ESP32-S3+DevKitC-1+%E2%80%94+WiFi+%2B+BT+%2B+PSRAM+%28N16R8%29",
+          "image": ""
+        },
+        {
+          "id": "rf24-nrf24l01",
+          "name": "מודול תקשורת אלחוטית 2.4GHz — NRF24L01+ PA/LNA",
+          "spec": "טווח 100–1000 מ', SPI, אנטנה, 3.3V",
+          "platform": "Arduino / ESP32",
+          "level": "בינוני",
+          "tags": [
+            "תקשורת"
+          ],
+          "notes": "לתקשורת בין שני Arduino/ESP32 בלי WiFi — שלטים ומשדרים.",
+          "price": "₪10–25",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA+%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%AA+2.4GHz+%E2%80%94+NRF24L01%2B+PA%2FLNA",
+          "image": ""
+        },
+        {
+          "id": "relay-4ch-opto",
+          "name": "מודול ממסר 4 ערוצים 5V/12V עם אופטו-בידוד",
+          "spec": "4 ממסרים 10A, בידוד אופטי, טריגר LOW/HIGH, LED לסטטוס",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "ממסר"
+          ],
+          "notes": "להפעלת מכשירי 220V (בזהירות) או מנועים בפרויקטים של אוטומציה.",
+          "price": "₪10–25",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%9E%D7%9E%D7%A1%D7%A8+4+%D7%A2%D7%A8%D7%95%D7%A6%D7%99%D7%9D+5V%2F12V+%D7%A2%D7%9D+%D7%90%D7%95%D7%A4%D7%98%D7%95-%D7%91%D7%99%D7%93%D7%95%D7%93",
+          "image": ""
+        },
+        {
+          "id": "mosfet-pwm-driver",
+          "name": "מודול דרייבר MOSFET / PWM לבקר מנוע/LED גובה",
+          "spec": "IRF520 / MOSFET Logic-level, PWM, 5–24V",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מנוע"
+          ],
+          "notes": "מחליף ממסר לשליטה במהירות מנועי DC ותאורה — זול ופשוט.",
+          "price": "₪5–15",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%93%D7%A8%D7%99%D7%99%D7%91%D7%A8+MOSFET+%2F+PWM+%D7%9C%D7%91%D7%A7%D7%A8+%D7%9E%D7%A0%D7%95%D7%A2%2FLED+%D7%92%D7%95%D7%91%D7%94",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "motors-power",
+      "icon": "⚙️",
+      "title": "מנועים, דרייברים וספקי כוח",
+      "description": "מנועי סרוו, גלגלים, דרייברים וממירים — החלק המפעיל של כל פרויקט רובוטיקה.",
+      "items": [
+        {
+          "id": "mg996r-servo",
+          "name": "סרוו MG996R — 11 ק\"ג מומנט (מתכתי)",
+          "spec": "מנוע סרוו 180°/360°, 4.8–7.2V, גלגלי שיניים מתכתיים",
+          "platform": "Arduino / ESP32",
+          "level": "בינוני",
+          "tags": [
+            "סרוו"
+          ],
+          "notes": "הסרוו הנפוץ לזרועות רובוטיות — חזק וזול.",
+          "price": "₪25–45",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A1%D7%A8%D7%95%D7%95+MG996R+%E2%80%94+11+%D7%A7%22%D7%92+%D7%9E%D7%95%D7%9E%D7%A0%D7%98+%28%D7%9E%D7%AA%D7%9B%D7%AA%D7%99%29",
+          "image": ""
+        },
+        {
+          "id": "sg90-servo",
+          "name": "מיקרו סרוו SG90 / MG90S — 1.8 ק\"ג",
+          "spec": "9G, 5V, 180°/360°, פלסטיק או מתכת",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "סרוו"
+          ],
+          "notes": "זול מאוד (₪5–12) ומתאים לפרויקטים קלים ודגמים.",
+          "price": "₪5–12",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%99%D7%A7%D7%A8%D7%95+%D7%A1%D7%A8%D7%95%D7%95+SG90+%2F+MG90S+%E2%80%94+1.8+%D7%A7%22%D7%92",
+          "image": ""
+        },
+        {
+          "id": "l298n-driver",
+          "name": "מודול דרייבר מנועים L298N — 2 מנועי DC",
+          "spec": "H-Bridge כפול, 5–35V, 2A לערוץ, PWM",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מנוע",
+            "חובה"
+          ],
+          "notes": "הדרייבר הקלאסי לרכבי רובוט — כמעט כל פרויקט רובוט עם 2 מנועים משתמש בו.",
+          "price": "₪6–15",
+          "sold": "חובה",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%93%D7%A8%D7%99%D7%99%D7%91%D7%A8+%D7%9E%D7%A0%D7%95%D7%A2%D7%99%D7%9D+L298N+%E2%80%94+2+%D7%9E%D7%A0%D7%95%D7%A2%D7%99+DC",
+          "image": ""
+        },
+        {
+          "id": "tb6612-driver",
+          "name": "מודול דרייבר TB6612FNG — 2 מנועי DC (יעיל מ-L298N)",
+          "spec": "1.2A לערוץ, 2.7–13.5V, PWM, פיזור חום נמוך",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מנוע"
+          ],
+          "notes": "אלטרנטיבה מודרנית וחסכונית יותר מ-L298N — מתחמם פחות.",
+          "price": "₪10–20",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%93%D7%A8%D7%99%D7%99%D7%91%D7%A8+TB6612FNG+%E2%80%94+2+%D7%9E%D7%A0%D7%95%D7%A2%D7%99+DC+%28%D7%99%D7%A2%D7%99%D7%9C+%D7%9E-L298N%29",
+          "image": ""
+        },
+        {
+          "id": "tt-geared-motor",
+          "name": "זוג מנועי TT עם גלגלי גומי (1:48 / 1:120)",
+          "spec": "2 מנועי DC + 2 גלגלים + תושבות + מקודד אופציונלי",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מנוע",
+            "זול"
+          ],
+          "notes": "הזוג הבסיסי לכל שלדת רובוט — זול מאוד.",
+          "price": "₪15–30",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%96%D7%95%D7%92+%D7%9E%D7%A0%D7%95%D7%A2%D7%99+TT+%D7%A2%D7%9D+%D7%92%D7%9C%D7%92%D7%9C%D7%99+%D7%92%D7%95%D7%9E%D7%99+%281%3A48+%2F+1%3A120%29",
+          "image": ""
+        },
+        {
+          "id": "nema17-stepper",
+          "name": "מנוע צעד NEMA17 + דרייבר A4988 / DRV8825",
+          "spec": "NEMA17 1.8°, 42 מ\"מ, דרייבר עם מיקרו-צעדים",
+          "platform": "Arduino / ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מנוע צעד"
+          ],
+          "notes": "לפרויקטי מדפסת 3D, CNC וזרועות דיוק.",
+          "price": "₪35–65",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%A0%D7%95%D7%A2+%D7%A6%D7%A2%D7%93+NEMA17+%2B+%D7%93%D7%A8%D7%99%D7%99%D7%91%D7%A8+A4988+%2F+DRV8825",
+          "image": ""
+        },
+        {
+          "id": "stepper-28byj-48",
+          "name": "מנוע צעד 28BYJ-48 + דרייבר ULN2003",
+          "spec": "5V, 4 פאזות, זוג מנוע+דרייבר — קל לתכנות",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מנוע צעד"
+          ],
+          "notes": "מנוע צעד זול ופשוט להדגמת תנועה מדויקת.",
+          "price": "₪10–20",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%A0%D7%95%D7%A2+%D7%A6%D7%A2%D7%93+28BYJ-48+%2B+%D7%93%D7%A8%D7%99%D7%99%D7%91%D7%A8+ULN2003",
+          "image": ""
+        },
+        {
+          "id": "buck-lm2596",
+          "name": "מודול ממיר מתח Buck LM2596 — 3A מתכוונן",
+          "spec": "כניסה 4–40V, יציאה 1.25–37V, 3A, תצוגה אופציונלית",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "הספק",
+            "חובה"
+          ],
+          "notes": "מוריד מתח סוללה/ספק ל-5V או 3.3V ל-ESP32/Arduino — חובה בכל ארגז.",
+          "price": "₪6–15",
+          "sold": "חובה",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+%D7%9E%D7%9E%D7%99%D7%A8+%D7%9E%D7%AA%D7%97+Buck+LM2596+%E2%80%94+3A+%D7%9E%D7%AA%D7%9B%D7%95%D7%95%D7%A0%D7%9F",
+          "image": ""
+        },
+        {
+          "id": "powerbank-18650-board",
+          "name": "לוח סוללה Li-ion 18650 — TP4056 / Power Bank Module",
+          "spec": "טעינה USB-C, הגנה, 5V boost, תא 18650",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "סוללה"
+          ],
+          "notes": "להפעלת פרויקטים ניידים: אותו TP4056 שמופיע ברוב הפרויקטים.",
+          "price": "₪8–20",
+          "sold": "פופולרי",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9C%D7%95%D7%97+%D7%A1%D7%95%D7%9C%D7%9C%D7%94+Li-ion+18650+%E2%80%94+TP4056+%2F+Power+Bank+Module",
+          "image": ""
+        },
+        {
+          "id": "lm2596-xxl-fan",
+          "name": "מאוורר 4010/5015 + גוף קירור + משחת מוליך חום",
+          "spec": "מאווררי 5V/12V, גופי קירור אלומיניום, משחה תרמית",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "קירור"
+          ],
+          "notes": "חיוני לפרויקטי Peltier ומנועים — בלי קירור הכל נשרף.",
+          "price": "₪10–25",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%90%D7%95%D7%95%D7%A8%D7%A8+4010%2F5015+%2B+%D7%92%D7%95%D7%A3+%D7%A7%D7%99%D7%A8%D7%95%D7%A8+%2B+%D7%9E%D7%A9%D7%97%D7%AA+%D7%9E%D7%95%D7%9C%D7%99%D7%9A+%D7%97%D7%95%D7%9D",
+          "image": ""
+        },
+        {
+          "id": "usb-c-pd-trigger",
+          "name": "מודול USB-C PD Trigger — 5V/9V/12V/15V/20V",
+          "spec": "שולף מתח מהמטען USB-C לפי בחירה (PD/QC)",
+          "platform": "עצמאי / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "הספק"
+          ],
+          "notes": "ספק כוח קל ונוח לפרויקטים — במקום ספק שולחני.",
+          "price": "₪10–25",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%9E%D7%95%D7%93%D7%95%D7%9C+USB-C+PD+Trigger+%E2%80%94+5V%2F9V%2F12V%2F15V%2F20V",
+          "image": ""
+        },
+        {
+          "id": "dc-barrel-adapter-kit",
+          "name": "סט מתאמי DC Barrel + מפצלים + חוטים",
+          "spec": "מתאמים 5.5x2.1, כבלים, מפצלים, פינים",
+          "platform": "עצמאי / כל לוח",
+          "level": "מתחילים",
+          "tags": [
+            "חיבור"
+          ],
+          "notes": "עוד ₪10 שמצילים ימים של חיפוש מתאם מתאים.",
+          "price": "₪10–20",
+          "sold": "",
+          "link": "https://www.aliexpress.com/wholesale?SearchText=%D7%A1%D7%98+%D7%9E%D7%AA%D7%90%D7%9E%D7%99+DC+Barrel+%2B+%D7%9E%D7%A4%D7%A6%D7%9C%D7%99%D7%9D+%2B+%D7%97%D7%95%D7%98%D7%99%D7%9D",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}
