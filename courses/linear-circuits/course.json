@@ -224,6 +224,16 @@
           "kind": "pdf",
           "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
           "url": "../../materials/linear-circuits/presentations/ch06.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול יישומי מגברי שרת ומסננים אקטיביים",
+          "url": "../../materials/linear-circuits/practice/ch06-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מסננים אקטיביים ויישומי מגבר שרת",
+          "url": "lesson.html?pack=ch06-solutions&id=sol-lc-06"
         }
       ],
       "subtopics": [
@@ -282,6 +292,16 @@
           "kind": "pdf",
           "label": "מצגת — מערכות הגברה עם משוב שלילי",
           "url": "../../materials/linear-circuits/presentations/ch08.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברים עם משוב שלילי",
+          "url": "../../materials/linear-circuits/practice/ch08-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברים עם משוב שלילי",
+          "url": "lesson.html?pack=ch08-solutions&id=sol-lc-08"
         }
       ],
       "subtopics": [
@@ -305,6 +325,16 @@
           "kind": "pdf",
           "label": "מצגת — מייצבי מתח ממותגים: Buck ו-Boost",
           "url": "../../materials/linear-circuits/presentations/ch09.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מייצבי מתח ממותגים (Buck / Boost)",
+          "url": "../../materials/linear-circuits/practice/ch09-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מייצבי מתח ממותגים",
+          "url": "lesson.html?pack=ch09-solutions&id=sol-lc-09"
         }
       ],
       "subtopics": [
