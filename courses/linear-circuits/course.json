@@ -12,6 +12,9 @@
       "label": "סמל 11.9011 · 132 שעות"
     },
     {
+      "label": "מעבדה 11.9015"
+    },
+    {
       "label": "מגמת אלקטרוניקה ומחשבים",
       "accent": true
     }
@@ -39,9 +42,24 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 19h18M4 17l3-9h10l3 9M7 8v11M17 8v11\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — היענות תדר של טרנזיסטור BJT",
           "url": "../../materials/linear-circuits/presentations/ch01.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול היענות תדר של טרנזיסטור BJT",
+          "url": "../../materials/linear-circuits/practice/ch01-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים היענות תדר של BJT",
+          "url": "lesson.html?pack=ch01-solutions&id=sol-lc-01"
         }
       ],
       "subtopics": [
@@ -58,6 +76,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M12 2v3M12 19v3M12 16V8M9 11l3-3 3 3\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch2"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — מקורות זרם: ראי זרם ווילסון",
           "url": "../../materials/linear-circuits/presentations/ch02.pdf"
@@ -66,6 +89,16 @@
           "kind": "pdf",
           "label": "סיכום ותרגול — מקורות זרם (PDF)",
           "url": "../../materials/linear-circuits/presentations/ch02-current-sources-notes.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מקורות זרם — עקרונות ויישומים",
+          "url": "../../materials/linear-circuits/practice/ch02-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מקורות זרם",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-lc-02"
         }
       ],
       "subtopics": [
@@ -81,6 +114,11 @@
       "hours": 10,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7l7 5-7 5V7zM13 7l7 5-7 5V7zM10 12h3M20 12h2M1 12h2\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — מגברי טרנזיסטורים רב-דרגתיים ודרלינגטון",
@@ -101,6 +139,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4v10M17 4v10M7 14l5 3 5-3M12 17v4M4 9h3M17 9h3\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — מגברי הפרש טרנזיסטוריים",
           "url": "../../materials/linear-circuits/presentations/ch04.pdf"
@@ -117,6 +160,11 @@
       "hours": 15,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 18V6M8 18V8M12 18V6M16 18V8M20 18V6M3 18h18\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch5"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — מגברי הספק (Class A, B, AB) ופיזור חום",
@@ -138,6 +186,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
           "url": "../../materials/linear-circuits/presentations/ch06.pdf"
@@ -158,6 +211,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0 2 3 2 0\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — מתנדים לתדר נמוך: ברקהאוזן, RC ו-RLC",
           "url": "../../materials/linear-circuits/presentations/ch07.pdf"
@@ -175,6 +233,11 @@
       "hours": 10,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9h14l-3-3M20 15H6l3 3M18 9v6M6 15V9\"/></svg>",
       "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch8"
+        },
         {
           "kind": "pdf",
           "label": "מצגת — מערכות הגברה עם משוב שלילי",
@@ -194,6 +257,11 @@
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h4V8h4v8h4V8h4v8h4\"/></svg>",
       "items": [
         {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch9"
+        },
+        {
           "kind": "pdf",
           "label": "מצגת — מייצבי מתח ממותגים: Buck ו-Boost",
           "url": "../../materials/linear-circuits/presentations/ch09.pdf"
@@ -203,6 +271,154 @@
         "9.1 השוואה בין מייצב ממותג למייצב ליניארי (מבנה, נצילות ושימושים).",
         "9.2 ממיר Step-Down (Buck) וממיר Step-Up (Boost) — עקרון פעולה, צורות גלים וחישובים.",
         "9.3 מייצב מתח ממותג משולב (IC) והבנת מאפיינים מדפי נתונים."
+      ]
+    }
+  ],
+  "labsTitle": "מעבדת גרעין — אלקטרוניקה תקבילית ב׳ (סמל 11.9015)",
+  "labsLead": "7 ניסויי חומרה רשמיים לפי סילבוס 11.9015 (סוג 1 — Hardware): כל ניסוי כולל הדמיה ב-Multisim + הרכבה מעשית על מטריצה (Breadboard), שרטוטי חיבור אוסצילוסקופ/מכשירי מדידה, לפחות 6 מדידות וטבלת שגיאות (Δ / ε%).",
+  "labsBooklet": {
+    "label": "סילבוס מעבדת גרעין 11.9015 (PDF)",
+    "url": "../../materials/linear-circuits/docs/MaabGarin_11.9015.pdf"
+  },
+  "labs": [
+    {
+      "title": "ניסוי 1 — מימוש מקור זרם באמצעות מגבר שרת (TL081)",
+      "chapterRef": "פרק 2",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-01-opamp-current-source.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab1"
+        }
+      ],
+      "tasks": [
+        "מימוש מקור זרם לעומס צף באמצעות מגבר שרת TL081 בספק דו-קוטבי (±12V) ובדיקת יציבות I_L = V_in/R_ref = 5.0 mA.",
+        "מדידת זרם העומס I_L ומתח המוצא V_o בתלות בנגד עומס משתנה R_L (100Ω–3.3kΩ) ומציאת תחום ההתנגדות לשמירת זרם קבוע (גבול רוויה R_L,max)."
+      ]
+    },
+    {
+      "title": "ניסוי 2 — מימוש מקור זרם מסוג «ראי זרם» (2N2222A)",
+      "chapterRef": "פרק 2",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-02-current-mirror.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab2"
+        }
+      ],
+      "tasks": [
+        "בניית ראי זרם (Current Mirror) מזוג טרנזיסטורי 2N2222A בספק +12V, מדידת I_ref ו-I_L ובדיקת יחס השיקוף.",
+        "סריקת נגד עומס R_L (100Ω–3.3kΩ), מציאת תחום הפעולה הפעיל מול רוויית Q2 והערכת התנגדות המוצא r_o (אפקט ארלי)."
+      ]
+    },
+    {
+      "title": "ניסוי 3 — גלאי שיא ומיישר חצי גל מדויק (TL081 + 1N4148)",
+      "chapterRef": "פרק 6",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-03-peak-precision-rectifier.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
+        }
+      ],
+      "tasks": [
+        "מימוש גלאי שיא מדויק (TL081, 1N4148, C_H=1µF, R_L=100kΩ) ובדיקתו עבור מתחי DC ואותות סינוס (0.5–5 V_p) כולל גליות.",
+        "מימוש מיישר חצי גל מדויק ללא רוויה (Super-Diode), יישור אותות קטנים מתחת ל-0.7V (200 mV_p) ומדידת V_o,p ו-V_o,DC."
+      ]
+    },
+    {
+      "title": "ניסוי 4 — מימוש סוכם (אינטגרטור) וגוזר באמצעות מגברי שרת",
+      "chapterRef": "פרק 6",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-04-integrator-differentiator.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab4"
+        }
+      ],
+      "tasks": [
+        "מימוש סוכם מעשי (R1=10kΩ, Rf=100kΩ, Cf=10nF) ומדידת צורת גל המוצא עבור גל ריבועי (גל משולש) וסינוס (±90°, −20 dB/dec).",
+        "מימוש גוזר מעשי (R1=1kΩ, C1=10nF, Rf=10kΩ) ומדידת צורת גל המוצא עבור גל ריבועי (פולסים), משולש (ריבועי) וסינוס (+20 dB/dec)."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — מימוש מתנד RC (גשר וין) באמצעות מגבר שרת (TL081)",
+      "chapterRef": "פרק 7",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-05-rc-oscillator.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab5"
+        }
+      ],
+      "tasks": [
+        "מימוש מתנד גשר וין (Wien Bridge) מבוסס TL081 (±12V) ומדידת תדר התנודות f_0 = 1/(2πRC) עבור 4 זוגות RC שונים.",
+        "מציאת ההגברה המזערית A_v,min = 1 + R_f/R_1 = 3.00 (קריטריון ברקהאוזן) והוספת דיודות ייצוב משרעת לסינוס נקי."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — מגבר הספק משלים Class AB עם קדם-מגבר שרת (BD139/BD140)",
+      "chapterRef": "פרק 5",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-06-power-amplifier.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab6"
+        }
+      ],
+      "tasks": [
+        "מימוש מגבר הספק משלים Class AB (BD139/BD140 + דיודות מיקדם) עם קדם-מגבר שרת TL081 (A_v = −10) והשוואה ל-Class B (עיוותי מעבר).",
+        "מדידת מתח מוצא מרבי ללא עיוותים (V_o,max ≈ 10 V_p), הספק יעיל מרבי P_L,max, פיזור הספק P_D וחישוב נצילות η."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — מייצב מתח ממותג Step-Down (Buck — LM2576-5.0)",
+      "chapterRef": "פרק 9",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/linear-circuits/labs/lab-07-buck-converter.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "מימוש מייצב ממותג Step-Down (Buck) באמצעות LM2576-5.0 (52 kHz), סליל L=220µH ודיודת שוטקי מהירה 1N5822.",
+        "מדידת צורות הגלים בצומת המיתוג V_SW ובמוצא V_o (Duty Cycle, גליות, DCM/CCM), מדידת התנגדות מוצא R_o = |ΔV_o/ΔI_L| ונצילות."
       ]
     }
   ]
