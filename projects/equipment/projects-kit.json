@@ -1,0 +1,390 @@
+{
+  "title": "ציוד לפרויקטים",
+  "subtitle": "כל הכלים והתוספות שפרופ' מרק מסביר בסרטון 「רכישת ציוד לפרויקטים」 — מה כל אחד צריך לקנות אישית ומה קונים לשתף לכל הקבוצה, כולל קישורי חיפוש ל-AliExpress והערות על מה זול ומה כדאי לקנות בארץ.",
+  "updated": "2026-12-25",
+  "video": {
+    "title": "רכישת ציוד לפרויקטים",
+    "channel": "Mark Taslitsky",
+    "url": "https://www.youtube.com/watch?v=izzl9pspEt0",
+    "duration": "7:19"
+  },
+  "courses": [
+    {
+      "id": "all",
+      "label": "כל הפריטים"
+    },
+    {
+      "id": "group",
+      "label": "לקנייה קבוצתית (שיתוף)"
+    },
+    {
+      "id": "personal",
+      "label": "לכל תלמיד/סטודנט"
+    },
+    {
+      "id": "tools",
+      "label": "כלים ומכשירים"
+    },
+    {
+      "id": "local",
+      "label": "עדיף לקנות בארץ"
+    }
+  ],
+  "categories": [
+    {
+      "id": "group-wires-consumables",
+      "title": "1. חוטים, שרוולי כיווץ ובדיל — קנייה קבוצתית",
+      "icon": "🧵",
+      "description": "הפריטים הזולים משמעותית ב-AliExpress שמספיק לקנות פעם אחת לכל הקבוצה (14 תלמידים) ולהתחלק.",
+      "items": [
+        {
+          "id": "wire-wrap-wire",
+          "name": "חוט לפרויקטים — Wire Wrap Wire",
+          "spec": "30 AWG / Kynar, 280 מטר בגליל (מספיק לכל הקבוצה)",
+          "qty": "1 גליל לכל הקבוצה",
+          "courses": [
+            "group"
+          ],
+          "priority": "חובה",
+          "notes": "החוט שאנחנו עובדים איתו בפרויקטים. ב-AliExpress כ-27 ₪ כולל משלוח, בארץ כ-1 ₪ למטר (280 ₪). חיסכון של פי 10.",
+          "link": "https://www.aliexpress.com/w/wholesale/30AWG-kynar-wire-wrap-wire-280m-spool.html",
+          "image": "../../assets/equipment/projects/wire-wrap-wire.webp"
+        },
+        {
+          "id": "hookup-wire-26awg",
+          "name": "חוטי חיבור חד-גידי 26AWG (Hookup Wire)",
+          "spec": "26 AWG solid core, צבעים שונים, לסט אחד לכל הקבוצה",
+          "qty": "1 סט לכל הקבוצה",
+          "courses": [
+            "group"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון מודגש לבחור 26AWG. כ-54 ₪ ב-AliExpress לעומת ~2 ₪ למטר בארץ. אחד קונה ומחלק לקבוצה.",
+          "link": "https://www.aliexpress.com/w/wholesale/26AWG-solid-core-hookup-wire-kit-colored.html",
+          "image": "../../assets/equipment/projects/hookup-wire-26awg.webp"
+        },
+        {
+          "id": "heat-shrink-tube",
+          "name": "שרוולי פלסטיק מתכווץ (Heat-Shrink Tubing)",
+          "spec": "סט גדלים AWG 28–12, ~530 יחידות",
+          "qty": "1 סט לכל הקבוצה",
+          "courses": [
+            "group"
+          ],
+          "priority": "חובה",
+          "notes": "שמים על חיבור החוט, מחממים והפלסטיק מתכווץ ומבודד. סט אחד של 530 יח׳ מספיק לכל הקבוצה.",
+          "link": "https://www.aliexpress.com/w/wholesale/heat-shrink-tubing-kit-530pcs-assortment.html",
+          "image": "../../assets/equipment/projects/heat-shrink-tube.webp"
+        },
+        {
+          "id": "solder-wire-reel",
+          "name": "בדיל להלחמה (Solder Wire Reel)",
+          "spec": "60/40 SnPb עם שרף, 0.8–1.0 מ״מ",
+          "qty": "2 גלילים לכל הקבוצה",
+          "courses": [
+            "group"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: 2 גלילים כאלה מספיקים לכל הקבוצה (14 אנשים).",
+          "link": "https://www.aliexpress.com/w/wholesale/60-40-solder-wire-0.8mm-rosin-core-100g.html",
+          "image": "../../assets/equipment/projects/solder-wire-reel.webp"
+        },
+        {
+          "id": "hookup-wire-tinned",
+          "name": "חוט מצופה מחדש (Tinned Copper Wire)",
+          "spec": "חוט נחושת קשיח וקל למבנה פרויקטים",
+          "qty": "1 גליל/סט לכל הקבוצה",
+          "courses": [
+            "group"
+          ],
+          "priority": "מומלץ",
+          "notes": "נוח לחיווט קשיח ונקי על מטריצה וקרשי PCB.",
+          "link": "https://www.aliexpress.com/w/wholesale/tinned-copper-wire-bus-wire-electronics-spool.html",
+          "image": "../../assets/equipment/projects/hookup-wire-tinned.webp"
+        }
+      ]
+    },
+    {
+      "id": "personal-breadboards",
+      "title": "2. מטריצות, קרשי פרויקט ומחברים — לכל תלמיד",
+      "icon": "🔌",
+      "description": "פריטים זולים שכל תלמיד צריך לרכוש בעצמו (או לקנות זוג לפרויקט זוגי).",
+      "items": [
+        {
+          "id": "small-breadboard",
+          "name": "מטריצה בינונית 400 חורים (Breadboard)",
+          "spec": "400 נקודות, ~7 ₪ ב-AliExpress",
+          "qty": "1 לכל תלמיד (2 בפרויקט זוגי)",
+          "courses": [
+            "personal"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: לא צריך מטריצה גדולה — מספיקה מטריצה בינונית של 400 חורים. לכל פרויקט צריך שיהיה אחת משלו; בפרויקט זוגי — שתיים.",
+          "link": "https://www.aliexpress.com/w/wholesale/400-points-solderless-breadboard-mini.html",
+          "image": "../../assets/equipment/projects/small-breadboard.webp"
+        },
+        {
+          "id": "single-pin-headers",
+          "name": "פיני חיבור αρσενיים (Male Pin Headers)",
+          "spec": "2.54 מ״מ, פסים 40 פינים (Breakaway)",
+          "qty": "3–4 סטים לכל תלמיד",
+          "courses": [
+            "personal"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: חובה שיהיה את הפינים האלה — צריך לבחור תמיד את הפריט המסומן ב-TIME. מספיק לקנות סט של 3/4 יחידות.",
+          "link": "https://www.aliexpress.com/w/wholesale/40-pin-2.54mm-male-single-row-pin-header-strip.html",
+          "image": "../../assets/equipment/projects/single-pin-headers.webp"
+        },
+        {
+          "id": "female-pin-headers",
+          "name": "פיני חיבור נקביים (Female Pin Headers / Sockets)",
+          "spec": "2.54 מ״מ, שקעים 40 פינים",
+          "qty": "2–3 סטים לכל תלמיד",
+          "courses": [
+            "personal"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון מודגש: גם פינים כאלה וגם פינים αρσενיים — שיהיה לכם! מתאים לחיבור מודולים לפרויקט.",
+          "link": "https://www.aliexpress.com/w/wholesale/40-pin-2.54mm-female-pin-header-socket-strip.html",
+          "image": "../../assets/equipment/projects/female-pin-headers.webp"
+        },
+        {
+          "id": "lead-bend-tool",
+          "name": "כלי לכיפוף רגלי רכיבים (Lead Bending Tool)",
+          "spec": "לכיפוף רגלי נגדים/דיודות/קבלים",
+          "qty": "3–4 יח׳ לכל תלמיד",
+          "courses": [
+            "personal"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: כל אחד צריך שלושה כאלה אם יש 5–8 רכיבים בפרויקט. בארץ אין בכלל — לא נמצא לקנייה. שומר על אחידות ומראה אסתטי.",
+          "link": "https://www.aliexpress.com/w/wholesale/resistor-lead-bending-forming-tool.html",
+          "image": "../../assets/equipment/projects/lead-bend-tool.webp"
+        },
+        {
+          "id": "battery-snaps",
+          "name": "מחברי סוללה 9V Snap Connectors",
+          "spec": "PP3 9V snap connector עם חוטים מצופים",
+          "qty": "2–3 לכל פרויקט",
+          "courses": [
+            "personal"
+          ],
+          "priority": "מומלץ",
+          "notes": "מאפשר להפעיל פרויקטים ביתיים מסוללת 9V בלי ספק שולחני.",
+          "link": "https://www.aliexpress.com/w/wholesale/9V-PP3-battery-snap-connector-wire.html",
+          "image": "../../assets/equipment/projects/battery-snaps.webp"
+        }
+      ]
+    },
+    {
+      "id": "personal-projects-hardware",
+      "title": "3. אביזרים לפרויקטים אסתטיים (PCB, תפסנים, קשרים)",
+      "icon": "🧩",
+      "description": "אביזרים קטנים שהמרצה מדגיש: 「אסתטיקה של הדגם זה 10% מהציון」 — הם עושים את הבניין נקי ומקצועי.",
+      "items": [
+        {
+          "id": "wrap-tool",
+          "name": "כלי לסלילת חוטי Wire Wrap (Wire Wrap Tool)",
+          "spec": "ידית ידנית עם מברג/פתיל לסלילה מקצועית",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "personal"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: אייפון ויראפ (Wire Wrap) — כל אחד חייב שיהיה לו. כ-50 ₪ ב-AliExpress לעומת ~100 ₪ בארץ — פי 2 בדיוק.",
+          "link": "https://www.aliexpress.com/w/wholesale/wire-wrap-tool-hand-wire-wrapping-tool.html",
+          "image": "../../assets/equipment/projects/wrap-tool.webp"
+        },
+        {
+          "id": "pcb-sculptor-kit",
+          "name": "קרשי פרויקט PCB (Perfboard / Prototyping Board)",
+          "spec": "חורים 2.54 מ״מ, קרש אוניברסלי",
+          "qty": "2 קרשים לכל פרויקט",
+          "courses": [
+            "personal"
+          ],
+          "priority": "חובה",
+          "notes": "להרכבה נקייה של הפרויקט על PCB במקום חוטים באוויר.",
+          "link": "https://www.aliexpress.com/w/wholesale/universal-PCB-perfboard-2.54mm-double-sided-prototyping.html",
+          "image": "../../assets/equipment/projects/pcb-sculptor-kit.webp"
+        },
+        {
+          "id": "flux-pen",
+          "name": "פסטה/פלוס להלחמה (Soldering Flux Pen)",
+          "spec": "Rosin flux pen או פלוס להלחמה",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "personal",
+            "tools"
+          ],
+          "priority": "מומלץ",
+          "notes": "משפר את איכות ההלחמה ומאפשר הלחמה מהירה ונקייה גם על נחושת מחומצנת.",
+          "link": "https://www.aliexpress.com/w/wholesale/soldering-flux-pen-rosin-electronics.html",
+          "image": "../../assets/equipment/projects/flux-pen.webp"
+        },
+        {
+          "id": "jumper-wire-set",
+          "name": "סט חוטי Jumper / חיבורים קצרים",
+          "spec": "חוטי קופסא/גשר קצרים לחיבורים קטנים",
+          "qty": "2–3 סטים לקורס (14 תלמידים)",
+          "courses": [
+            "group"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: 「מתריצת קטנות בשביל חיבורים קטנים, זה מצוין」 — יש 10 יחידות בערכה, מספיק 2–3 סטים לכל הקבוצה.",
+          "link": "https://www.aliexpress.com/w/wholesale/jumper-wire-set-breadboard-dupont-kit.html",
+          "image": "../../assets/equipment/projects/jumper-wire-set.webp"
+        },
+        {
+          "id": "alligator-clips",
+          "name": "תפסנים מסוג תנין (Alligator Clips)",
+          "spec": "מהדקי תנין לחיבור מהיר ולתלייה",
+          "qty": "1 סט לכל תלמיד",
+          "courses": [
+            "personal",
+            "tools"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: 「תפסנים כאלה לקבלם בשביל שלא יהיה חוטים, אנחנו מתביקים את זה... וזה ממש נראה אסתטי」.",
+          "link": "https://www.aliexpress.com/w/wholesale/alligator-clip-test-leads-crocodile-clips-electronics.html",
+          "image": "../../assets/equipment/projects/alligator-clips.webp"
+        }
+      ]
+    },
+    {
+      "id": "tools-local-vs-online",
+      "title": "4. כלים למעבדה: מה זול בארץ ומה כדאי להזמין",
+      "icon": "🛠️",
+      "description": "מלחם, רב-מודד, חותכים, איזולירבנד ותוספות — סיכום ההמלצות של המרצה מהסרטון.",
+      "items": [
+        {
+          "id": "side-cutters",
+          "name": "קטר (Side Cutter) — יפני",
+          "spec": "קטר צד קטן לחוטים ורגלי רכיבים",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "local"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: 「קאטר, פלייר, סקין יפני ודווקא חם」. אפשר לקנות בארץ במקסטוק / בדילדן / בחנויות האלה — עולה גרושים.",
+          "link": "https://www.aliexpress.com/w/wholesale/japanese-side-cutter-micro-flush-cutter-electronics.html",
+          "image": "../../assets/equipment/projects/side-cutters.webp"
+        },
+        {
+          "id": "japanese-style-pliers",
+          "name": "פלייר קטן יפני + פלייר לחיצה",
+          "spec": "פלייר אף מחט / שטוח קטן, איכותי",
+          "qty": "1 סט לכל תלמיד",
+          "courses": [
+            "tools",
+            "local"
+          ],
+          "priority": "חובה",
+          "notes": "בארץ במקסטוק/דילדן זה עולה גרושים. אם רוצים משלוח מהיר מ-AliExpress — יש קישור גם.",
+          "link": "https://www.aliexpress.com/w/wholesale/precision-needle-nose-pliers-electronics-mini.html",
+          "image": "../../assets/equipment/projects/japanese-style-pliers.webp"
+        },
+        {
+          "id": "wire-stripper",
+          "name": "מקלף חוטים אוטומטי (Wire Stripper)",
+          "spec": "מקלף אוטומטי / כיוון AWG 10–24",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "local"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: 「זה הדבר שלא תמצאו בארץ, או שתמצאו בסרט 100–150 שקל — זה מקליף חוטים, מאוד קל, מאוד נוח, מאוד זול」.",
+          "link": "https://www.aliexpress.com/w/wholesale/automatic-wire-stripper-cable-stripping-tool.html",
+          "image": "../../assets/equipment/projects/wire-stripper.webp"
+        },
+        {
+          "id": "soldering-iron",
+          "name": "מלחם (Soldering Iron / Station)",
+          "spec": "מלחם 60W עם בקרת טמפרטורה או עמדת הלחמה",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "local"
+          ],
+          "priority": "חובה",
+          "notes": "בסרטון: 「אלקטרוניקה כאילו מלחם ורב מודד... אם תהיה בעיה במשהו אחד, מאוד יהיה קשה להחליף אם תזמינו בעלי אקספרס. בארץ זה יהיה קצת יותר, אבל יש להם אחריות」 — כדאי לשקול קנייה בארץ.",
+          "link": "https://www.aliexpress.com/w/wholesale/soldering-station-temperature-controlled-60W-electronics.html",
+          "image": "../../assets/equipment/projects/soldering-iron.webp"
+        },
+        {
+          "id": "multimeter",
+          "name": "רב-מודד דיגיטלי (Multimeter)",
+          "spec": "DCV/ACV/Ω/רציפות/דיודה",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "local"
+          ],
+          "priority": "חובה",
+          "notes": "כמו המלחם — בארץ יש אחריות והחלפה מהירה; ב-AliExpress זול יותר (ראו גם את דף 「ציוד למעבדות חשמל ואלקטרוניקה」).",
+          "link": "https://www.aliexpress.com/w/wholesale/digital-multimeter-UNI-T-UT33D+.html",
+          "image": "../../assets/equipment/projects/multimeter.webp"
+        },
+        {
+          "id": "desoldering-pump",
+          "name": "משאבת הלחמה (Desoldering Pump / Solder Sucker)",
+          "spec": "משאבת ואקום ידנית להסרת הלחמה",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "personal"
+          ],
+          "priority": "מומלץ",
+          "notes": "חיוני לתיקון טעויות ופרוק רכיבים בלי לקלקל לוחות.",
+          "link": "https://www.aliexpress.com/w/wholesale/desoldering-pump-solder-sucker-vacuum.html",
+          "image": "../../assets/equipment/projects/desoldering-pump.webp"
+        },
+        {
+          "id": "heatshrink-gun",
+          "name": "אקדח חום (Heat-Shrink Gun / Hot Air Gun)",
+          "spec": "אקדח אוויר חם לכיווץ שרוולי פלסטיק",
+          "qty": "1 לכל תלמיד או למעבדה",
+          "courses": [
+            "tools"
+          ],
+          "priority": "מומלץ",
+          "notes": "לכיווץ שרוולי פלסטיק. אם אין — אפשר במצית או קצה מלחם בזהירות.",
+          "link": "https://www.aliexpress.com/w/wholesale/heat-shrink-gun-hot-air-gun-electronics.html",
+          "image": "../../assets/equipment/projects/heatshrink-gun.webp"
+        },
+        {
+          "id": "crimp-connectors",
+          "name": "מחברי לחיצה (Crimp Connectors) + פלייר לחיצה",
+          "spec": "נעלי כבל/מחברים מבודדים AWG 22–14",
+          "qty": "1 ערכה לכל תלמיד",
+          "courses": [
+            "tools",
+            "personal"
+          ],
+          "priority": "מומלץ",
+          "notes": "לחיבורים מכניים בטוחים בין חוטים/כבלים לפרויקט.",
+          "link": "https://www.aliexpress.com/w/wholesale/insulated-crimp-terminals-connectors-kit-AWG.html",
+          "image": "../../assets/equipment/projects/crimp-connectors.webp"
+        },
+        {
+          "id": "helping-hands",
+          "name": "יד שלישית / תופסן PCB (Helping Hands)",
+          "spec": "מעמד הלחמה עם זכוכית מגדלת ותפסנים",
+          "qty": "1 לכל תלמיד",
+          "courses": [
+            "tools",
+            "personal"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: 「סט כזה חייב להיות לכל אחד... אני לא מציע לקנות בארץ בגלל המחיר」 — ב-AliExpress זול פי כמה.",
+          "link": "https://www.aliexpress.com/w/wholesale/helping-hands-soldering-station-magnifier-stand.html",
+          "image": "../../assets/equipment/projects/helping-hands.webp"
+        }
+      ]
+    }
+  ]
+}

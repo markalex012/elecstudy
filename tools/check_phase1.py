@@ -11,6 +11,7 @@ HTML_FILES = [
     "courses/linear-circuits/lesson.html",
     "projects/equipment/index.html",
     "projects/equipment/electronics-lab-kit.html",
+    "projects/equipment/projects-kit.html",
 ]
 
 errors = []
@@ -93,7 +94,36 @@ for k in kit_json.get("starterKits", []):
     if url and not url.startswith("https://www.aliexpress.com/"):
         errors.append(f"starter kit {k.get('id')}: unexpected url {url}")
 
-print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
+# 6. Projects kit (projects-kit.html / projects-kit.json) assets & links
+pk_path = os.path.join(ROOT, "projects/equipment/projects-kit.json")
+pk_json = json.load(open(pk_path, encoding="utf-8"))
+pk_items = [it for cat in pk_json.get("categories", []) for it in cat.get("items", [])]
+pk_ids = set()
+for it in pk_items:
+    iid = it.get("id", "")
+    if not iid or iid in pk_ids:
+        errors.append(f"projects kit item {iid!r}: missing or duplicate id")
+    pk_ids.add(iid)
+    img = it.get("image", "")
+    if not img:
+        errors.append(f"projects kit item {iid}: missing image field")
+    else:
+        img_path = os.path.normpath(os.path.join(ROOT, "projects/equipment", img))
+        if not os.path.exists(img_path):
+            errors.append(f"projects kit item {iid}: broken image {img}")
+    link = it.get("link", "")
+    if not link or not link.startswith("https://www.aliexpress.com/"):
+        errors.append(f"projects kit item {iid}: unexpected link {link!r}")
+pk_html = open(os.path.join(ROOT, "projects/equipment/projects-kit.html"), encoding="utf-8").read()
+for tok in ("סגנון מייק", "20 שאלות", "(20)", "מקור:", "שאלת יסוד"):
+    if tok in pk_html or tok in json.dumps(pk_json, ensure_ascii=False):
+        errors.append(f"projects kit: forbidden token '{tok}'")
+if "izzl9pspEt0" not in pk_html:
+    errors.append("projects-kit.html: missing source video link")
+hub_txt = open(os.path.join(ROOT, "projects/equipment/index.html"), encoding="utf-8").read()
+if 'href="projects-kit.html"' not in hub_txt:
+    errors.append("projects/equipment/index.html: missing link to projects-kit.html")
+print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(pk_items)} project kit items, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
 for e in errors:
     print("FAIL:", e)
 assert not errors, "Phase 1 verification failed!"
