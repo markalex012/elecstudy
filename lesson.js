@@ -114,7 +114,7 @@
   function renderBlocks(blocks, target) {
     (blocks || []).forEach((blk) => {
       if (blk.subheading) target.push(el("h4", { className: "step-subheading" }, blk.subheading));
-      if (blk.text) target.push(el("p", {}, blk.text));
+      if (blk.text) target.push(el("p", { className: blk.bold ? "exam-statement-p" : "" }, blk.text));
       if (blk.mathml) target.push(el("div", { className: "eq-center", innerHTML: blk.mathml }));
       if (blk.img) {
         target.push(

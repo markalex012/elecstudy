@@ -159,6 +159,13 @@
   border: 1px solid #e7dbf4;
 }
 
+.exam-statement-p {
+  background: #f6f1fd;
+  border-inline-start: 3px solid #7e3af2;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
 .eq-center {
   direction: ltr;
   text-align: center;
