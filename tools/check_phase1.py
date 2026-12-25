@@ -12,6 +12,7 @@ HTML_FILES = [
     "projects/equipment/index.html",
     "projects/equipment/electronics-lab-kit.html",
     "projects/equipment/projects-kit.html",
+    "projects/equipment/diy-projects.html",
 ]
 
 errors = []
@@ -123,6 +124,38 @@ if "izzl9pspEt0" not in pk_html:
 hub_txt = open(os.path.join(ROOT, "projects/equipment/index.html"), encoding="utf-8").read()
 if 'href="projects-kit.html"' not in hub_txt:
     errors.append("projects/equipment/index.html: missing link to projects-kit.html")
+if 'href="diy-projects.html"' not in hub_txt:
+    errors.append("projects/equipment/index.html: missing link to diy-projects.html")
+
+# 7. DIY projects catalog (diy-projects.html / diy-projects.json)
+diy_path = os.path.join(ROOT, "projects/equipment/diy-projects.json")
+diy_json = json.load(open(diy_path, encoding="utf-8"))
+diy_items = [it for cat in diy_json.get("categories", []) for it in cat.get("items", [])]
+diy_ids = set()
+for it in diy_items:
+    iid = it.get("id", "")
+    if not iid or iid in diy_ids:
+        errors.append(f"diy project {iid!r}: missing or duplicate id")
+    diy_ids.add(iid)
+    img = it.get("image", "")
+    if not img:
+        errors.append(f"diy project {iid}: missing image field")
+    else:
+        img_path = os.path.normpath(os.path.join(ROOT, "projects/equipment", img))
+        if not os.path.exists(img_path):
+            errors.append(f"diy project {iid}: broken image {img}")
+    link = it.get("link", "")
+    if not link or not link.startswith("https://he.aliexpress.com/item/"):
+        errors.append(f"diy project {iid}: unexpected link {link!r}")
+diy_html = open(os.path.join(ROOT, "projects/equipment/diy-projects.html"), encoding="utf-8").read()
+for tok in ("סגנון מייק", "20 שאלות", "(20)", "מקור:", "שאלת יסוד"):
+    if tok in diy_html or tok in json.dumps(diy_json, ensure_ascii=False):
+        errors.append(f"diy projects: forbidden token '{tok}'")
+if "פרויקטים שלמים להרכבה עצמית" not in diy_html:
+    errors.append("diy-projects.html: missing required heading")
+for q in diy_json.get("quickSearch", []):
+    if not q.get("url", "").startswith("https://www.aliexpress.com/"):
+        errors.append(f"diy quickSearch: unexpected url {q.get('url')!r}")
 print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(pk_items)} project kit items, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
 for e in errors:
     print("FAIL:", e)

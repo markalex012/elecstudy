@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="פרויקטים שלמים להרכבה עצמית — ערכות מוכנות ל-Arduino ול-ESP32: רובוטים, ESP32-CAM, בית חכם, רחפנים, זרועות רובוטיות ופרויקטים סולאריים, עם תמונות וקישורי AliExpress — ElecStudy.">
+<title>פרויקטים שלמים להרכבה עצמית | ציוד ומכשור | ElecStudy</title>
+<link rel="icon" href="../../Icon.jpg">
+<link rel="stylesheet" href="../../style.css?v=10">
+<link rel="stylesheet" href="../../course.css?v=11">
+<style>
+.dp-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 16px; border-radius: 14px; background: #faf8ff;
+  border: 1.5px solid #e5ddf7; margin-bottom: 16px;
+}
+.dp-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.dp-filter-btn {
+  border: 1.5px solid #d9cdf5; background: #fff; color: #3b246b; font: inherit;
+  font-size: .86rem; font-weight: 700; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.dp-filter-btn:hover { border-color: #6d28d9; background: #f5f0ff; }
+.dp-filter-btn.is-active { background: #5b21b6; border-color: #5b21b6; color: #fff; }
+.dp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dp-search {
+  padding: 7px 12px; border: 1.5px solid #d9cdf5; border-radius: 10px;
+  font: inherit; font-size: .88rem; min-width: 220px; background: #fff;
+}
+.dp-search:focus { outline: none; border-color: #6d28d9; box-shadow: 0 0 0 3px rgba(109,40,217,.14); }
+.dp-btn {
+  border: 1.5px solid #5b21b6; background: #5b21b6; color: #fff; font: inherit;
+  font-size: .86rem; font-weight: 700; padding: 7px 14px; border-radius: 10px; cursor: pointer;
+}
+.dp-btn:hover { background: #4c1d95; }
+.dp-btn.secondary { background: #fff; color: #5b21b6; }
+.dp-btn.secondary:hover { background: #f3ecff; }
+.dp-quick {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  margin-bottom: 16px; padding: 10px 14px; border-radius: 12px;
+  background: #fdfbff; border: 1.5px dashed #d9cdf5;
+}
+.dp-quick-label { font-size: .82rem; font-weight: 800; color: #5b21b6; margin-inline-end: 4px; }
+.dp-quick-link {
+  font-size: .8rem; font-weight: 700; color: #4c1d95; text-decoration: none;
+  padding: 4px 10px; border-radius: 999px; background: #f3ecff; border: 1px solid #d9cdf5;
+}
+.dp-quick-link:hover { background: #5b21b6; color: #fff; border-color: #5b21b6; }
+.dp-cat { margin-bottom: 26px; }
+.dp-cat-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 16px; border-radius: 14px;
+  background: linear-gradient(135deg, #f8f5ff, #f1e9fe);
+  border: 1.5px solid #e5ddf7; margin-bottom: 14px;
+}
+.dp-cat-head h2 { margin: 0; font-size: 1.08rem; color: #241446; display: flex; align-items: center; gap: 8px; }
+.dp-cat-desc { margin: 4px 0 0; font-size: .84rem; color: #524869; }
+.dp-cat-count {
+  font-size: .8rem; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+  background: #fff; color: #5b21b6; border: 1px solid #d9cdf5; white-space: nowrap;
+}
+.dp-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+.dp-card {
+  display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  background: #fff; border: 1.5px solid #e5ddf7;
+  box-shadow: 0 2px 10px rgba(74,38,138,.06);
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.dp-card:hover {
+  transform: translateY(-2px); border-color: #6d28d9;
+  box-shadow: 0 8px 22px rgba(109,40,217,.14);
+}
+.dp-media {
+  position: relative; aspect-ratio: 4 / 3; background: #f5f0ff;
+  display: grid; place-items: center; overflow: hidden;
+}
+.dp-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dp-platform {
+  position: absolute; top: 10px; inset-inline-start: 10px;
+  font-size: .72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+  background: rgba(91,33,182,.92); color: #fff; backdrop-filter: blur(4px);
+}
+.dp-platform.is-esp32 { background: rgba(13,148,136,.92); }
+.dp-platform.is-both { background: rgba(180,83,9,.92); }
+.dp-body { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; flex: 1; }
+.dp-title { margin: 0; font-size: .98rem; font-weight: 800; color: #1e1238; line-height: 1.38; }
+.dp-spec { margin: 0; font-size: .84rem; color: #2d2344; line-height: 1.5; }
+.dp-notes { margin: 0; font-size: .8rem; color: #5b5272; line-height: 1.5; }
+.dp-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.dp-tag {
+  font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: #f3ecff; color: #5b21b6; white-space: nowrap;
+}
+.dp-tag.level { background: #eff6ff; color: #1d4ed8; }
+.dp-tag.hot { background: #fef3c7; color: #92400e; }
+.dp-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-top: auto; padding-top: 8px; border-top: 1px dashed #e5ddf7;
+}
+.dp-prices { display: flex; flex-direction: column; gap: 2px; }
+.dp-price { font-size: 1rem; font-weight: 800; color: #5b21b6; }
+.dp-sold { font-size: .74rem; font-weight: 700; color: #6b7280; }
+.dp-buy {
+  display: inline-block; font-size: .82rem; font-weight: 800; color: #fff;
+  text-decoration: none; padding: 7px 13px; border-radius: 10px;
+  background: #5b21b6; white-space: nowrap; transition: background .15s;
+}
+.dp-buy:hover { background: #4c1d95; }
+.dp-note {
+  margin-bottom: 18px; padding: 12px 16px; border-radius: 12px;
+  background: #fffbeb; border: 1.5px solid #fde68a; color: #78350f;
+  font-size: .85rem; line-height: 1.55;
+}
+.dp-note a { color: #92400e; font-weight: 800; }
+.dp-empty { text-align: center; padding: 30px; color: #5b5272; font-weight: 700; }
+@media print {
+  .layout > aside, .hero, .dp-toolbar, .dp-quick, .dp-buy { display: none !important; }
+  .layout { display: block !important; }
+  .course-shell { padding: 0 !important; box-shadow: none !important; }
+  .dp-card { break-inside: avoid; box-shadow: none !important; border-color: #bbb !important; }
+  .site-footer { display: block !important; margin-top: 18px !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#diy-root">לקטלוג הפרויקטים</a>
+<div class="layout">
+<main>
+<header class="hero">
+<div class="hero-copy"><h1>אלקטרוניקה<br>בגישה מעשית</h1></div>
+</header>
+
+<div class="course-shell" id="diy-root">
+  <nav class="crumbs" aria-label="פירורי לחם">
+    <a href="../../index.html">ראשי</a>
+    <span aria-hidden="true">/</span>
+    <span>פרויקטים</span>
+    <span aria-hidden="true">/</span>
+    <a href="index.html">ציוד ומכשור</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">פרויקטים שלמים להרכבה עצמית</span>
+  </nav>
+
+  <header class="course-head">
+    <div class="course-head-main">
+      <h1 id="diy-title">פרויקטים שלמים להרכבה עצמית</h1>
+      <p class="course-sub" id="diy-subtitle">ערכות מוכנות להרכבה עצמית ל-Arduino ול-ESP32 — עם תמונות וקישורי AliExpress.</p>
+    </div>
+    <div class="course-meta">
+      <span class="meta-pill accent">Arduino + ESP32</span>
+      <span class="meta-pill" id="diy-total-pill">טוען ערכות…</span>
+      <span class="meta-pill">תמונות מקומיות</span>
+    </div>
+  </header>
+
+  <div class="dp-toolbar" role="region" aria-label="סינון וחיפוש פרויקטים">
+    <div class="dp-filters" id="diy-filters"></div>
+    <div class="dp-actions">
+      <input type="search" id="diy-search" class="dp-search" placeholder="חיפוש פרויקט (למשל רובוט, מצלמה, ESP32-CAM, זרוע)…" aria-label="חיפוש פרויקט">
+      <button type="button" class="dp-btn" id="diy-print-btn">🖨️ הדפסה / PDF</button>
+    </div>
+  </div>
+
+  <div class="dp-quick" id="diy-quick" aria-label="חיפושים מהירים ב-AliExpress"></div>
+
+  <div class="dp-note">
+    💡 <strong>איך בוחרים ערכת פרויקט?</strong> ערכות "התחלה" (Arduino / ESP32) מגיעות עם לוח, חיישנים, מנועים ומדריך — מושלם ללמידה. ערכות רובוט עם מצלמת <strong>ESP32-CAM</strong> מאפשרות שליטה מרחוק ושידור וידאו חי מהטלפון. לפרויקטי גמר — זרועות רובוטיות, רוברים ו-ROS2. ערכות וכלי עבודה נוספים אפשר למצוא גם ב<a href="projects-kit.html">ציוד לפרויקטים</a> וב<a href="electronics-lab-kit.html">ציוד למעבדות חשמל ואלקטרוניקה</a>.
+  </div>
+
+  <div id="diy-categories">
+    <div class="course-loading">טוען את קטלוג הפרויקטים…</div>
+  </div>
+</div>
+</main>
+<aside aria-label="אתרים נוספים" data-shell-sidebar data-base-path="../../"></aside>
+</div>
+<footer class="site-footer" dir="ltr" lang="en" role="contentinfo">
+<p class="site-footer-text">Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark <a href="mailto:markalex012@gmail.com">markalex012@gmail.com</a> <a href="https://wa.me/972507612239" target="_blank" rel="noopener">WhatsApp 050-7612239</a></p>
+</footer>
+<script src="../../shared/site-config.js?v=1" defer></script>
+<script src="../../shared/shell.js?v=2" defer></script>
+<script>
+(function () {
+  let data = null;
+  let activePlatform = "all";
+  let query = "";
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function platformClass(p) {
+    if (p === "ESP32") return "is-esp32";
+    if (p.includes("/")) return "is-both";
+    return "";
+  }
+
+  function matchesPlatform(item) {
+    if (activePlatform === "all") return true;
+    return (item.platform || "").includes(activePlatform);
+  }
+
+  function matchesQuery(item) {
+    if (!query) return true;
+    const hay = `${item.name} ${item.spec} ${item.notes} ${item.platform} ${item.level} ${(item.tags || []).join(" ")}`.toLowerCase();
+    return hay.includes(query);
+  }
+
+  function updateTotal() {
+    if (!data) return;
+    const total = data.categories.reduce((s, c) => s + c.items.length, 0);
+    document.getElementById("diy-total-pill").textContent = `${total} ערכות ב-${data.categories.length} קטגוריות`;
+  }
+
+  function renderFilters() {
+    const host = document.getElementById("diy-filters");
+    const opts = [
+      { id: "all", label: "הכל" },
+      { id: "Arduino", label: "Arduino" },
+      { id: "ESP32", label: "ESP32" },
+    ];
+    host.innerHTML = opts.map((o) => `
+      <button type="button" class="dp-filter-btn${o.id === activePlatform ? " is-active" : ""}" data-platform="${esc(o.id)}">${esc(o.label)}</button>
+    `).join("");
+    host.querySelectorAll(".dp-filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activePlatform = btn.dataset.platform;
+        renderFilters();
+        renderCategories();
+      });
+    });
+  }
+
+  function renderQuick() {
+    const host = document.getElementById("diy-quick");
+    if (!data.quickSearch || !data.quickSearch.length) { host.style.display = "none"; return; }
+    host.innerHTML = `<span class="dp-quick-label">חיפושים מהירים ב-AliExpress:</span>` +
+      data.quickSearch.map((q) => `<a class="dp-quick-link" href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.label)} ↗</a>`).join("");
+  }
+
+  function renderCard(it) {
+    const tags = [];
+    if (it.level) tags.push(`<span class="dp-tag level">רמה: ${esc(it.level)}</span>`);
+    (it.tags || []).forEach((t, i) => {
+      const cls = (t === "מומלץ" || t === "קלאסיקה") ? "dp-tag hot" : "dp-tag";
+      tags.push(`<span class="${cls}">${esc(t)}</span>`);
+    });
+    const img = it.image
+      ? `<div class="dp-media"><img src="${esc(it.image)}" alt="${esc(it.name)}" loading="lazy" onerror="this.style.display='none';"><span class="dp-platform ${platformClass(it.platform)}">${esc(it.platform)}</span></div>`
+      : `<div class="dp-media"><span class="dp-platform ${platformClass(it.platform)}">${esc(it.platform)}</span></div>`;
+    return `
+      <article class="dp-card" data-id="${esc(it.id)}">
+        ${img}
+        <div class="dp-body">
+          <h3 class="dp-title">${esc(it.name)}</h3>
+          <p class="dp-spec">${esc(it.spec)}</p>
+          <p class="dp-notes">${esc(it.notes)}</p>
+          <div class="dp-tags">${tags.join("")}</div>
+          <div class="dp-foot">
+            <div class="dp-prices">
+              ${it.price ? `<span class="dp-price">${esc(it.price)}</span>` : ""}
+              ${it.sold ? `<span class="dp-sold">${esc(it.sold)}</span>` : ""}
+            </div>
+            <a class="dp-buy" href="${esc(it.link)}" target="_blank" rel="noopener">לצפייה ב-AliExpress ↗</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderCategories() {
+    const host = document.getElementById("diy-categories");
+    let shownTotal = 0;
+    const html = data.categories.map((cat) => {
+      const visible = cat.items.filter((it) => matchesPlatform(it) && matchesQuery(it));
+      if (!visible.length) return "";
+      shownTotal += visible.length;
+      return `
+        <section class="dp-cat" id="cat-${esc(cat.id)}">
+          <div class="dp-cat-head">
+            <div>
+              <h2><span aria-hidden="true">${esc(cat.icon)}</span> ${esc(cat.title)}</h2>
+              ${cat.description ? `<p class="dp-cat-desc">${esc(cat.description)}</p>` : ""}
+            </div>
+            <span class="dp-cat-count">${visible.length} ערכות</span>
+          </div>
+          <div class="dp-grid">${visible.map(renderCard).join("")}</div>
+        </section>
+      `;
+    }).join("");
+    host.innerHTML = shownTotal ? html : `<div class="dp-empty">לא נמצאו פרויקטים התואמים לחיפוש.</div>`;
+  }
+
+  document.getElementById("diy-search").addEventListener("input", (e) => {
+    query = e.target.value.trim().toLowerCase();
+    renderCategories();
+  });
+  document.getElementById("diy-print-btn").addEventListener("click", () => window.print());
+
+  fetch("diy-projects.json?v=1")
+    .then((r) => r.json())
+    .then((json) => {
+      data = json;
+      document.getElementById("diy-title").textContent = data.title;
+      document.getElementById("diy-subtitle").textContent = data.subtitle;
+      renderFilters();
+      renderQuick();
+      renderCategories();
+      updateTotal();
+    })
+    .catch(() => {
+      document.getElementById("diy-categories").innerHTML = `<div class="dp-empty">שגיאה בטעינת קטלוג הפרויקטים.</div>`;
+    });
+})();
+</script>
+</body>
+</html>

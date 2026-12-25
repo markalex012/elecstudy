@@ -1,0 +1,866 @@
+{
+  "title": "פרויקטים שלמים להרכבה עצמית",
+  "subtitle": "ערכות מוכנות להרכבה עצמית ל-Arduino ול-ESP32: רובוטים, רכבים חכמים עם מצלמה, ESP32-CAM, בית חכם, רחפנים, זרועות רובוטיות ופרויקטים סולאריים — עם תמונות מקומיות וקישורי AliExpress.",
+  "updated": "2026-12-25",
+  "quickSearch": [
+    {
+      "label": "ערכות Arduino",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=arduino+starter+kit"
+    },
+    {
+      "label": "ערכות ESP32",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=esp32+iot+starter+kit"
+    },
+    {
+      "label": "ESP32-CAM רובוט",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=esp32+cam+robot+car+kit"
+    },
+    {
+      "label": "רובוטי Arduino",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=arduino+robot+car+kit"
+    },
+    {
+      "label": "רובוטים ESP32",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=esp32+robot+kit"
+    },
+    {
+      "label": "זרוע רובוטית",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=arduino+robotic+arm+kit"
+    },
+    {
+      "label": "בית חכם ESP32",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=esp32+smart+home+kit"
+    },
+    {
+      "label": "רחפן ESP32",
+      "url": "https://www.aliexpress.com/wholesale?SearchText=esp32+mini+drone+diy+kit"
+    }
+  ],
+  "categories": [
+    {
+      "id": "arduino-starter",
+      "icon": "🚀",
+      "title": "ערכות התחלה ופרויקטים — Arduino",
+      "description": "ערכות מלאות הכוללות לוח Arduino, לוח לחם, חיישנים, מנועים ומדריך — לפרויקטים ראשונים בכיתה ובבית.",
+      "items": [
+        {
+          "id": "1005010437773377",
+          "name": "ערכת התחלה מקיפה ל-Arduino UNO R3 (עם LCD, סרוו ומנועים)",
+          "spec": "לוח UNO R3, לוח לחם, LCD 1602, סרוו, מנוע צעד, חוטי ג'אמפר, נגדים ו-LED — 5,300+ נמכרו",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "קלאסיקה",
+            "מומלץ"
+          ],
+          "notes": "הערכה הנפוצה והזולה ביותר להתחלה: מכיל את כל הרכיבים הבסיסיים ל-30+ ניסויים. מתאים לשיעורי מבוא.",
+          "price": "₪104",
+          "sold": "5300+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005010437773377.html",
+          "image": "../../assets/projects/diy/1005010437773377.webp"
+        },
+        {
+          "id": "1005006581659552",
+          "name": "ELEGOO — ערכת פרויקטים מלאה ל-Arduino UNO R3 (63 פריטים)",
+          "spec": "לוח UNO R3, לוח לחם 830, חיישנים (DHT11, אולטרסוני, IR), LCD 1602, כבלים, מדריך בעברית/אנגלית",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "מותג איכותי"
+          ],
+          "notes": "מותג איכותי עם 970+ מכירות — מושלם לפרויקטי קורס ולעבודה עצמית בבית.",
+          "price": "₪182",
+          "sold": "970+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005006581659552.html",
+          "image": "../../assets/projects/diy/1005006581659552.webp"
+        },
+        {
+          "id": "1005007822496579",
+          "name": "ELEGOO — ערכת UNO Project Starter Kit (UNO R3 / Mega / Nano)",
+          "spec": "לוח UNO R3, ספק כוח, מנוע צעד, סרוו, חיישנים, LCD ומדריך מפורט",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "מותג איכותי"
+          ],
+          "notes": "גרסה מורחבת של ELEGOO הכוללת ספק כוח ומנוע צעד — נוחה במיוחד לפרויקטים עם תנועה.",
+          "price": "₪117",
+          "sold": "829+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007822496579.html",
+          "image": "../../assets/projects/diy/1005007822496579.webp"
+        },
+        {
+          "id": "1005004328483203",
+          "name": "Freenove — ערכת Arduino UNO R3 + מדריך 258 עמודים (57 פרויקטים)",
+          "spec": "לוח תואם UNO R3, 217 רכיבים, 57 פרויקטים מודרכים, קוד מלא להורדה",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "מדריך מפורט"
+          ],
+          "notes": "המדריך המפורט הוא היתרון הגדול: elke פרויקט מוסבר שלב-שלב עם קוד מלא.",
+          "price": "₪192",
+          "sold": "103+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005004328483203.html",
+          "image": "../../assets/projects/diy/1005004328483203.webp"
+        },
+        {
+          "id": "1005007665987693",
+          "name": "Freenove — ערכת Arduino UNO R4 WiFi (90 פרויקטים, 343 פריטים)",
+          "spec": "לוח UNO R4 WiFi, מדריך 474 עמודים, 90 פרויקטים, חיישנים, LCD ומנועים",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "WiFi",
+            "חדש"
+          ],
+          "notes": "מבוססת על הלוח החדש UNO R4 WiFi עם WiFi מובנה — צעד מתקדם אחרי UNO R3.",
+          "price": "₪248",
+          "sold": "609+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007665987693.html",
+          "image": "../../assets/projects/diy/1005007665987693.webp"
+        },
+        {
+          "id": "1005007302239030",
+          "name": "ערכת רכיבים אלקטרוניים 830 יחידות + לוח לחם (Arduino UNO R3)",
+          "spec": "830 רכיבים: נגדים, קבלים, LED, טרנזיסטורים, כפתורים, חוטי ג'אמפר — בתוך קופסה מאורגנת",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "רזרבה",
+            "זול"
+          ],
+          "notes": "משלים כל ערכת התחלה — 2,500+ נמכרו. כדאי כסט רזרבה לרכיבים בסיסיים.",
+          "price": "₪37",
+          "sold": "2502+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007302239030.html",
+          "image": "../../assets/projects/diy/1005007302239030.webp"
+        },
+        {
+          "id": "1005003730305345",
+          "name": "ערכת RFID + LCD 1602 ל-Arduino UNO R3",
+          "spec": "מודול RFID RC522 + כרטיסים/צ'יפים, LCD 1602, לוח UNO R3, חיישנים, לוח לחם",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "RFID"
+          ],
+          "notes": "פרויקט מערכת נוכחות/מנעול חכם — מאוד פופולרי בשיעורי מבוא (224+ מכירות).",
+          "price": "₪94",
+          "sold": "224+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005003730305345.html",
+          "image": "../../assets/projects/diy/1005003730305345.webp"
+        },
+        {
+          "id": "1005008908549794",
+          "name": "ערכת התחלה DHT11 — חיישני טמפרטורה, לחות וקול",
+          "spec": "לוח TZTUNO R3, חיישן DHT11, חיישן לחות קרקע, חיישן קול, לוח לחם וקופסה",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "חיישנים"
+          ],
+          "notes": "ערכה מינימלית וזולה לניסויי חיישנים סביבתיים — סטיישן מזג אוויר בסיסי.",
+          "price": "₪112",
+          "sold": "57+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008908549794.html",
+          "image": "../../assets/projects/diy/1005008908549794.webp"
+        },
+        {
+          "id": "1005009542152063",
+          "name": "ערכת DIY שעון אלקטרוני LCD DS1302 (Arduino, טמפרטורה ואזעקה)",
+          "spec": "LCD, DS1302 RTC, חיישן טמפרטורה, תאורה אחורית, אזעקה מוזיקלית, Type-C",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "שעון"
+          ],
+          "notes": "פרויקט שעון דיגיטלי קלאסי — מתאים מאוד למתחילים.",
+          "price": "₪72",
+          "sold": "6 נמכרו",
+          "link": "https://he.aliexpress.com/item/1005009542152063.html",
+          "image": "../../assets/projects/diy/1005009542152063.webp"
+        }
+      ]
+    },
+    {
+      "id": "esp32-starter",
+      "icon": "📡",
+      "title": "ערכות ESP32 ו-IoT",
+      "description": "לוחות ESP32 עם WiFi, Bluetooth, חיישנים ומסכים — לפרויקטי IoT, חוות חכמות וצגים חכמים (כולל Home Assistant).",
+      "items": [
+        {
+          "id": "1005011696801131",
+          "name": "ACBEBOTT — רובוט זחלן סולארי עם מצלמת WiFi ו-IoT",
+          "spec": "שלדת זחלים 4WD, פאנל סולארי, מצלמת WiFi (ESP32), אפליקציית שליטה IoT, תכנות Arduino Studio",
+          "platform": "ESP32",
+          "level": "מתקדם",
+          "tags": [
+            "מומלץ",
+            "מצלמה",
+            "IoT"
+          ],
+          "notes": "הערכה השנייה ששלחת: רובוט זחלן המופעל באנרגיה סולארית עם מצלמה ושידור וידאו חי לרשת.",
+          "price": "₪300",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005011696801131.html",
+          "image": "../../assets/projects/diy/1005011696801131.webp"
+        },
+        {
+          "id": "1005004339971186",
+          "name": "Freenove — ערכת פיתוח ESP32 Ultimate (122 פרויקטים, 795 עמודים)",
+          "spec": "לוח ESP32 WiFi+BT, 240 רכיבים, 122 פרויקטים, קוד Python/C/Java, מדריך 795 עמודים",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "מומלץ",
+            "מדריך מפורט"
+          ],
+          "notes": "הערכה המקיפה הטובה ביותר ל-ESP32: 838+ מכירות. מתאים גם ל-Arduino IDE וגם ל-MicroPython.",
+          "price": "₪232",
+          "sold": "838+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005004339971186.html",
+          "image": "../../assets/projects/diy/1005004339971186.webp"
+        },
+        {
+          "id": "1005004960527921",
+          "name": "Freenove — ערכת פיתוח ESP32-S3 Ultimate (121 פרויקטים, 828 עמודים)",
+          "spec": "לוח ESP32-S3 עם USB-OTG, WiFi+BT, 121 פרויקטים, מדריך 828 עמודים",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "ESP32-S3",
+            "מדריך מפורט"
+          ],
+          "notes": "הדור החדש ESP32-S3 עם בינה מלאכותית מובנית — הרחבה טבעית אחרי ESP32 קלאסי (518+ מכירות).",
+          "price": "₪251",
+          "sold": "518+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005004960527921.html",
+          "image": "../../assets/projects/diy/1005004960527921.webp"
+        },
+        {
+          "id": "1005008624865056",
+          "name": "Keyestudio — ערכת לימוד IoT ESP32 (134 פרויקטים, MicroPython + Arduino)",
+          "spec": "לוח ESP32, חיישנים, ממסר, LCD, 134 פרויקטים, תמיכה ב-MicroPython וב-Arduino C",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "IoT",
+            "מומלץ"
+          ],
+          "notes": "הערכה הכי מקיפה מבית Keyestudio ל-IoT — 386+ מכירות.",
+          "price": "₪180",
+          "sold": "386+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008624865056.html",
+          "image": "../../assets/projects/diy/1005008624865056.webp"
+        },
+        {
+          "id": "1005005457834142",
+          "name": "Freenove — ערכת ESP32-S3 CAM עם מסך מגע ורמקולים",
+          "spec": "ESP32-S3 CAM דו-ליבתי 240MHz, מצלמה, מסך מגע, רמקולים סטריאו, חיישן דופק",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה",
+            "מסך מגע"
+          ],
+          "notes": "ערכת AI/IoT מתקדמת: מצלמה + מסך + אודיו בסט אחד — בסיס לפרויקטי ראייה ממוחשבת.",
+          "price": "₪236",
+          "sold": "170+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005005457834142.html",
+          "image": "../../assets/projects/diy/1005005457834142.webp"
+        },
+        {
+          "id": "1005010476274094",
+          "name": "ערכת פיתוח ESP32 IoT — חיישן לייזר + 20+ חיישנים",
+          "spec": "לוח ESP32 WiFi+Bluetooth, חיישן לייזר, 20+ חיישנים, תמיכה ב-Arduino/Python",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "חיישנים"
+          ],
+          "notes": "ערכה זולה ומגוונת לניסויי IoT: מזג אוויר, תנועה, מרחק ואור.",
+          "price": "₪123",
+          "sold": "76+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005010476274094.html",
+          "image": "../../assets/projects/diy/1005010476274094.webp"
+        },
+        {
+          "id": "1005008705304909",
+          "name": "ערכת התחלה בסיסית ESP32 (ESP-32S WiFi + Bluetooth)",
+          "spec": "לוח ESP32 ESP-32S, כבל USB, לוח לחם, חיישנים ומדריך",
+          "platform": "ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "זול"
+          ],
+          "notes": "ה�starter הזול ביותר ל-ESP32 — נקודת פתיחה טובה לפני פרויקט גדול.",
+          "price": "₪44",
+          "sold": "51+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008705304909.html",
+          "image": "../../assets/projects/diy/1005008705304909.webp"
+        },
+        {
+          "id": "1005005931776667",
+          "name": "Keyestudio — חוות חכמה ESP32 עם תכנות Scratch 3.0",
+          "spec": "לוח ESP32, חיישני אדמה/אור/טמפרטורה, משאבה, תאורת LED, תכנות גרפי Scratch 3.0",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "חקלאות",
+            "Scratch"
+          ],
+          "notes": "פרויקט חוות חכמה מלא: השקיה אוטומטית, תאורה ובקרת אקלים — תוכנות Scratch גרפי.",
+          "price": "₪216",
+          "sold": "147+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005005931776667.html",
+          "image": "../../assets/projects/diy/1005005931776667.webp"
+        },
+        {
+          "id": "1005009532501677",
+          "name": "TRMNL BYOD — ערכת צג E-Ink 7.5\" חכם (ESP32-S3 + Home Assistant)",
+          "spec": "צג E-Ink 7.5\" מונוכרום, XIAO ESP32-S3 Plus, סוללה נטענת, חיבור ל-Home Assistant",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "E-Ink",
+            "Home Assistant"
+          ],
+          "notes": "פרויקט שולחני מדליק: לוח מידע אלקטרוני ליד הספה/השולחן — 3,500+ נמכרו!",
+          "price": "₪165",
+          "sold": "3563+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005009532501677.html",
+          "image": "../../assets/projects/diy/1005009532501677.webp"
+        }
+      ]
+    },
+    {
+      "id": "esp32-cam",
+      "icon": "📷",
+      "title": "רכבים חכמים עם מצלמת ESP32-CAM",
+      "description": "מכוניות ורכבים רובוטיים עם מצלמת WiFi המאפשרת שידור וידאו חי בדפדפן ושליטה מרחוק מהטלפון.",
+      "items": [
+        {
+          "id": "1005006676498702",
+          "name": "LAFVIN — ערכת רובוט עם מצלמת ESP32-CAM (535+ מכירות)",
+          "spec": "שלדה 4WD, מצלמת ESP32, מנועי TT, חיישן אולטרסוני, L298N, מדריך וקוד",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מומלץ",
+            "מצלמה"
+          ],
+          "notes": "אחת הערכות הרובוט עם מצלמה הנמכרות ביותר — שידור וידאו חי בדפדפן ושליטה מהטלפון.",
+          "price": "₪127",
+          "sold": "535+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005006676498702.html",
+          "image": "../../assets/projects/diy/1005006676498702.webp"
+        },
+        {
+          "id": "1005008548904781",
+          "name": "Keyestudio — רכב רובוטי ESP32-CAM 4WD/2WD (WiFi + מצלמה)",
+          "spec": "שלדת 4WD/2WD, מודול ESP32-CAM, מצלמה OV2640, שלט IR, חיישנים, קוד דוגמה",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה"
+          ],
+          "notes": "ערכת Keyestudio מקורית עם תמיכה בקוד מלא — 176+ מכירות.",
+          "price": "₪126",
+          "sold": "176+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008548904781.html",
+          "image": "../../assets/projects/diy/1005008548904781.webp"
+        },
+        {
+          "id": "1005008542824133",
+          "name": "Keyestudio — רכב רובוטי ESP32-CAM 4WD&2WD (דגם חדש)",
+          "spec": "זהה לדגם הקודם בגרסה החדשה: ESP32-CAM, WiFi, מצלמה, חיישני קו ואולטרסוני",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה"
+          ],
+          "notes": "הדגם החדש של Keyestudio — 110+ מכירות. כדאי להשוות מחיר מול הדגם הישן.",
+          "price": "₪146",
+          "sold": "110+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008542824133.html",
+          "image": "../../assets/projects/diy/1005008542824133.webp"
+        },
+        {
+          "id": "1005005080274532",
+          "name": "LAFVIN — ערכת רובוט ESP32 עם מצלמה (Arduino IDE)",
+          "spec": "שלדה, לוח ESP32 עם מצלמה, מנועים, חיישנים וקוד הדרכה מלא",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה"
+          ],
+          "notes": "154+ מכירות — חלופה מצוינת ל-LAFVIN ESP32-CAM.",
+          "price": "₪198",
+          "sold": "154+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005005080274532.html",
+          "image": "../../assets/projects/diy/1005005080274532.webp"
+        },
+        {
+          "id": "1005012047601681",
+          "name": "LAFVIN — מכונית רובוט חכמה עם מצלמת ESP32-S3 WROOM",
+          "spec": "ESP32-S3 WROOM, מצלמה, שליטה מרחוק, שלדה 4WD, מדריך תכנות",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "ESP32-S3",
+            "מצלמה"
+          ],
+          "notes": "הדור החדש ESP32-S3 — תמונה חדה יותר וביצועים גבוהים יותר.",
+          "price": "₪208",
+          "sold": "66+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012047601681.html",
+          "image": "../../assets/projects/diy/1005012047601681.webp"
+        },
+        {
+          "id": "1005009420407695",
+          "name": "מכונית חכמה ESP32 Vision עם מצלמת ESP32",
+          "spec": "ESP32 Vision, מצלמה, תמיכה ב-Arduino C, שלדה רובוטית",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "מצלמה"
+          ],
+          "notes": "ערכת \"Vision\" זולה יחסית עם מצלמה — בסיס מצוין לפרויקט זיהוי.",
+          "price": "₪104",
+          "sold": "2 נמכרו",
+          "link": "https://he.aliexpress.com/item/1005009420407695.html",
+          "image": "../../assets/projects/diy/1005009420407695.webp"
+        }
+      ]
+    },
+    {
+      "id": "arduino-robots",
+      "icon": "🤖",
+      "title": "רובוטים ורכבי רובוט — Arduino",
+      "description": "מכוניות רובוט 2WD/4WD, רובוטי מעקב קו, הימנעות ממכשולים וזחלנים — הקלאסיקה של פרויקטי רובוטיקה.",
+      "items": [
+        {
+          "id": "4000389809627",
+          "name": "Keyestudio — רכב חכם 4x4 Multi-Function V2.0 (232 מכירות)",
+          "spec": "שלדה 4x4, לוח Keyestudio, חיישן אולטרסוני, מעקב קו, שלט IR/Bluetooth, נורות LED",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "קלאסיקה"
+          ],
+          "notes": "הקלאסיקה של Keyestudio — 16 מצבי פעולה, פופולרי בבתי ספר.",
+          "price": "₪211",
+          "sold": "232+ נמכרו",
+          "link": "https://he.aliexpress.com/item/4000389809627.html",
+          "image": "../../assets/projects/diy/4000389809627.webp"
+        },
+        {
+          "id": "1005005989260470",
+          "name": "Keyestudio — רכב רובוטי 4WD Multi BT V2.0 עם צג LED",
+          "spec": "שלדה 4WD, Bluetooth, צג LED, חיישנים, תמיכה ב-Scratch ו-Arduino",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "Bluetooth"
+          ],
+          "notes": "גרסה עם Bluetooth וצג — נוחה לשליטה מהטלפון.",
+          "price": "₪251",
+          "sold": "70+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005005989260470.html",
+          "image": "../../assets/projects/diy/1005005989260470.webp"
+        },
+        {
+          "id": "1005012159870234",
+          "name": "ACEBOTT — ערכת רובוטיקה חכמה לילדים (Scratch + Arduino)",
+          "spec": "רכב רובוט חכם, תואם Arduino ו-Scratch, שליטה באפליקציה, 320+ מכירות",
+          "platform": "Arduino / ESP32",
+          "level": "מתחילים",
+          "tags": [
+            "Scratch",
+            "חינוכי"
+          ],
+          "notes": "ערכה חינוכית פופולרית — מתאימה גם למתחילים וגם לפרויקטים עם Scratch.",
+          "price": "₪166",
+          "sold": "320+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012159870234.html",
+          "image": "../../assets/projects/diy/1005012159870234.webp"
+        },
+        {
+          "id": "1005012948799368",
+          "name": "מכונית רובוט חכמה 4WD עם גלגלי Mecanum",
+          "spec": "גלגלי Mecanum 4WD, שליטה Multi-directional, מעקב קו, שלדה אקרילית",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "Mecanum"
+          ],
+          "notes": "גלגלי Mecanum מאפשרים תנועה צדית — פרויקט מרשים עם תנועה מיוחדת.",
+          "price": "₪108",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005012948799368.html",
+          "image": "../../assets/projects/diy/1005012948799368.webp"
+        },
+        {
+          "id": "1005007286637322",
+          "name": "ערכת שלדת רובוט 2WD — מעקב קו, אולטרסוני ומקודד מהירות",
+          "spec": "שלדה 2WD, מקודד מהירות, קופסת סוללות, חיישן אולטרסוני, מודול מעקב קו",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "זול"
+          ],
+          "notes": "שלדה זולה ופשוטה לפרויקט מעקב קו — 84+ מכירות.",
+          "price": "₪33",
+          "sold": "84+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007286637322.html",
+          "image": "../../assets/projects/diy/1005007286637322.webp"
+        },
+        {
+          "id": "1005007362626018",
+          "name": "ערכת שלדת רובוט 2WD חכמה עם מודול קולי ומקודד",
+          "spec": "שלדה 2WD, מקודד מהירות, קופסת סוללות, מודול קולי, חיישני מניעת התנגשות",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "קולי"
+          ],
+          "notes": "148+ מכירות — שילוב של מקודד ומודול קולי במחיר נוח.",
+          "price": "₪71",
+          "sold": "148+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007362626018.html",
+          "image": "../../assets/projects/diy/1005007362626018.webp"
+        },
+        {
+          "id": "1005010624189677",
+          "name": "LAFVIN — מכונית רובוט חכמה V2.0 (Arduino, מדריך)",
+          "spec": "מכונית רובוט LAFVIN גרסה משודרגת 2.0, ניתנת לתכנות, כולל מדריך",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "LAFVIN"
+          ],
+          "notes": "אלטרנטיבה טובה ל-Keyestudio עם מחיר נגיש.",
+          "price": "₪122",
+          "sold": "46+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005010624189677.html",
+          "image": "../../assets/projects/diy/1005010624189677.webp"
+        },
+        {
+          "id": "1005012489033642",
+          "name": "Keyestudio — רובוט זחלן מיני טנק (STEM)",
+          "spec": "שלדת זחלים, מנועים, חיישנים, תכנות Arduino, לימוד STEM",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "טנק"
+          ],
+          "notes": "רובוט זחלן — עמיד יותר על שטח לא אחיד, מגניב במיוחד.",
+          "price": "₪184",
+          "sold": "1 נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012489033642.html",
+          "image": "../../assets/projects/diy/1005012489033642.webp"
+        },
+        {
+          "id": "1005010661863115",
+          "name": "ערכת רכב רובוט חכם UNO R3 4WD — אולטרסוני, קו, Bluetooth, RFID",
+          "spec": "לוח UNO R3, שלדה 4WD, חיישן אולטרסוני, מעקב קו, Bluetooth, RFID",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "Bluetooth",
+            "RFID"
+          ],
+          "notes": "הכי הרבה פיצ'רים במחיר: 4 חיישנים + Bluetooth + RFID.",
+          "price": "₪99",
+          "sold": "37+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005010661863115.html",
+          "image": "../../assets/projects/diy/1005010661863115.webp"
+        }
+      ]
+    },
+    {
+      "id": "robotics-advanced",
+      "icon": "🦾",
+      "title": "זרועות רובוטיות, רוברים ומתקדמים",
+      "description": "זרועות 6-DOF, רוברים (Mars Rover), ROS2 ו-SLAM — פרויקטי גמר מרשימים ומורכבים.",
+      "items": [
+        {
+          "id": "1005005352898104",
+          "name": "זרוע רובוטית מתכת 6-DOF עם סרוו MG996R",
+          "spec": "מבנה סגסוגת מתכת, 6 דרגות חופש, סרוו MG996R, שלט PS2",
+          "platform": "Arduino",
+          "level": "מתקדם",
+          "tags": [
+            "זרוע רובוטית"
+          ],
+          "notes": "220+ מכירות — זרוע רובוטית מקצועית לפרויקטי ידע/אוטומציה.",
+          "price": "₪93",
+          "sold": "220+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005005352898104.html",
+          "image": "../../assets/projects/diy/1005005352898104.webp"
+        },
+        {
+          "id": "1005006932223876",
+          "name": "זרוע רובוטית 6-DOF עם מהדק טופר ותמיכת אנדרואיד",
+          "spec": "6 מנועי סרוו, מהדק טופר, שליטה באפליקציית אנדרואיד, עומס 20 ק\"ג",
+          "platform": "Arduino",
+          "level": "מתקדם",
+          "tags": [
+            "זרוע רובוטית"
+          ],
+          "notes": "95+ מכירות — פרויקט מרשים עם שליטה מהטלפון.",
+          "price": "₪285",
+          "sold": "95+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005006932223876.html",
+          "image": "../../assets/projects/diy/1005006932223876.webp"
+        },
+        {
+          "id": "1005003085512160",
+          "name": "Keyestudio — רובוט מיני חכם V3.0 (Bluetooth + Scratch)",
+          "spec": "שלדה מיני, Bluetooth, תמיכה ב-Scratch/Mixly, חיישנים, אפליקציה",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "Bluetooth",
+            "Scratch"
+          ],
+          "notes": "הדור השלישי של רובוט ה-Mini של Keyestudio — 70+ מכירות.",
+          "price": "₪296",
+          "sold": "70+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005003085512160.html",
+          "image": "../../assets/projects/diy/1005003085512160.webp"
+        },
+        {
+          "id": "1005010807470216",
+          "name": "SunFounder — Mars Rover (Arduino UNO R3)",
+          "spec": "שלדת רובר 4WD, זרוע רובוטית, מצלמה/וידאו, חיישנים, Arduino UNO R3",
+          "platform": "Arduino",
+          "level": "מתקדם",
+          "tags": [
+            "Mars Rover"
+          ],
+          "notes": "רובר מאדים — פרויקט הדגל של SunFounder, מרשים מאוד בתוצאת הגמר.",
+          "price": "₪500",
+          "sold": "4 נמכרו",
+          "link": "https://he.aliexpress.com/item/1005010807470216.html",
+          "image": "../../assets/projects/diy/1005010807470216.webp"
+        },
+        {
+          "id": "1005013605048270",
+          "name": "ערכת רובוט רכב 4WD Mecanum — ESP32-S3 + מצלמת OV3660",
+          "spec": "ESP32-S3, מצלמת OV3660, גלגלי Mecanum 4WD, WiFi, שידור וידאו חי",
+          "platform": "ESP32",
+          "level": "מתקדם",
+          "tags": [
+            "ESP32-S3",
+            "Mecanum",
+            "מצלמה"
+          ],
+          "notes": "השילוב הכי חזק: ESP32-S3 + מצלמה + Mecanum — פרויקט AI/IoT למתקדמים.",
+          "price": "₪188",
+          "sold": "2 נמכרו",
+          "link": "https://he.aliexpress.com/item/1005013605048270.html",
+          "image": "../../assets/projects/diy/1005013605048270.webp"
+        },
+        {
+          "id": "1005012903032880",
+          "name": "ערכת רובוט MicroROS V2 — ROS2 + ESP32 + SLAM",
+          "spec": "ESP32, ROS2, ניווט אוטונומי SLAM, תכנון נתיבים, זיהוי בינה מלאכותית",
+          "platform": "ESP32",
+          "level": "מתקדם",
+          "tags": [
+            "ROS2",
+            "SLAM"
+          ],
+          "notes": "ערכת פיתוח ל-ROS2 — לפרויקטי גמר באוניברסיטה/טכניון.",
+          "price": "₪481",
+          "sold": "18+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012903032880.html",
+          "image": "../../assets/projects/diy/1005012903032880.webp"
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "icon": "🏠",
+      "title": "בית חכם, חקלאות והשקיה",
+      "description": "ערכות בית חכם, ממסרים 16/32 ערוצים, חוות חכמה והשקיה אוטומטית — פרויקטי אוטומציה אמיתיים.",
+      "items": [
+        {
+          "id": "1005007487376164",
+          "name": "ACEBOTT — ערכת בית חכם DIY (Home Automation)",
+          "spec": "בית עץ חכם, ESP32, חיישנים, תאורה, אוטומציה, תכנות Scratch/Arduino",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "בית חכם",
+            "Scratch"
+          ],
+          "notes": "248+ מכירות — פרויקט בית חכם מלא להדגמה בכיתה.",
+          "price": "₪140",
+          "sold": "248+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005007487376164.html",
+          "image": "../../assets/projects/diy/1005007487376164.webp"
+        },
+        {
+          "id": "1005008069867905",
+          "name": "ACEBOTT — ערכת בית ספר לבית חכם (ESP32)",
+          "spec": "ערכת חינוך לבית חכם, ESP32, חיישנים, תאורה, דלת חכמה",
+          "platform": "ESP32",
+          "level": "מתקדם",
+          "tags": [
+            "בית חכם"
+          ],
+          "notes": "גרסה מקצועית יותר של ערכת הבית החכם — 71+ מכירות.",
+          "price": "₪303",
+          "sold": "71+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008069867905.html",
+          "image": "../../assets/projects/diy/1005008069867905.webp"
+        },
+        {
+          "id": "1005004281943758",
+          "name": "לוח ממסר 16/32 ערוצים ESP32 Ethernet/WiFi MQTT (Home Assistant)",
+          "spec": "ESP32, Ethernet + WiFi, MQTT, Home Assistant, Domoticz, OpenHAB",
+          "platform": "ESP32",
+          "level": "מתקדם",
+          "tags": [
+            "Home Assistant",
+            "ממסר"
+          ],
+          "notes": "780+ מכירות — פרויקט אוטומציה ביתית אמיתית עם 16/32 ממסרים.",
+          "price": "₪222",
+          "sold": "780+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005004281943758.html",
+          "image": "../../assets/projects/diy/1005004281943758.webp"
+        },
+        {
+          "id": "1005013794500270",
+          "name": "ערכת השקיה אוטומטית DIY (חיישן לחות + ממסר + משאבה)",
+          "spec": "חיישן לחות קרקע, מודול ממסר, צינור 50 ס\"מ, משאבה, חיבור ל-Arduino",
+          "platform": "Arduino",
+          "level": "מתחילים",
+          "tags": [
+            "השקיה",
+            "זול"
+          ],
+          "notes": "פרויקט השקיה אוטומטית זול (21 ₪) — מעולה לפרויקט בית/גינה.",
+          "price": "₪21",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005013794500270.html",
+          "image": "../../assets/projects/diy/1005013794500270.webp"
+        }
+      ]
+    },
+    {
+      "id": "solar-stem",
+      "icon": "☀️",
+      "title": "אנרגיה סולארית ו-STEM",
+      "description": "פרויקטים סולאריים: מעקב שמש, טעינת טלפון נייד ורובוטים סולאריים.",
+      "items": [
+        {
+          "id": "1005003298039676",
+          "name": "Keyestudio — ערכת מעקב סולארי חכמה STEM (Arduino)",
+          "spec": "ערכת אקרילית סולארית 3.7V / 1.5A, סרוו לזרוע, חיישן אור, לוח Arduino, מטען USB — פרויקט מלא להרכבה",
+          "platform": "Arduino",
+          "level": "בינוני",
+          "tags": [
+            "מומלץ",
+            "סולארי",
+            "STEM"
+          ],
+          "notes": "הערכה ששלחת בדוגמה: פאנל סולארי שמסתובב אחרי השמש וטוען טלפון נייד. מעולה כפרויקט גמר במגמת חשמל ואלקטרוניקה.",
+          "price": "₪223",
+          "sold": "40+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005003298039676.html",
+          "image": "../../assets/projects/diy/1005003298039676.webp"
+        }
+      ]
+    },
+    {
+      "id": "special-projects",
+      "icon": "✨",
+      "title": "פרויקטים מיוחדים: רחפנים, AI וצ'אט",
+      "description": "מיני-רחפנים ESP32, רובוטי שיחה AI, גימבלים חכמים ועכבישים רובוטיים — פרויקטים מקוריים ומעניינים.",
+      "items": [
+        {
+          "id": "1005013292365926",
+          "name": "מיני-רחפן ESP32 בקוד פתוח להרכבה עצמית",
+          "spec": "רחפן קוואדקופטר מיני, קוד פתוח, שליטה דרך WiFi, תכנות ESP32, STEM",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "רחפן"
+          ],
+          "notes": "45+ מכירות — פרויקט מרשים וניתן לתכנות.",
+          "price": "₪70",
+          "sold": "45+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005013292365926.html",
+          "image": "../../assets/projects/diy/1005013292365926.webp"
+        },
+        {
+          "id": "1005013746463043",
+          "name": "ערכת מיני-רחפן ESP32 — DIY להרכבה עצמית",
+          "spec": "קוואדקופטר 4 רוטורים, תכנות, חינוך STEM",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "רחפן"
+          ],
+          "notes": "חלופה זולה וותיקה יותר לרחפן — מתאים ללימוד עקרונות טיסה.",
+          "price": "₪81",
+          "sold": "",
+          "link": "https://he.aliexpress.com/item/1005013746463043.html",
+          "image": "../../assets/projects/diy/1005013746463043.webp"
+        },
+        {
+          "id": "1005008669250941",
+          "name": "ACEBOTT — רובוט עכביש 4-רגל עם אפליקציה",
+          "spec": "ESP8266/ESP32, הליכה וזחילה, שליטה באפליקציה מרחוק, STEM",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "עכביש"
+          ],
+          "notes": "רובוט עכביש — פרויקט מיוחד עם 27+ מכירות.",
+          "price": "₪189",
+          "sold": "27+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005008669250941.html",
+          "image": "../../assets/projects/diy/1005008669250941.webp"
+        },
+        {
+          "id": "1005012328489199",
+          "name": "Xiao Zhi — ערכת רובוט שיחה AI (ESP32-S3 + מצלמה + מסך TFT)",
+          "spec": "ESP32-S3, מצלמה, רמקול, מסך TFT, קוד פתוח, בינה מלאכותית",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "AI",
+            "ESP32-S3"
+          ],
+          "notes": "45+ מכירות — רובוט צ'אט AI בעברית/אנגלית, פרויקט עדכני ומרשים.",
+          "price": "₪132",
+          "sold": "45+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012328489199.html",
+          "image": "../../assets/projects/diy/1005012328489199.webp"
+        },
+        {
+          "id": "1005012948371232",
+          "name": "ערכת רובוט גימבל AI שולחני (ESP32-S3)",
+          "spec": "ESP32-S3, גימבל דו-צירי, חיישן תנועה, חיות מחמד אלקטרוניות, WiFi + BT",
+          "platform": "ESP32",
+          "level": "בינוני",
+          "tags": [
+            "AI",
+            "גימבל"
+          ],
+          "notes": "142+ מכירות — פרויקט מגניב לשולחן העבודה.",
+          "price": "₪139",
+          "sold": "142+ נמכרו",
+          "link": "https://he.aliexpress.com/item/1005012948371232.html",
+          "image": "../../assets/projects/diy/1005012948371232.webp"
+        }
+      ]
+    }
+  ]
+}
