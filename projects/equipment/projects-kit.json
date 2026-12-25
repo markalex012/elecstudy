@@ -179,7 +179,7 @@
     },
     {
       "id": "personal-projects-hardware",
-      "title": "3. אביזרים לפרויקטים אסתטיים (PCB, תפסנים, קשרים)",
+      "title": "3. אביזרים לפרויקטים אסתטיים (PCB, תפסנים, חיבורים)",
       "icon": "🧩",
       "description": "אביזרים קטנים שהמרצה מדגיש: 「אסתטיקה של הדגם זה 10% מהציון」 — הם עושים את הבניין נקי ומקצועי.",
       "items": [
@@ -198,6 +198,33 @@
           "image": "../../assets/equipment/projects/wrap-tool.webp"
         },
         {
+          "id": "jumper-wire-set",
+          "name": "סט חוטי Jumper / חיבורים קצרים (מתריצות קטנות)",
+          "spec": "חוטי קופסא/גשר קצרים לחיבורים קטנים",
+          "qty": "2–3 סטים לקורס (14 תלמידים)",
+          "courses": [
+            "group"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: 「מתריצות קטנות בשביל חיבורים קטנים, זה מצוין」 — יש 10 יחידות בערכה, מספיק 2–3 סטים לכל הקבוצה.",
+          "link": "https://www.aliexpress.com/w/wholesale/jumper-wire-set-breadboard-dupont-kit.html",
+          "image": "../../assets/equipment/projects/jumper-wire-set.webp"
+        },
+        {
+          "id": "alligator-clips",
+          "name": "תפסנים מסוג תנין (Alligator Clips)",
+          "spec": "מהדקי תנין לחיבור מהיר ולתלייה",
+          "qty": "1 סט לכל תלמיד",
+          "courses": [
+            "personal",
+            "tools"
+          ],
+          "priority": "מומלץ",
+          "notes": "בסרטון: 「תפסנים כאלה לקבל בשביל שלא יהיו חוטים... אנחנו מתביקים את זה, מעבירים בפנים קבל וזה ממש נראה אסתטי. אל תשכחו שאסתטיקה של הדגם זה 10% מהציון」.",
+          "link": "https://www.aliexpress.com/w/wholesale/alligator-clip-test-leads-crocodile-clips-electronics.html",
+          "image": "../../assets/equipment/projects/alligator-clips.webp"
+        },
+        {
           "id": "pcb-sculptor-kit",
           "name": "קרשי פרויקט PCB (Perfboard / Prototyping Board)",
           "spec": "חורים 2.54 מ״מ, קרש אוניברסלי",
@@ -206,7 +233,7 @@
             "personal"
           ],
           "priority": "חובה",
-          "notes": "להרכבה נקייה של הפרויקט על PCB במקום חוטים באוויר.",
+          "notes": "בסרטון: 「קבלים כאלה, החיבורים כאלה — אתם צריכים לכל מיקרובקר אחד」; בסרטון מוצג לוח חיבורים/PCB לסידור רכיבים נקי (חמישייה מספיקה לשני פרויקטים).",
           "link": "https://www.aliexpress.com/w/wholesale/universal-PCB-perfboard-2.54mm-double-sided-prototyping.html",
           "image": "../../assets/equipment/projects/pcb-sculptor-kit.webp"
         },
@@ -223,33 +250,6 @@
           "notes": "משפר את איכות ההלחמה ומאפשר הלחמה מהירה ונקייה גם על נחושת מחומצנת.",
           "link": "https://www.aliexpress.com/w/wholesale/soldering-flux-pen-rosin-electronics.html",
           "image": "../../assets/equipment/projects/flux-pen.webp"
-        },
-        {
-          "id": "jumper-wire-set",
-          "name": "סט חוטי Jumper / חיבורים קצרים",
-          "spec": "חוטי קופסא/גשר קצרים לחיבורים קטנים",
-          "qty": "2–3 סטים לקורס (14 תלמידים)",
-          "courses": [
-            "group"
-          ],
-          "priority": "מומלץ",
-          "notes": "בסרטון: 「מתריצת קטנות בשביל חיבורים קטנים, זה מצוין」 — יש 10 יחידות בערכה, מספיק 2–3 סטים לכל הקבוצה.",
-          "link": "https://www.aliexpress.com/w/wholesale/jumper-wire-set-breadboard-dupont-kit.html",
-          "image": "../../assets/equipment/projects/jumper-wire-set.webp"
-        },
-        {
-          "id": "alligator-clips",
-          "name": "תפסנים מסוג תנין (Alligator Clips)",
-          "spec": "מהדקי תנין לחיבור מהיר ולתלייה",
-          "qty": "1 סט לכל תלמיד",
-          "courses": [
-            "personal",
-            "tools"
-          ],
-          "priority": "מומלץ",
-          "notes": "בסרטון: 「תפסנים כאלה לקבלם בשביל שלא יהיה חוטים, אנחנו מתביקים את זה... וזה ממש נראה אסתטי」.",
-          "link": "https://www.aliexpress.com/w/wholesale/alligator-clip-test-leads-crocodile-clips-electronics.html",
-          "image": "../../assets/equipment/projects/alligator-clips.webp"
         }
       ]
     },
@@ -283,7 +283,7 @@
             "local"
           ],
           "priority": "חובה",
-          "notes": "בארץ במקסטוק/דילדן זה עולה גרושים. אם רוצים משלוח מהיר מ-AliExpress — יש קישור גם.",
+          "notes": "בסרטון: 「קאטר, פלייר, סקין יפני ודווקא חם」. בארץ במקסטוק/דילדן זה עולה גרושים. אם רוצים משלוח מהיר מ-AliExpress — יש קישור גם.",
           "link": "https://www.aliexpress.com/w/wholesale/precision-needle-nose-pliers-electronics-mini.html",
           "image": "../../assets/equipment/projects/japanese-style-pliers.webp"
         },
@@ -291,13 +291,13 @@
           "id": "wire-stripper",
           "name": "מקלף חוטים אוטומטי (Wire Stripper)",
           "spec": "מקלף אוטומטי / כיוון AWG 10–24",
-          "qty": "1 לכל תלמיד",
+          "qty": "1 لكل תלמיד",
           "courses": [
             "tools",
             "local"
           ],
           "priority": "חובה",
-          "notes": "בסרטון: 「זה הדבר שלא תמצאו בארץ, או שתמצאו בסרט 100–150 שקל — זה מקליף חוטים, מאוד קל, מאוד נוח, מאוד זול」.",
+          "notes": "בסרטון: 「זה הדבר שלא תמצאו בארץ, או שתמצאו ב-100–150 שקל — זה מקלף חוטים, מאוד קל, מאוד נוח, מאוד זול」.",
           "link": "https://www.aliexpress.com/w/wholesale/automatic-wire-stripper-cable-stripping-tool.html",
           "image": "../../assets/equipment/projects/wire-stripper.webp"
         },
@@ -372,15 +372,15 @@
         },
         {
           "id": "helping-hands",
-          "name": "יד שלישית / תופסן PCB (Helping Hands)",
-          "spec": "מעמד הלחמה עם זכוכית מגדלת ותפסנים",
+          "name": "תפסן/רגל שלישית להלחמה (Helping Hands)",
+          "spec": "מעמד הלחמה עם תפסנים (ו/או זכוכית מגדלת)",
           "qty": "1 לכל תלמיד",
           "courses": [
             "tools",
             "personal"
           ],
           "priority": "מומלץ",
-          "notes": "בסרטון: 「סט כזה חייב להיות לכל אחד... אני לא מציע לקנות בארץ בגלל המחיר」 — ב-AliExpress זול פי כמה.",
+          "notes": "בסרטון: 「סט כזה חייב להיות לכל אחד... אני לא מציע לקנות בארץ בגלל המחיר」 — ב-AliExpress זול פי כמה, ועוזר מאוד בחיבורים.",
           "link": "https://www.aliexpress.com/w/wholesale/helping-hands-soldering-station-magnifier-stand.html",
           "image": "../../assets/equipment/projects/helping-hands.webp"
         }
