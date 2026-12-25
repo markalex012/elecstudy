@@ -71,7 +71,29 @@ for sf in ("shared/site-config.js", "shared/shell.js"):
     if not os.path.exists(os.path.join(ROOT, sf)):
         errors.append(f"Missing {sf}")
 
-print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(tiles)} local tiles, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
+# 5. Equipment kit JSON assets & local image files exist
+kit_json_path = os.path.join(ROOT, "projects/equipment/electronics-lab-kit.json")
+kit_json = json.load(open(kit_json_path, encoding="utf-8"))
+kit_items = [it for cat in kit_json.get("categories", []) for it in cat.get("items", [])]
+for it in kit_items:
+    img = it.get("image", "")
+    if not img:
+        errors.append(f"kit item {it.get('id')}: missing image field")
+    else:
+        img_path = os.path.normpath(os.path.join(ROOT, "projects/equipment", img))
+        if not os.path.exists(img_path):
+            errors.append(f"kit item {it.get('id')}: broken image {img}")
+for k in kit_json.get("starterKits", []):
+    img = k.get("image", "")
+    if img:
+        img_path = os.path.normpath(os.path.join(ROOT, "projects/equipment", img))
+        if not os.path.exists(img_path):
+            errors.append(f"starter kit {k.get('id')}: broken image {img}")
+    url = k.get("url", "")
+    if url and not url.startswith("https://www.aliexpress.com/"):
+        errors.append(f"starter kit {k.get('id')}: unexpected url {url}")
+
+print(f"PHASE 1 CHECK: {len(HTML_FILES)} HTML pages, {len(kit_items)} kit items, {len(kit_json.get('starterKits', []))} starter kits, {len(cjson['chapters'])} chapters audited -> {len(errors)} errors")
 for e in errors:
     print("FAIL:", e)
 assert not errors, "Phase 1 verification failed!"

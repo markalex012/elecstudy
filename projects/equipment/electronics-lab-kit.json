@@ -3,11 +3,26 @@
   "subtitle": "רשימת הרכיבים, הלוחות וכלי העבודה שהתלמיד צריך לרכוש להרכבת מעגלי הניסויים על מטריצה (Breadboard) בקורסי תורת חשמל, אלקטרוניקה תקבילית ומעגלים ליניאריים.",
   "updated": "2026-12-25",
   "courses": [
-    { "id": "all", "label": "כל הפריטים" },
-    { "id": "general", "label": "ציוד בסיסי וכלי עבודה" },
-    { "id": "electricity", "label": "תורת חשמל (11.9001)" },
-    { "id": "analog", "label": "אלקטרוניקה תקבילית (11.9003)" },
-    { "id": "linear", "label": "מעגלים ליניאריים (11.9011)" }
+    {
+      "id": "all",
+      "label": "כל הפריטים"
+    },
+    {
+      "id": "general",
+      "label": "ציוד בסיסי וכלי עבודה"
+    },
+    {
+      "id": "electricity",
+      "label": "תורת חשמל (11.9001)"
+    },
+    {
+      "id": "analog",
+      "label": "אלקטרוניקה תקבילית (11.9003)"
+    },
+    {
+      "id": "linear",
+      "label": "מעגלים ליניאריים (11.9011)"
+    }
   ],
   "categories": [
     {
@@ -21,60 +36,93 @@
           "name": "מטריצה להרכבת מעגלים (Breadboard)",
           "spec": "830 נקודות (MB-102), פסי הזנה משני הצדדים",
           "qty": "2 יח׳",
-          "courses": ["general", "electricity", "analog", "linear"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "מומלץ 2 לוחות מחוברים למעגלים דו-דרגתיים ומגברי מכשור.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/830-tie-points-solderless-breadboard-MB102.html",
+          "image": "../../assets/equipment/breadboard-830.webp"
         },
         {
           "id": "jumper-wires",
           "name": "ערכת חוטי חיבור למטריצה (Jumper Wires)",
           "spec": "זכר-זכר (Male-Male) באורכים שונים + חוט קשיח 22 AWG",
           "qty": "1 ערכה (65+ יח׳)",
-          "courses": ["general", "electricity", "analog", "linear"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "חוטים קשיחים שטוחים מצוינים להרכבה מסודרת ולמניעת רעשים.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/65pcs-male-to-male-dupont-jumper-wires-breadboard.html",
+          "image": "../../assets/equipment/jumper-wires.webp"
         },
         {
           "id": "dmm",
           "name": "רב-מודד ספרתי (Digital Multimeter)",
           "spec": "מדידת DC/AC מתח, זרם (mA/A), התנגדות, רציפות ובדיקת דיודה",
           "qty": "1 יח׳",
-          "courses": ["general", "electricity", "analog", "linear"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "עדיפות למד בעל פיוז הגנה לתחום mA ודיוק 3.5 ספרות ומעלה.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/UNI-T-UT33D%2B-digital-multimeter.html",
+          "image": "../../assets/equipment/dmm.webp"
         },
         {
           "id": "cutter-tweezers",
           "name": "קטר קטן, חושף חוטים ופינצטה",
           "spec": "קטר צד לאלקטרוניקה (Flush Cutter) + פינצטה אנטי-סטטית",
           "qty": "1 סט",
-          "courses": ["general", "electricity", "analog", "linear"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "לקיצור רגלי רכיבים ולשליפה בטוחה של רכיבי DIP מהמטריצה.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/flush-cutter-diagonal-pliers-ESD-tweezers-electronics.html",
+          "image": "../../assets/equipment/cutter-tweezers.webp"
         },
         {
           "id": "power-mb102",
           "name": "ספק כוח למטריצה / מחברי סוללה 9V",
           "spec": "מודול MB102 (3.3V/5V) או זוג סוללות 9V + מחברים (לספק דו-קוטבי ±9V בבית)",
           "qty": "1 ערכה",
-          "courses": ["general", "electricity", "analog", "linear"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "מומלץ",
           "notes": "במעבדת המכללה עובדים עם ספק שולחני ±12V; לבדיקה בבית זוג סוללות 9V נותן ±9V נקי.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/MB102-breadboard-power-supply-module-9V-battery-holder-clip.html",
+          "image": "../../assets/equipment/power-mb102.webp"
         },
         {
           "id": "organizer-box",
           "name": "קופסת אחסון מחולקת לרכיבים",
           "spec": "15–24 תאים עם מכסה סגירה (לנגדים, קבלים, דיודות ו-IC)",
           "qty": "1 יח׳",
-          "courses": ["general"],
+          "courses": [
+            "general"
+          ],
           "priority": "מומלץ",
           "notes": "מונע ערבוב ערכים ואובדן רכיבים בין שיעורי המעבדה.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/15-compartment-electronic-component-organizer-storage-box.html",
+          "image": "../../assets/equipment/organizer-box.webp"
         }
       ]
     },
@@ -89,70 +137,99 @@
           "name": "ערכת נגדים 1/4W (1% Metal Film)",
           "spec": "100Ω, 220Ω, 330Ω, 470Ω, 1kΩ, 2.2kΩ, 3.3kΩ, 4.7kΩ, 10kΩ, 22kΩ, 47kΩ, 100kΩ",
           "qty": "1 ערכה (10+ מכל ערך)",
-          "courses": ["electricity", "analog", "linear"],
+          "courses": [
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "נגדי 1% מדויקים משמעותית מנגדי פחם 5% במעגלי מגברי שרת וגשרים.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/600pcs-1%25-metal-film-resistor-kit-1/4W-30-values.html",
+          "image": "../../assets/equipment/resistors-kit.webp"
         },
         {
           "id": "power-resistors",
           "name": "נגדי הספק (1W–2W)",
           "spec": "10Ω, 47Ω, 100Ω (1W או 2W)",
           "qty": "3 יח׳ מכל ערך",
-          "courses": ["analog", "linear"],
+          "courses": [
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "לעומס במגבר הספק Class AB ובבדיקת Load Regulation של מייצב 7805.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/1W-2W-ceramic-power-resistor-kit-10R-47R-100R.html",
+          "image": "../../assets/equipment/power-resistors.webp"
         },
         {
           "id": "pots-linear",
           "name": "פוטנציומטרים ליניאריים (B-type)",
           "spec": "1kΩ, 10kΩ, 100kΩ (רגלי PCB למטריצה) + פוטנציומטר כפול 10kΩ",
           "qty": "2 יח׳ מכל ערך",
-          "courses": ["electricity", "analog", "linear"],
+          "courses": [
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "לכיוון נקודת עבודה, שינוי עומס R_L, העברת הספק מרבי ומתנד גשר וין.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/B10K-10K-1K-100K-linear-rotary-potentiometer-PCB.html",
+          "image": "../../assets/equipment/pots-linear.webp"
         },
         {
           "id": "caps-ceramic",
           "name": "ערכת קבלים קרמיים / פילם (לא קוטביים)",
           "spec": "1nF, 10nF, 47nF, 100nF (0.1µF), 220nF, 470nF (50V)",
           "qty": "5–10 יח׳ מכל ערך",
-          "courses": ["electricity", "analog", "linear"],
+          "courses": [
+            "electricity",
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "לניסויי RC/RLC/תהודה, מסננים אקטיביים, אינטגרטור/גוזר וסינון ספקים.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/ceramic-disc-capacitor-assortment-kit-1nF-10nF-100nF.html",
+          "image": "../../assets/equipment/caps-ceramic.webp"
         },
         {
           "id": "caps-electrolytic",
           "name": "ערכת קבלים אלקטרוליטיים (קוטביים)",
           "spec": "1µF, 10µF, 47µF, 100µF, 470µF, 1000µF (25V–50V)",
           "qty": "4 יח׳ מכל ערך",
-          "courses": ["analog", "linear"],
+          "courses": [
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "קבלי צימוד ועקיפה במגברי BJT/FET, גלאי שיא וייצוב מתח מוצא.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/24-values-electrolytic-capacitor-assortment-kit-25V-50V.html",
+          "image": "../../assets/equipment/caps-electrolytic.webp"
         },
         {
           "id": "inductors-ac",
           "name": "סלילים לניסויי AC ותהודה RLC",
           "spec": "1mH, 10mH (סליל ליבת פריט / רדיאלי)",
           "qty": "2 יח׳ מכל ערך",
-          "courses": ["electricity"],
+          "courses": [
+            "electricity"
+          ],
           "priority": "חובה",
           "notes": "למעבדות RL טורי, RLC טורי ומקבילי ומעגל תהודה טורי.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/1mH-10mH-radial-inductor-choke-assortment.html",
+          "image": "../../assets/equipment/inductors-ac.webp"
         },
         {
           "id": "inductor-buck",
           "name": "סליל הספק לממיר ממותג (Buck)",
           "spec": "220µH, זרם רוויה 2A–3A (טורואיד או סליל הספק)",
           "qty": "2 יח׳",
-          "courses": ["linear"],
+          "courses": [
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "נדרש לניסוי 7 במעגלים ליניאריים (מייצב ממותג LM2576-5.0).",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/220uH-3A-toroidal-power-inductor-buck.html",
+          "image": "../../assets/equipment/inductor-buck.webp"
         }
       ]
     },
@@ -167,60 +244,81 @@
           "name": "דיודת אות מהירה 1N4148",
           "spec": "100V / 200mA, מארז DO-35",
           "qty": "10 יח׳",
-          "courses": ["analog", "linear"],
+          "courses": [
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "אופיין דיודה, גלאי שיא, מיישר מדויק, דיודות מיקדם Class AB וייצוב משרעת במתנד.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/1N4148-DO-35-fast-switching-diode.html",
+          "image": "../../assets/equipment/1n4148.webp"
         },
         {
           "id": "1n4007",
           "name": "דיודת יישור 1N4007",
           "spec": "1000V / 1A, מארז DO-41",
           "qty": "10 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "לניסוי מיישר חד-דרכי ויישור גל שלם.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/1N4007-DO-41-rectifier-diode-1A-1000V.html",
+          "image": "../../assets/equipment/1n4007.webp"
         },
         {
           "id": "zener-5v1",
           "name": "דיודת זנר 5.1V",
           "spec": "1N4733A (1W) או BZX55C5V1 (0.5W)",
           "qty": "4 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 1 באלקטרוניקה תקבילית — מדידת תחום פריצת זנר וייצוב מתח.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/BZX55C5V1-1N4733A-5.1V-zener-diode.html",
+          "image": "../../assets/equipment/zener-5v1.webp"
         },
         {
           "id": "1n5822",
           "name": "דיודת שוטקי מהירה 1N5822",
           "spec": "40V / 3A, מפל מתח קדמי נמוך (~0.4V)",
           "qty": "3 יח׳",
-          "courses": ["linear"],
+          "courses": [
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "דיודת Freewheeling חיונית לממיר Buck (ניסוי 7 — LM2576).",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/1N5822-40V-3A-Schottky-diode-DO-201AD.html",
+          "image": "../../assets/equipment/1n5822.webp"
         },
         {
           "id": "leds-5mm",
           "name": "נוריות LED בגודל 5mm",
           "spec": "אדום, ירוק, צהוב (20mA)",
           "qty": "10 יח׳ (מעורב)",
-          "courses": ["general", "electricity", "analog"],
+          "courses": [
+            "general",
+            "electricity",
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "חיווי מצבים, בדיקת עומסים וניסויי מבוא.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/5mm-LED-red-green-yellow-assortment-20mA.html",
+          "image": "../../assets/equipment/leds-5mm.webp"
         },
         {
           "id": "scr-triac-opto",
           "name": "רכיבי בקרת הספק: SCR + TRIAC + Optocoupler",
           "spec": "SCR BT151 + TRIAC BT136 + מצמד אופטי MOC3021 (DIP-6)",
           "qty": "2 יח׳ מכל סוג",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "לניסוי 6 באלקטרוניקה תקבילית — בקרת הספק פאזית בבידוד גלווני (12V AC).",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/BT151-BT136-MOC3021-SCR-TRIAC-optocoupler-kit.html",
+          "image": "../../assets/equipment/scr-triac-opto.webp"
         }
       ]
     },
@@ -235,40 +333,53 @@
           "name": "טרנזיסטור BJT NPN דגם 2N2222A",
           "spec": "40V / 800mA, מארז TO-92 (חלופה: BC547B)",
           "qty": "10 יח׳",
-          "courses": ["analog", "linear"],
+          "courses": [
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "ניסוי מגבר CE, ראי זרם (דורש זוג מאותה אצווה) ומגברים רב-דרגתיים.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/2N2222A-TO-92-NPN-transistor-10pcs.html",
+          "image": "../../assets/equipment/2n2222a.webp"
         },
         {
           "id": "bd139-bd140",
           "name": "זוג טרנזיסטורי הספק משלימים BD139 + BD140",
           "spec": "NPN BD139 + PNP BD140 (80V / 1.5A, TO-126) + גוף קירור קטן",
           "qty": "2 זוגות",
-          "courses": ["linear"],
+          "courses": [
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 6 במעגלים ליניאריים — מגבר הספק דחסף משלים Class AB.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/BD139-BD140-TO-126-complementary-power-transistor-pair.html",
+          "image": "../../assets/equipment/bd139-bd140.webp"
         },
         {
           "id": "2n5457",
           "name": "טרנזיסטור JFET ערוץ N דגם 2N5457",
           "spec": "N-Channel JFET, מארז TO-92 (חלופה: BF245A / J113)",
           "qty": "3 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 3 באלקטרוניקה תקבילית — מדידת I_DSS, V_P ומגבר מקור משותף CS.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/2N5457-JFET-N-channel-TO-92.html",
+          "image": "../../assets/equipment/2n5457.webp"
         },
         {
           "id": "2n7000",
           "name": "טרנזיסטור MOSFET ערוץ N דגם 2N7000",
           "spec": "60V / 200mA, מארז TO-92",
           "qty": "4 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 3 — בדיקת MOSFET ב-DC, מיתוג ומגבר CS.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/2N7000-N-channel-MOSFET-TO-92.html",
+          "image": "../../assets/equipment/2n7000.webp"
         }
       ]
     },
@@ -283,62 +394,235 @@
           "name": "מגבר שרת כפול LM358P",
           "spec": "Dual Op-Amp לספק יחיד, מארז DIP-8",
           "qty": "4 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 4 — מגבר שרת מהפך בספק יחיד +12V.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/LM358P-DIP-8-dual-op-amp.html",
+          "image": "../../assets/equipment/lm358p.webp"
         },
         {
           "id": "tl081",
           "name": "מגבר שרת JFET דגם TL081 (או כפול TL082)",
           "spec": "JFET-Input Op-Amp לספק דו-קוטבי ±12V, מארז DIP-8",
           "qty": "6 יח׳",
-          "courses": ["analog", "linear"],
+          "courses": [
+            "analog",
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "מקור זרם, גלאי שיא, מיישר מדויק, אינטגרטור/גוזר, מתנד וין וקדם-מגבר Class AB.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/TL081-TL082-DIP-8-JFET-op-amp.html",
+          "image": "../../assets/equipment/tl081.webp"
         },
         {
           "id": "ad620",
           "name": "מגבר מכשור AD620 (או מרובע TL084 / LM324)",
           "spec": "Instrumentation Amplifier DIP-8 (או TL084 DIP-14 לבנייה מ-3 מגברי שרת)",
           "qty": "2 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 5 באלקטרוניקה תקבילית — מדידת CMRR והגברת אות חיישן בגשר.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/AD620-DIP-8-instrumentation-amplifier.html",
+          "image": "../../assets/equipment/ad620.webp"
         },
         {
           "id": "lm7805",
           "name": "מייצב מתח ליניארי LM7805 + גוף קירור",
           "spec": "5V / 1A, מארז TO-220 + גוף קירור TO-220",
           "qty": "2 יח׳",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 7 באלקטרוניקה תקבילית — Line/Load Regulation, Dropout והגנת קצר.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/LM7805-TO-220-5V-linear-voltage-regulator-heatsink.html",
+          "image": "../../assets/equipment/lm7805.webp"
         },
         {
           "id": "lm2576",
           "name": "מייצב מתח ממותג Buck דגם LM2576-5.0",
           "spec": "Step-Down 5V / 3A (52 kHz), מארז TO-220-5 (או מודול LM2596)",
           "qty": "2 יח׳",
-          "courses": ["linear"],
+          "courses": [
+            "linear"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 7 במעגלים ליניאריים — עבודה עם סליל 220µH ודיודת שוטקי 1N5822.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/LM2576-5.0-TO-220-buck-regulator-LM2596-module.html",
+          "image": "../../assets/equipment/lm2576.webp"
         },
         {
           "id": "ntc-ldr",
           "name": "חיישן טמפרטורה NTC 10kΩ + חיישן אור LDR",
           "spec": "תרמיסטור NTC 10kΩ (25°C) + פוטורזיסטור LDR (GL5528)",
           "qty": "2 יח׳ מכל סוג",
-          "courses": ["analog"],
+          "courses": [
+            "analog"
+          ],
           "priority": "חובה",
           "notes": "ניסוי 5 — חיבור חיישן בגשר וויטסטון למגבר מכשור ויצירת עקום כיול.",
-          "link": ""
+          "link": "https://www.aliexpress.com/w/wholesale/NTC-10k-thermistor-%2B-GL5528-LDR-photoresistor-kit.html",
+          "image": "../../assets/equipment/ntc-ldr.webp"
         }
       ]
+    }
+  ],
+  "starterKits": [
+    {
+      "id": "kit-breadboard-starter",
+      "name": "ערכת פיתוח בסיסית: מטריצה 830 + ספק MB102 + חוטים",
+      "tag": "הכרחי — התחלה מהירה",
+      "covers": [
+        "breadboard-830",
+        "jumper-wires",
+        "power-mb102"
+      ],
+      "coversText": "מטריצה 830 (או 2 לוחות) + מודול כוח MB102 3.3V/5V + 65 חוטי ג'אמפר Male-Male + מגשרי U",
+      "tip": "חוסך התעסקות בהזמנת 3 פריטים נפרדים; מומלץ להוסיף זוג סוללות 9V לחיבור ±9V דו-קוטבי.",
+      "query": "830 breadboard MB102 power supply jumper wires kit",
+      "priceHint": "₪25–50",
+      "image": "../../assets/equipment/sets/set-starter-breadboard.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/830-breadboard-MB102-power-supply-jumper-wires-kit.html"
+    },
+    {
+      "id": "kit-resistors-600",
+      "name": "ערכת נגדים 1/4W 1% (600 יח׳, 30 ערכים)",
+      "tag": "כיסוי מלא לנגדים",
+      "covers": [
+        "resistors-kit"
+      ],
+      "coversText": "כל ערכי E12/E24 מ-1Ω עד 1MΩ (כולל 100Ω, 220Ω, 330Ω, 470Ω, 1kΩ, 10kΩ, 47kΩ, 100kΩ) + קופסת ארגונית.",
+      "tip": "נגדי 1% יציבים ומדויקים למגברי שרת, גשרים וייצוב; עדיף על ערכות פחם 5%.",
+      "query": "600pcs 1% metal film resistor kit 1/4W",
+      "priceHint": "₪20–40",
+      "image": "../../assets/equipment/sets/set-resistors.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/600pcs-1%25-metal-film-resistor-kit-1/4W.html"
+    },
+    {
+      "id": "kit-caps-combo",
+      "name": "ערכת קבלים משולבת: 24 אלקטרוליטיים + 30 קרמיים",
+      "tag": "כיסוי מלא לקבלים",
+      "covers": [
+        "caps-ceramic",
+        "caps-electrolytic"
+      ],
+      "coversText": "אלקטרוליטיים 1µF–1000µF (25V–50V) + קרמיים 1nF–470nF (50V) בקופסת תאים נפרדת.",
+      "tip": "מכסה את כל ניסויי RC, RLC, מסננים אקטיביים, אינטגרטור/גוזר וסינון ספקים.",
+      "query": "electrolytic capacitor 24 values ceramic capacitor 30 values kit",
+      "priceHint": "₪25–45",
+      "image": "../../assets/equipment/sets/set-caps.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/electrolytic-capacitor-24-values-ceramic-capacitor-30-values-kit.html"
+    },
+    {
+      "id": "kit-transistors-to92",
+      "name": "ערכת טרנזיסטורים TO-92 (2N2222, 2N2907, BC547 ועוד)",
+      "tag": "NPN + PNP לעשרות ניסויים",
+      "covers": [
+        "2n2222a"
+      ],
+      "coversText": "2N2222A / 2N2907A / BC547B / BC557B / S8050 / S8550 — 10–20 יח׳ מכל דגם מארז TO-92.",
+      "tip": "מומלץ לקחת 2N2222A מאותה אצווה לניסוי ראי זרם (Ch2) — קל לאוזן בערכה.",
+      "query": "TO-92 transistor assortment kit 2N2222 2N2907 BC547",
+      "priceHint": "₪20–40",
+      "image": "../../assets/equipment/sets/set-transistors.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/TO-92-transistor-assortment-kit-2N2222-2N2907-BC547.html"
+    },
+    {
+      "id": "kit-diodes-led",
+      "name": "ערכת דיודות + זנר 5.1V + נוריות LED 5mm",
+      "tag": "אות, יישור, זנר ו-LED",
+      "covers": [
+        "1n4148",
+        "1n4007",
+        "zener-5v1",
+        "leds-5mm"
+      ],
+      "coversText": "1N4148, 1N4007, זנר 5.1V (BZX55C5V1 / 1N4733A) ונוריות LED אדום/ירוק/צהוב לפי דגם.",
+      "tip": "לפני הזמנה ודאו שהערכה כוללת דיודת זנר 5.1V ו-1N4007 (יש ערכות דיודות למולטימטר בלבד).",
+      "query": "diode assortment kit 1N4148 1N4007 zener 5.1V 5mm LED",
+      "priceHint": "₪20–40",
+      "image": "../../assets/equipment/sets/set-diodes.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/diode-assortment-kit-1N4148-1N4007-zener-5.1V-5mm-LED.html"
+    },
+    {
+      "id": "kit-opamps-ics",
+      "name": "ערכת ICs DIP-8: LM358P, TL081/TL082, AD620",
+      "tag": "מגברי שרת ומכשור",
+      "covers": [
+        "lm358p",
+        "tl081",
+        "ad620",
+        "lm7805"
+      ],
+      "coversText": "LM358P, TL081/TL082/TL084, LM324N, NE5532, LM7805 + AD620 (מגבר מכשור) לפי דגם.",
+      "tip": "ודאו את המארז DIP-8/DIP-14 (לא לרכוש SMD); הוסיפו AD620 בנפרד אם חסר בערכה.",
+      "query": "LM358P TL081 LM324 NE5532 DIP-8 op-amp kit AD620",
+      "priceHint": "₪20–45",
+      "image": "../../assets/equipment/sets/set-opamps.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/LM358P-TL081-LM324-NE5532-DIP-8-op-amp-kit-AD620.html"
+    },
+    {
+      "id": "kit-power-bjt",
+      "name": "זוג טרנזיסטורי הספק BD139 + BD140 + נגדי הספק",
+      "tag": "מגבר Class AB",
+      "covers": [
+        "bd139-bd140",
+        "power-resistors"
+      ],
+      "coversText": "BD139 + BD140 (TO-126) ×2 זוגות + גוף קירור + נגדי הספק 1W–2W (10Ω / 47Ω / 100Ω).",
+      "tip": "לניסוי 6 במעגלים ליניאריים ולעומס ייצוב LM7805; מכפיל זוגות למקרה שריפת טרנזיסטור.",
+      "query": "BD139 BD140 TO-126 transistor pair + 1W 2W ceramic power resistor kit",
+      "priceHint": "₪15–35",
+      "image": "../../assets/equipment/sets/set-power-bjt.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/BD139-BD140-TO-126-transistor-pair-%2B-1W-2W-ceramic-power-resistor-kit.html"
+    },
+    {
+      "id": "kit-buck-220uh",
+      "name": "ערכת מייצב ממותג Buck: LM2576/LM2596 + 1N5822 + 220µH",
+      "tag": "ניסוי 7 ליניארי",
+      "covers": [
+        "lm2576",
+        "1n5822",
+        "inductor-buck"
+      ],
+      "coversText": "LM2576-5.0 (TO-220-5) או מודול LM2596 + דיודת שוטקי 1N5822 ×3 + סליל 220µH (2A–3A).",
+      "tip": "לניסוי המרת מתח ממותג — שימו לב שמתח הרוויה של הסליל ≥2A.",
+      "query": "LM2576 LM2596 buck converter module 1N5822 220uH inductor",
+      "priceHint": "₪20–40",
+      "image": "../../assets/equipment/sets/set-buck.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/LM2576-LM2596-buck-converter-module-1N5822-220uH-inductor.html"
+    },
+    {
+      "id": "kit-thyristor-triac",
+      "name": "ערכת בקרת הספק: BT151 + BT136 + MOC3021",
+      "tag": "ניסוי 6 תקבילית",
+      "covers": [
+        "scr-triac-opto"
+      ],
+      "coversText": "SCR BT151, TRIAC BT136 (TO-220) + מצמד אופטי MOC3021 (DIP-6) — 2 יח׳ מכל סוג.",
+      "tip": "חשוב לעבוד עם שנאי מבדד 12V AC בלבד במעבדה — אין לעסוק ב-230V במטריצה!",
+      "query": "BT151 BT136 MOC3021 thyristor triac optocoupler kit",
+      "priceHint": "₪20–40",
+      "image": "../../assets/equipment/sets/set-thyristor.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/BT151-BT136-MOC3021-thyristor-triac-optocoupler-kit.html"
+    },
+    {
+      "id": "kit-dmm-uni-t",
+      "name": "רב-מודד ספרתי: UNI-T UT33D+ (או ANENG AN8009)",
+      "tag": "מדידה לכל המעבדות",
+      "covers": [
+        "dmm"
+      ],
+      "coversText": "מדידת DCV/ACV, זרם mA/A מוגן בפיוז, התנגדות, רציפות ובדיקת דיודה — 3.5 ספרות.",
+      "tip": "דגם UNI-T/ANENG נפוץ ב-AliExpress; ודאו שיש מודד זרם mA מוגן בפיוז למדידות ספקים.",
+      "query": "UNI-T UT33D+ digital multimeter",
+      "priceHint": "₪60–110",
+      "image": "../../assets/equipment/sets/set-dmm.webp",
+      "url": "https://www.aliexpress.com/w/wholesale/UNI-T-UT33D%2B-digital-multimeter.html"
     }
   ]
 }
