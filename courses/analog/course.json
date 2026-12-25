@@ -65,6 +65,16 @@
           "kind": "pdf",
           "label": "מצגת — דיודה במתח חילופין ויישומים",
           "url": "../../materials/analog/presentations/ch01-diodes-02.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול דיודה ודיודת זנר",
+          "url": "../../materials/analog/practice/ch01-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים דיודה ודיודת זנר",
+          "url": "lesson.html?pack=ch01-solutions&id=sol-an-01"
         }
       ],
       "subtopics": [
@@ -242,6 +252,16 @@
           "kind": "pdf",
           "label": "מצגת — בקרת הספק במעגלי AC ו-DC",
           "url": "../../materials/analog/presentations/ch06.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול בקרת הספק ב-AC וב-DC",
+          "url": "../../materials/analog/practice/ch06-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים בקרת הספק ב-AC וב-DC",
+          "url": "lesson.html?pack=ch06-solutions&id=sol-an-06"
         }
       ],
       "subtopics": [
