@@ -17,6 +17,9 @@
     {
       "label": "שאלון 711001",
       "accent": true
+    },
+    {
+      "label": "בגרות תיכון 815381"
     }
   ],
   "officialDocs": [
@@ -547,6 +550,103 @@
       "tasks": [
         "מדידת מתח מוצא V_o כתלות במתח הכניסה V_in (זיהוי Dropout Voltage ו-Line Regulation).",
         "מדידת מקדם יציבות העומס (Load Regulation / R_o = |ΔV_o/ΔI_L|), נצילות, פיזור חום ובדיקת הגנת זרם קצר."
+      ]
+    }
+  ],
+  "extraExams": [
+    {
+      "id": "exams-815381",
+      "tabLabel": "בגרות תיכון 815381",
+      "code": "815381",
+      "heading": "בחינות בגרות תיכון (משרד החינוך) — שאלון 815381 (2016–2026)",
+      "lead": "כל 12 שאלוני הבגרות הרשמיים של 815381 (2016–2026) מסוננים לפרק אלקטרוניקה תקבילית ואלקטרוניקה ספרתית: שער השאלון, שאלות הפרק (ללא תורת החשמל, תכנות ונספחים — למעט נוסחאון 2016–2017), עם פתרונות מלאים לכל השאלות.",
+      "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
+      "portalLabel": "מאגר משרד החינוך (bagmgr)",
+      "items": [
+        {
+          "year": 2026,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ו",
+          "pdfUrl": "../../materials/analog/exams/815381-2026-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
+        },
+        {
+          "year": 2025,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ה",
+          "pdfUrl": "../../materials/analog/exams/815381-2025-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
+        },
+        {
+          "year": 2024,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ד",
+          "pdfUrl": "../../materials/analog/exams/815381-2024-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
+        },
+        {
+          "year": 2023,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ג",
+          "pdfUrl": "../../materials/analog/exams/815381-2023-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
+        },
+        {
+          "year": 2022,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ב",
+          "pdfUrl": "../../materials/analog/exams/815381-2022-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
+        },
+        {
+          "year": 2021,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״א",
+          "pdfUrl": "../../materials/analog/exams/815381-2021-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
+        },
+        {
+          "year": 2021,
+          "code": "815381",
+          "session": "מועד קיץ נבצרים תשפ״א",
+          "pdfUrl": "../../materials/analog/exams/815381-2021-niv-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
+        },
+        {
+          "year": 2020,
+          "code": "815381",
+          "session": "מועד ספטמבר תש״ף",
+          "pdfUrl": "../../materials/analog/exams/815381-2020-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
+        },
+        {
+          "year": 2019,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ט",
+          "pdfUrl": "../../materials/analog/exams/815381-2019-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
+        },
+        {
+          "year": 2018,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ח",
+          "pdfUrl": "../../materials/analog/exams/815381-2018-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
+        },
+        {
+          "year": 2017,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ז",
+          "pdfUrl": "../../materials/analog/exams/815381-2017-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
+        },
+        {
+          "year": 2016,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ו",
+          "pdfUrl": "../../materials/analog/exams/815381-2016-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
+        }
       ]
     }
   ]
