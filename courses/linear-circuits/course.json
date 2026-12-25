@@ -123,6 +123,16 @@
           "kind": "pdf",
           "label": "מצגת — מגברי טרנזיסטורים רב-דרגתיים ודרלינגטון",
           "url": "../../materials/linear-circuits/presentations/ch03.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברים רב-דרגתיים ודרלינגטון",
+          "url": "../../materials/linear-circuits/practice/ch03-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברים רב-דרגתיים",
+          "url": "lesson.html?pack=ch03-solutions&id=sol-lc-03"
         }
       ],
       "subtopics": [
@@ -147,6 +157,16 @@
           "kind": "pdf",
           "label": "מצגת — מגברי הפרש טרנזיסטוריים",
           "url": "../../materials/linear-circuits/presentations/ch04.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברי הפרש טרנזיסטוריים",
+          "url": "../../materials/linear-circuits/practice/ch04-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברי הפרש",
+          "url": "lesson.html?pack=ch04-solutions&id=sol-lc-04"
         }
       ],
       "subtopics": [
@@ -169,6 +189,16 @@
           "kind": "pdf",
           "label": "מצגת — מגברי הספק (Class A, B, AB) ופיזור חום",
           "url": "../../materials/linear-circuits/presentations/ch05.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברי הספק ופיזור חום",
+          "url": "../../materials/linear-circuits/practice/ch05-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברי הספק",
+          "url": "lesson.html?pack=ch05-solutions&id=sol-lc-05"
         }
       ],
       "subtopics": [
@@ -219,6 +249,16 @@
           "kind": "pdf",
           "label": "מצגת — מתנדים לתדר נמוך: ברקהאוזן, RC ו-RLC",
           "url": "../../materials/linear-circuits/presentations/ch07.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מתנדים לתדר נמוך",
+          "url": "../../materials/linear-circuits/practice/ch07-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מתנדים לתדר נמוך",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-lc-07"
         }
       ],
       "subtopics": [
