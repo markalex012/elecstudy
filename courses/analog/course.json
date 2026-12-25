@@ -258,6 +258,16 @@
           "kind": "pdf",
           "label": "מצגת — תיריסטורים: SCR, TRIAC ו-DIAC",
           "url": "../../materials/analog/presentations/ch05.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול תיריסטורים — SCR, TRIAC ו-DIAC",
+          "url": "../../materials/analog/practice/ch05-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים תיריסטורים",
+          "url": "lesson.html?pack=ch05-solutions&id=sol-an-05"
         }
       ],
       "subtopics": [
@@ -315,6 +325,16 @@
           "kind": "pdf",
           "label": "מצגת — ספק כוח מיוצב",
           "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול ספק כוח מיוצב",
+          "url": "../../materials/analog/practice/ch07-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים ספק כוח מיוצב",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-an-07"
         }
       ],
       "subtopics": [
