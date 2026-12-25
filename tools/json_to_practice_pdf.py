@@ -131,7 +131,7 @@ def convert_json_to_pdf(json_path, pdf_path, header_title=None):
     data = json.load(open(json_path, encoding="utf-8"))
     item = data["items"][0]
     qs = item["questions"]
-    title = header_title or item["title"].replace("פתרון 20 תרגילים — ", "").replace("פתרון תרגילים — ", "")
+    title = header_title or re.sub(r"^פתרון\s+(?:\d+\s+)?תרגילים\s*—\s*", "", item["title"])
 
     counts = {"קל": 0, "בינוני": 0, "מתקדם": 0}
     cards_html = []

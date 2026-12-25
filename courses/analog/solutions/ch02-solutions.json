@@ -3,8 +3,8 @@
   {
    "id": "sol-an-02",
    "badge": "פרק 2 · פתרון תרגילים (רמת הנדסאים)",
-   "title": "פתרון 20 תרגילים — פרק 2: טרנזיסטור דו-נושאי (BJT)",
-   "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 2 באלקטרוניקה תקבילית (11.9003): ניתוח DC ונקודת עבודה, רוויה וקיטעון, מודל אות קטן היברידי (h_ie, h_fe), תצורות CE/CC/CB, קווי עבודה DC/AC ותכנון מגברים.",
+   "title": "פתרון 30 תרגילים — פרק 2: טרנזיסטור דו-נושאי (BJT)",
+   "lead": "פתרונות מלאים ומדורגים (9 קל · 12 בינוני · 9 מתקדם) לכל 30 התרגילים של פרק 2 באלקטרוניקה תקבילית (11.9003): ניתוח DC ונקודת עבודה, רוויה וקיטעון, ייצוב זנר וזוג דרלינגטון, מודל אות קטן היברידי (h_ie, h_fe, h_oe), תצורות CE/CC/CB, קווי עבודה DC/AC ומגברים דו-דרגתיים.",
    "actions": [
     {
      "label": "קובץ התרגילים (PDF)",
@@ -513,8 +513,266 @@
     },
     {
      "id": "an02-q07",
-     "label": "שאלה 7 (בינוני)",
-     "title": "שאלה 7 — מעגל ממתח משוב קולקטור (Collector-Feedback Bias)",
+     "label": "שאלה 7 (קל)",
+     "title": "שאלה 7 — מעגל ממתח קבוע דו-מקורי בטרנזיסטור PNP — זרמים, מתח מוצא והספק",
+     "badge": "קל",
+     "statement": "במעגל טרנזיסטור PNP דו-מקורי מחוברות שתי סוללות ביחס לקו האמיטר המשותף: E_1 = 3 V דרך נגד בסיס R_B = 60 kΩ (קוטב שלילי לבסיס), ו-E_2 = 10 V דרך נגד קולקטור R_C = 0.5 kΩ (קוטב שלילי לקולקטור). נתוני הטרנזיסטור: β = 150, V_BE = −0.7 V (כלומר V_EB = 0.7 V). א. חשב את זרמי הטרנזיסטור I_B, I_C ו-I_E. ב. חשב את המתח V_EC וקבע אם הטרנזיסטור נמצא באזור הפעיל. ג. חשב את ההספק המתפזר בטרנזיסטור P_Q ואת ההספק הכולל שמספקות הסוללות.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 400 210\" style=\"width:100%;max-width:400px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"392\" height=\"202\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מעגל ממתח קבוע דו-מקורי בטרנזיסטור PNP</text><line x1=\"70\" y1=\"88\" x2=\"70\" y2=\"127.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"70\" y1=\"139.0\" x2=\"70\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"64\" y1=\"127.0\" x2=\"76\" y2=\"127.0\" stroke=\"#1565c0\" stroke-width=\"3.0\"/><line x1=\"59\" y1=\"132.0\" x2=\"81\" y2=\"132.0\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"64\" y1=\"136.0\" x2=\"76\" y2=\"136.0\" stroke=\"#1565c0\" stroke-width=\"3.0\"/><line x1=\"59\" y1=\"140.0\" x2=\"81\" y2=\"140.0\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"56\" y=\"137.0\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">E₁=3V</text><line x1=\"70\" y1=\"88\" x2=\"95\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"95\" y1=\"88\" x2=\"113.0\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"147.0\" y1=\"88\" x2=\"165\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"113.0\" y=\"81\" width=\"34\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"130.0\" y=\"77\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_B=60kΩ</text><line x1=\"165\" y1=\"88\" x2=\"198\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"70\" y1=\"178\" x2=\"234\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"234\" y1=\"134\" x2=\"234\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"234\" cy=\"178\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"222\" cy=\"110\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"198\" y1=\"110\" x2=\"215\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"215\" y1=\"97\" x2=\"215\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"215\" y1=\"103\" x2=\"234\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"234\" y1=\"92\" x2=\"234\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"215\" y1=\"117\" x2=\"234\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"234\" y1=\"128\" x2=\"234\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"218,118 227,120 224,126\" fill=\"#1f1630\"/><text x=\"248\" y=\"108\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"248\" y=\"122\" font-size=\"9.4\" fill=\"#5c4f73\">β=150</text><line x1=\"234\" y1=\"42\" x2=\"234\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"234\" y1=\"48\" x2=\"234\" y2=\"51.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"234\" y1=\"83.0\" x2=\"234\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"227\" y=\"51.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"223\" y=\"71.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=0.5kΩ</text><line x1=\"234\" y1=\"42\" x2=\"320\" y2=\"42\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"104.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"320\" y1=\"116.0\" x2=\"320\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"314\" y1=\"104.0\" x2=\"326\" y2=\"104.0\" stroke=\"#1565c0\" stroke-width=\"3.0\"/><line x1=\"309\" y1=\"109.0\" x2=\"331\" y2=\"109.0\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"314\" y1=\"113.0\" x2=\"326\" y2=\"113.0\" stroke=\"#1565c0\" stroke-width=\"3.0\"/><line x1=\"309\" y1=\"117.0\" x2=\"331\" y2=\"117.0\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"334\" y=\"114.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">E₂=10V</text><line x1=\"234\" y1=\"178\" x2=\"320\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"234\" y=\"194\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">קו האמיטר (ייחוס 0V)</text></svg>",
+       "caption": "איור 1 — מעגל ממתח קבוע דו-מקורי לטרנזיסטור PNP."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב זרמי הטרנזיסטור (I_B, I_C, I_E)"
+      },
+      {
+       "p": "בחוג הבסיס-אמיטר של ה-PNP הזרם I_B יוצא מהבסיס אל הקוטב השלילי של E_1 דרך R_B:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>−</mo><msub><mi>V</mi><mi>EB</mi></msub></mrow><msub><mi>R</mi><mi>B</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>60</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>38.33</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mi>β</mi><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>150</mn><mo>×</mo><mn>38.33</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>5.75</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><msub><mi>I</mi><mi>C</mi></msub><mo>+</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>5.75</mn><mo>+</mo><mn>0.03833</mn><mo>=</mo><mn>5.788</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — חישוב המתח V_EC ובדיקת אזור העבודה"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>EC</mi></msub><mo>=</mo><msub><mi>E</mi><mn>2</mn></msub><mo>−</mo><msub><mi>I</mi><mi>C</mi></msub><mo>·</mo><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>10</mn><mo>−</mo><mn>5.75</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>7.125</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "p": "מאחר שמתקיים V_EC = 7.125 V > V_EC,sat (≈ 0.2 V) ו-I_C > 0, הטרנזיסטור פועל באזור הפעיל."
+      },
+      {
+       "subheading": "סעיף ג׳ — הספק מתפזר בטרנזיסטור והספק הסוללות"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Q</mi></msub><mo>=</mo><msub><mi>V</mi><mi>EC</mi></msub><mo>·</mo><msub><mi>I</mi><mi>C</mi></msub><mo>+</mo><msub><mi>V</mi><mi>EB</mi></msub><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>7.125</mn><mo>×</mo><mn>5.75</mn><mo>+</mo><mn>0.7</mn><mo>×</mo><mn>0.03833</mn><mo>=</mo><mn>41.00</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>bat</mi></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>+</mo><msub><mi>E</mi><mn>2</mn></msub><mo>·</mo><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mn>3</mn><mo>×</mo><mn>0.03833</mn><mo>+</mo><mn>10</mn><mo>×</mo><mn>5.75</mn><mo>=</mo><mn>57.61</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 450 145\" style=\"width:100%;max-width:450px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"442\" height=\"137\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"225.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מאזן זרמים ומתחים בטרנזיסטור PNP (חוג מבוא וחוג מוצא)</text><rect x=\"22\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"85\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">I_B (יוצא מהבסיס)</text><text x=\"85\" y=\"84\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">38.33 μA</text><line x1=\"150\" y1=\"71\" x2=\"162\" y2=\"71\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"164\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"227\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">I_C = β·I_B</text><text x=\"227\" y=\"84\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">5.75 mA</text><line x1=\"292\" y1=\"71\" x2=\"304\" y2=\"71\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"306\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"369\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">I_E = I_C + I_B</text><text x=\"369\" y=\"84\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">5.788 mA</text><text x=\"225\" y=\"124\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_EC = 7.125 V  |  P_Q = 41.00 mW</text></svg>",
+       "caption": "איור 2 — סיכום מאזן הזרמים וההספק במעגל ה-PNP."
+      },
+      {
+       "verify": {
+        "title": "בדיקת חוק שימור ההספק",
+        "text": "הספק הסוללות מתפזר על נגדי המעגל ועל הטרנזיסטור:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Q</mi></msub><mo>+</mo><msubsup><mi>I</mi><mi>B</mi><mn>2</mn></msubsup><msub><mi>R</mi><mi>B</mi></msub><mo>+</mo><msubsup><mi>I</mi><mi>C</mi><mn>2</mn></msubsup><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>41.00</mn><mo>+</mo><mn>0.09</mn><mo>+</mo><mn>16.53</mn><mo>=</mo><mn>57.61</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">I_B = 38.33 μA , I_C = 5.75 mA , I_E = 5.788 mA</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">V_EC = 7.125 V (אזור פעיל)</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">P_Q = 41.00 mW , P_bat = 57.61 mW</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "בטרנזיסטור PNP הקוטביות הפוכה ל-NPN: האמיטר חיובי ביחס לבסיס (V_EB = +0.7 V) וביחס לקולקטור (V_EC > 0).",
+         "הקפד תמיד לסמן במעגל לאן פונים הקטבים החיוביים והשליליים של הסוללות לפני כתיבת משוואת KVL."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q08",
+     "label": "שאלה 8 (קל)",
+     "title": "שאלה 8 — תכנון נגדי ממתח (R_B ו-R_C) לפי נקודת עבודה נתונה ובדיקת גבול רוויה",
+     "badge": "קל",
+     "statement": "במעגל הממתח המוצג באיור 1 מחוברים ספק קולקטור V_CC = +12 V, מקור בסיס V_BB = +5 V ואמיטר מאורק. נתוני הטרנזיסטור: β = 100, V_BE = 0.7 V. במעבדה מדדו במעגל I_C = 5 mA ו-V_CE = 6 V. א. חשב את ערך נגד הקולקטור R_C הנדרש. ב. חשב את זרם הבסיס I_B ואת ערך נגד הבסיס R_B הנדרש. ג. עבור R_C שחושב (בהנחה V_CE,sat = 0.2 V), חשב את זרם הרוויה I_C,sat ואת ערך R_B המינימלי שמתחתיו הטרנזיסטור ייכנס לרוויה.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 390 205\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"382\" height=\"197\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">תכנון נגדי ממתח R_B ו-R_C לפי נקודת עבודה נתונה</text><line x1=\"220\" y1=\"42\" x2=\"244\" y2=\"42\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"232\" y=\"36\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+12V</text><line x1=\"232\" y1=\"42\" x2=\"232\" y2=\"51.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"232\" y1=\"83.0\" x2=\"232\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"225\" y=\"51.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"243\" y=\"71.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#14804a\">R_C = ?</text><line x1=\"62\" y1=\"116\" x2=\"84\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"62\" cy=\"116\" r=\"3.5\" fill=\"#1565c0\"/><text x=\"62\" y=\"106\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+5V</text><line x1=\"84\" y1=\"116\" x2=\"112.0\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"146.0\" y1=\"116\" x2=\"174\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"112.0\" y=\"109\" width=\"34\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"129.0\" y=\"105\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#14804a\">R_B = ?</text><line x1=\"174\" y1=\"116\" x2=\"196\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"220\" cy=\"116\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"196\" y1=\"116\" x2=\"213\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"213\" y1=\"103\" x2=\"213\" y2=\"129\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"213\" y1=\"109\" x2=\"232\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"232\" y1=\"98\" x2=\"232\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"213\" y1=\"123\" x2=\"232\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"232\" y1=\"134\" x2=\"232\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"230,133 221,132 224,126\" fill=\"#1f1630\"/><text x=\"246\" y=\"114\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"246\" y=\"128\" font-size=\"9.4\" fill=\"#5c4f73\">β=100</text><line x1=\"232\" y1=\"140\" x2=\"232\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"232\" y1=\"168\" x2=\"232\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"222\" y1=\"176\" x2=\"242\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"226\" y1=\"181\" x2=\"238\" y2=\"181\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"229.5\" y1=\"186\" x2=\"234.5\" y2=\"186\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><text x=\"305\" y=\"74\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">מדידה:</text><text x=\"305\" y=\"90\" font-size=\"10.0\" font-weight=\"700\" fill=\"#14804a\">I_C = 5 mA</text><text x=\"305\" y=\"106\" font-size=\"10.0\" font-weight=\"700\" fill=\"#14804a\">V_CE = 6 V</text></svg>",
+       "caption": "איור 1 — מעגל NPN דו-מקורי לתכנון הנגדים R_B ו-R_C."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב נגד הקולקטור R_C"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE</mi></msub></mrow><msub><mi>I</mi><mi>C</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>6</mn></mrow><mrow><mn>5</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>1.20</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — חישוב זרם הבסיס ונגד הבסיס R_B"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><msub><mi>I</mi><mi>C</mi></msub><mi>β</mi></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow><mn>100</mn></mfrac><mo>=</mo><mn>50.0</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>BB</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><msub><mi>I</mi><mi>B</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>50</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>86.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — זרם רוויה וגבול R_B,min"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C,sat</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE,sat</mi></msub></mrow><msub><mi>R</mi><mi>C</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>1.2</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>9.83</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B,min(sat)</mi></msub><mo>=</mo><mfrac><msub><mi>I</mi><mi>C,sat</mi></msub><mi>β</mi></mfrac><mo>=</mo><mn>98.33</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>R</mi><mi>B,min</mi></msub><mo>=</mo><mfrac><mn>4.3</mn><mrow><mn>98.33</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>43.73</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 420 210\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"412\" height=\"202\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">קו העבודה DC וגבול הרוויה עבור R_C = 1.2 kΩ</text><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><line x1=\"64\" y1=\"168\" x2=\"64\" y2=\"40\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><text x=\"386\" y=\"184\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">V_CE [V]</text><text x=\"56\" y=\"46\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">I_C [mA]</text><line x1=\"64.0\" y1=\"59.52542372881355\" x2=\"344.0\" y2=\"168.0\" stroke=\"#1565c0\" stroke-width=\"2.3\"/><text x=\"58\" y=\"63.5\" text-anchor=\"end\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">10.00</text><text x=\"344.0\" y=\"182\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">12.0V</text><text x=\"302.0\" y=\"148.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1565c0\">DC</text><line x1=\"64\" y1=\"113.76271186440678\" x2=\"204.0\" y2=\"113.76271186440678\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"204.0\" y1=\"113.76271186440678\" x2=\"204.0\" y2=\"168\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"204.0\" cy=\"113.8\" r=\"4.8\" fill=\"#14804a\" stroke=\"#fff\" stroke-width=\"1.4\"/><text x=\"212.0\" y=\"106.8\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">Q(6V, 5mA)</text></svg>",
+       "caption": "איור 2 — נקודת העבודה Q(6V, 5mA) במרכז קו העבודה DC."
+      },
+      {
+       "verify": {
+        "title": "בדיקת מיקום Q על קו העבודה",
+        "text": "V_CEQ = 6 V הוא בדיוק מחצית ממתח האספקה V_CC = 12 V, ומתקיים R_B = 86 kΩ > R_B,min = 43.73 kΩ (אזור פעיל):",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>12</mn><mo>−</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>×</mo><mn>1.2</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>6.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">R_C = 1.20 kΩ</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">I_B = 50.0 μA , R_B = 86.0 kΩ</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">I_C,sat = 9.83 mA , R_B,min = 43.73 kΩ</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר נקודת העבודה נתונה בשאלת תכנון, מתחילים בחוג המוצא למציאת R_C ורק אחר-כך עוברים לחוג המבוא למציאת R_B.",
+         "במימוש מעשי במעבדה בוחרים נגדים תקניים מסדרת E12 (למשל R_C = 1.2 kΩ הוא ערך תקני, וליד 86 kΩ בוחרים 82 kΩ)."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q09",
+     "label": "שאלה 9 (קל)",
+     "title": "שאלה 9 — ניתוח DC בטרנזיסטור PNP בסיס מאורק במתחים סימטריים וקו עבודה",
+     "badge": "קל",
+     "statement": "במעגל בסיס משותף (CB) של טרנזיסטור PNP המוזן ממתחים סימטריים +10.7 V באמיטר ו-−10.7 V בקולקטור, הבסיס מאורק ישירות לאדמה (U_B = 0 V). נתונים: R_E = 10 kΩ, R_C = 10 kΩ, β = 50, V_EB = 0.7 V. א. חשב את פוטנציאל האמיטר U_E ואת הזרמים I_E, I_B ו-I_C. ב. חשב את פוטנציאל הקולקטור U_C, את המתח V_EC וקבע את אזור העבודה. ג. רשום את משוואת קו העבודה DC (הנח I_E ≈ I_C) ומצא את נקודות הקיצון V_EC,max ו-I_C,sat.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 390 225\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"382\" height=\"217\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מעגל PNP בסיס מאורק במתחים סימטריים (±10.7V)</text><line x1=\"200\" y1=\"40\" x2=\"224\" y2=\"40\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"212\" y=\"34\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+10.7V</text><line x1=\"212\" y1=\"40\" x2=\"212\" y2=\"48.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"212\" y1=\"80.0\" x2=\"212\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"205\" y=\"48.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"223\" y=\"68.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E=10kΩ</text><circle cx=\"212\" cy=\"88\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"212\" y1=\"88\" x2=\"250\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"255\" y=\"92\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">U_E = +0.7V</text><circle cx=\"200\" cy=\"112\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"176\" y1=\"112\" x2=\"193\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"193\" y1=\"99\" x2=\"193\" y2=\"125\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"193\" y1=\"105\" x2=\"212\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"212\" y1=\"94\" x2=\"212\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"193\" y1=\"119\" x2=\"212\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"212\" y1=\"130\" x2=\"212\" y2=\"136\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"196,104 205,102 202,96\" fill=\"#1f1630\"/><text x=\"226\" y=\"110\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"226\" y=\"124\" font-size=\"9.4\" fill=\"#5c4f73\">β=50</text><line x1=\"176\" y1=\"112\" x2=\"140\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"140\" y1=\"112\" x2=\"140\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"140\" y1=\"126\" x2=\"140\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"130\" y1=\"134\" x2=\"150\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"134\" y1=\"139\" x2=\"146\" y2=\"139\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"137.5\" y1=\"144\" x2=\"142.5\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"212\" y1=\"136\" x2=\"212\" y2=\"144.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"212\" y1=\"176.0\" x2=\"212\" y2=\"184\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"205\" y=\"144.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"223\" y=\"164.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=10kΩ</text><line x1=\"200\" y1=\"184\" x2=\"224\" y2=\"184\" stroke=\"#c62828\" stroke-width=\"2.4\"/><text x=\"212\" y=\"201\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#c62828\">−10.7V</text></svg>",
+       "caption": "איור 1 — מעגל PNP בסיס מאורק במתחים סימטריים (±10.7 V)."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב U_E וזרמי הטרנזיסטור"
+      },
+      {
+       "p": "מאחר שהבסיס מחובר לאדמה (U_B = 0 V) והצומת מוליך קדמית ב-V_EB = 0.7 V:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><msub><mi>U</mi><mi>B</mi></msub><mo>+</mo><msub><mi>V</mi><mi>EB</mi></msub><mo>=</mo><mn>0</mn><mo>+</mo><mn>0.7</mn><mo>=</mo><mn>+0.7</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mfrac><mrow><mn>10.7</mn><mo>−</mo><msub><mi>U</mi><mi>E</mi></msub></mrow><msub><mi>R</mi><mi>E</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>10.7</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>10</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.00</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><msub><mi>I</mi><mi>E</mi></msub><mrow><mi>β</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1.00</mn><mn>51</mn></mfrac><mo>=</mo><mn>19.61</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mi>β</mi><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>0.980</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — פוטנציאל הקולקטור U_C, המתח V_EC ואזור העבודה"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><mo>−</mo><mn>10.7</mn><mo>+</mo><msub><mi>I</mi><mi>C</mi></msub><mo>·</mo><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mo>−</mo><mn>10.7</mn><mo>+</mo><mn>0.980</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>-0.90</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>EC</mi></msub><mo>=</mo><msub><mi>U</mi><mi>E</mi></msub><mo>−</mo><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><mn>0.7</mn><mo>−</mo><mrow><mo>(</mo><mn>-0.90</mn><mo>)</mo></mrow><mo>=</mo><mn>1.60</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "p": "מאחר ש-V_EC = 1.60 V > 0.2 V ו-U_C = -0.90 V < U_B = 0 V (צומת C-B בממתח אחורי), הטרנזיסטור באזור הפעיל."
+      },
+      {
+       "subheading": "סעיף ג׳ — משוואת קו העבודה DC ונקודות הקיצון"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>tot</mi></msub><mo>=</mo><mn>10.7</mn><mo>−</mo><mrow><mo>(</mo><mo>−</mo><mn>10.7</mn><mo>)</mo></mrow><mo>=</mo><mn>21.4</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>DC</mi></msub><mo>=</mo><msub><mi>R</mi><mi>E</mi></msub><mo>+</mo><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>20</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><mn>21.4</mn><mo>−</mo><msub><mi>V</mi><mi>EC</mi></msub></mrow><mrow><mn>20</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>V</mi><mi>EC,max</mi></msub><mo>=</mo><mn>21.4</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>I</mi><mi>C,sat</mi></msub><mo>≈</mo><mfrac><mn>21.4</mn><mn>20</mn></mfrac><mo>=</mo><mn>1.07</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 420 210\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"412\" height=\"202\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">קו העבודה DC במעגל PNP הסימטרי (V_tot = 21.4 V)</text><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><line x1=\"64\" y1=\"168\" x2=\"64\" y2=\"40\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><text x=\"386\" y=\"184\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">V_EC [V]</text><text x=\"56\" y=\"46\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">I_C [mA]</text><line x1=\"64.0\" y1=\"59.52542372881355\" x2=\"344.0\" y2=\"168.0\" stroke=\"#1565c0\" stroke-width=\"2.3\"/><text x=\"58\" y=\"63.5\" text-anchor=\"end\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">1.07</text><text x=\"344.0\" y=\"182\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">21.4V</text><text x=\"302.0\" y=\"148.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1565c0\">DC</text><line x1=\"64\" y1=\"68.60969738758801\" x2=\"84.88326919552867\" y2=\"68.60969738758801\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"84.88326919552867\" y1=\"68.60969738758801\" x2=\"84.88326919552867\" y2=\"168\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"84.9\" cy=\"68.6\" r=\"4.8\" fill=\"#14804a\" stroke=\"#fff\" stroke-width=\"1.4\"/><text x=\"92.9\" y=\"61.6\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">Q(1.60V, 0.98mA)</text></svg>",
+       "caption": "איור 2 — קו העבודה DC ונקודת העבודה Q במעגל ה-PNP הסימטרי."
+      },
+      {
+       "verify": {
+        "title": "בדיקת חוג המוצא KVL",
+        "text": "סכום מפלי המתח על R_E, V_EC ו-R_C שווה למתח הכולל 21.4 V:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>10.00</mn><mo>+</mo><mn>1.60</mn><mo>+</mo><mn>9.80</mn><mo>=</mo><mn>21.40</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">U_E = +0.7 V , I_E = 1.00 mA , I_B = 19.61 μA , I_C = 0.980 mA</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">U_C = -0.90 V , V_EC = 1.60 V (אזור פעיל)</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">V_EC,max = 21.4 V , I_C,sat ≈ 1.07 mA</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר הבסיס של PNP מאורק והאמיטר מוזן ממקור חיובי דרך נגד, מתח האמיטר קבוע ב-+0.7 V וזרם האמיטר אינו תלוי כלל ב-β!",
+         "במתחים דו-קוטביים (+V_CC ו-−V_EE), המתח הכולל לקו העבודה הוא ההפרש V_tot = V_CC − (−V_EE) = 21.4 V."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q10",
+     "label": "שאלה 10 (בינוני)",
+     "title": "שאלה 10 — מעגל ממתח משוב קולקטור (Collector-Feedback Bias)",
      "badge": "בינוני",
      "statement": "במעגל ממתח משוב קולקטור מחוברים V_CC = 12 V, נגד R_C = 2 kΩ ונגד משוב R_F = 200 kΩ בין הקולקטור לבסיס. נתון β = 100 ו-V_BE = 0.7 V. א. כתוב את משוואת חוג הבסיס-קולקטור וחשב את I_B ו-I_C. ב. חשב את המתח V_CE ואת ההספק המתפזר בטרנזיסטור P_Q. ג. אם β גדל פי 2 (ל-β = 200), מה יהיה I_C החדש ומהו אחוז השינוי ב-I_C?",
      "blocks": [
@@ -594,9 +852,9 @@
      ]
     },
     {
-     "id": "an02-q08",
-     "label": "שאלה 8 (בינוני)",
-     "title": "שאלה 8 — מעגל ממתח מחלק מתח — ניתוח מדויק בתבנין מול שיטה מקורבת",
+     "id": "an02-q11",
+     "label": "שאלה 11 (בינוני)",
+     "title": "שאלה 11 — מעגל ממתח מחלק מתח — ניתוח מדויק בתבנין מול שיטה מקורבת",
      "badge": "בינוני",
      "statement": "במעגל ממתח מחלק מתח נתונים V_CC = 16 V, R₁ = 33 kΩ, R₂ = 11 kΩ, R_C = 2.2 kΩ, R_E = 1 kΩ וטרנזיסטור NPN בעל β = 120 ו-V_BE = 0.7 V. א. חשב את שקול תבנין של מחלק הבסיס (V_TH, R_TH) ובדוק את תנאי הקירוב β·R_E ≥ 10·R₂. ב. חשב את I_B, I_C, I_E ו-V_CE בשיטת תבנין המדויקת. ג. חשב את I_C בשיטה המקורבת ומצא את אחוז השגיאה היחסית.",
      "blocks": [
@@ -676,9 +934,9 @@
      ]
     },
     {
-     "id": "an02-q09",
-     "label": "שאלה 9 (בינוני)",
-     "title": "שאלה 9 — מעגל ממתח מחלק מתח בטרנזיסטור PNP",
+     "id": "an02-q12",
+     "label": "שאלה 12 (בינוני)",
+     "title": "שאלה 12 — מעגל ממתח מחלק מתח בטרנזיסטור PNP",
      "badge": "בינוני",
      "statement": "במעגל PNP בממתח מחלק מתח נתונים V_CC = 15 V, R₁ = 10 kΩ (ל-+15 V), R₂ = 40 kΩ (לאדמה), R_E = 1 kΩ, R_C = 2.7 kΩ, β = 100 ו-V_EB = 0.7 V. א. מצא את שקול תבנין בבסיס (V_TH, R_TH) וחשב את I_B, I_C ו-I_E. ב. חשב את מתחי הצמתים V_E, V_B, V_C ואת המתח V_EC. ג. חשב את ההספק המתפזר בטרנזיסטור P_Q ובנגד הקולקטור P_RC.",
      "blocks": [
@@ -757,9 +1015,9 @@
      ]
     },
     {
-     "id": "an02-q10",
-     "label": "שאלה 10 (בינוני)",
-     "title": "שאלה 10 — מגבר אמיטר משותף (CE) עם קבל עוקף — ניתוח DC ואות קטן היברידי",
+     "id": "an02-q13",
+     "label": "שאלה 13 (בינוני)",
+     "title": "שאלה 13 — מגבר אמיטר משותף (CE) עם קבל עוקף — ניתוח DC ואות קטן היברידי",
      "badge": "בינוני",
      "statement": "במגבר CE בממתח מחלק מתח נתונים V_CC = 12 V, R₁ = 47 kΩ, R₂ = 10 kΩ, R_C = 2.2 kΩ, R_E = 470 Ω (עקוף לחלוטין על-ידי C_E), עומס R_L = 2.2 kΩ, β = h_fe = 100, V_BE = 0.7 V ו-V_T = 26 mV (הזנח h_oe). א. מצא את נקודת העבודה DC (I_CQ, V_CEQ) וחשב את h_ie = h_fe·V_T / I_CQ. ב. חשב את התנגדות הכניסה R_i והתנגדות המוצא R_o של המגבר. ג. חשב את הגבר המתח העמוס A_v = v_o / v_in ואת הגבר הזרם A_i = i_L / i_in.",
      "blocks": [
@@ -836,9 +1094,9 @@
      ]
     },
     {
-     "id": "an02-q11",
-     "label": "שאלה 11 (בינוני)",
-     "title": "שאלה 11 — מגבר CE עם נגד אמיטר לא עקוף (משוב שלילי ב-AC)",
+     "id": "an02-q14",
+     "label": "שאלה 14 (בינוני)",
+     "title": "שאלה 14 — מגבר CE עם נגד אמיטר לא עקוף (משוב שלילי ב-AC)",
      "badge": "בינוני",
      "statement": "במגבר CE ללא קבל עוקף על האמיטר נתונים R_B = R₁∥R₂ = 20 kΩ, R_C = 3 kΩ, R_E = 500 Ω, עומס R_L = 6 kΩ, h_ie = 1.5 kΩ ו-h_fe = 100. א. חשב את התנגדות הכניסה לבסיס R_ib ואת התנגדות הכניסה הכוללת R_i. ב. חשב את התנגדות המוצא R_o ואת הגבר המתח העמוס A_v = v_o / v_in. ג. אם מוסיפים קבל עוקף C_E במקביל ל-R_E, מה יהיו R_i ו-A_v החדשים?",
      "blocks": [
@@ -914,9 +1172,9 @@
      ]
     },
     {
-     "id": "an02-q12",
-     "label": "שאלה 12 (בינוני)",
-     "title": "שאלה 12 — מגבר CE עם פיצול נגד אמיטר והשפעת התנגדות המקור R_s",
+     "id": "an02-q15",
+     "label": "שאלה 15 (בינוני)",
+     "title": "שאלה 15 — מגבר CE עם פיצול נגד אמיטר והשפעת התנגדות המקור R_s",
      "badge": "בינוני",
      "statement": "במגבר CE עם פיצול נגד אמיטר נתונים R_B = R₁∥R₂ = 15 kΩ, התנגדות מקור R_s = 600 Ω, R_C = 3.3 kΩ, R_E1 = 220 Ω (לא עקוף), R_E2 = 1 kΩ (עקוף ע״י C_E), עומס R_L = 3.3 kΩ, h_ie = 1.2 kΩ ו-h_fe = 120. א. חשב את R_ib ואת התנגדות הכניסה R_i של המגבר. ב. חשב את הגבר המתח A_v = v_o / v_in ואת ההגבר הכולל מהמקור A_vs = v_o / v_s. ג. עבור אות מקור סינוסי במשרעת v_s,p = 20 mV, חשב את משרעת מתח המוצא v_o,p ואת ההגבר הכולל בדציבלים |A_vs|(dB).",
      "blocks": [
@@ -995,9 +1253,9 @@
      ]
     },
     {
-     "id": "an02-q13",
-     "label": "שאלה 13 (בינוני)",
-     "title": "שאלה 13 — מגבר קולקטור משותף (CC — עוקב אמיטר / Emitter Follower)",
+     "id": "an02-q16",
+     "label": "שאלה 16 (בינוני)",
+     "title": "שאלה 16 — מגבר קולקטור משותף (CC — עוקב אמיטר / Emitter Follower)",
      "badge": "בינוני",
      "statement": "בדרגת עוקב אמיטר (CC) נתונים V_CC = 12 V, R₁ = 100 kΩ, R₂ = 100 kΩ, R_E = 2 kΩ, עומס R_L = 2 kΩ, התנגדות מקור R_s = 1 kΩ, β = h_fe = 100, V_BE = 0.7 V ו-V_T = 26 mV. א. מצא את נקודת העבודה DC (I_EQ, V_CEQ) וחשב את h_ie. ב. חשב את התנגדות הכניסה R_i ואת הגבר המתח העמוס A_v = v_o / v_in. ג. חשב את התנגדות המוצא R_o (כולל השפעת R_s = 1 kΩ) ואת הגבר הזרם A_i = i_L / i_in.",
      "blocks": [
@@ -1076,9 +1334,9 @@
      ]
     },
     {
-     "id": "an02-q14",
-     "label": "שאלה 14 (בינוני)",
-     "title": "שאלה 14 — מגבר בסיס משותף (CB — Common Base) באות קטן",
+     "id": "an02-q17",
+     "label": "שאלה 17 (בינוני)",
+     "title": "שאלה 17 — מגבר בסיס משותף (CB — Common Base) באות קטן",
      "badge": "בינוני",
      "statement": "במגבר בסיס משותף (CB) הפועל בזרם אמיטר I_EQ = 2 mA נתונים R_E = 1.5 kΩ, R_C = 3 kΩ, עומס R_L = 6 kΩ, β = 100 ו-V_T = 26 mV. א. חשב את r_e, את α ואת התנגדות הכניסה R_i = R_E∥r_e. ב. חשב את התנגדות המוצא R_o ואת הגבר המתח העמוס A_v = v_o / v_in. ג. חשב את הגבר הזרם A_i = i_L / i_in ואת הגבר ההספק A_p = A_v·A_i.",
      "blocks": [
@@ -1155,9 +1413,376 @@
      ]
     },
     {
-     "id": "an02-q15",
-     "label": "שאלה 15 (מתקדם)",
-     "title": "שאלה 15 — קו עבודה AC וטווח תנודה מקסימלי ללא עיוות (Clipping)",
+     "id": "an02-q18",
+     "label": "שאלה 18 (בינוני)",
+     "title": "שאלה 18 — בדיקת רוויה במעגל מיוצב אמיטר (עם R_E) — מלכודת ממתח בסיס ישיר",
+     "badge": "בינוני",
+     "statement": "במעגל NPN עם R_C = 4.7 kΩ, R_E = 1 kΩ ו-V_CC = +10 V מחובר מתח בסיס ישיר U_B = +6 V. נתוני הטרנזיסטור: β = 50, V_BE = 0.7 V, V_CE,sat = 0.2 V. א. הנח תחילה שהטרנזיסטור באזור הפעיל, חשב את U_E, I_E, I_C ו-U_C, והוכח מדוע הנחה זו נסתרת. ב. במצב הרוויה האמיתי, חשב את המתחים U_E ו-U_C, את הזרמים I_E,sat, I_C,sat ו-I_B, ואת ההגבר המאולץ β_forced. ג. מהו מתח הכניסה המרבי U_B,max שעבורו הטרנזיסטור עדיין נשאר באזור הפעיל (בגבול הרוויה)?",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 390 220\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"382\" height=\"212\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">בדיקת רוויה במעגל מיוצב אמיטר (U_B = +6V)</text><line x1=\"208\" y1=\"40\" x2=\"232\" y2=\"40\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"220\" y=\"34\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+10V</text><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"48.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"220\" y1=\"80.0\" x2=\"220\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"213\" y=\"48.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"231\" y=\"68.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=4.7kΩ</text><circle cx=\"220\" cy=\"88\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"220\" y1=\"88\" x2=\"255\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"260\" y=\"92\" font-size=\"10.0\" font-weight=\"800\" fill=\"#c62828\">U_C = ?</text><line x1=\"90\" y1=\"114\" x2=\"184\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"90\" cy=\"114\" r=\"3.5\" fill=\"#1565c0\"/><text x=\"86\" y=\"106\" text-anchor=\"end\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">U_B = +6V</text><circle cx=\"208\" cy=\"114\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"114\" x2=\"201\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"201\" y1=\"101\" x2=\"201\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"201\" y1=\"107\" x2=\"220\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"220\" y1=\"96\" x2=\"220\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"201\" y1=\"121\" x2=\"220\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"220\" y1=\"132\" x2=\"220\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"218,131 209,130 212,124\" fill=\"#1f1630\"/><text x=\"234\" y=\"112\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"234\" y=\"126\" font-size=\"9.4\" fill=\"#5c4f73\">β=50</text><circle cx=\"220\" cy=\"140\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"220\" y1=\"140\" x2=\"255\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"260\" y=\"144\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">U_E = 5.3V</text><line x1=\"220\" y1=\"140\" x2=\"220\" y2=\"148.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"220\" y1=\"180.0\" x2=\"220\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"213\" y=\"148.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"231\" y=\"168.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E=1kΩ</text><line x1=\"220\" y1=\"188\" x2=\"220\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"196\" x2=\"230\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"214\" y1=\"201\" x2=\"226\" y2=\"201\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"217.5\" y1=\"206\" x2=\"222.5\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"1.7\"/></svg>",
+       "caption": "איור 1 — מעגל NPN עם נגד אמיטר R_E וממתח בסיס ישיר U_B = +6 V."
+      },
+      {
+       "subheading": "סעיף א׳ — בדיקת הנחת האזור הפעיל"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><msub><mi>U</mi><mi>B</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub><mo>=</mo><mn>6</mn><mo>−</mo><mn>0.7</mn><mo>=</mo><mn>5.30</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mfrac><mn>5.30</mn><mrow><mn>1</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>5.30</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mfrac><mi>β</mi><mrow><mi>β</mi><mo>+</mo><mn>1</mn></mrow></mfrac><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mfrac><mn>50</mn><mn>51</mn></mfrac><mo>×</mo><mn>5.30</mn><mo>=</mo><mn>5.20</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>I</mi><mi>C</mi></msub><mo>·</mo><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>10</mn><mo>−</mo><mn>5.20</mn><mo>×</mo><mn>4.7</mn><mo>=</mo><mn>-14.42</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "p": "התקבל U_C = -14.42 V < U_E = 5.30 V (כלומר V_CE = -19.72 V < 0), דבר שאינו אפשרי ממקור של +10 V. מכאן שהטרנזיסטור נמצא ברוויה עמוקה!"
+      },
+      {
+       "subheading": "סעיף ב׳ — ניתוח המעגל במצב הרוויה האמיתי"
+      },
+      {
+       "p": "ברוויה הקשר I_C = β·I_B אינו תקף, ובמקומו מתקיים V_CE = V_CE,sat = 0.2 V:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><mn>5.30</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>U</mi><mi>C</mi></msub><mo>=</mo><msub><mi>U</mi><mi>E</mi></msub><mo>+</mo><msub><mi>V</mi><mi>CE,sat</mi></msub><mo>=</mo><mn>5.30</mn><mo>+</mo><mn>0.2</mn><mo>=</mo><mn>5.50</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C,sat</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>U</mi><mi>C</mi></msub></mrow><msub><mi>R</mi><mi>C</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>5.50</mn></mrow><mrow><mn>4.7</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.957</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>E,sat</mi></msub><mo>=</mo><mfrac><mn>5.30</mn><mrow><mn>1</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>5.30</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><msub><mi>I</mi><mi>E,sat</mi></msub><mo>−</mo><msub><mi>I</mi><mi>C,sat</mi></msub><mo>=</mo><mn>5.30</mn><mo>−</mo><mn>0.957</mn><mo>=</mo><mn>4.343</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>β</mi><mi>forced</mi></msub><mo>=</mo><mfrac><msub><mi>I</mi><mi>C,sat</mi></msub><msub><mi>I</mi><mi>B</mi></msub></mfrac><mo>=</mo><mn>0.22</mn></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — מתח הבסיס המרבי U_B,max לגבול הרוויה"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>I</mi><mi>C</mi></msub><msub><mi>R</mi><mi>C</mi></msub><mo>−</mo><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><mn>0.2</mn><mspace width=\"0.5em\"/><mo>⇒</mo><mspace width=\"0.5em\"/><mrow><mo>(</mo><msub><mi>U</mi><mi>B,max</mi></msub><mo>−</mo><mn>0.7</mn><mo>)</mo></mrow><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mn>50</mn><mn>51</mn></mfrac><mo>·</mo><mfrac><mn>4.7</mn><mn>1</mn></mfrac><mo>)</mo></mrow><mo>=</mo><mn>9.8</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>B,max</mi></msub><mo>=</mo><mn>0.7</mn><mo>+</mo><mfrac><mn>9.8</mn><mn>5.608</mn></mfrac><mo>=</mo><mn>2.45</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 450 150\" style=\"width:100%;max-width:450px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"442\" height=\"142\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"225.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">בדיקת אזור עבודה: הנחה שגויה של אזור פעיל מול רוויה אמיתית</text><rect x=\"20\" y=\"42\" width=\"195\" height=\"68\" rx=\"8\" fill=\"#fff5f5\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"117.5\" y=\"61\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#c62828\">הנחת אזור פעיל (נכשלה)</text><text x=\"117.5\" y=\"79\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"#1f1630\">I_C ≈ 5.20 mA → U_C = −14.42 V</text><text x=\"117.5\" y=\"96\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#c62828\">V_CE = −19.72 V &lt; 0 ⇒ בלתי אפשרי!</text><rect x=\"235\" y=\"42\" width=\"195\" height=\"68\" rx=\"8\" fill=\"#f2fbf6\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"332.5\" y=\"61\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#14804a\">חישוב אמיתי ברוויה</text><text x=\"332.5\" y=\"79\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"#1f1630\">V_C = 5.50 V , I_C,sat = 0.96 mA</text><text x=\"332.5\" y=\"96\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#14804a\">I_B = 4.34 mA , β_forced = 0.22</text><text x=\"225\" y=\"132\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">גבול האזור הפעיל: U_B,max = 2.45 V</text></svg>",
+       "caption": "איור 2 — השוואה בין הנחת האזור הפעיל שנכשלה לבין הערכים האמיתיים ברוויה."
+      },
+      {
+       "verify": {
+        "title": "בדיקת רוויה עם β_forced ו-KCL",
+        "text": "מתקיים β_forced ≪ β וגם צומת B-C מוטה קדמית ב-U_B − U_C = 0.5 V > 0:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>β</mi><mi>forced</mi></msub><mo>=</mo><mn>0.22</mn><mo>&lt;</mo><mn>50</mn><mspace width=\"0.5em\"/><mo>(</mo><mi>ODF</mi><mo>=</mo><mn>226.8</mn><mo>)</mo><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">הנחת פעיל נותנת U_C = -14.42 V &lt; U_E = 5.3 V ⇒ רוויה</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">U_E = 5.3 V , U_C = 5.5 V , I_C,sat = 0.957 mA , I_B = 4.343 mA , β_forced = 0.22</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">U_B,max = 2.45 V</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "טעות נפוצה במעגלים עם R_E: גם כשיש נגד אמיטר, מתח בסיס גבוה עלול להכניס את הטרנזיסטור לרוויה — תמיד בדקו את V_CE בסוף!",
+         "ברוויה, זרם הבסיס נקבע מהפרש הזרמים I_B = I_E − I_C (ולא מ-I_C/β), כיוון שגם צומת הבסיס-קולקטור מוליך קדמית."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q19",
+     "label": "שאלה 19 (בינוני)",
+     "title": "שאלה 19 — קביעת מתח הכניסה U_in למיקום Q במרכז קו העבודה ותנודת AC מרבית",
+     "badge": "בינוני",
+     "statement": "במעגל NPN המוזן מ-V_CC = +10 V מחוברים R_C = 4.7 kΩ ו-R_E = 0.3 kΩ. מתח הכניסה U_in מחובר ישירות לבסיס. נתונים: β = 100, V_BE = 0.7 V. נדרש למקם את נקודת העבודה Q בדיוק במרכז קו העבודה DC (הנח V_CE,sat ≈ 0 V). א. חשב את ערכי נקודת העבודה במרכז הקו (V_CEQ, I_CQ) ואת הזרמים I_EQ ו-I_BQ. ב. חשב את מתח הכניסה U_in הנדרש לקבלת נקודת עבודה זו. ג. אם מחברים קבל עוקף מושלם על R_E ואות חילופין בכניסה ללא עומס חיצוני (R_L = ∞), מהי תנודת המתח הסימטרית המרבית במוצא (V_op,max ו-V_opp,max)?",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 390 215\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"382\" height=\"207\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">תכנון U_in למיקום נקודת Q במרכז קו העבודה</text><line x1=\"208\" y1=\"40\" x2=\"232\" y2=\"40\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"220\" y=\"34\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+10V</text><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"47.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"220\" y1=\"79.0\" x2=\"220\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"213\" y=\"47.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"231\" y=\"67.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=4.7kΩ</text><circle cx=\"220\" cy=\"86\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"220\" y1=\"86\" x2=\"255\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"260\" y=\"90\" font-size=\"10.0\" font-weight=\"700\" fill=\"#5c4f73\">U_C</text><line x1=\"96\" y1=\"112\" x2=\"184\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"96\" cy=\"112\" r=\"3.5\" fill=\"#1565c0\"/><text x=\"90\" y=\"104\" text-anchor=\"end\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">U_in = ?</text><circle cx=\"208\" cy=\"112\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"112\" x2=\"201\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"201\" y1=\"99\" x2=\"201\" y2=\"125\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"201\" y1=\"105\" x2=\"220\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"220\" y1=\"94\" x2=\"220\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"201\" y1=\"119\" x2=\"220\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"220\" y1=\"130\" x2=\"220\" y2=\"136\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"218,129 209,128 212,122\" fill=\"#1f1630\"/><text x=\"234\" y=\"110\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"234\" y=\"124\" font-size=\"9.4\" fill=\"#5c4f73\">β=100</text><line x1=\"220\" y1=\"138\" x2=\"220\" y2=\"146.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"220\" y1=\"178.0\" x2=\"220\" y2=\"186\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"213\" y=\"146.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"231\" y=\"166.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E=0.3kΩ</text><line x1=\"220\" y1=\"186\" x2=\"220\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"194\" x2=\"230\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"214\" y1=\"199\" x2=\"226\" y2=\"199\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"217.5\" y1=\"204\" x2=\"222.5\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><text x=\"86\" y=\"155\" font-size=\"9.8\" font-weight=\"700\" fill=\"#14804a\">תנאי: Q במרכז קו DC</text></svg>",
+       "caption": "איור 1 — מעגל לקביעת מתח הכניסה U_in במרכז קו העבודה."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב נקודת העבודה במרכז קו העבודה DC"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>DC</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C</mi></msub><mo>+</mo><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>4.7</mn><mo>+</mo><mn>0.3</mn><mo>=</mo><mn>5.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CEQ</mi></msub><mo>=</mo><mfrac><msub><mi>V</mi><mi>CC</mi></msub><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>2</mn></mfrac><mo>=</mo><mn>5.00</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>CQ</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CEQ</mi></msub></mrow><msub><mi>R</mi><mi>DC</mi></msub></mfrac><mo>=</mo><mfrac><mn>5</mn><mrow><mn>5.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.00</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>EQ</mi></msub><mo>=</mo><msub><mi>I</mi><mi>CQ</mi></msub><mo>·</mo><mfrac><mrow><mi>β</mi><mo>+</mo><mn>1</mn></mrow><mi>β</mi></mfrac><mo>=</mo><mn>1.00</mn><mo>×</mo><mn>1.01</mn><mo>=</mo><mn>1.01</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>BQ</mi></msub><mo>=</mo><mfrac><mn>1.00</mn><mn>100</mn></mfrac><mo>=</mo><mn>10.0</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — חישוב מתח הכניסה U_in"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><msub><mi>I</mi><mi>EQ</mi></msub><mo>·</mo><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>1.01</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mn>0.303</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>in</mi></msub><mo>=</mo><msub><mi>U</mi><mi>E</mi></msub><mo>+</mo><msub><mi>V</mi><mi>BE</mi></msub><mo>=</mo><mn>0.303</mn><mo>+</mo><mn>0.7</mn><mo>=</mo><mn>1.003</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — תנודת AC מרבית ללא עיוות (עם קבל עוקף)"
+      },
+      {
+       "p": "כאשר R_E עקוף ב-AC, ההתנגדות הכוללת ב-AC היא R_ac = R_C = 4.7 kΩ. מרווח הקיטעון הוא I_CQ·R_ac ומרווח הרוויה הוא V_CEQ:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>op,max</mi></msub><mo>=</mo><mi>min</mi><mrow><mo>(</mo><msub><mi>I</mi><mi>CQ</mi></msub><mo>·</mo><msub><mi>R</mi><mi>ac</mi></msub><mo>,</mo><mspace width=\"0.3em\"/><msub><mi>V</mi><mi>CEQ</mi></msub><mo>)</mo></mrow><mo>=</mo><mi>min</mi><mrow><mo>(</mo><mn>1.00</mn><mo>×</mo><mn>4.7</mn><mo>,</mo><mspace width=\"0.3em\"/><mn>5.00</mn><mo>)</mo></mrow><mo>=</mo><mn>4.70</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>opp,max</mi></msub><mo>=</mo><mn>2</mn><mo>·</mo><msub><mi>V</mi><mi>op,max</mi></msub><mo>=</mo><mn>9.40</mn><mspace width=\"0.25em\"/><msub><mi>V</mi><mi>pp</mi></msub></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 420 210\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"412\" height=\"202\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">קו עבודה DC ומיקום Q במרכז (5V, 1mA)</text><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><line x1=\"64\" y1=\"168\" x2=\"64\" y2=\"40\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><text x=\"386\" y=\"184\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">V_CE [V]</text><text x=\"56\" y=\"46\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">I_C [mA]</text><line x1=\"64.0\" y1=\"59.52542372881355\" x2=\"344.0\" y2=\"168.0\" stroke=\"#1565c0\" stroke-width=\"2.3\"/><text x=\"58\" y=\"63.5\" text-anchor=\"end\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">2.00</text><text x=\"344.0\" y=\"182\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">10.0V</text><text x=\"302.0\" y=\"148.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1565c0\">DC</text><line x1=\"64\" y1=\"113.76271186440678\" x2=\"204.0\" y2=\"113.76271186440678\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"204.0\" y1=\"113.76271186440678\" x2=\"204.0\" y2=\"168\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"204.0\" cy=\"113.8\" r=\"4.8\" fill=\"#14804a\" stroke=\"#fff\" stroke-width=\"1.4\"/><text x=\"212.0\" y=\"106.8\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">Q(5.0V, 1.0mA)</text></svg>",
+       "caption": "איור 2 — נקודת העבודה Q(5.0V, 1.0mA) בדיוק במרכז קו העבודה DC."
+      },
+      {
+       "verify": {
+        "title": "בדיקת U_C ו-V_CEQ",
+        "text": "הפוטנציאל בקולקטור U_C = 10 − 1.0×4.7 = 5.30 V, וההפרש V_CEQ תואם למרכז הקו:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>U</mi><mi>C</mi></msub><mo>−</mo><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><mn>5.30</mn><mo>−</mo><mn>0.30</mn><mo>=</mo><mn>5.00</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mfrac><msub><mi>V</mi><mi>CC</mi></msub><mn>2</mn></mfrac><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">V_CEQ = 5.00 V , I_CQ = 1.00 mA , I_EQ = 1.01 mA , I_BQ = 10.0 μA</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">U_in = 1.003 V</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">V_op,max = 4.70 V , V_opp,max = 9.40 V_pp</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר Q במרכז קו ה-DC והאמיטר עקוף בקבל ב-AC, קו ה-AC תלול יותר מקו ה-DC (4.7 kΩ לעומת 5.0 kΩ) ולכן הקיטעון מגביל ל-4.7 V.",
+         "היחס I_E = 1.01·I_C חשוב במיוחד בחישובים מדויקים עם β סופי (100)."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q20",
+     "label": "שאלה 20 (בינוני)",
+     "title": "שאלה 20 — ממתח PNP מיוצב בדיודת זנר — נקודת עבודה, קו עבודה DC והספק זנר",
+     "badge": "בינוני",
+     "statement": "במעגל טרנזיסטור PNP המוזן מאספקה של −20 V, דיודת זנר אידיאלית בעלת מתח פריצה V_Z = 6 V מחוברת בין קו האדמה (0 V) לבין נגד R_1 = 0.5 kΩ (ומייצבת פוטנציאל −6 V בצומת), ומשם מחובר נגד R_B = 10 kΩ לבסיס. בנוסף נתונים: R_E = 800 Ω (לאדמה), R_C = 1 kΩ (ל-−20 V), β = 100, V_EB = 0.7 V. א. חשב את נקודת העבודה (I_B, I_C, I_E, V_EC) ובדוק שדיודת הזנר אכן פועלת בפריצה. ב. רשום את משוואת קו העבודה DC (בקירוב I_E ≈ I_C) ומצא את נקודות החיתוך עם הצירים. ג. חשב את תנודת המוצא הסימטרית המרבית על קו העבודה DC ואת ההספק המתפזר בדיודת הזנר P_Z.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 400 245\" style=\"width:100%;max-width:400px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"392\" height=\"237\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מעגל ממתח PNP מיוצב בדיודת זנר (V_Z = 6V)</text><line x1=\"105\" y1=\"52\" x2=\"260\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"170\" y1=\"46\" x2=\"194\" y2=\"46\" stroke=\"#c62828\" stroke-width=\"2.4\"/><text x=\"182\" y=\"39\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#c62828\">−20V</text><circle cx=\"182\" cy=\"52\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"105\" y1=\"52\" x2=\"105\" y2=\"72.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"105\" y1=\"104.0\" x2=\"105\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"98\" y=\"72.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"116\" y=\"92.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R₁=0.5kΩ</text><circle cx=\"105\" cy=\"124\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"105\" y1=\"124\" x2=\"145\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"145\" y1=\"124\" x2=\"167.5\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"201.5\" y1=\"124\" x2=\"224\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"167.5\" y=\"117\" width=\"34\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"184.5\" y=\"113\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_B=10kΩ</text><line x1=\"105\" y1=\"124\" x2=\"105\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"97,154 113,154 105,168\" fill=\"#1565c0\" stroke=\"#1f1630\" stroke-width=\"1.4\"/><polyline points=\"96,172 98,168 112,168 114,164\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"105\" y1=\"168\" x2=\"105\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"105\" y1=\"200\" x2=\"105\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"95\" y1=\"208\" x2=\"115\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"99\" y1=\"213\" x2=\"111\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"102.5\" y1=\"218\" x2=\"107.5\" y2=\"218\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><text x=\"90\" y=\"165\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"800\" fill=\"#1565c0\">V_Z=6V</text><line x1=\"260\" y1=\"52\" x2=\"260\" y2=\"60.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"260\" y1=\"92.0\" x2=\"260\" y2=\"100\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"253\" y=\"60.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"271\" y=\"80.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=1kΩ</text><circle cx=\"248\" cy=\"124\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"124\" x2=\"241\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"241\" y1=\"111\" x2=\"241\" y2=\"137\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"241\" y1=\"117\" x2=\"260\" y2=\"106\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"260\" y1=\"106\" x2=\"260\" y2=\"100\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"241\" y1=\"131\" x2=\"260\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"260\" y1=\"142\" x2=\"260\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"244,132 253,134 250,140\" fill=\"#1f1630\"/><text x=\"274\" y=\"122\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"274\" y=\"136\" font-size=\"9.4\" fill=\"#5c4f73\">β=100</text><line x1=\"260\" y1=\"148\" x2=\"260\" y2=\"158.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"260\" y1=\"190.0\" x2=\"260\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"253\" y=\"158.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"271\" y=\"178.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E=800Ω</text><line x1=\"260\" y1=\"200\" x2=\"260\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"250\" y1=\"208\" x2=\"270\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"254\" y1=\"213\" x2=\"266\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"257.5\" y1=\"218\" x2=\"262.5\" y2=\"218\" stroke=\"#1f1630\" stroke-width=\"1.7\"/></svg>",
+       "caption": "איור 1 — מעגל ממתח PNP מיוצב בדיודת זנר V_Z = 6 V."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב נקודת העבודה ובדיקת דיודת הזנר"
+      },
+      {
+       "p": "דיודת הזנר מקבעת את הצומת השמאלי של R_B בפוטנציאל −6 V ביחס לאדמה. לכן בחוג האמיטר-בסיס:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>6</mn><mo>−</mo><msub><mi>V</mi><mi>EB</mi></msub><mo>=</mo><msub><mi>I</mi><mi>B</mi></msub><msub><mi>R</mi><mi>B</mi></msub><mo>+</mo><msub><mi>I</mi><mi>E</mi></msub><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><msub><mi>I</mi><mi>B</mi></msub><mrow><mo>[</mo><msub><mi>R</mi><mi>B</mi></msub><mo>+</mo><mrow><mo>(</mo><mi>β</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><msub><mi>R</mi><mi>E</mi></msub><mo>]</mo></mrow></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>6</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>10</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>+</mo><mn>101</mn><mo>×</mo><mn>0.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mfrac><mn>5.3</mn><mrow><mn>90.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>58.37</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>58.37</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>5.84</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mn>5.90</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>EC</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><msub><mi>I</mi><mi>E</mi></msub><msub><mi>R</mi><mi>E</mi></msub><mo>−</mo><msub><mi>I</mi><mi>C</mi></msub><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><mn>5.90</mn><mo>×</mo><mn>0.8</mn><mo>−</mo><mn>5.84</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>9.45</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R1</mi></msub><mo>=</mo><mfrac><mrow><mn>20</mn><mo>−</mo><mn>6</mn></mrow><mrow><mn>0.5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>28.0</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>I</mi><mi>Z</mi></msub><mo>=</mo><msub><mi>I</mi><mi>R1</mi></msub><mo>−</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>27.94</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&gt;</mo><mn>0</mn></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — משוואת קו העבודה DC"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>DC</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C</mi></msub><mo>+</mo><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>1.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><mn>20</mn><mo>−</mo><msub><mi>V</mi><mi>EC</mi></msub></mrow><mrow><mn>1.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>EC,max</mi></msub><mo>=</mo><mn>20</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>C,sat</mi></msub><mo>≈</mo><mfrac><mn>20</mn><mrow><mn>1.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>11.11</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — תנודה סימטרית מרבית והספק דיודת הזנר"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>op,max</mi></msub><mo>=</mo><mi>min</mi><mrow><mo>(</mo><msub><mi>V</mi><mi>ECQ</mi></msub><mo>,</mo><mspace width=\"0.3em\"/><msub><mi>I</mi><mi>CQ</mi></msub><msub><mi>R</mi><mi>DC</mi></msub><mo>)</mo></mrow><mo>=</mo><mi>min</mi><mrow><mo>(</mo><mn>9.45</mn><mo>,</mo><mspace width=\"0.3em\"/><mn>10.51</mn><mo>)</mo></mrow><mo>=</mo><mn>9.45</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Z</mi></msub><mo>=</mo><msub><mi>V</mi><mi>Z</mi></msub><mo>·</mo><msub><mi>I</mi><mi>Z</mi></msub><mo>=</mo><mn>6</mn><mo>×</mo><mn>27.94</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>167.6</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 420 210\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"412\" height=\"202\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">קו העבודה DC במעגל PNP המיוצב בזנר</text><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><line x1=\"64\" y1=\"168\" x2=\"64\" y2=\"40\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><text x=\"386\" y=\"184\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">V_EC [V]</text><text x=\"56\" y=\"46\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">I_C [mA]</text><line x1=\"64.0\" y1=\"59.525423728813564\" x2=\"344.0\" y2=\"168.0\" stroke=\"#1565c0\" stroke-width=\"2.3\"/><text x=\"58\" y=\"63.5\" text-anchor=\"end\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">0.01</text><text x=\"344.0\" y=\"182\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">20.0V</text><text x=\"302.0\" y=\"148.5\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1565c0\">DC</text><line x1=\"64\" y1=\"-56816.992160083624\" x2=\"196.25374449339208\" y2=\"-56816.992160083624\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"196.25374449339208\" y1=\"-56816.992160083624\" x2=\"196.25374449339208\" y2=\"168\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"196.3\" cy=\"-56817.0\" r=\"4.8\" fill=\"#14804a\" stroke=\"#fff\" stroke-width=\"1.4\"/><text x=\"204.3\" y=\"-56824.0\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">Q(9.45V, 5.84mA)</text></svg>",
+       "caption": "איור 2 — קו העבודה DC ונקודת העבודה Q קרובה מאוד למרכז הקו."
+      },
+      {
+       "verify": {
+        "title": "בדיקת מיקום Q על קו העבודה",
+        "text": "הצבת V_ECQ במשוואת קו העבודה נותנת את I_CQ:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>20</mn><mo>−</mo><mn>9.45</mn></mrow><mn>1.8</mn></mfrac><mo>=</mo><mn>5.86</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≈</mo><msub><mi>I</mi><mi>CQ</mi></msub><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">I_B = 58.37 μA , I_C = 5.84 mA , V_EC = 9.45 V , I_Z = 27.94 mA</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">I_C = (20 − V_EC)/1.8 kΩ , V_EC,max = 20 V , I_C,sat = 11.11 mA</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">V_op,max = 9.45 V , P_Z = 167.6 mW</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "ייצוב בסיס באמצעות דיודת זנר מספק יציבות מתח מצוינת מול שינויים במתח ההזנה (בשונה ממחלק נגדים רגיל).",
+         "שים לב לכיוון הזנר: באספקה שלילית (−20 V), הקתודה מחוברת לאדמה והאנודה לנגד R_1 כדי ליצור פוטנציאל −V_Z."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q21",
+     "label": "שאלה 21 (בינוני)",
+     "title": "שאלה 21 — מגבר CE בממתח מחלק מתח עם קבל עוקף ועומס R_L — DC, קו עבודה והגבר h-פרמטרים",
+     "badge": "בינוני",
+     "statement": "במגבר אמיטר משותף (CE) נתונים: V_CC = 15 V, R_1 = 15 kΩ, R_2 = 10 kΩ, R_C = 1 kΩ, R_E = 1 kΩ (עקוף בקבל C_2), ונגד עומס R_L = 1 kΩ. נתוני הטרנזיסטור: V_BE = 0.7 V, h_fe = β = 50, h_ie = 2 kΩ (הזנח את היגבי הקבלים ב-AC). א. מצא את נקודת העבודה Q (I_B, I_C, V_CEQ) באמצעות משפט תבנין. ב. רשום את משוואת קו העבודה DC ומצא את נקודות הקיצון (V_CE,max, I_C,sat). ג. שרטט את מעגל התמורה לאות קטן וחשב את התנגדות המבוא R_i, התנגדות המוצא R_o והגבר המתח A_v = V_o / V_i.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 460 235\" style=\"width:100%;max-width:460px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"452\" height=\"227\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מגבר CE בממתח מחלק מתח עם קבל עוקף C₂ ועומס R_L</text><line x1=\"198\" y1=\"40\" x2=\"222\" y2=\"40\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"210\" y=\"34\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+15V</text><line x1=\"110\" y1=\"40\" x2=\"210\" y2=\"40\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"210\" cy=\"40\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"61.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"110\" y1=\"93.0\" x2=\"110\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"103\" y=\"61.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"99\" y=\"81.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R₁=15kΩ</text><circle cx=\"110\" cy=\"114\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"110\" y1=\"114\" x2=\"110\" y2=\"137.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"110\" y1=\"169.0\" x2=\"110\" y2=\"192\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"103\" y=\"137.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"99\" y=\"157.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R₂=10kΩ</text><line x1=\"110\" y1=\"192\" x2=\"110\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"200\" x2=\"120\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"104\" y1=\"205\" x2=\"116\" y2=\"205\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"107.5\" y1=\"210\" x2=\"112.5\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"28\" cy=\"114\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"24\" y=\"103\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">V_i</text><line x1=\"32\" y1=\"114\" x2=\"67.5\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"74.5\" y1=\"114\" x2=\"110\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"67.5\" y1=\"105\" x2=\"67.5\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"74.5\" y1=\"105\" x2=\"74.5\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"71.0\" y=\"102\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₁</text><line x1=\"110\" y1=\"114\" x2=\"174\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"49.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"81.0\" x2=\"210\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"203\" y=\"49.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"199\" y=\"69.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=1kΩ</text><circle cx=\"210\" cy=\"90\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"198\" cy=\"114\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"174\" y1=\"114\" x2=\"191\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"191\" y1=\"101\" x2=\"191\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"191\" y1=\"107\" x2=\"210\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"191\" y1=\"121\" x2=\"210\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"210\" y1=\"132\" x2=\"210\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"208,131 199,130 202,124\" fill=\"#1f1630\"/><text x=\"224\" y=\"112\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q</text><text x=\"224\" y=\"126\" font-size=\"9.4\" fill=\"#5c4f73\">β=50, h_ie=2kΩ</text><line x1=\"210\" y1=\"138\" x2=\"210\" y2=\"149.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"181.0\" x2=\"210\" y2=\"192\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"203\" y=\"149.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"199\" y=\"169.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E=1kΩ</text><line x1=\"210\" y1=\"192\" x2=\"210\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"200\" x2=\"220\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"204\" y1=\"205\" x2=\"216\" y2=\"205\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"207.5\" y1=\"210\" x2=\"212.5\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"210\" y1=\"138\" x2=\"285\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"210\" cy=\"138\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"285\" y1=\"138\" x2=\"285\" y2=\"161.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"285\" y1=\"168.5\" x2=\"285\" y2=\"192\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"276\" y1=\"161.5\" x2=\"294\" y2=\"161.5\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"276\" y1=\"168.5\" x2=\"294\" y2=\"168.5\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"297\" y=\"169.0\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₂</text><line x1=\"285\" y1=\"192\" x2=\"285\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"275\" y1=\"200\" x2=\"295\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"279\" y1=\"205\" x2=\"291\" y2=\"205\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"282.5\" y1=\"210\" x2=\"287.5\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"210\" y1=\"90\" x2=\"274.0\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"281.0\" y1=\"90\" x2=\"345\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"274.0\" y1=\"81\" x2=\"274.0\" y2=\"99\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"281.0\" y1=\"81\" x2=\"281.0\" y2=\"99\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"277.5\" y=\"78\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₃</text><circle cx=\"345\" cy=\"90\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"345\" y1=\"90\" x2=\"345\" y2=\"125.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"345\" y1=\"157.0\" x2=\"345\" y2=\"192\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"338\" y=\"125.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"356\" y=\"145.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_L=1kΩ</text><line x1=\"345\" y1=\"192\" x2=\"345\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"335\" y1=\"200\" x2=\"355\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"339\" y1=\"205\" x2=\"351\" y2=\"205\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"342.5\" y1=\"210\" x2=\"347.5\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"345\" y1=\"90\" x2=\"412\" y2=\"90\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"416\" cy=\"90\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"416\" y=\"79\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">V_o</text></svg>",
+       "caption": "איור 1 — מגבר CE בממתח מחלק מתח עם קבל עוקף C_2 ועומס R_L."
+      },
+      {
+       "subheading": "סעיף א׳ — חישוב נקודת העבודה בשיטת תבנין"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mfrac><msub><mi>R</mi><mn>2</mn></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>15</mn><mo>×</mo><mfrac><mn>10</mn><mn>25</mn></mfrac><mo>=</mo><mn>6.00</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>TH</mi></msub><mo>=</mo><mn>15</mn><mo>∥</mo><mn>10</mn><mo>=</mo><mn>6.00</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>R</mi><mi>TH</mi></msub><mo>+</mo><mrow><mo>(</mo><mi>β</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><msub><mi>R</mi><mi>E</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>6.0</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>6.0</mn><mo>+</mo><mn>51</mn><mo>×</mo><mn>1.0</mn></mrow></mfrac><mo>=</mo><mfrac><mn>5.3</mn><mrow><mn>57.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>92.98</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mn>50</mn><mo>×</mo><mn>92.98</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>4.65</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mn>4.74</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CEQ</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>I</mi><mi>C</mi></msub><msub><mi>R</mi><mi>C</mi></msub><mo>−</mo><msub><mi>I</mi><mi>E</mi></msub><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>15</mn><mo>−</mo><mn>4.65</mn><mo>×</mo><mn>1</mn><mo>−</mo><mn>4.74</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>5.61</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — קו העבודה DC ונקודות הקיצון"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>DC</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C</mi></msub><mo>+</mo><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>2.00</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><mn>15</mn><mo>−</mo><msub><mi>V</mi><mi>CE</mi></msub></mrow><mrow><mn>2.00</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE,max</mi></msub><mo>=</mo><mn>15.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>C,sat</mi></msub><mo>≈</mo><mfrac><mn>15</mn><mrow><mn>2.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>7.50</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — מעגל תמורה לאות קטן והגבר מתח"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><msub><mi>R</mi><mi>TH</mi></msub><mo>∥</mo><msub><mi>h</mi><mi>ie</mi></msub><mo>=</mo><mn>6.0</mn><mo>∥</mo><mn>2.0</mn><mo>=</mo><mn>1.50</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.8em\"/><msub><mi>R</mi><mi>o</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C</mi></msub><mo>=</mo><mn>1.00</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>ac</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>1.0</mn><mo>∥</mo><mn>1.0</mn><mo>=</mo><mn>0.50</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>v</mi></msub><mo>=</mo><mfrac><msub><mi>V</mi><mi>o</mi></msub><msub><mi>V</mi><mi>i</mi></msub></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><msub><mi>h</mi><mi>fe</mi></msub><mo>·</mo><msub><mi>R</mi><mi>ac</mi></msub></mrow><msub><mi>h</mi><mi>ie</mi></msub></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>50</mn><mo>×</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow><mrow><mn>2.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>-12.50</mn></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 460 175\" style=\"width:100%;max-width:460px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"452\" height=\"167\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"230.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מעגל תמורה לאות קטן היברידי (h-פרמטרים)</text><circle cx=\"28\" cy=\"95\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"24\" y=\"83\" font-size=\"10.0\" font-weight=\"800\" fill=\"#1565c0\">V_i</text><line x1=\"32\" y1=\"95\" x2=\"196\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"90\" cy=\"95\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"90\" y1=\"95\" x2=\"90\" y2=\"105.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"90\" y1=\"137.5\" x2=\"90\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"83\" y=\"105.5\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"101\" y=\"125.5\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_TH=6kΩ</text><circle cx=\"196\" cy=\"95\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"196\" y1=\"95\" x2=\"196\" y2=\"105.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"196\" y1=\"137.5\" x2=\"196\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"189\" y=\"105.5\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"207\" y=\"125.5\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">h_ie=2kΩ</text><text x=\"196\" y=\"83\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">i_b →</text><line x1=\"60\" y1=\"148\" x2=\"420\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"275\" y1=\"148\" x2=\"275\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"275\" y1=\"86\" x2=\"275\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"275\" cy=\"103\" r=\"17\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><line x1=\"275\" y1=\"92\" x2=\"275\" y2=\"113\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#aB)\"/><text x=\"275\" y=\"54\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#1565c0\">h_fe·i_b = 50·i_b</text><line x1=\"275\" y1=\"62\" x2=\"412\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"335\" cy=\"62\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"335\" y1=\"62\" x2=\"335\" y2=\"89.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"335\" y1=\"121.0\" x2=\"335\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"328\" y=\"89.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"346\" y=\"109.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=1kΩ</text><circle cx=\"395\" cy=\"62\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"395\" y1=\"62\" x2=\"395\" y2=\"89.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"395\" y1=\"121.0\" x2=\"395\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"388\" y=\"89.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"406\" y=\"109.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_L=1kΩ</text><circle cx=\"416\" cy=\"62\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"416\" y=\"50\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">V_o</text><line x1=\"235\" y1=\"148\" x2=\"235\" y2=\"156\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"225\" y1=\"156\" x2=\"245\" y2=\"156\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"229\" y1=\"161\" x2=\"241\" y2=\"161\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"232.5\" y1=\"166\" x2=\"237.5\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.7\"/></svg>",
+       "caption": "איור 2 — מעגל התמורה לאות קטן של המגבר."
+      },
+      {
+       "verify": {
+        "title": "בדיקת מתח צומת ומיקום על קו העבודה",
+        "text": "הצבת V_CEQ במשוואת קו העבודה מאשרת את נקודת העבודה:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>15</mn><mo>−</mo><mn>5.61</mn></mrow><mn>2.0</mn></mfrac><mo>=</mo><mn>4.70</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≈</mo><mn>4.65</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">I_B = 92.98 μA , I_C = 4.65 mA , V_CEQ = 5.61 V</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">I_C = (15 − V_CE)/2 kΩ , V_CE,max = 15 V , I_C,sat = 7.50 mA</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">R_i = 1.50 kΩ , R_o = 1.00 kΩ , A_v = -12.50</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר הקבל C_2 עוקף את R_E במלואו, התנגדות הכניסה לבסיס יורדת ל-h_ie בלבד וההגבר מתקבל מ-−h_fe·(R_C∥R_L)/h_ie.",
+         "שים לב: בקו העבודה DC הנגד R_L מנותק על-ידי קבל הצימוד C_3 ואינו משפיע על נקודת העבודה Q."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q22",
+     "label": "שאלה 22 (מתקדם)",
+     "title": "שאלה 22 — קו עבודה AC וטווח תנודה מקסימלי ללא עיוות (Clipping)",
      "badge": "מתקדם",
      "statement": "במגבר CE עם קבל עוקף C_E נתונים V_CC = 16 V, R_C = 2 kΩ, R_E = 1 kΩ, עומס R_L = 2 kΩ, זרם עבודה I_CQ = 3 mA ו-V_CE,sat = 0.2 V. א. חשב את V_CEQ, את התנגדות העומס ל-DC (R_DC) ואת התנגדות העומס ל-AC (R_ac). ב. מצא את נקודות החיתוך של קו העבודה AC עם הצירים (v_ce,max ו-i_c,max). ג. חשב את משרעת המוצא המקסימלית ללא קיטום V_op,max ואת V_opp,max, וציין איזה גבול (קיטעון או רוויה) מגביל ראשון.",
      "blocks": [
@@ -1240,9 +1865,9 @@
      ]
     },
     {
-     "id": "an02-q16",
-     "label": "שאלה 16 (מתקדם)",
-     "title": "שאלה 16 — אופטימיזציה של נקודת העבודה Q לתנודת AC סימטרית מקסימלית ונצילות",
+     "id": "an02-q23",
+     "label": "שאלה 23 (מתקדם)",
+     "title": "שאלה 23 — אופטימיזציה של נקודת העבודה Q לתנודת AC סימטרית מקסימלית ונצילות",
      "badge": "מתקדם",
      "statement": "במגבר CE עם קבל עוקף C_E נתונים V_CC = 18 V, R_C = 2.4 kΩ, R_E = 600 Ω ועומס R_L = 2.4 kΩ (הנח V_CE,sat ≈ 0 V). א. חשב את R_DC ו-R_ac ומצא את זרם העבודה האופטימלי I_CQ,opt לקבלת תנודה סימטרית מקסימלית. ב. חשב את מתח העבודה האופטימלי V_CEQ,opt ואת המשרעות המקסימליות V_op,max ו-V_opp,max. ג. חשב את ההספק הממוצע המרבי בעומס P_L,max ואת נצילות הדרגה η = P_L,max / P_DC.",
      "blocks": [
@@ -1321,9 +1946,9 @@
      ]
     },
     {
-     "id": "an02-q17",
-     "label": "שאלה 17 (מתקדם)",
-     "title": "שאלה 17 — תכנון מלא של מגבר CE בממתח מחלק מתח על-פי מפרט",
+     "id": "an02-q24",
+     "label": "שאלה 24 (מתקדם)",
+     "title": "שאלה 24 — תכנון מלא של מגבר CE בממתח מחלק מתח על-פי מפרט",
      "badge": "מתקדם",
      "statement": "תכנן מגבר CE בממתח מחלק מתח המוזן מ-V_CC = 15 V עם טרנזיסטור בעל β = 150 ו-V_BE = 0.7 V לקבלת נקודת עבודה I_CQ = 2 mA, V_CEQ = 7 V ומתח אמיטר V_E = 2 V. דרוש כי זרם המחלק בנגד התחתון יהיה I_R2 = 10·I_B. א. חשב את ערכי הנגדים R_E ו-R_C. ב. חשב את ערכי נגדי מחלק המתח R₂ ו-R₁. ג. עבור עומס R_L = 3 kΩ וקבל עוקף C_E, חשב את h_ie (עבור V_T = 26 mV) ואת הגבר המתח העמוס A_v.",
      "blocks": [
@@ -1403,9 +2028,9 @@
      ]
     },
     {
-     "id": "an02-q18",
-     "label": "שאלה 18 (מתקדם)",
-     "title": "שאלה 18 — השוואת יציבות נקודת העבודה לשינויים ב-β (ממתח קבוע מול מחלק מתח)",
+     "id": "an02-q25",
+     "label": "שאלה 25 (מתקדם)",
+     "title": "שאלה 25 — השוואת יציבות נקודת העבודה לשינויים ב-β (ממתח קבוע מול מחלק מתח)",
      "badge": "מתקדם",
      "statement": "נתונים שני מעגלי ממתח המוזנים מ-V_CC = 12 V עם R_C = 2 kΩ ו-V_BE = 0.7 V: מעגל A (ממתח קבוע) עם R_B = 565 kΩ, ומעגל B (מחלק מתח) עם R₁ = 36 kΩ, R₂ = 12 kΩ ו-R_E = 1 kΩ. א. חשב את I_CQ ו-V_CEQ של מעגל A עבור β₁ = 100 ועבור β₂ = 200 ואת אחוז השינוי ב-I_C. ב. חשב את I_CQ ו-V_CEQ של מעגל B (בשיטת תבנין) עבור β₁ = 100 ועבור β₂ = 200 ואת אחוז השינוי ב-I_C. ג. חשב פי כמה יציב יותר מעגל B ממעגל A והסבר פיזיקלית את מנגנון הייצוב.",
      "blocks": [
@@ -1487,9 +2112,9 @@
      ]
     },
     {
-     "id": "an02-q19",
-     "label": "שאלה 19 (מתקדם)",
-     "title": "שאלה 19 — מגבר דו-דרגתי (CE + CC) בצימוד קיבולי — תיאום עכבות והגבר כולל",
+     "id": "an02-q26",
+     "label": "שאלה 26 (מתקדם)",
+     "title": "שאלה 26 — מגבר דו-דרגתי (CE + CC) בצימוד קיבולי — תיאום עכבות והגבר כולל",
      "badge": "מתקדם",
      "statement": "מגבר דו-דרגתי מורכב מדרגת CE ראשונה (R_i1 = 5 kΩ, R_o1 = 3 kΩ, הגבר ללא עומס A_v1,0 = −80) המצומדת קיבולית לדרגת CC שנייה (h_ie2 = 1.5 kΩ, h_fe2 = 100, R_B2 = 40 kΩ, R_E2 = 1 kΩ) המזינה עומס נמוך R_L = 500 Ω. א. חשב את התנגדות הכניסה R_i2 ואת הגבר המתח העמוס A_v2 של דרגת ה-CC. ב. חשב את ההגבר העמוס של דרגה 1 (A_v1,loaded) ואת ההגבר הכולל A_v,tot. ג. השווה את A_v,tot להגבר שהיה מתקבל אילו R_L = 500 Ω היה מחובר ישירות למוצא דרגה 1 ללא דרגת ה-CC.",
      "blocks": [
@@ -1565,9 +2190,9 @@
      ]
     },
     {
-     "id": "an02-q20",
-     "label": "שאלה 20 (מתקדם)",
-     "title": "שאלה 20 — השפעת התנגדות המוצא הפנימית r_o = 1/h_oe, מגבלת הספק ותנודה מרבית",
+     "id": "an02-q27",
+     "label": "שאלה 27 (מתקדם)",
+     "title": "שאלה 27 — השפעת התנגדות המוצא הפנימית r_o = 1/h_oe, מגבלת הספק ותנודה מרבית",
      "badge": "מתקדם",
      "statement": "במגבר CE עם קבל עוקף C_E נתונים V_CC = 20 V, R₁ = 68 kΩ, R₂ = 12 kΩ, R_C = 2.5 kΩ, R_E = 1 kΩ, עומס R_L = 5 kΩ, β = h_fe = 100, V_BE = 0.7 V, V_T = 26 mV, התנגדות מוצא פנימית r_o = 1/h_oe = 25 kΩ והספק מרבי מותר P_D,max = 100 mW. א. מצא את נקודת העבודה DC (I_CQ, V_CEQ), חשב את P_Q ובדוק עמידה ב-P_D,max. ב. חשב את h_ie, את התנגדות המוצא R_o = R_C∥r_o ואת הגבר המתח העמוס A_v בהתחשבות ב-r_o. ג. חשב את אחוז השגיאה ב-A_v אם מזניחים את r_o, ואת תנודת המתח המרבית ללא עיוות V_op,max (עבור V_CE,sat = 0.2 V).",
      "blocks": [
@@ -1644,6 +2269,312 @@
         "items": [
          "הזנחת r_o = 1/h_oe מקובלת כאשר r_o ≥ 10·R_C; אם r_o קרוב ל-R_C חובה לכלול אותו בחישוב R_o ו-A_v.",
          "תמיד ודא ב-DC שמתקיים P_Q = V_CEQ·I_CQ < P_D,max כדי למנוע התחממות והרס הטרנזיסטור."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q28",
+     "label": "שאלה 28 (מתקדם)",
+     "title": "שאלה 28 — זוג דרלינגטון (Darlington Pair) בממתח מחלק מתח — נקודות עבודה והעמסת אות קטן",
+     "badge": "מתקדם",
+     "statement": "במעגל זוג דרלינגטון NPN המוזן מ-V_CC = 20 V מחוברים נגדי מחלק מתח גדולים R_1 = 1.78 MΩ, R_2 = 2.27 MΩ ונגד אמיטר R_E2 = 2.5 kΩ. נתוני הטרנזיסטורים: β_1 = 150, β_2 = 300, V_BE1 = V_BE2 = 0.7 V, V_T = 26 mV. א. חשב את הגבר הזרם הכולל β_tot של הזוג, ואת מתחי ונגד תבנין (V_TH, R_TH). ב. חשב את נקודות העבודה של שני הטרנזיסטורים (I_B1, I_C1, I_C2, I_E2, V_CE2, V_CE1). ג. מחברים לעוקב האמיטר עומס R_L = 2.5 kΩ בצימוד קיבולי. חשב את התנגדות הכניסה הכוללת R_in ואת הגבר המתח A_v (עם V_T = 26 mV).",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 430 245\" style=\"width:100%;max-width:430px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"422\" height=\"237\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"215.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">זוג דרלינגטון (Darlington Pair) בממתח מחלק מתח</text><line x1=\"238\" y1=\"48\" x2=\"262\" y2=\"48\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"250\" y=\"42\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">+20V</text><line x1=\"105\" y1=\"48\" x2=\"305\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"212\" cy=\"48\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"305\" cy=\"48\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"105\" y1=\"48\" x2=\"105\" y2=\"66.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"105\" y1=\"98.0\" x2=\"105\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"98\" y=\"66.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"94\" y=\"86.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R₁=1.78MΩ</text><circle cx=\"105\" cy=\"116\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"105\" y1=\"116\" x2=\"105\" y2=\"145.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"105\" y1=\"177.0\" x2=\"105\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"98\" y=\"145.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"94\" y=\"165.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R₂=2.27MΩ</text><line x1=\"105\" y1=\"206\" x2=\"105\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"95\" y1=\"214\" x2=\"115\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"99\" y1=\"219\" x2=\"111\" y2=\"219\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"102.5\" y1=\"224\" x2=\"107.5\" y2=\"224\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"105\" y1=\"116\" x2=\"176\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"200\" cy=\"116\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"176\" y1=\"116\" x2=\"193\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"193\" y1=\"103\" x2=\"193\" y2=\"129\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"193\" y1=\"109\" x2=\"212\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"212\" y1=\"98\" x2=\"212\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"193\" y1=\"123\" x2=\"212\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"212\" y1=\"134\" x2=\"212\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"210,133 201,132 204,126\" fill=\"#1f1630\"/><text x=\"174\" y=\"98\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"174\" y=\"110\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#5c4f73\">β₁=150</text><line x1=\"212\" y1=\"48\" x2=\"212\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"212\" y1=\"140\" x2=\"269\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"293\" cy=\"140\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"269\" y1=\"140\" x2=\"286\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"286\" y1=\"127\" x2=\"286\" y2=\"153\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"286\" y1=\"133\" x2=\"305\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"305\" y1=\"122\" x2=\"305\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"286\" y1=\"147\" x2=\"305\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"305\" y1=\"158\" x2=\"305\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"303,157 294,156 297,150\" fill=\"#1f1630\"/><text x=\"319\" y=\"138\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₂</text><text x=\"319\" y=\"152\" font-size=\"9.4\" fill=\"#5c4f73\">β₂=300</text><line x1=\"305\" y1=\"48\" x2=\"305\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"305\" cy=\"164\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"305\" y1=\"164\" x2=\"305\" y2=\"169.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"305\" y1=\"201.0\" x2=\"305\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"298\" y=\"169.0\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"294\" y=\"189.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E2=2.5kΩ</text><line x1=\"305\" y1=\"206\" x2=\"305\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"295\" y1=\"214\" x2=\"315\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"299\" y1=\"219\" x2=\"311\" y2=\"219\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"302.5\" y1=\"224\" x2=\"307.5\" y2=\"224\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"305\" y1=\"164\" x2=\"372\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"376\" cy=\"164\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"385\" y=\"168\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">V_o</text></svg>",
+       "caption": "איור 1 — זוג דרלינגטון בממתח מחלק מתח."
+      },
+      {
+       "subheading": "סעיף א׳ — הגבר כולל ושקול תבנין"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>β</mi><mi>tot</mi></msub><mo>=</mo><mrow><mo>(</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><msub><mi>β</mi><mn>2</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo><mn>151</mn><mo>×</mo><mn>301</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>45,450</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>=</mo><mn>20</mn><mo>×</mo><mfrac><mn>2.27</mn><mrow><mn>1.78</mn><mo>+</mo><mn>2.27</mn></mrow></mfrac><mo>=</mo><mn>11.21</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>TH</mi></msub><mo>=</mo><mn>1.78</mn><mo>∥</mo><mn>2.27</mn><mo>=</mo><mn>0.9977</mn><mspace width=\"0.25em\"/><mi>MΩ</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — נקודות העבודה של Q₁ ו-Q₂"
+      },
+      {
+       "p": "בחוג הכניסה יש נפילה של שני צמתי B-E (כלומר 1.4 V), וזרם האמיטר I_E2 שווה בקירוב ל-(β_tot+1)·I_B1:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B1</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>−</mo><mn>2</mn><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>R</mi><mi>TH</mi></msub><mo>+</mo><mrow><mo>(</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><msub><mi>β</mi><mn>2</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><msub><mi>R</mi><mi>E2</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>11.21</mn><mo>−</mo><mn>1.4</mn></mrow><mrow><mn>0.9977</mn><mspace width=\"0.25em\"/><mi>MΩ</mi><mo>+</mo><mn>45,451</mn><mo>×</mo><mn>2.5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>85.58</mn><mspace width=\"0.25em\"/><mi>nA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C1</mi></msub><mo>=</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>I</mi><mi>B1</mi></msub><mo>=</mo><mn>12.84</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C2</mi></msub><mo>=</mo><msub><mi>β</mi><mn>2</mn></msub><mrow><mo>(</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><msub><mi>I</mi><mi>B1</mi></msub><mo>=</mo><mn>3.88</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>E2</mi></msub><mo>=</mo><mn>3.89</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE2</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>I</mi><mi>E2</mi></msub><msub><mi>R</mi><mi>E2</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><mn>3.89</mn><mo>×</mo><mn>2.5</mn><mo>=</mo><mn>10.28</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE1</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><mrow><mo>(</mo><msub><mi>V</mi><mi>E2</mi></msub><mo>+</mo><msub><mi>V</mi><mi>BE2</mi></msub><mo>)</mo></mrow><mo>=</mo><msub><mi>V</mi><mi>CE2</mi></msub><mo>−</mo><mn>0.7</mn><mo>=</mo><mn>9.58</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — התנגדות כניסה והגבר אות קטן עם עומס R_L"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>h</mi><mi>ie1</mi></msub><mo>=</mo><mfrac><mrow><mn>150</mn><mo>×</mo><mn>26</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow><mrow><mn>12.84</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>303.8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.7em\"/><msub><mi>h</mi><mi>ie2</mi></msub><mo>=</mo><mfrac><mrow><mn>300</mn><mo>×</mo><mn>26</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow><mrow><mn>3.88</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>2.01</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>E,ac</mi></msub><mo>=</mo><msub><mi>R</mi><mi>E2</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>2.5</mn><mo>∥</mo><mn>2.5</mn><mo>=</mo><mn>1.25</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>in,b</mi></msub><mo>=</mo><msub><mi>h</mi><mi>ie1</mi></msub><mo>+</mo><mn>151</mn><mrow><mo>[</mo><msub><mi>h</mi><mi>ie2</mi></msub><mo>+</mo><mn>301</mn><mo>·</mo><msub><mi>R</mi><mi>E,ac</mi></msub><mo>]</mo></mrow><mo>=</mo><mn>57.42</mn><mspace width=\"0.25em\"/><mi>MΩ</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>R</mi><mi>in</mi></msub><mo>=</mo><msub><mi>R</mi><mi>TH</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>in,b</mi></msub><mo>=</mo><mn>980.6</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>v</mi></msub><mo>=</mo><mfrac><mrow><mrow><mo>(</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><msub><mi>β</mi><mn>2</mn></msub><mo>+</mo><mn>1</mn><mo>)</mo></mrow><msub><mi>R</mi><mi>E,ac</mi></msub></mrow><msub><mi>R</mi><mi>in,b</mi></msub></mfrac><mo>=</mo><mn>0.9894</mn></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 450 145\" style=\"width:100%;max-width:450px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"442\" height=\"137\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"225.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">זרמים ומתחי עבודה בזוג הדרלינגטון</text><rect x=\"20\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"83\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">β_tot ≈ β₁·β₂</text><text x=\"83\" y=\"84\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">45,450</text><line x1=\"148\" y1=\"71\" x2=\"160\" y2=\"71\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"162\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"225\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">Q₁: I_C1, V_CE1</text><text x=\"225\" y=\"84\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">12.84 μA, 9.58 V</text><line x1=\"290\" y1=\"71\" x2=\"302\" y2=\"71\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"304\" y=\"42\" width=\"126\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"367\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">Q₂: I_C2, V_CE2</text><text x=\"367\" y=\"84\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">3.88 mA, 10.28 V</text><text x=\"225\" y=\"124\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#1565c0\">R_in = 980.6 kΩ (מוגבל ע״י R_TH)  |  A_v = 0.9894</text></svg>",
+       "caption": "איור 2 — סיכום נקודות העבודה וביצועי האות הקטן בזוג דרלינגטון."
+      },
+      {
+       "verify": {
+        "title": "בדיקת הקשר V_CE1 = V_CE2 − 0.7 V",
+        "text": "הקולקטורים של Q₁ ו-Q₂ מחוברים יחד ל-V_CC, ובסיס Q₂ מחובר לאמיטר Q₁:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE2</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE1</mi></msub><mo>=</mo><mn>10.28</mn><mo>−</mo><mn>9.58</mn><mo>=</mo><mn>0.70</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><msub><mi>V</mi><mi>BE2</mi></msub><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">β_tot = 45,450 , V_TH = 11.21 V , R_TH = 0.9977 MΩ</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">I_C1 = 12.84 μA , I_C2 = 3.88 mA , V_CE1 = 9.58 V , V_CE2 = 10.28 V</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">R_in = 980.6 kΩ , A_v = 0.9894</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "בזוג דרלינגטון יש צורך בשני מתחי V_BE (כ-1.4 V) לפתיחת הזוג, ומתקיים תמיד V_CE1 = V_CE2 − V_BE2.",
+         "ב-AC, התנגדות הבסיס R_in,b מגיעה לעשרות מגה-אוהם, ולכן הגורם המגביל את התנגדות הכניסה בפועל הוא נגדי הממתח (R_TH)."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q29",
+     "label": "שאלה 29 (מתקדם)",
+     "title": "שאלה 29 — מגבר דו-דרגתי CC + CE בצימוד קיבולי — ניתוח DC מלא והגברים (A_vi, A_vs, A_I)",
+     "badge": "מתקדם",
+     "statement": "במגבר דו-דרגתי המורכב מעוקב אמיטר (Q_1 בתצורת CC) המצומד קיבולית למגבר אמיטר משותף (Q_2 בתצורת CE עקוף), נתונים: V_CC = 20 V, R_s = 50 Ω, R_11 = R_21 = 120 kΩ, R_12 = R_22 = 60 kΩ, R_E1 = R_E2 = 1 kΩ, R_C2 = 1 kΩ, R_L = 10 kΩ. נתוני הטרנזיסטורים: β = h_fe = 100, V_BE = 0.7 V, V_T = 26 mV. א. חשב את נקודות העבודה של שני הטרנזיסטורים (I_C1, I_C2, V_CE1, V_CE2) ואת h_ie. ב. חשב את התנגדות המבוא של הדרגה השנייה R_i2, את התנגדות המבוא הכוללת R_i, ואת התנגדויות המוצא R_o ו-R_o'. ג. חשב את הגבר המתח הפנימי A_vi = v_o / v_i, הגבר המתח מהמקור A_vs = v_o / v_s, והגבר הזרם A_I = i_o / i_s.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 520 235\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"512\" height=\"227\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"260.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מגבר דו-דרגתי CC + CE בצימוד קיבולי (Q₁ עוקב אמיטר, Q₂ אמיטר משותף)</text><circle cx=\"28\" cy=\"118\" r=\"12\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"28\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">~</text><text x=\"28\" y=\"101\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">v_s</text><line x1=\"28\" y1=\"130\" x2=\"28\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"28\" y1=\"195\" x2=\"28\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"18\" y1=\"203\" x2=\"38\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"22\" y1=\"208\" x2=\"34\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"25.5\" y1=\"213\" x2=\"30.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"118\" x2=\"49.0\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"75.0\" y1=\"118\" x2=\"84\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"49.0\" y=\"111\" width=\"26\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"62.0\" y=\"107\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_s=50Ω</text><line x1=\"84\" y1=\"118\" x2=\"98.5\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"105.5\" y1=\"118\" x2=\"120\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"98.5\" y1=\"109\" x2=\"98.5\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"105.5\" y1=\"109\" x2=\"105.5\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"102.0\" y=\"106\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₁</text><line x1=\"268\" y1=\"38\" x2=\"292\" y2=\"38\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">V_CC = +20V</text><line x1=\"120\" y1=\"38\" x2=\"396\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"120\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"202\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"298\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"396\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"120\" y1=\"38\" x2=\"120\" y2=\"64.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"120\" y1=\"92.0\" x2=\"120\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"113\" y=\"64.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"109\" y=\"82.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">120k</text><circle cx=\"120\" cy=\"118\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"120\" y1=\"118\" x2=\"120\" y2=\"142.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"120\" y1=\"170.5\" x2=\"120\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"113\" y=\"142.5\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"109\" y=\"160.5\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">60k</text><line x1=\"120\" y1=\"195\" x2=\"120\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"110\" y1=\"203\" x2=\"130\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"114\" y1=\"208\" x2=\"126\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"117.5\" y1=\"213\" x2=\"122.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"120\" y1=\"118\" x2=\"166\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"202\" y1=\"38\" x2=\"202\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"190\" cy=\"118\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"166\" y1=\"118\" x2=\"183\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"183\" y1=\"105\" x2=\"183\" y2=\"131\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"183\" y1=\"111\" x2=\"202\" y2=\"100\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"202\" y1=\"100\" x2=\"202\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"183\" y1=\"125\" x2=\"202\" y2=\"136\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"202\" y1=\"136\" x2=\"202\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"200,135 191,134 194,128\" fill=\"#1f1630\"/><text x=\"216\" y=\"116\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"216\" y=\"130\" font-size=\"9.4\" fill=\"#5c4f73\">CC</text><circle cx=\"202\" cy=\"142\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"202\" y1=\"142\" x2=\"202\" y2=\"155.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"202\" y1=\"181.5\" x2=\"202\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"195\" y=\"155.5\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"191\" y=\"172.5\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E1=1k</text><line x1=\"202\" y1=\"195\" x2=\"202\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"192\" y1=\"203\" x2=\"212\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"196\" y1=\"208\" x2=\"208\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"199.5\" y1=\"213\" x2=\"204.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"202\" y1=\"142\" x2=\"232\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"232\" y1=\"142\" x2=\"232\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"232\" y1=\"118\" x2=\"261.5\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"268.5\" y1=\"118\" x2=\"298\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"261.5\" y1=\"109\" x2=\"261.5\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"268.5\" y1=\"109\" x2=\"268.5\" y2=\"127\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"265.0\" y=\"106\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₂</text><line x1=\"298\" y1=\"38\" x2=\"298\" y2=\"64.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"298\" y1=\"92.0\" x2=\"298\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"291\" y=\"64.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"287\" y=\"82.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">120k</text><circle cx=\"298\" cy=\"118\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"298\" y1=\"118\" x2=\"298\" y2=\"142.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"298\" y1=\"170.5\" x2=\"298\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"291\" y=\"142.5\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"287\" y=\"160.5\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">60k</text><line x1=\"298\" y1=\"195\" x2=\"298\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"288\" y1=\"203\" x2=\"308\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"292\" y1=\"208\" x2=\"304\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"295.5\" y1=\"213\" x2=\"300.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"298\" y1=\"118\" x2=\"360\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"396\" y1=\"38\" x2=\"396\" y2=\"52.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"396\" y1=\"80.0\" x2=\"396\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"389\" y=\"52.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"385\" y=\"70.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C2=1k</text><circle cx=\"396\" cy=\"94\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"384\" cy=\"118\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"360\" y1=\"118\" x2=\"377\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"377\" y1=\"105\" x2=\"377\" y2=\"131\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"377\" y1=\"111\" x2=\"396\" y2=\"100\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"396\" y1=\"100\" x2=\"396\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"377\" y1=\"125\" x2=\"396\" y2=\"136\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"396\" y1=\"136\" x2=\"396\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"394,135 385,134 388,128\" fill=\"#1f1630\"/><text x=\"410\" y=\"116\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₂</text><text x=\"410\" y=\"130\" font-size=\"9.4\" fill=\"#5c4f73\">CE</text><circle cx=\"396\" cy=\"142\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"396\" y1=\"142\" x2=\"396\" y2=\"155.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"396\" y1=\"181.5\" x2=\"396\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"389\" y=\"155.5\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"385\" y=\"172.5\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E2=1k</text><line x1=\"396\" y1=\"195\" x2=\"396\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"386\" y1=\"203\" x2=\"406\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"390\" y1=\"208\" x2=\"402\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"393.5\" y1=\"213\" x2=\"398.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"396\" y1=\"142\" x2=\"434\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"434\" y1=\"142\" x2=\"434\" y2=\"165.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"434\" y1=\"172.0\" x2=\"434\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"425\" y1=\"165.0\" x2=\"443\" y2=\"165.0\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"425\" y1=\"172.0\" x2=\"443\" y2=\"172.0\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"446\" y=\"172.5\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C_E</text><line x1=\"434\" y1=\"195\" x2=\"434\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"424\" y1=\"203\" x2=\"444\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"428\" y1=\"208\" x2=\"440\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"431.5\" y1=\"213\" x2=\"436.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"396\" y1=\"94\" x2=\"432.5\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"439.5\" y1=\"94\" x2=\"476\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"432.5\" y1=\"85\" x2=\"432.5\" y2=\"103\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"439.5\" y1=\"85\" x2=\"439.5\" y2=\"103\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"436.0\" y=\"82\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₃</text><circle cx=\"476\" cy=\"94\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"476\" y1=\"94\" x2=\"476\" y2=\"130.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"476\" y1=\"158.5\" x2=\"476\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"469\" y=\"130.5\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"487\" y=\"148.5\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_L=10k</text><line x1=\"476\" y1=\"195\" x2=\"476\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"466\" y1=\"203\" x2=\"486\" y2=\"203\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"470\" y1=\"208\" x2=\"482\" y2=\"208\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"473.5\" y1=\"213\" x2=\"478.5\" y2=\"213\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"476\" y1=\"94\" x2=\"504\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"504\" y=\"84\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">v_o</text></svg>",
+       "caption": "איור 1 — מגבר דו-דרגתי CC + CE בצימוד קיבולי."
+      },
+      {
+       "subheading": "סעיף א׳ — נקודות עבודה DC ופרמטר h_ie"
+      },
+      {
+       "p": "לשתי הדרגות רשת מחלק מתח זהה ונגד אמיטר זהה של 1 kΩ, ולכן זרם הקולקטור זהה בשניהם:"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>=</mo><mn>20</mn><mo>×</mo><mfrac><mn>60</mn><mrow><mn>120</mn><mo>+</mo><mn>60</mn></mrow></mfrac><mo>=</mo><mn>6.667</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>B</mi></msub><mo>=</mo><mn>120</mn><mo>∥</mo><mn>60</mn><mo>=</mo><mn>40.0</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>6.667</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>40.0</mn><mo>+</mo><mn>101</mn><mo>×</mo><mn>1.0</mn></mrow></mfrac><mo>=</mo><mn>42.32</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C1</mi></msub><mo>=</mo><msub><mi>I</mi><mi>C2</mi></msub><mo>=</mo><mn>4.23</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE1</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><mn>4.27</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>15.73</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>V</mi><mi>CE2</mi></msub><mo>=</mo><mn>20</mn><mo>−</mo><mn>4.23</mn><mo>×</mo><mn>1</mn><mo>−</mo><mn>4.27</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>11.49</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>h</mi><mi>ie</mi></msub><mo>=</mo><mfrac><mrow><mi>β</mi><mo>·</mo><msub><mi>V</mi><mi>T</mi></msub></mrow><msub><mi>I</mi><mi>C</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn><mo>×</mo><mn>26</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow><mrow><mn>4.23</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>614.4</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — התנגדויות מבוא ומוצא"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>i2</mi></msub><mo>=</mo><msub><mi>R</mi><mi>B2</mi></msub><mo>∥</mo><msub><mi>h</mi><mi>ie</mi></msub><mo>=</mo><mn>40,000</mn><mo>∥</mo><mn>614.4</mn><mo>=</mo><mn>605.1</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>E1,ac</mi></msub><mo>=</mo><msub><mi>R</mi><mi>E1</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>i2</mi></msub><mo>=</mo><mn>1000</mn><mo>∥</mo><mn>605.1</mn><mo>=</mo><mn>377.0</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>i1,b</mi></msub><mo>=</mo><msub><mi>h</mi><mi>ie</mi></msub><mo>+</mo><mn>101</mn><mo>·</mo><msub><mi>R</mi><mi>E1,ac</mi></msub><mo>=</mo><mn>38.69</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><mn>40</mn><mo>∥</mo><mn>38.69</mn><mo>=</mo><mn>19.67</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>o</mi></msub><mo>=</mo><msub><mi>R</mi><mi>C2</mi></msub><mo>=</mo><mn>1.00</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.7em\"/><msubsup><mi>R</mi><mi>o</mi><mo>′</mo></msubsup><mo>=</mo><msub><mi>R</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>1.0</mn><mo>∥</mo><mn>10.0</mn><mo>=</mo><mn>909.1</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — הגברי מתח (A_vi, A_vs) והגבר זרם (A_I)"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>v1</mi></msub><mo>=</mo><mfrac><mrow><mn>101</mn><mo>·</mo><msub><mi>R</mi><mi>E1,ac</mi></msub></mrow><msub><mi>R</mi><mi>i1,b</mi></msub></mfrac><mo>=</mo><mn>0.9841</mn><mspace width=\"0.7em\"/><msub><mi>A</mi><mi>v2</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mn>100</mn><mo>·</mo><mrow><mo>(</mo><msub><mi>R</mi><mi>C2</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>)</mo></mrow></mrow><msub><mi>h</mi><mi>ie</mi></msub></mfrac><mo>=</mo><mn>-147.96</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>vi</mi></msub><mo>=</mo><msub><mi>A</mi><mi>v1</mi></msub><mo>·</mo><msub><mi>A</mi><mi>v2</mi></msub><mo>=</mo><mn>-145.61</mn><mspace width=\"0.7em\"/><msub><mi>A</mi><mi>vs</mi></msub><mo>=</mo><msub><mi>A</mi><mi>vi</mi></msub><mo>·</mo><mfrac><msub><mi>R</mi><mi>i</mi></msub><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><msub><mi>R</mi><mi>s</mi></msub></mrow></mfrac><mo>=</mo><mn>-145.24</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>I</mi></msub><mo>=</mo><msub><mi>A</mi><mi>vs</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><msub><mi>R</mi><mi>s</mi></msub></mrow><msub><mi>R</mi><mi>L</mi></msub></mfrac><mo>=</mo><mn>-145.24</mn><mo>×</mo><mfrac><mrow><mn>19.717</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow><mrow><mn>10</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>-286.38</mn></mrow></math>"
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 480 155\" style=\"width:100%;max-width:480px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"472\" height=\"147\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"240.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מסלול ההגבר והעכבות בדרגות CC + CE</text><rect x=\"20\" y=\"42\" width=\"136\" height=\"62\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"88\" y=\"61\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#1565c0\">דרגה 1 (CC)</text><text x=\"88\" y=\"78\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1f1630\">R_i = 19.67 kΩ</text><text x=\"88\" y=\"94\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1565c0\">A_v1 = +0.9841</text><line x1=\"158\" y1=\"73\" x2=\"174\" y2=\"73\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"176\" y=\"42\" width=\"136\" height=\"62\" rx=\"8\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"244\" y=\"61\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#14804a\">דרגה 2 (CE)</text><text x=\"244\" y=\"78\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1f1630\">R_i2 = 605 Ω, R_o = 1 kΩ</text><text x=\"244\" y=\"94\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#14804a\">A_v2 = -147.96</text><line x1=\"314\" y1=\"73\" x2=\"330\" y2=\"73\" stroke=\"#5c4f73\" stroke-width=\"1.8\"/><rect x=\"332\" y=\"42\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"396\" y=\"61\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#c62828\">ביצועים כוללים</text><text x=\"396\" y=\"78\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1f1630\">A_vs = -145.24</text><text x=\"396\" y=\"94\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#c62828\">A_I = -286.4</text><text x=\"240\" y=\"132\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">R_o' = R_o ∥ R_L = 909.1 Ω  |  V_CE1 = 15.73 V, V_CE2 = 11.49 V</text></svg>",
+       "caption": "איור 2 — פילוח ההגבר והעכבות בדרגות CC + CE."
+      },
+      {
+       "verify": {
+        "title": "בדיקת יעילות החוצץ בכניסה",
+        "text": "בזכות דרגת ה-CC בכניסה, R_i = 19.67 kΩ (לעומת 605 Ω אילו חובר CE ישירות) ולכן הפסד המקור זניח:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><msub><mi>R</mi><mi>i</mi></msub><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><msub><mi>R</mi><mi>s</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mn>19.67</mn><mn>19.72</mn></mfrac><mo>=</mo><mn>0.9975</mn><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">I_C1 = I_C2 = 4.23 mA , V_CE1 = 15.73 V , V_CE2 = 11.49 V , h_ie = 614.4 Ω</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">R_i2 = 605.1 Ω , R_i = 19.67 kΩ , R_o = 1 kΩ , R_o' = 909.1 Ω</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">A_vi = -145.61 , A_vs = -145.24 , A_I = -286.38</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר דרגת CC מקדימה דרגת CE, תפקידה הוא להגדיל מאוד את התנגדות המבוא R_i כדי למנוע הפסדי אות על R_s.",
+         "בדרגת CC, אל תשכח לכלול את R_i2 של הדרגה הבאה במקביל ל-R_E1 בעת חישוב R_i1 ו-A_v1!"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "an02-q30",
+     "label": "שאלה 30 (מתקדם)",
+     "title": "שאלה 30 — מגבר דו-דרגתי CE + CC עם התנגדות מוצא h_oe ומפסק עוקף SW",
+     "badge": "מתקדם",
+     "statement": "במגבר דו-דרגתי המורכב מדרגת CE (Q_1) ומדרגת CC (Q_2) נתונים: V_CC = 18 V, R_s = 50 Ω, R_1 = R_3 = 120 kΩ, R_2 = R_4 = 47 kΩ, R_C = 2.7 kΩ, R_E1 = 1 kΩ (עם מפסק SW וקבל עוקף), R_E2 = 1 kΩ, R_L = 1 kΩ. נתוני הטרנזיסטורים: β = h_fe = 100, V_BE = 0.7 V, h_oe = 20 μS (כלומר r_o = 50 kΩ), V_T = 26 mV. א. חשב את נקודות העבודה של Q_1 ו-Q_2 (I_C1, I_C2, V_CE1, V_CE2) ואת h_ie. ב. בהנחה שהמפסק SW סגור, חשב את התנגדות המבוא R_i, התנגדויות המוצא R_o ו-R_o', והגברי A_vi, A_vs ו-A_I. ג. פותחים את המפסק SW. קבע (ללא חישובים מלאים) עבור כל גודל: A_vs, A_I, R_i, R_o — האם הוא עולה, יורד או לא משתנה, והסבר בקצרה.",
+     "blocks": [
+      {
+       "svg": "<svg viewBox=\"0 0 525 240\" style=\"width:100%;max-width:525px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"517\" height=\"232\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"262.5\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">מגבר דו-דרגתי CE + CC עם מפסק עוקף SW (h_oe = 20 μS)</text><circle cx=\"28\" cy=\"116\" r=\"12\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"28\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">~</text><text x=\"28\" y=\"99\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">v_s</text><line x1=\"28\" y1=\"128\" x2=\"28\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"28\" y1=\"198\" x2=\"28\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"18\" y1=\"206\" x2=\"38\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"22\" y1=\"211\" x2=\"34\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"25.5\" y1=\"216\" x2=\"30.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"116\" x2=\"49.0\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"75.0\" y1=\"116\" x2=\"84\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"49.0\" y=\"109\" width=\"26\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"62.0\" y=\"105\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_s=50Ω</text><line x1=\"84\" y1=\"116\" x2=\"97.5\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"104.5\" y1=\"116\" x2=\"118\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"97.5\" y1=\"107\" x2=\"97.5\" y2=\"125\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"104.5\" y1=\"107\" x2=\"104.5\" y2=\"125\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"101.0\" y=\"104\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₁</text><line x1=\"268\" y1=\"38\" x2=\"292\" y2=\"38\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"800\" fill=\"#1565c0\">V_CC = +18V</text><line x1=\"118\" y1=\"38\" x2=\"396\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"118\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"200\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"312\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"396\" cy=\"38\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"118\" y1=\"38\" x2=\"118\" y2=\"63.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"118\" y1=\"91.0\" x2=\"118\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"111\" y=\"63.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"107\" y=\"81.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">120k</text><circle cx=\"118\" cy=\"116\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"118\" y1=\"116\" x2=\"118\" y2=\"143.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"118\" y1=\"171.0\" x2=\"118\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"111\" y=\"143.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"107\" y=\"161.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">47k</text><line x1=\"118\" y1=\"198\" x2=\"118\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"108\" y1=\"206\" x2=\"128\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"112\" y1=\"211\" x2=\"124\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"115.5\" y1=\"216\" x2=\"120.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"118\" y1=\"116\" x2=\"164\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"38\" x2=\"200\" y2=\"52.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"78.0\" x2=\"200\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"193\" y=\"52.0\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"189\" y=\"69.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_C=2.7k</text><circle cx=\"200\" cy=\"92\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"188\" cy=\"116\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"164\" y1=\"116\" x2=\"181\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"181\" y1=\"103\" x2=\"181\" y2=\"129\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"181\" y1=\"109\" x2=\"200\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"200\" y1=\"98\" x2=\"200\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"181\" y1=\"123\" x2=\"200\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"200\" y1=\"134\" x2=\"200\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"198,133 189,132 192,126\" fill=\"#1f1630\"/><text x=\"214\" y=\"114\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₁</text><text x=\"214\" y=\"128\" font-size=\"9.4\" fill=\"#5c4f73\">CE</text><circle cx=\"200\" cy=\"140\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"156.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"182.0\" x2=\"200\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"193\" y=\"156.0\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"189\" y=\"173.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E1=1k</text><line x1=\"200\" y1=\"198\" x2=\"200\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"190\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"194\" y1=\"211\" x2=\"206\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"197.5\" y1=\"216\" x2=\"202.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"200\" y1=\"140\" x2=\"224\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"224\" y1=\"140\" x2=\"248\" y2=\"134\" stroke=\"#c62828\" stroke-width=\"2.2\"/><text x=\"236\" y=\"130\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"800\" fill=\"#c62828\">SW</text><line x1=\"248\" y1=\"140\" x2=\"258\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"258\" y1=\"140\" x2=\"258\" y2=\"165.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"258\" y1=\"172.5\" x2=\"258\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"249\" y1=\"165.5\" x2=\"267\" y2=\"165.5\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"249\" y1=\"172.5\" x2=\"267\" y2=\"172.5\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"270\" y=\"173.0\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C_E</text><line x1=\"258\" y1=\"198\" x2=\"258\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"248\" y1=\"206\" x2=\"268\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"252\" y1=\"211\" x2=\"264\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"255.5\" y1=\"216\" x2=\"260.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"200\" y1=\"92\" x2=\"232\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"232\" y1=\"92\" x2=\"257.5\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"264.5\" y1=\"92\" x2=\"290\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"257.5\" y1=\"83\" x2=\"257.5\" y2=\"101\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"264.5\" y1=\"83\" x2=\"264.5\" y2=\"101\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"261.0\" y=\"80\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₂</text><line x1=\"290\" y1=\"92\" x2=\"290\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"290\" y1=\"116\" x2=\"360\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"312\" y1=\"38\" x2=\"312\" y2=\"63.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"312\" y1=\"91.0\" x2=\"312\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"305\" y=\"63.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"301\" y=\"81.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">120k</text><circle cx=\"312\" cy=\"116\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"312\" y1=\"116\" x2=\"312\" y2=\"143.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"312\" y1=\"171.0\" x2=\"312\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"305\" y=\"143.0\" width=\"14\" height=\"28\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"301\" y=\"161.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">47k</text><line x1=\"312\" y1=\"198\" x2=\"312\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"302\" y1=\"206\" x2=\"322\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"306\" y1=\"211\" x2=\"318\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"309.5\" y1=\"216\" x2=\"314.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"396\" y1=\"38\" x2=\"396\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"384\" cy=\"116\" r=\"22\" fill=\"#f7f3fc\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"360\" y1=\"116\" x2=\"377\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"377\" y1=\"103\" x2=\"377\" y2=\"129\" stroke=\"#1f1630\" stroke-width=\"3.2\"/><line x1=\"377\" y1=\"109\" x2=\"396\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"396\" y1=\"98\" x2=\"396\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"377\" y1=\"123\" x2=\"396\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"396\" y1=\"134\" x2=\"396\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"394,133 385,132 388,126\" fill=\"#1f1630\"/><text x=\"410\" y=\"114\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1f1630\">Q₂</text><text x=\"410\" y=\"128\" font-size=\"9.4\" fill=\"#5c4f73\">CC</text><circle cx=\"396\" cy=\"140\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"396\" y1=\"140\" x2=\"396\" y2=\"156.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"396\" y1=\"182.0\" x2=\"396\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"389\" y=\"156.0\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"385\" y=\"173.0\" text-anchor=\"end\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_E2=1k</text><line x1=\"396\" y1=\"198\" x2=\"396\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"386\" y1=\"206\" x2=\"406\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"390\" y1=\"211\" x2=\"402\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"393.5\" y1=\"216\" x2=\"398.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"396\" y1=\"140\" x2=\"432.5\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"439.5\" y1=\"140\" x2=\"476\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"432.5\" y1=\"131\" x2=\"432.5\" y2=\"149\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"439.5\" y1=\"131\" x2=\"439.5\" y2=\"149\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><text x=\"436.0\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#5c4f73\">C₃</text><circle cx=\"476\" cy=\"140\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"476\" y1=\"140\" x2=\"476\" y2=\"156.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"476\" y1=\"182.0\" x2=\"476\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"469\" y=\"156.0\" width=\"14\" height=\"26\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"487\" y=\"173.0\" text-anchor=\"start\" font-size=\"10.0\" font-weight=\"700\" fill=\"#1f1630\">R_L=1k</text><line x1=\"476\" y1=\"198\" x2=\"476\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"466\" y1=\"206\" x2=\"486\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"470\" y1=\"211\" x2=\"482\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"473.5\" y1=\"216\" x2=\"478.5\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"476\" y1=\"140\" x2=\"506\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"506\" y=\"130\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">v_o</text></svg>",
+       "caption": "איור 1 — מגבר דו-דרגתי CE + CC עם מפסק עוקף SW."
+      },
+      {
+       "subheading": "סעיף א׳ — נקודות עבודה DC ופרמטר h_ie"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>TH</mi></msub><mo>=</mo><mn>18</mn><mo>×</mo><mfrac><mn>47</mn><mrow><mn>120</mn><mo>+</mo><mn>47</mn></mrow></mfrac><mo>=</mo><mn>5.066</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>B</mi></msub><mo>=</mo><mn>120</mn><mo>∥</mo><mn>47</mn><mo>=</mo><mn>33.77</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>5.066</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>33.77</mn><mo>+</mo><mn>101</mn><mo>×</mo><mn>1.0</mn></mrow></mfrac><mo>=</mo><mn>32.39</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.7em\"/><mo>⇒</mo><mspace width=\"0.7em\"/><msub><mi>I</mi><mi>C1</mi></msub><mo>=</mo><msub><mi>I</mi><mi>C2</mi></msub><mo>=</mo><mn>3.239</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE1</mi></msub><mo>=</mo><mn>18</mn><mo>−</mo><mn>3.239</mn><mo>×</mo><mn>2.7</mn><mo>−</mo><mn>3.272</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>5.982</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.7em\"/><msub><mi>V</mi><mi>CE2</mi></msub><mo>=</mo><mn>18</mn><mo>−</mo><mn>3.272</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>14.728</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>h</mi><mi>ie</mi></msub><mo>=</mo><mfrac><mrow><mn>100</mn><mo>×</mo><mn>26</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow><mrow><mn>3.239</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>802.6</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.7em\"/><msub><mi>r</mi><mi>o</mi></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>h</mi><mi>oe</mi></msub></mfrac><mo>=</mo><mn>50</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ב׳ — ניתוח AC במצב SW סגור (כולל r_o = 50 kΩ)"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>E2,ac</mi></msub><mo>=</mo><msub><mi>r</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>E2</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>50</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>∥</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>∥</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>495.0</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>i2</mi></msub><mo>=</mo><msub><mi>R</mi><mi>B</mi></msub><mo>∥</mo><mrow><mo>(</mo><msub><mi>h</mi><mi>ie</mi></msub><mo>+</mo><mn>101</mn><mo>·</mo><msub><mi>R</mi><mi>E2,ac</mi></msub><mo>)</mo></mrow><mo>=</mo><mn>33.77</mn><mo>∥</mo><mn>50.80</mn><mo>=</mo><mn>20.29</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>v1</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mn>100</mn><mo>·</mo><mrow><mo>(</mo><msub><mi>r</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>C</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>i2</mi></msub><mo>)</mo></mrow></mrow><msub><mi>h</mi><mi>ie</mi></msub></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>100</mn><mo>×</mo><mn>2.274</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow><mrow><mn>802.6</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></mfrac><mo>=</mo><mn>-283.4</mn><mspace width=\"0.7em\"/><msub><mi>A</mi><mi>v2</mi></msub><mo>=</mo><mn>0.9842</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>vi</mi></msub><mo>=</mo><mn>-278.9</mn><mspace width=\"0.7em\"/><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><msub><mi>R</mi><mi>B</mi></msub><mo>∥</mo><msub><mi>h</mi><mi>ie</mi></msub><mo>=</mo><mn>784.0</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.7em\"/><msub><mi>A</mi><mi>vs</mi></msub><mo>=</mo><mn>-278.9</mn><mo>×</mo><mfrac><mn>784.0</mn><mrow><mn>784.0</mn><mo>+</mo><mn>50</mn></mrow></mfrac><mo>=</mo><mn>-262.2</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>A</mi><mi>I</mi></msub><mo>=</mo><msub><mi>A</mi><mi>vs</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><msub><mi>R</mi><mi>s</mi></msub></mrow><msub><mi>R</mi><mi>L</mi></msub></mfrac><mo>=</mo><mn>-218.7</mn></mrow></math>"
+      },
+      {
+       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>o</mi></msub><mo>=</mo><msub><mi>r</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>E2</mi></msub><mo>∥</mo><mfrac><mrow><msub><mi>h</mi><mi>ie</mi></msub><mo>+</mo><mrow><mo>(</mo><msub><mi>r</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>C</mi></msub><mo>)</mo></mrow></mrow><mn>101</mn></mfrac><mo>=</mo><mn>32.22</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.7em\"/><msubsup><mi>R</mi><mi>o</mi><mo>′</mo></msubsup><mo>=</mo><msub><mi>R</mi><mi>o</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><mn>31.21</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+      },
+      {
+       "subheading": "סעיף ג׳ — השפעת פתיחת המפסק SW (משוב שלילי ב-R_E1)"
+      },
+      {
+       "p": "פתיחת המפסק SW מבטלת את קבל העוקף של Q_1 ומחזירה את R_E1 = 1 kΩ למעגל ה-AC כמשוב שלילי טורי-טורי:"
+      },
+      {
+       "p": "• |A_vs| (הגבר מתח מהמקור) — יורד משמעותית (כי הגבר דרגה 1 יורד פי כמה עשרות, למרות שהעלייה ב-R_i מקטינה את הנחתת המבוא)."
+      },
+      {
+       "p": "• |A_I| (הגבר זרם) — יורד (כתוצאה ישירה מהירידה החדה בהגבר דרגה 1 ועליית העכבה R_i המקטינה את i_s)."
+      },
+      {
+       "p": "• R_i (התנגדות מבוא) — עולה מאוד (מכ-784 Ω לכיוון R_B ≈ 25.3 kΩ, כי משתקף (β+1)·R_E1 לבסיס Q_1)."
+      },
+      {
+       "p": "• R_o (התנגדות מוצא) — כמעט לא משתנה (נקבעת בעיקר ע״י דרגת ה-CC השנייה, שכן התנגדות המוצא מהקולקטור של Q_1 גבוהה יותר בכ-r_o עם R_E1, והשפעתה בדרגת Q_2 קטנה מ-3 Ω)."
+      },
+      {
+       "svg": "<svg viewBox=\"0 0 470 155\" style=\"width:100%;max-width:470px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"462\" height=\"147\" rx=\"10\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"235.0\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1f1630\">השוואה: מצב SW סגור (אמיטר עקוף) מול פתיחת SW</text><rect x=\"20\" y=\"40\" width=\"205\" height=\"96\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"122.5\" y=\"59\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#1565c0\">SW סגור (R_E1 עקוף)</text><text x=\"122.5\" y=\"78\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"#1f1630\">A_vi = -278.9 , A_vs = -262.2</text><text x=\"122.5\" y=\"96\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"#1f1630\">A_I = -218.7 , R_i = 784 Ω</text><text x=\"122.5\" y=\"114\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#1565c0\">R_o = 32.2 Ω , R_o' = 31.2 Ω</text><rect x=\"245\" y=\"40\" width=\"205\" height=\"96\" rx=\"8\" fill=\"#fff8f0\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"347.5\" y=\"59\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"800\" fill=\"#c62828\">פתיחת SW (משוב R_E1)</text><text x=\"347.5\" y=\"78\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#c62828\">הגבר מתח (|A_vs|) ↓ יורד</text><text x=\"347.5\" y=\"96\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#c62828\">הגבר זרם (|A_I|) ↓ יורד</text><text x=\"347.5\" y=\"114\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"700\" fill=\"#14804a\">R_i ↑ עולה  |  R_o — לא משתנה</text></svg>",
+       "caption": "איור 2 — סיכום ביצועי המגבר והשפעת פתיחת המפסק SW."
+      },
+      {
+       "verify": {
+        "title": "בדיקת עכבת המוצא של עוקב האמיטר",
+        "text": "תרומת דרגה 1 לעכבת המוצא של Q₂ מחולקת ב-(β+1) = 101:",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>802.6</mn><mo>+</mo><mn>2562</mn></mrow><mn>101</mn></mfrac><mo>=</mo><mn>33.31</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.5em\"/><mo>⇒</mo><mspace width=\"0.5em\"/><msub><mi>R</mi><mi>o</mi></msub><mo>=</mo><mn>32.22</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+       }
+      },
+      {
+       "summaryTable": {
+        "headers": [
+         "סעיף / גודל",
+         "תשובה סופית"
+        ],
+        "rows": [
+         [
+          "א׳",
+          "<bdi dir=\"ltr\">I_C1 = I_C2 = 3.239 mA , V_CE1 = 5.982 V , V_CE2 = 14.728 V , h_ie = 802.6 Ω</bdi>"
+         ],
+         [
+          "ב׳",
+          "<bdi dir=\"ltr\">A_vi = -278.9 , A_vs = -262.2 , A_I = -218.7 , R_i = 784.0 Ω , R_o = 32.22 Ω , R_o' = 31.21 Ω</bdi>"
+         ],
+         [
+          "ג׳",
+          "<bdi dir=\"ltr\">|A_vs| יורד , |A_I| יורד , R_i עולה , R_o כמעט לא משתנה</bdi>"
+         ]
+        ]
+       }
+      },
+      {
+       "tips": {
+        "title": "טיפים לסטודנט (הנדסאים)",
+        "items": [
+         "כאשר נתון h_oe > 0 (למשל 20 μS), חובה לכלול את r_o = 1/h_oe במקביל לקולקטור-אמיטר בחישוב ההגבר והעכבות.",
+         "פתיחת קבל עוקף (SW) בדרגת CE תמיד מורידה את הגבר המתח ומעלה את התנגדות המבוא, תוך שיפור היציבות והליניאריות."
         ]
        }
       }

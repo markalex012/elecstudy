@@ -1,693 +1,768 @@
 {
- "slug": "analog",
- "title": "אלקטרוניקה תקבילית",
- "subtitle": "אלקטרוניקה תקבילית (סמל 11.9002 · כיתה י״ג · 84 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
- "heroSummary": "קורס אלקטרוניקה תקבילית לפי תכנית הלימודים המעודכנת 11.9002 (כיתה י״ג, 2020): דיודות צומת, טרנזיסטורי BJT, JFET ו-MOSFET, מערכות הגברה עם משוב שלילי, מגברי שרת ומגברי מכשור וספקי כוח מיוצבים — כולל מעבדות 11.9012, בחינות גמר 711001 ופתרונות מלאים.",
- "groupName": "נושאים בסיסיים",
- "meta": [
-  {
-   "label": "כיתה י״ג"
-  },
-  {
-   "label": "סמל 11.9002 · 84 שעות"
-  },
-  {
-   "label": "מעבדה 11.9012"
-  },
-  {
-   "label": "שאלון 711001",
-   "accent": true
-  },
-  {
-   "label": "בגרות תיכון 815381"
-  }
- ],
- "officialDocs": [
-  {
-   "label": "תכנית לימודים — אלקטרוניקה תקבילית (11.9002 · כיתה י״ג, גרסה 1.02, 2020)",
-   "url": "../../materials/analog/docs/TakbilitA_11.9002.pdf",
-   "primary": true
-  },
-  {
-   "label": "תכנית לימודים — מעבדה באלקטרוניקה ספרתית ותקבילית (11.9012 · כיתה י״ג, גרסה 1.02, 2020)",
-   "url": "../../materials/analog/docs/Lab_11.9012.pdf",
-   "primary": true
-  },
-  {
-   "label": "נוסחאון רשמי באלקטרוניקה תקבילית — 711001 (PDF)",
-   "url": "../../materials/analog/docs/formula-sheet-analog-711001.pdf",
-   "primary": true
-  },
-  {
-   "label": "אתר תכניות הלימודים לטכנאים והנדסאים (משרד החינוך)",
-   "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92"
-  }
- ],
- "chapters": [
-  {
-   "number": 1,
-   "title": "דיודת צומת ו-LED",
-   "hours": 8,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10\"/></svg>",
-   "items": [
+  "slug": "analog",
+  "title": "אלקטרוניקה תקבילית",
+  "subtitle": "אלקטרוניקה תקבילית (סמל 11.9002 · כיתה י״ג · 84 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
+  "heroSummary": "קורס אלקטרוניקה תקבילית לפי תכנית הלימודים המעודכנת 11.9002 (כיתה י״ג, 2020): דיודות צומת, טרנזיסטורי BJT, JFET ו-MOSFET, מערכות הגברה עם משוב שלילי, מגברי שרת ומגברי מכשור וספקי כוח מיוצבים — כולל מעבדות 11.9012, בחינות גמר 711001 ופתרונות מלאים.",
+  "groupName": "נושאים בסיסיים",
+  "meta": [
     {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch1"
+      "label": "כיתה י״ג"
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — מבוא למוליכים למחצה",
-     "url": "../../materials/analog/presentations/ch01-semiconductors.pdf"
+      "label": "סמל 11.9002 · 84 שעות"
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — מבוא לדיודות ואופיין",
-     "url": "../../materials/analog/presentations/ch01-diodes-01.pdf"
+      "label": "מעבדה 11.9012"
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — דיודה במתח חילופין ויישומים",
-     "url": "../../materials/analog/presentations/ch01-diodes-02.pdf"
+      "label": "שאלון 711001",
+      "accent": true
     },
     {
-     "kind": "practice",
-     "label": "תרגול דיודה",
-     "url": "../../materials/analog/practice/ch01-practice.pdf"
-    },
-    {
-     "kind": "solution",
-     "label": "פתרון תרגילים — דיודת צומת",
-     "url": "lesson.html?pack=ch01-solutions&id=sol-an-01"
+      "label": "בגרות תיכון 815381"
     }
-   ],
-   "subtopics": [
-    "1.1 תיאור הדיודה כרכיב לא לינארי ומשוואת זרם/מתח של דיודת צומת.",
-    "1.2 אופיין זרם/מתח של דיודת צומת.",
-    "1.3 הכרת הפרמטרים השונים של הדיודה מתוך נתוני יצרן.",
-    "1.4 ניתוח נקודת עבודה בעזרת קו עבודה ואופיין הדיודה במעגל הכולל דיודה ונגד המחוברים למקור מתח.",
-    "1.5 קירוב של דיודה מעשית: דיודה אידיאלית (קצר/נתק), קירוב על פי מקור מתח, קירוב על פי מקור מתח ונגד בטור — וחישובי מתח וזרם במעגלים לפי המודל.",
-    "1.6 דיודה פולטת אור (LED): מאפייני הדיודה וחישוב הזרם דרך הדיודה."
-   ]
-  },
-  {
-   "number": 2,
-   "title": "טרנזיסטור דו-נושאי (BJT)",
-   "hours": 15,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M4 12h5M9 8v8M9 10l6-4v-2M9 14l6 4v2M13 17l2 1-1-2\"/></svg>",
-   "items": [
+  ],
+  "officialDocs": [
     {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch2"
+      "label": "תכנית לימודים — אלקטרוניקה תקבילית (11.9002 · כיתה י״ג, גרסה 1.02, 2020)",
+      "url": "../../materials/analog/docs/TakbilitA_11.9002.pdf",
+      "primary": true
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — טרנזיסטור דו-נושאי (BJT) — מבוא",
-     "url": "../../materials/analog/presentations/ch02-bjt-01.pdf"
+      "label": "תכנית לימודים — מעבדה באלקטרוניקה ספרתית ותקבילית (11.9012 · כיתה י״ג, גרסה 1.02, 2020)",
+      "url": "../../materials/analog/docs/Lab_11.9012.pdf",
+      "primary": true
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — נקודת עבודה בטרנזיסטור BJT",
-     "url": "../../materials/analog/presentations/ch02-bjt-02.pdf"
+      "label": "נוסחאון רשמי באלקטרוניקה תקבילית — 711001 (PDF)",
+      "url": "../../materials/analog/docs/formula-sheet-analog-711001.pdf",
+      "primary": true
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — תרשים תמורה למגברי CE ו-CC",
-     "url": "../../materials/analog/presentations/ch02-bjt-ce-cc.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — קו עבודה DC ו-AC",
-     "url": "../../materials/analog/presentations/ch02-bjt-dc-ac.pdf"
-    },
-    {
-     "kind": "practice",
-     "label": "תרגול טרנזיסטור דו-נושאי (BJT)",
-     "url": "../../materials/analog/practice/ch02-practice.pdf"
-    },
-    {
-     "kind": "solution",
-     "label": "פתרון תרגילים טרנזיסטור דו-נושאי (BJT)",
-     "url": "lesson.html?pack=ch02-solutions&id=sol-an-02"
+      "label": "אתר תכניות הלימודים לטכנאים והנדסאים (משרד החינוך)",
+      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92"
     }
-   ],
-   "subtopics": [
-    "2.1 מבנה בסיסי, עקרון פעולה, פרמטרים ואופיינים של טרנזיסטור BJT מסוג NPN ו-PNP.",
-    "2.2 אופייני המבוא (Ib, Vbe) ואופייני המוצא (Ic, Vce); תחומי הפעולה — פעיל, קטעון ורוויה; חישוב נקודת עבודה DC במעגל עם טרנזיסטור אחד.",
-    "2.3 שרטוט קו עבודה AC ו-DC ומציאת אות המוצא המקסימלי ללא עיוות בהתאם לאופיין וקו העבודה.",
-    "2.4 תרשים תמורה מקורב לאות קטן (hie, hfe) למגבר CE (כולל RE ו/או קבל אמיטר) ולקולט משותף CC; חישוב הגברים Av, Ai והתנגדויות כניסה ויציאה Ri, Ro."
-   ]
-  },
-  {
-   "number": 3,
-   "title": "טרנזיסטור תופעת שדה (JFET ו-MOSFET)",
-   "hours": 15,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15h5V7M11 6v3M11 10.5v3M11 15v3M11 7.5h6V3M11 16.5h6V21M11 12h6v4.5\"/></svg>",
-   "items": [
+  ],
+  "chapters": [
     {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch3"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — טרנזיסטור JFET אפיק N",
-     "url": "../../materials/analog/presentations/ch03-jfet-n.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — טרנזיסטור MOSFET אפיק N",
-     "url": "../../materials/analog/presentations/ch03-mosfet-n.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — חישוב נקודת עבודה ב-FET",
-     "url": "../../materials/analog/presentations/ch03-fet-qpoint.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — ניתוח DC ואות קטן AC ב-FET",
-     "url": "../../materials/analog/presentations/ch03-fet-ac-dc.pdf"
-    },
-    {
-     "kind": "practice",
-     "label": "תרגול טרנזיסטור תוצא שדה (JFET ו-MOSFET)",
-     "url": "../../materials/analog/practice/ch03-practice.pdf"
-    },
-    {
-     "kind": "solution",
-     "label": "פתרון תרגילים טרנזיסטור תוצא שדה (FET)",
-     "url": "lesson.html?pack=ch03-solutions&id=sol-an-03"
-    }
-   ],
-   "subtopics": [
-    "3.1 מבנה ועקרון פעולה של JFET עם אפיק מסוג N (ופי P).",
-    "3.2 אופייני המבוא ID=f(VGS) ואופייני המוצא ID=f(VDS); תחומי פעולה — לינארי (התנגדותי), קטעון ורוויה (אזור פעיל).",
-    "3.3 חישוב נקודת עבודה DC במעגל עם טרנזיסטור אחד ושרטוט קו עבודה AC ו-DC (אות מוצא מקסימלי ללא עיוות).",
-    "3.4 תרשים תמורה מקורב לאות קטן (ללא rd) וחישוב מוליכות ההעברה gm על פי נקודת העבודה.",
-    "3.5 חישוב הגבר המתח והתנגדות הכניסה במעגל CS (כולל RS).",
-    "3.6 טרנזיסטור MOSFET מסוג n-channel: מבנה, עקרון פעולה, אופיינים ותחומי פעולה.",
-    "3.7 חישוב נקודת עבודה DC, תרשים תמורה לאות קטן (ללא rd), gm, הגבר מתח והתנגדות כניסה במעגל CS."
-   ]
-  },
-  {
-   "number": 4,
-   "title": "מערכות הגברה עם משוב שלילי",
-   "hours": 8,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10M16 15l3 4h2\"/></svg>",
-   "items": [
-    {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch4"
-    }
-   ],
-   "feedbackBody": [
-    {
-     "text": "מערכת הגברה עם משוב שלילי: חלק מהאות במוצא מוחזר לכניסה דרך רביע משוב β ומוחסר מהאות המבוא. הגבר חוג פתוח A_OL, מקדם המשוב β, והגבר חוג סגור A_CL = A_OL/(1 + β·A_OL)."
-    },
-    {
-     "svg": "<svg viewBox=\"0 0 4 26\" width=\"100%\" style=\"max-width:4px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#c62828\"/></marker><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"-4\" height=\"18\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"2\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מערכת הגברה עם משוב שלילי</text><circle cx=\"12.9\" cy=\"30.8\" r=\"0.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"12.9\" y=\"30.7\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.2\" font-weight=\"600\" fill=\"#1f1630\">+</text><text x=\"12.9\" y=\"30.9\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.2\" font-weight=\"600\" fill=\"#1f1630\">−</text><circle cx=\"12.5\" cy=\"30.8\" r=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"12.5\" y=\"30.6\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">V_i</text><line x1=\"12.5\" y1=\"30.8\" x2=\"12.7\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"13.1\" y1=\"30.8\" x2=\"13.4\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><rect x=\"13.4\" y=\"30.6\" width=\"1.1\" height=\"0.4\" rx=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"13.9\" y=\"30.7\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">A_OL</text><text x=\"13.9\" y=\"30.9\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">מגבר</text><line x1=\"14.5\" y1=\"30.8\" x2=\"15.1\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><circle cx=\"15.1\" cy=\"30.8\" r=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"15.1\" y=\"30.6\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">V_o</text><line x1=\"15.0\" y1=\"30.8\" x2=\"15.0\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><circle cx=\"15.0\" cy=\"30.8\" r=\"2.0\" fill=\"#1f1630\"/><rect x=\"13.1\" y=\"31.1\" width=\"1.0\" height=\"0.4\" rx=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"13.6\" y=\"31.3\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">β</text><text x=\"13.6\" y=\"31.4\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">רביע משוב</text><line x1=\"15.0\" y1=\"31.3\" x2=\"14.1\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"13.1\" y1=\"31.3\" x2=\"12.9\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"12.9\" y1=\"31.3\" x2=\"12.9\" y2=\"30.9\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/></svg>",
-     "caption": "איור — תרשים מלבנים: מגבר A_OL ורביע משוב β בחוג סגור"
-    },
-    {
-     "subheading": "השפעת המשוב השלילי על תכונות המגבר"
-    },
-    {
-     "table": {
-      "headers": [
-       "תכונה",
-       "ללא משוב",
-       "עם משוב שלילי"
+      "number": 1,
+      "title": "דיודת צומת ו-LED",
+      "hours": 8,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מבוא למוליכים למחצה",
+          "url": "../../materials/analog/presentations/ch01-semiconductors.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מבוא לדיודות ואופיין",
+          "url": "../../materials/analog/presentations/ch01-diodes-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — דיודה במתח חילופין ויישומים",
+          "url": "../../materials/analog/presentations/ch01-diodes-02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — דיודת זנר",
+          "url": "../../materials/analog/presentations/ch01-zener.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול דיודה",
+          "url": "../../materials/analog/practice/ch01-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — דיודת צומת",
+          "url": "lesson.html?pack=ch01-solutions&id=sol-an-01"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — מוליכים למחצה",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/Semiconductors.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — ניתוח DC בדיודות",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeDC_Th_01.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — דיודה מעשית",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeDC_Real.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — נקודת עבודה של דיודה",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/Diode_OperationPoint.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — שימושי דיודות",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%A9%D7%99%D7%9E%D7%95%D7%A9%D7%99%D7%9D-%D7%A9%D7%9C-%D7%93%D7%99%D7%95%D7%93%D7%95%D7%AA.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — דיודות זנר ולדים",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ZennerAndLed.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — תרגול דיודות",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeTirgul.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — תרגול זנרים",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%93%D7%99%D7%95%D7%93%D7%AA-%D7%96%D7%A0%D7%A8_%D7%AA%D7%A8%D7%92%D7%95%D7%9C.mp4"
+        }
       ],
-      "rows": [
-       [
-        "הגבר",
-        "A_OL",
-        "A_CL = A_OL/(1 + β·A_OL) — קטן וליציב יותר"
-       ],
-       [
-        "רוחב פס",
-        "f_H",
-        "מתרחב פי (1 + β·A_OL)"
-       ],
-       [
-        "התנגדות כניסה",
-        "R_i",
-        "עולה (במשוב מתח טורי)"
-       ],
-       [
-        "התנגדות יציאה",
-        "R_o",
-        "יורדת (במשוב מתח)"
-       ],
-       [
-        "לינאריות ועיוות",
-        "פחות טובה",
-        "משתפרת"
-       ]
+      "subtopics": [
+        "1.1 תיאור הדיודה כרכיב לא לינארי ומשוואת זרם/מתח של דיודת צומת.",
+        "1.2 אופיין זרם/מתח של דיודת צומת.",
+        "1.3 הכרת הפרמטרים השונים של הדיודה מתוך נתוני יצרן.",
+        "1.4 ניתוח נקודת עבודה בעזרת קו עבודה ואופיין הדיודה במעגל הכולל דיודה ונגד המחוברים למקור מתח.",
+        "1.5 קירוב של דיודה מעשית: דיודה אידיאלית (קצר/נתק), קירוב על פי מקור מתח, קירוב על פי מקור מתח ונגד בטור — וחישובי מתח וזרם במעגלים לפי המודל.",
+        "1.6 דיודה פולטת אור (LED): מאפייני הדיודה וחישוב הזרם דרך הדיודה."
       ]
-     }
+    },
+    {
+      "number": 2,
+      "title": "טרנזיסטור דו-נושאי (BJT)",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M4 12h5M9 8v8M9 10l6-4v-2M9 14l6 4v2M13 17l2 1-1-2\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch2"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור דו-נושאי (BJT) — מבוא",
+          "url": "../../materials/analog/presentations/ch02-bjt-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — נקודת עבודה בטרנזיסטור BJT",
+          "url": "../../materials/analog/presentations/ch02-bjt-02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — תרשים תמורה למגברי CE ו-CC",
+          "url": "../../materials/analog/presentations/ch02-bjt-ce-cc.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — קו עבודה DC ו-AC",
+          "url": "../../materials/analog/presentations/ch02-bjt-dc-ac.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול טרנזיסטור דו-נושאי (BJT)",
+          "url": "../../materials/analog/practice/ch02-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים טרנזיסטור דו-נושאי (BJT)",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-an-02"
+        }
+      ],
+      "subtopics": [
+        "2.1 מבנה בסיסי, עקרון פעולה, פרמטרים ואופיינים של טרנזיסטור BJT מסוג NPN ו-PNP.",
+        "2.2 אופייני המבוא (Ib, Vbe) ואופייני המוצא (Ic, Vce); תחומי הפעולה — פעיל, קטעון ורוויה; חישוב נקודת עבודה DC במעגל עם טרנזיסטור אחד.",
+        "2.3 שרטוט קו עבודה AC ו-DC ומציאת אות המוצא המקסימלי ללא עיוות בהתאם לאופיין וקו העבודה.",
+        "2.4 תרשים תמורה מקורב לאות קטן (hie, hfe) למגבר CE (כולל RE ו/או קבל אמיטר) ולקולט משותף CC; חישוב הגברים Av, Ai והתנגדויות כניסה ויציאה Ri, Ro."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "טרנזיסטור תופעת שדה (JFET ו-MOSFET)",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 15h5V7M11 6v3M11 10.5v3M11 15v3M11 7.5h6V3M11 16.5h6V21M11 12h6v4.5\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור JFET אפיק N",
+          "url": "../../materials/analog/presentations/ch03-jfet-n.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — טרנזיסטור MOSFET אפיק N",
+          "url": "../../materials/analog/presentations/ch03-mosfet-n.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — חישוב נקודת עבודה ב-FET",
+          "url": "../../materials/analog/presentations/ch03-fet-qpoint.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — ניתוח DC ואות קטן AC ב-FET",
+          "url": "../../materials/analog/presentations/ch03-fet-ac-dc.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול טרנזיסטור תוצא שדה (JFET ו-MOSFET)",
+          "url": "../../materials/analog/practice/ch03-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים טרנזיסטור תוצא שדה (FET)",
+          "url": "lesson.html?pack=ch03-solutions&id=sol-an-03"
+        }
+      ],
+      "subtopics": [
+        "3.1 מבנה ועקרון פעולה של JFET עם אפיק מסוג N (ופי P).",
+        "3.2 אופייני המבוא ID=f(VGS) ואופייני המוצא ID=f(VDS); תחומי פעולה — לינארי (התנגדותי), קטעון ורוויה (אזור פעיל).",
+        "3.3 חישוב נקודת עבודה DC במעגל עם טרנזיסטור אחד ושרטוט קו עבודה AC ו-DC (אות מוצא מקסימלי ללא עיוות).",
+        "3.4 תרשים תמורה מקורב לאות קטן (ללא rd) וחישוב מוליכות ההעברה gm על פי נקודת העבודה.",
+        "3.5 חישוב הגבר המתח והתנגדות הכניסה במעגל CS (כולל RS).",
+        "3.6 טרנזיסטור MOSFET מסוג n-channel: מבנה, עקרון פעולה, אופיינים ותחומי פעולה.",
+        "3.7 חישוב נקודת עבודה DC, תרשים תמורה לאות קטן (ללא rd), gm, הגבר מתח והתנגדות כניסה במעגל CS."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "מערכות הגברה עם משוב שלילי",
+      "hours": 8,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10M16 15l3 4h2\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מערכות הגברה עם משוב שלילי",
+          "url": "../../materials/analog/presentations/ch15-feedback.pdf"
+        }
+      ],
+      "feedbackBody": [
+        {
+          "text": "מערכת הגברה עם משוב שלילי: חלק מהאות במוצא מוחזר לכניסה דרך רביע משוב β ומוחסר מהאות המבוא. הגבר חוג פתוח A_OL, מקדם המשוב β, והגבר חוג סגור A_CL = A_OL/(1 + β·A_OL)."
+        },
+        {
+          "svg": "<svg viewBox=\"0 0 4 26\" width=\"100%\" style=\"max-width:4px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#c62828\"/></marker><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"-4\" height=\"18\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"2\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1f1630\">מערכת הגברה עם משוב שלילי</text><circle cx=\"12.9\" cy=\"30.8\" r=\"0.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"12.9\" y=\"30.7\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.2\" font-weight=\"600\" fill=\"#1f1630\">+</text><text x=\"12.9\" y=\"30.9\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.2\" font-weight=\"600\" fill=\"#1f1630\">−</text><circle cx=\"12.5\" cy=\"30.8\" r=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"12.5\" y=\"30.6\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">V_i</text><line x1=\"12.5\" y1=\"30.8\" x2=\"12.7\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"13.1\" y1=\"30.8\" x2=\"13.4\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><rect x=\"13.4\" y=\"30.6\" width=\"1.1\" height=\"0.4\" rx=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"13.9\" y=\"30.7\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">A_OL</text><text x=\"13.9\" y=\"30.9\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">מגבר</text><line x1=\"14.5\" y1=\"30.8\" x2=\"15.1\" y2=\"30.8\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><circle cx=\"15.1\" cy=\"30.8\" r=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"15.1\" y=\"30.6\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">V_o</text><line x1=\"15.0\" y1=\"30.8\" x2=\"15.0\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><circle cx=\"15.0\" cy=\"30.8\" r=\"2.0\" fill=\"#1f1630\"/><rect x=\"13.1\" y=\"31.1\" width=\"1.0\" height=\"0.4\" rx=\"0.0\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"0.0\"/><text x=\"13.6\" y=\"31.3\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">β</text><text x=\"13.6\" y=\"31.4\" text-anchor=\"middle\" font-family=\"system-ui, Arial\" font-size=\"0.1\" font-weight=\"600\" fill=\"#1f1630\">רביע משוב</text><line x1=\"15.0\" y1=\"31.3\" x2=\"14.1\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"13.1\" y1=\"31.3\" x2=\"12.9\" y2=\"31.3\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/><line x1=\"12.9\" y1=\"31.3\" x2=\"12.9\" y2=\"30.9\" stroke=\"#1f1630\" stroke-width=\"1.0\" stroke-linecap=\"round\"/></svg>",
+          "caption": "איור — תרשים מלבנים: מגבר A_OL ורביע משוב β בחוג סגור"
+        },
+        {
+          "subheading": "השפעת המשוב השלילי על תכונות המגבר"
+        },
+        {
+          "table": {
+            "headers": [
+              "תכונה",
+              "ללא משוב",
+              "עם משוב שלילי"
+            ],
+            "rows": [
+              [
+                "הגבר",
+                "A_OL",
+                "A_CL = A_OL/(1 + β·A_OL) — קטן וליציב יותר"
+              ],
+              [
+                "רוחב פס",
+                "f_H",
+                "מתרחב פי (1 + β·A_OL)"
+              ],
+              [
+                "התנגדות כניסה",
+                "R_i",
+                "עולה (במשוב מתח טורי)"
+              ],
+              [
+                "התנגדות יציאה",
+                "R_o",
+                "יורדת (במשוב מתח)"
+              ],
+              [
+                "לינאריות ועיוות",
+                "פחות טובה",
+                "משתפרת"
+              ]
+            ]
+          }
+        }
+      ],
+      "subtopics": [
+        "4.1 תרשים מלבנים בחוג סגור הכולל מגבר ומשוב: הגבר חוג פתוח A_OL, הגבר חוג סגור A_CL ומקדם המשוב β; פיתוח משוואת ההגבר בחוג סגור.",
+        "4.2 השפעת המשוב השלילי על תכונות המגבר: הגבר, רוחב פס, התנגדות כניסה ויציאה, לינאריות."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "מגברי שרת ומגברי מכשור",
+      "hours": 23,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4l14 8-14 8V4zM2 9h3M2 15h3M19 12h3M7 9h2M7 15h2M8 14v2\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — תכונות מגבר שרת אידיאלי",
+          "url": "../../materials/analog/presentations/ch04-opamp-01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — יישומים של מגבר שרת",
+          "url": "../../materials/analog/presentations/ch04-opamp-02.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מערכות הגברה עם מגברי שרת",
+          "url": "../../materials/analog/presentations/ch04-opamp-03.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגבר הפרש ומגבר מכשור",
+          "url": "../../materials/analog/presentations/ch04-opamp-04.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מגבר מכשור AD620",
+          "url": "../../materials/analog/presentations/ch04-ad620.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול מגברי שרת ומגברי מכשור",
+          "url": "../../materials/analog/practice/ch04-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים מגברי שרת ומגברי מכשור",
+          "url": "lesson.html?pack=ch04-solutions&id=sol-an-04"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — מגברי שרת (הסבר)",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/OpAmp1.mp4"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — מגברי שרת (תרגול)",
+          "url": "https://elecstudy.org/wp-content/uploads/2026/03/OpAmp2.mp4"
+        }
+      ],
+      "subtopics": [
+        "5.1 תכונות של מגבר שרת אידיאלי (הגבר, התנגדות מבוא, רוחב פס, התנגדות מוצא).",
+        "5.2 מאפיינים של מגבר שרת מעשי: זרמי ומתחי היסט (Offset), העמסה מרבית (זרם מוצא מירבי).",
+        "5.3 יישומים: מגבר מהפך, מגבר עוקב, מגבר יחידה, מגבר מסכם ומגבר הפרש — חישובי מתח וזרם בחלקי המעגל.",
+        "5.4 מערכות הגברה הבנויות ממספר מגברי שרת לאותות DC ו-AC: חישוב וסרטוט האותות במוצאים ובחלקי המעגל.",
+        "5.5 ניתוח מגבר שרת עם ספק יחיד (DC ו-AC) וחישוב וסרטוט האותות.",
+        "5.6 מימוש מגבר הפרש באמצעות מגבר שרת: הגבר הפרשי Ad, הגבר משותף Ac, יחס דחיית אות משותף CMRR והגבר ב-dB.",
+        "5.7 מימוש מגבר מכשור באמצעות מגברי שרת: חישוב מתח המוצא וחלקי המגבר בתלות במתחי המבוא.",
+        "5.8 מבנה ואופן פעולה של מגבר מכשור AD620 (מעגל משולב) וקריאת דפי נתונים.",
+        "5.9 חיבור מתמר למגבר מכשור באמצעות גשר: חישוב מתח המוצא בתלות בהתנגדות המתמר."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "ספקי כוח מיוצבים",
+      "hours": 15,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.5\"/><path d=\"M6 12h3M15 12h3M16.5 10.5v3M7 9c1.5-2 3-2 4.5 0\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — ספק כוח מיוצב",
+          "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מיישר חצי גל",
+          "url": "../../materials/analog/presentations/ch06-half-rectifier.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מיישר גל שלם (גשר דיודות)",
+          "url": "../../materials/analog/presentations/ch06-bridge-rectifier.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — דיודת זנר",
+          "url": "../../materials/analog/presentations/ch01-zener.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול ספק כוח מיוצב",
+          "url": "../../materials/analog/practice/ch07-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים ספק כוח מיוצב",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-an-07"
+        }
+      ],
+      "subtopics": [
+        "6.1 תרשים מלבנים של ספק כוח מיוצב וצורות גלים בכל דרגה.",
+        "6.2 שנאי אידיאלי: תפקיד, יחס השנאה, חישוב מתח וזרם בראשוני ובמשני.",
+        "6.3 מיישר חד-דרכי ודו-דרכי (גשר דיודות): סרטוט, צורות גלים וחישוב.",
+        "6.4 מסנן קיבולי: חישוב הגליות והמתח הממוצע.",
+        "6.5 מקדמי יציבות: S_v = dVo/dVi ו- S_i = dVo/dI_L.",
+        "6.6 מעגל ייצוב עם דיודת זנר: אופיין הזנר וחישוב הנגד הטורי לפי מתח הכניסה, זרם העומס והזרמים המינימלי והמקסימלי של הזנר.",
+        "6.7 מייצב מתח משתנה עם משוב שלילי: זנר לקביעת מתח הייחוס, מגבר שרת, טרנזיסטור הספק ומעגל הגבלת זרם.",
+        "6.8 מייצב 78XX: מאפיינים חשמליים לפי דפי נתונים."
+      ]
     }
-   ],
-   "subtopics": [
-    "4.1 תרשים מלבנים בחוג סגור הכולל מגבר ומשוב: הגבר חוג פתוח A_OL, הגבר חוג סגור A_CL ומקדם המשוב β; פיתוח משוואת ההגבר בחוג סגור.",
-    "4.2 השפעת המשוב השלילי על תכונות המגבר: הגבר, רוחב פס, התנגדות כניסה ויציאה, לינאריות."
-   ]
+  ],
+  "exams": {
+    "tabLabel": "בחינות גמר 711001",
+    "title": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה תקבילית בלבד)",
+    "lead": "כל שאלוני 711001 מהמאגר הרשמי (bagmgr) שבהם הופיע פרק אלקטרוניקה תקבילית א׳ (2012–2026), ערוכים כך שכל קובץ מכיל את שער השאלון, שאלות תקבילית בלבד ונספחי הרכיבים הרלוונטיים.",
+    "items": [
+      {
+        "year": "2026",
+        "title": "בחינת גמר 711001 — אביב 2026 (תשפ״ו)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ו)",
+        "examUrl": "../../materials/analog/exams/711001-2026-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
+      },
+      {
+        "year": "2023",
+        "title": "בחינת גמר 711001 — אביב 2023 (תשפ״ג)",
+        "summary": "שאלות 1–4 + נספח א׳ לשאלה 3 (אביב תשפ״ג)",
+        "examUrl": "../../materials/analog/exams/711001-2023-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
+      },
+      {
+        "year": "2022",
+        "title": "בחינת גמר 711001 — אביב 2022 (תשפ״ב)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ב)",
+        "examUrl": "../../materials/analog/exams/711001-2022-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
+      },
+      {
+        "year": "2018",
+        "title": "בחינת גמר 711001 — אביב 2018 (תשע״ח)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ח)",
+        "examUrl": "../../materials/analog/exams/711001-2018-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
+      },
+      {
+        "year": "2016",
+        "title": "בחינת גמר 711001 — אביב 2016 (תשע״ו)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ו)",
+        "examUrl": "../../materials/analog/exams/711001-2016-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
+      },
+      {
+        "year": "2013",
+        "title": "בחינת גמר 711001 — אביב 2013 (תשע״ג)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ג)",
+        "examUrl": "../../materials/analog/exams/711001-2013-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
+      },
+      {
+        "year": "2012",
+        "title": "בחינת גמר 711001 — אביב 2012 (תשע״ב)",
+        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ב)",
+        "examUrl": "../../materials/analog/exams/711001-2012-analog.pdf",
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
+      }
+    ]
   },
-  {
-   "number": 5,
-   "title": "מגברי שרת ומגברי מכשור",
-   "hours": 23,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4l14 8-14 8V4zM2 9h3M2 15h3M19 12h3M7 9h2M7 15h2M8 14v2\"/></svg>",
-   "items": [
-    {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch4"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — תכונות מגבר שרת אידיאלי",
-     "url": "../../materials/analog/presentations/ch04-opamp-01.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — יישומים של מגבר שרת",
-     "url": "../../materials/analog/presentations/ch04-opamp-02.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — מערכות הגברה עם מגברי שרת",
-     "url": "../../materials/analog/presentations/ch04-opamp-03.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — מגבר הפרש ומגבר מכשור",
-     "url": "../../materials/analog/presentations/ch04-opamp-04.pdf"
-    },
-    {
-     "kind": "pdf",
-     "label": "מצגת — מגבר מכשור AD620",
-     "url": "../../materials/analog/presentations/ch04-ad620.pdf"
-    },
-    {
-     "kind": "practice",
-     "label": "תרגול מגברי שרת ומגברי מכשור",
-     "url": "../../materials/analog/practice/ch04-practice.pdf"
-    },
-    {
-     "kind": "solution",
-     "label": "פתרון תרגילים מגברי שרת ומגברי מכשור",
-     "url": "lesson.html?pack=ch04-solutions&id=sol-an-04"
-    }
-   ],
-   "subtopics": [
-    "5.1 תכונות של מגבר שרת אידיאלי (הגבר, התנגדות מבוא, רוחב פס, התנגדות מוצא).",
-    "5.2 מאפיינים של מגבר שרת מעשי: זרמי ומתחי היסט (Offset), העמסה מרבית (זרם מוצא מירבי).",
-    "5.3 יישומים: מגבר מהפך, מגבר עוקב, מגבר יחידה, מגבר מסכם ומגבר הפרש — חישובי מתח וזרם בחלקי המעגל.",
-    "5.4 מערכות הגברה הבנויות ממספר מגברי שרת לאותות DC ו-AC: חישוב וסרטוט האותות במוצאים ובחלקי המעגל.",
-    "5.5 ניתוח מגבר שרת עם ספק יחיד (DC ו-AC) וחישוב וסרטוט האותות.",
-    "5.6 מימוש מגבר הפרש באמצעות מגבר שרת: הגבר הפרשי Ad, הגבר משותף Ac, יחס דחיית אות משותף CMRR והגבר ב-dB.",
-    "5.7 מימוש מגבר מכשור באמצעות מגברי שרת: חישוב מתח המוצא וחלקי המגבר בתלות במתחי המבוא.",
-    "5.8 מבנה ואופן פעולה של מגבר מכשור AD620 (מעגל משולב) וקריאת דפי נתונים.",
-    "5.9 חיבור מתמר למגבר מכשור באמצעות גשר: חישוב מתח המוצא בתלות בהתנגדות המתמר."
-   ]
+  "labsTitle": "מעבדת אלקטרוניקה ספרתית ותקבילית (סמל 11.9012)",
+  "labsLead": "10 ניסויים רשמיים לפי תכנית 11.9012 (גרסה 1.02, 2020): דיודת צומת וזנר, מגבר שרת עם ספק יחיד, מגבר מכשור עם מתמר, BJT/JFET/MOSFET, מיישרים ומסנן קיבולי, מייצב טורי ו-78XX. כל ניסוי כולל מדריך הכנה, הדמיה ואופן ביצוע במעבדה.",
+  "labsBooklet": {
+    "label": "סילבוס מעבדה 11.9012 (PDF)",
+    "url": "../../materials/analog/docs/Lab_11.9012.pdf"
   },
-  {
-   "number": 6,
-   "title": "ספקי כוח מיוצבים",
-   "hours": 15,
-   "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.5\"/><path d=\"M6 12h3M15 12h3M16.5 10.5v3M7 9c1.5-2 3-2 4.5 0\"/></svg>",
-   "items": [
+  "labs": [
     {
-     "kind": "lesson",
-     "label": "דף שיעור מלא",
-     "url": "lesson.html?id=ch7"
+      "title": "ניסוי 1 — דיודת צומת ודיודת זנר",
+      "chapterRef": "פרק 1",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-01-diodes-zener.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab1"
+        }
+      ],
+      "tasks": [
+        "סרטוט אופיין זרם–מתח של דיודת צומת (1N4148/1N4007) ודיודת זנר (5.1V) וחישוב V_DON, R_DC ו-r_d.",
+        "הצגת אופיין I-V באוסצילוסקופ (מצב X-Y), מימוש מיישר חד-דרכי ובדיקת השפעת התדר (100Hz–50kHz)."
+      ]
     },
     {
-     "kind": "pdf",
-     "label": "מצגת — ספק כוח מיוצב",
-     "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
+      "title": "ניסוי 2 — הפעלת מגבר שרת עם ספק יחיד",
+      "chapterRef": "פרק 5 (מגברי שרת)",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון",
+          "kind": "practice",
+          "url": "lesson.html?id=lab4"
+        }
+      ],
+      "tasks": [
+        "הפעלת מגבר שרת (LM358/TL081) עם ספק יחיד +12V ויצירת מתח ייחוס (V_CC/2) לכניסה.",
+        "מדידת מתחי DC בחלקי המעגל, סרטוט אות הכניסה והמוצא ב-AC ובדיקת טווח הקווי."
+      ]
     },
     {
-     "kind": "practice",
-     "label": "תרגול ספק כוח מיוצב",
-     "url": "../../materials/analog/practice/ch07-practice.pdf"
+      "title": "ניסוי 3 — מימוש מגבר מכשור באמצעות מגברי שרת עם מתמר (חום/אור/לחץ)",
+      "chapterRef": "פרק 5 (מגברי שרת)",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-05-instrumentation-amp.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab5"
+        }
+      ],
+      "tasks": [
+        "מימוש מגבר מכשור מ-3 מגברי שרת (או AD620), מדידת Ad, Ac, חישוב CMRR וויסות הגבר באמצעות R_G.",
+        "חיבור חיישן טמפרטורה NTC (או LDR) בגשר וויטסטון למגבר המכשור וקבלת אופיין כיול."
+      ]
     },
     {
-     "kind": "solution",
-     "label": "פתרון תרגילים ספק כוח מיוצב",
-     "url": "lesson.html?pack=ch07-solutions&id=sol-an-07"
+      "title": "ניסוי 4 — פעולת טרנזיסטור BJT בזרם ישר וכמגבר בחיבור CE",
+      "chapterRef": "פרק 2",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-02-bjt-ce.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab2"
+        }
+      ],
+      "tasks": [
+        "מדידת נקודת עבודה ויציבות תרמית/החלפת טרנזיסטור עם ובלי נגד פולט R_E.",
+        "מדידת הגבר מתח A_v, הגבר זרם A_i, הפרש מופע (180°), השפעת C_E ו-R_C ועקום היענות תדר (f_L, f_H)."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — טרנזיסטור תוצא-השדה (JFET) בעבודתו בזרם ישר ובזרם חילופין",
+      "chapterRef": "פרק 3",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-03-fet-cs.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
+        }
+      ],
+      "tasks": [
+        "מדידת פרמטרי I_DSS ו-V_P, קביעת נקודת העבודה (Q-Point) ובדיקת השפעת R_D על V_DS ו-I_D.",
+        "מדידת הגבר מתח A_v במגבר מקור משותף (CS) עם/בלי C_S, הפרש מופע (180°) ועקום היענות תדר."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — טרנזיסטור MOSFET בעבודתו בזרם ישר ובזרם חילופין",
+      "chapterRef": "פרק 3",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
+        }
+      ],
+      "tasks": [
+        "מדידת V_GS(th) ואופיין העברה ID=f(VGS) ל-MOSFET (למשל 2N7000) ב-DC.",
+        "ניתוח מגבר CS עם MOSFET: חישוב gm מנקודת העבודה ומדידת Av בכניסה/מוצא."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — מיישר חד-דרכי ומסנן קיבולי",
+      "chapterRef": "פרק 6 (ספקי כוח)",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "הרכבת מיישר חד-דרכי ומדידת מתח מוצא, מתח היפוך על הדיודה וצורת גל לפני/אחרי המסנן.",
+        "חישוב הגליות V_rpp והמתח הממוצע V_DC והשוואה למדידה."
+      ]
+    },
+    {
+      "title": "ניסוי 8 — מיישר דו-דרכי (גשר דיודות) ומסנן קיבולי",
+      "chapterRef": "פרק 6 (ספקי כוח)",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "הרכבת גשר דיודות (4×1N4007) ומסנן קיבולי במקביל לעומס.",
+        "מדידת V_DC, V_rpp וגורם הגליות ומדידת השפעת שינוי העומס."
+      ]
+    },
+    {
+      "title": "ניסוי 9 — מייצב מתח טורי (זנר + מגבר שרת + טרנזיסטור הספק)",
+      "chapterRef": "פרק 6 (ספקי כוח)",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "הרכבת מייצב טורי: זנר כמקור ייחוס, מגבר שרת, טרנזיסטור הספק ומעגל הגבלת זרם.",
+        "מדידת מקדמי היציבות S_v ו-S_i והתנהגות במצב קצר."
+      ]
+    },
+    {
+      "title": "ניסוי 10 — מייצב מתח באמצעות רכיב 78XX",
+      "chapterRef": "פרק 6 (ספקי כוח)",
+      "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-07-78xx-regulator.pdf"
+        },
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "מדידת מתח מוצא V_o כתלות במתח הכניסה V_in (זיהוי Dropout Voltage ו-Line Regulation).",
+        "מדידת מקדם יציבות העומס (Load Regulation / R_o = |ΔV_o/ΔI_L|), נצילות, פיזור חום ובדיקת הגנת זרם קצר."
+      ]
     }
-   ],
-   "subtopics": [
-    "6.1 תרשים מלבנים של ספק כוח מיוצב וצורות גלים בכל דרגה.",
-    "6.2 שנאי אידיאלי: תפקיד, יחס השנאה, חישוב מתח וזרם בראשוני ובמשני.",
-    "6.3 מיישר חד-דרכי ודו-דרכי (גשר דיודות): סרטוט, צורות גלים וחישוב.",
-    "6.4 מסנן קיבולי: חישוב הגליות והמתח הממוצע.",
-    "6.5 מקדמי יציבות: S_v = dVo/dVi ו- S_i = dVo/dI_L.",
-    "6.6 מעגל ייצוב עם דיודת זנר: אופיין הזנר וחישוב הנגד הטורי לפי מתח הכניסה, זרם העומס והזרמים המינימלי והמקסימלי של הזנר.",
-    "6.7 מייצב מתח משתנה עם משוב שלילי: זנר לקביעת מתח הייחוס, מגבר שרת, טרנזיסטור הספק ומעגל הגבלת זרם.",
-    "6.8 מייצב 78XX: מאפיינים חשמליים לפי דפי נתונים."
-   ]
-  }
- ],
- "exams": {
-  "tabLabel": "בחינות גמר 711001",
-  "title": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה תקבילית בלבד)",
-  "lead": "כל שאלוני 711001 מהמאגר הרשמי (bagmgr) שבהם הופיע פרק אלקטרוניקה תקבילית א׳ (2012–2026), ערוכים כך שכל קובץ מכיל את שער השאלון, שאלות תקבילית בלבד ונספחי הרכיבים הרלוונטיים.",
-  "items": [
-   {
-    "year": "2026",
-    "title": "בחינת גמר 711001 — אביב 2026 (תשפ״ו)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ו)",
-    "examUrl": "../../materials/analog/exams/711001-2026-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
-   },
-   {
-    "year": "2023",
-    "title": "בחינת גמר 711001 — אביב 2023 (תשפ״ג)",
-    "summary": "שאלות 1–4 + נספח א׳ לשאלה 3 (אביב תשפ״ג)",
-    "examUrl": "../../materials/analog/exams/711001-2023-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
-   },
-   {
-    "year": "2022",
-    "title": "בחינת גמר 711001 — אביב 2022 (תשפ״ב)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ב)",
-    "examUrl": "../../materials/analog/exams/711001-2022-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
-   },
-   {
-    "year": "2018",
-    "title": "בחינת גמר 711001 — אביב 2018 (תשע״ח)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ח)",
-    "examUrl": "../../materials/analog/exams/711001-2018-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
-   },
-   {
-    "year": "2016",
-    "title": "בחינת גמר 711001 — אביב 2016 (תשע״ו)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ו)",
-    "examUrl": "../../materials/analog/exams/711001-2016-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
-   },
-   {
-    "year": "2013",
-    "title": "בחינת גמר 711001 — אביב 2013 (תשע״ג)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ג)",
-    "examUrl": "../../materials/analog/exams/711001-2013-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
-   },
-   {
-    "year": "2012",
-    "title": "בחינת גמר 711001 — אביב 2012 (תשע״ב)",
-    "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ב)",
-    "examUrl": "../../materials/analog/exams/711001-2012-analog.pdf",
-    "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
-   }
+  ],
+  "extraExams": [
+    {
+      "id": "exams-815381",
+      "tabLabel": "בגרות תיכון 815381",
+      "code": "815381",
+      "heading": "בחינות בגרות תיכון (משרד החינוך) — שאלון 815381 (2016–2026)",
+      "lead": "כל 12 שאלוני הבגרות הרשמיים של 815381 (2016–2026) מסוננים לפרק אלקטרוניקה תקבילית ואלקטרוניקה ספרתית: שער השאלון, שאלות הפרק (ללא תורת החשמל, תכנות ונספחים — למעט נוסחאון 2016–2017), עם פתרונות מלאים לכל השאלות.",
+      "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
+      "portalLabel": "מאגר משרד החינוך (bagmgr)",
+      "items": [
+        {
+          "year": 2026,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ו",
+          "pdfUrl": "../../materials/analog/exams/815381-2026-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
+        },
+        {
+          "year": 2025,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ה",
+          "pdfUrl": "../../materials/analog/exams/815381-2025-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
+        },
+        {
+          "year": 2024,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ד",
+          "pdfUrl": "../../materials/analog/exams/815381-2024-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
+        },
+        {
+          "year": 2023,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ג",
+          "pdfUrl": "../../materials/analog/exams/815381-2023-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
+        },
+        {
+          "year": 2022,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״ב",
+          "pdfUrl": "../../materials/analog/exams/815381-2022-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
+        },
+        {
+          "year": 2021,
+          "code": "815381",
+          "session": "מועד קיץ תשפ״א",
+          "pdfUrl": "../../materials/analog/exams/815381-2021-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
+        },
+        {
+          "year": 2021,
+          "code": "815381",
+          "session": "מועד קיץ נבצרים תשפ״א",
+          "pdfUrl": "../../materials/analog/exams/815381-2021-niv-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
+        },
+        {
+          "year": 2020,
+          "code": "815381",
+          "session": "מועד ספטמבר תש״ף",
+          "pdfUrl": "../../materials/analog/exams/815381-2020-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
+        },
+        {
+          "year": 2019,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ט",
+          "pdfUrl": "../../materials/analog/exams/815381-2019-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
+        },
+        {
+          "year": 2018,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ח",
+          "pdfUrl": "../../materials/analog/exams/815381-2018-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
+        },
+        {
+          "year": 2017,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ז",
+          "pdfUrl": "../../materials/analog/exams/815381-2017-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
+        },
+        {
+          "year": 2016,
+          "code": "815381",
+          "session": "מועד קיץ תשע״ו",
+          "pdfUrl": "../../materials/analog/exams/815381-2016-analog.pdf",
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
+        }
+      ]
+    }
   ]
- },
- "labsTitle": "מעבדת אלקטרוניקה ספרתית ותקבילית (סמל 11.9012)",
- "labsLead": "10 ניסויים רשמיים לפי תכנית 11.9012 (גרסה 1.02, 2020): דיודת צומת וזנר, מגבר שרת עם ספק יחיד, מגבר מכשור עם מתמר, BJT/JFET/MOSFET, מיישרים ומסנן קיבולי, מייצב טורי ו-78XX. כל ניסוי כולל מדריך הכנה, הדמיה ואופן ביצוע במעבדה.",
- "labsBooklet": {
-  "label": "סילבוס מעבדה 11.9012 (PDF)",
-  "url": "../../materials/analog/docs/Lab_11.9012.pdf"
- },
- "labs": [
-  {
-   "title": "ניסוי 1 — דיודת צומת ודיודת זנר",
-   "chapterRef": "פרק 1",
-   "items": [
-    {
-     "label": "דף מעבדה להדפסה (PDF)",
-     "kind": "lab",
-     "url": "../../materials/analog/labs/lab-01-diodes-zener.pdf"
-    },
-    {
-     "label": "מדריך הכנה ופתרון תיאורטי",
-     "kind": "practice",
-     "url": "lesson.html?id=lab1"
-    }
-   ],
-   "tasks": [
-    "סרטוט אופיין זרם–מתח של דיודת צומת (1N4148/1N4007) ודיודת זנר (5.1V) וחישוב V_DON, R_DC ו-r_d.",
-    "הצגת אופיין I-V באוסצילוסקופ (מצב X-Y), מימוש מיישר חד-דרכי ובדיקת השפעת התדר (100Hz–50kHz)."
-   ]
-  },
-  {
-   "title": "ניסוי 2 — הפעלת מגבר שרת עם ספק יחיד",
-   "chapterRef": "פרק 5 (מגברי שרת)",
-   "items": [
-    {
-     "label": "מדריך הכנה ופתרון",
-     "kind": "practice",
-     "url": "lesson.html?id=lab4"
-    }
-   ],
-   "tasks": [
-    "הפעלת מגבר שרת (LM358/TL081) עם ספק יחיד +12V ויצירת מתח ייחוס (V_CC/2) לכניסה.",
-    "מדידת מתחי DC בחלקי המעגל, סרטוט אות הכניסה והמוצא ב-AC ובדיקת טווח הקווי."
-   ]
-  },
-  {
-   "title": "ניסוי 3 — מימוש מגבר מכשור באמצעות מגברי שרת עם מתמר (חום/אור/לחץ)",
-   "chapterRef": "פרק 5 (מגברי שרת)",
-   "items": [
-    {
-     "label": "דף מעבדה להדפסה (PDF)",
-     "kind": "lab",
-     "url": "../../materials/analog/labs/lab-05-instrumentation-amp.pdf"
-    },
-    {
-     "label": "מדריך הכנה ופתרון תיאורטי",
-     "kind": "practice",
-     "url": "lesson.html?id=lab5"
-    }
-   ],
-   "tasks": [
-    "מימוש מגבר מכשור מ-3 מגברי שרת (או AD620), מדידת Ad, Ac, חישוב CMRR וויסות הגבר באמצעות R_G.",
-    "חיבור חיישן טמפרטורה NTC (או LDR) בגשר וויטסטון למגבר המכשור וקבלת אופיין כיול."
-   ]
-  },
-  {
-   "title": "ניסוי 4 — פעולת טרנזיסטור BJT בזרם ישר וכמגבר בחיבור CE",
-   "chapterRef": "פרק 2",
-   "items": [
-    {
-     "label": "דף מעבדה להדפסה (PDF)",
-     "kind": "lab",
-     "url": "../../materials/analog/labs/lab-02-bjt-ce.pdf"
-    },
-    {
-     "label": "מדריך הכנה ופתרון תיאורטי",
-     "kind": "practice",
-     "url": "lesson.html?id=lab2"
-    }
-   ],
-   "tasks": [
-    "מדידת נקודת עבודה ויציבות תרמית/החלפת טרנזיסטור עם ובלי נגד פולט R_E.",
-    "מדידת הגבר מתח A_v, הגבר זרם A_i, הפרש מופע (180°), השפעת C_E ו-R_C ועקום היענות תדר (f_L, f_H)."
-   ]
-  },
-  {
-   "title": "ניסוי 5 — טרנזיסטור תוצא-השדה (JFET) בעבודתו בזרם ישר ובזרם חילופין",
-   "chapterRef": "פרק 3",
-   "items": [
-    {
-     "label": "דף מעבדה להדפסה (PDF)",
-     "kind": "lab",
-     "url": "../../materials/analog/labs/lab-03-fet-cs.pdf"
-    },
-    {
-     "label": "מדריך הכנה ופתרון תיאורטי",
-     "kind": "practice",
-     "url": "lesson.html?id=lab3"
-    }
-   ],
-   "tasks": [
-    "מדידת פרמטרי I_DSS ו-V_P, קביעת נקודת העבודה (Q-Point) ובדיקת השפעת R_D על V_DS ו-I_D.",
-    "מדידת הגבר מתח A_v במגבר מקור משותף (CS) עם/בלי C_S, הפרש מופע (180°) ועקום היענות תדר."
-   ]
-  },
-  {
-   "title": "ניסוי 6 — טרנזיסטור MOSFET בעבודתו בזרם ישר ובזרם חילופין",
-   "chapterRef": "פרק 3",
-   "items": [
-    {
-     "label": "מדריך הכנה ופתרון",
-     "kind": "practice",
-     "url": "lesson.html?id=lab3"
-    }
-   ],
-   "tasks": [
-    "מדידת V_GS(th) ואופיין העברה ID=f(VGS) ל-MOSFET (למשל 2N7000) ב-DC.",
-    "ניתוח מגבר CS עם MOSFET: חישוב gm מנקודת העבודה ומדידת Av בכניסה/מוצא."
-   ]
-  },
-  {
-   "title": "ניסוי 7 — מיישר חד-דרכי ומסנן קיבולי",
-   "chapterRef": "פרק 6 (ספקי כוח)",
-   "items": [
-    {
-     "label": "מדריך הכנה ופתרון",
-     "kind": "practice",
-     "url": "lesson.html?id=lab7"
-    }
-   ],
-   "tasks": [
-    "הרכבת מיישר חד-דרכי ומדידת מתח מוצא, מתח היפוך על הדיודה וצורת גל לפני/אחרי המסנן.",
-    "חישוב הגליות V_rpp והמתח הממוצע V_DC והשוואה למדידה."
-   ]
-  },
-  {
-   "title": "ניסוי 8 — מיישר דו-דרכי (גשר דיודות) ומסנן קיבולי",
-   "chapterRef": "פרק 6 (ספקי כוח)",
-   "items": [
-    {
-     "label": "מדריך הכנה ופתרון",
-     "kind": "practice",
-     "url": "lesson.html?id=lab7"
-    }
-   ],
-   "tasks": [
-    "הרכבת גשר דיודות (4×1N4007) ומסנן קיבולי במקביל לעומס.",
-    "מדידת V_DC, V_rpp וגורם הגליות ומדידת השפעת שינוי העומס."
-   ]
-  },
-  {
-   "title": "ניסוי 9 — מייצב מתח טורי (זנר + מגבר שרת + טרנזיסטור הספק)",
-   "chapterRef": "פרק 6 (ספקי כוח)",
-   "items": [
-    {
-     "label": "מדריך הכנה ופתרון",
-     "kind": "practice",
-     "url": "lesson.html?id=lab7"
-    }
-   ],
-   "tasks": [
-    "הרכבת מייצב טורי: זנר כמקור ייחוס, מגבר שרת, טרנזיסטור הספק ומעגל הגבלת זרם.",
-    "מדידת מקדמי היציבות S_v ו-S_i והתנהגות במצב קצר."
-   ]
-  },
-  {
-   "title": "ניסוי 10 — מייצב מתח באמצעות רכיב 78XX",
-   "chapterRef": "פרק 6 (ספקי כוח)",
-   "items": [
-    {
-     "label": "דף מעבדה להדפסה (PDF)",
-     "kind": "lab",
-     "url": "../../materials/analog/labs/lab-07-78xx-regulator.pdf"
-    },
-    {
-     "label": "מדריך הכנה ופתרון תיאורטי",
-     "kind": "practice",
-     "url": "lesson.html?id=lab7"
-    }
-   ],
-   "tasks": [
-    "מדידת מתח מוצא V_o כתלות במתח הכניסה V_in (זיהוי Dropout Voltage ו-Line Regulation).",
-    "מדידת מקדם יציבות העומס (Load Regulation / R_o = |ΔV_o/ΔI_L|), נצילות, פיזור חום ובדיקת הגנת זרם קצר."
-   ]
-  }
- ],
- "extraExams": [
-  {
-   "id": "exams-815381",
-   "tabLabel": "בגרות תיכון 815381",
-   "code": "815381",
-   "heading": "בחינות בגרות תיכון (משרד החינוך) — שאלון 815381 (2016–2026)",
-   "lead": "כל 12 שאלוני הבגרות הרשמיים של 815381 (2016–2026) מסוננים לפרק אלקטרוניקה תקבילית ואלקטרוניקה ספרתית: שער השאלון, שאלות הפרק (ללא תורת החשמל, תכנות ונספחים — למעט נוסחאון 2016–2017), עם פתרונות מלאים לכל השאלות.",
-   "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
-   "portalLabel": "מאגר משרד החינוך (bagmgr)",
-   "items": [
-    {
-     "year": 2026,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״ו",
-     "pdfUrl": "../../materials/analog/exams/815381-2026-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
-    },
-    {
-     "year": 2025,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״ה",
-     "pdfUrl": "../../materials/analog/exams/815381-2025-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
-    },
-    {
-     "year": 2024,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״ד",
-     "pdfUrl": "../../materials/analog/exams/815381-2024-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
-    },
-    {
-     "year": 2023,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״ג",
-     "pdfUrl": "../../materials/analog/exams/815381-2023-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
-    },
-    {
-     "year": 2022,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״ב",
-     "pdfUrl": "../../materials/analog/exams/815381-2022-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
-    },
-    {
-     "year": 2021,
-     "code": "815381",
-     "session": "מועד קיץ תשפ״א",
-     "pdfUrl": "../../materials/analog/exams/815381-2021-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
-    },
-    {
-     "year": 2021,
-     "code": "815381",
-     "session": "מועד קיץ נבצרים תשפ״א",
-     "pdfUrl": "../../materials/analog/exams/815381-2021-niv-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
-    },
-    {
-     "year": 2020,
-     "code": "815381",
-     "session": "מועד ספטמבר תש״ף",
-     "pdfUrl": "../../materials/analog/exams/815381-2020-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
-    },
-    {
-     "year": 2019,
-     "code": "815381",
-     "session": "מועד קיץ תשע״ט",
-     "pdfUrl": "../../materials/analog/exams/815381-2019-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
-    },
-    {
-     "year": 2018,
-     "code": "815381",
-     "session": "מועד קיץ תשע״ח",
-     "pdfUrl": "../../materials/analog/exams/815381-2018-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
-    },
-    {
-     "year": 2017,
-     "code": "815381",
-     "session": "מועד קיץ תשע״ז",
-     "pdfUrl": "../../materials/analog/exams/815381-2017-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
-    },
-    {
-     "year": 2016,
-     "code": "815381",
-     "session": "מועד קיץ תשע״ו",
-     "pdfUrl": "../../materials/analog/exams/815381-2016-analog.pdf",
-     "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
-    }
-   ]
-  }
- ]
 }
