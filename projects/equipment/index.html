@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ציוד ומכשור — רשימות רכיבים, כלי עבודה ומכשירי מדידה למעבדות חשמל, אלקטרוניקה ופרויקטים — ElecStudy.">
+<title>ציוד ומכשור | פרויקטים | ElecStudy</title>
+<link rel="icon" href="../../Icon.jpg">
+<link rel="stylesheet" href="../../style.css?v=10">
+<link rel="stylesheet" href="../../course.css?v=11">
+<style>
+.equip-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.equip-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--surface, #fff);
+  border: 1.5px solid var(--border, #e5ddf7);
+  box-shadow: 0 2px 10px rgba(74, 38, 138, 0.06);
+  text-decoration: none;
+  color: inherit;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.equip-hub-card.is-live:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent, #6d28d9);
+  box-shadow: 0 6px 20px rgba(109, 40, 217, 0.14);
+}
+.equip-hub-card.is-soon {
+  opacity: .72;
+  border-style: dashed;
+}
+.equip-hub-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.equip-hub-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: #f3ecff;
+  color: #5b21b6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.equip-hub-title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #241446;
+}
+.equip-hub-desc {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.55;
+  color: #4b4263;
+}
+.equip-hub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+.equip-hub-chip {
+  font-size: .78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f4effd;
+  color: #5b21b6;
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#equip-hub">לתוכן העמוד</a>
+<div class="layout">
+<main>
+<header class="hero">
+<div class="hero-copy"><h1>אלקטרוניקה<br>בגישה מעשית</h1></div>
+</header>
+
+<div class="course-shell" id="equip-hub">
+  <nav class="crumbs" aria-label="פירורי לחם">
+    <a href="../../index.html">ראשי</a>
+    <span aria-hidden="true">/</span>
+    <span>פרויקטים</span>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">ציוד ומכשור</span>
+  </nav>
+
+  <header class="course-head">
+    <div class="course-head-main">
+      <h1>ציוד ומכשור</h1>
+      <p class="course-sub">רשימות רכיבים, ערכות מעבדה, כלי עבודה ומכשירי מדידה המומלצים לסטודנטים ותלמידים במגמות חשמל, אלקטרוניקה ומחשבים.</p>
+    </div>
+    <div class="course-meta">
+      <span class="meta-pill accent">פרויקטים</span>
+      <span class="meta-pill">רשימות קנייה לתלמיד</span>
+      <span class="meta-pill">מעודכן לפי תכניות הלימודים</span>
+    </div>
+  </header>
+
+  <section class="equip-hub-grid" aria-label="קטגוריות ציוד ומכשור">
+    <a class="equip-hub-card is-live" href="electronics-lab-kit.html">
+      <div class="equip-hub-top">
+        <span class="equip-hub-icon" aria-hidden="true">🧰</span>
+        <span class="home-badge-live">פעיל ‹</span>
+      </div>
+      <h2 class="equip-hub-title">ציוד למעבדות חשמל ואלקטרוניקה</h2>
+      <p class="equip-hub-desc">רשימה מרוכזת של כל הרכיבים, הלוחות, החוטים, כלי המדידה והמעגלים המשולבים הנדרשים לביצוע ניסויי החומרה בקורסי תורת חשמל, אלקטרוניקה תקבילית ומעגלים ליניאריים.</p>
+      <div class="equip-hub-meta">
+        <span class="equip-hub-chip">תורת חשמל</span>
+        <span class="equip-hub-chip">אלקטרוניקה תקבילית</span>
+        <span class="equip-hub-chip">מעגלים ליניאריים</span>
+        <span class="equip-hub-chip">רשימת קניות להדפסה</span>
+      </div>
+    </a>
+
+    <div class="equip-hub-card is-soon" aria-disabled="true">
+      <div class="equip-hub-top">
+        <span class="equip-hub-icon" aria-hidden="true">🔌</span>
+        <span class="home-badge-soon">בהכנה</span>
+      </div>
+      <h2 class="equip-hub-title">ציוד למעבדות מיקרובקרים ו-ESP32</h2>
+      <p class="equip-hub-desc">לוחות פיתוח, חיישנים, מסכים, ממירים ורכיבי תקשורת לקורסי Arduino, ESP32 ו-C8051F380.</p>
+      <div class="equip-hub-meta">
+        <span class="equip-hub-chip">Arduino</span>
+        <span class="equip-hub-chip">ESP32</span>
+        <span class="equip-hub-chip">חיישנים</span>
+      </div>
+    </div>
+
+    <div class="equip-hub-card is-soon" aria-disabled="true">
+      <div class="equip-hub-top">
+        <span class="equip-hub-icon" aria-hidden="true">🛠️</span>
+        <span class="home-badge-soon">בהכנה</span>
+      </div>
+      <h2 class="equip-hub-title">כלי הלחמה, מדידה ובטיחות במעבדה</h2>
+      <p class="equip-hub-desc">מדריך לבחירת מלחם, רב-מודד, אוסצילוסקופ שולחני/נייד, ספק כוח מעבדתי ואביזרי בטיחות לעמדת עבודה ביתית.</p>
+      <div class="equip-hub-meta">
+        <span class="equip-hub-chip">רב-מודד</span>
+        <span class="equip-hub-chip">הלחמה</span>
+        <span class="equip-hub-chip">ספק כוח</span>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<aside aria-label="אתרים נוספים" data-shell-sidebar data-base-path="../../"></aside>
+</div>
+<footer class="site-footer" dir="ltr" lang="en" role="contentinfo">
+<p class="site-footer-text">Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark <a href="mailto:markalex012@gmail.com">markalex012@gmail.com</a> <a href="https://wa.me/972507612239" target="_blank" rel="noopener">WhatsApp 050-7612239</a></p>
+</footer>
+<script src="../../shared/site-config.js?v=1" defer></script>
+<script src="../../shared/shell.js?v=2" defer></script>
+</body>
+</html>

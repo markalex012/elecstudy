@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ציוד למעבדות חשמל ואלקטרוניקה — רשימת הרכיבים וכלי העבודה שהתלמיד צריך לרכוש לקורסי תורת חשמל, אלקטרוניקה תקבילית ומעגלים ליניאריים — ElecStudy.">
+<title>ציוד למעבדות חשמל ואלקטרוניקה | ציוד ומכשור | ElecStudy</title>
+<link rel="icon" href="../../Icon.jpg">
+<link rel="stylesheet" href="../../style.css?v=10">
+<link rel="stylesheet" href="../../course.css?v=11">
+<style>
+.kit-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #faf8ff;
+  border: 1.5px solid #e5ddf7;
+  margin-bottom: 16px;
+}
+.kit-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.kit-filter-btn {
+  border: 1.5px solid #d9cdf5;
+  background: #fff;
+  color: #3b246b;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.kit-filter-btn:hover {
+  border-color: #6d28d9;
+  background: #f5f0ff;
+}
+.kit-filter-btn.is-active {
+  background: #5b21b6;
+  border-color: #5b21b6;
+  color: #fff;
+}
+.kit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.kit-search {
+  padding: 7px 12px;
+  border: 1.5px solid #d9cdf5;
+  border-radius: 10px;
+  font: inherit;
+  font-size: .88rem;
+  min-width: 210px;
+  background: #fff;
+}
+.kit-search:focus {
+  outline: none;
+  border-color: #6d28d9;
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, .14);
+}
+.kit-btn {
+  border: 1.5px solid #5b21b6;
+  background: #5b21b6;
+  color: #fff;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.kit-btn:hover { background: #4c1d95; }
+.kit-btn.secondary {
+  background: #fff;
+  color: #5b21b6;
+}
+.kit-btn.secondary:hover { background: #f3ecff; }
+.kit-progress-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #f3ecff;
+  color: #2e1065;
+  font-size: .9rem;
+  font-weight: 700;
+}
+.kit-progress-track {
+  flex: 1 1 180px;
+  max-width: 280px;
+  height: 10px;
+  border-radius: 999px;
+  background: #dfd3f9;
+  overflow: hidden;
+}
+.kit-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #7c3aed, #5b21b6);
+  transition: width .2s ease;
+}
+.kit-cat {
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1.5px solid #e5ddf7;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(74, 38, 138, 0.05);
+}
+.kit-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #f8f5ff, #f1e9fe);
+  border-bottom: 1px solid #e5ddf7;
+}
+.kit-cat-head h2 {
+  margin: 0;
+  font-size: 1.06rem;
+  color: #241446;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.kit-cat-desc {
+  margin: 4px 0 0;
+  font-size: .84rem;
+  color: #524869;
+}
+.kit-cat-count {
+  font-size: .8rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fff;
+  color: #5b21b6;
+  border: 1px solid #d9cdf5;
+  white-space: nowrap;
+}
+.kit-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+.kit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+.kit-table th {
+  text-align: right;
+  padding: 10px 12px;
+  background: #fcfbff;
+  color: #4c1d95;
+  font-size: .82rem;
+  font-weight: 800;
+  border-bottom: 1.5px solid #e9e1fa;
+  white-space: nowrap;
+}
+.kit-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0ebfa;
+  vertical-align: top;
+  line-height: 1.48;
+}
+.kit-table tr:last-child td { border-bottom: none; }
+.kit-table tr.is-checked td {
+  background: #f6fdf8;
+  color: #4b5563;
+}
+.kit-table tr.is-checked .kit-item-name {
+  text-decoration: line-through;
+  color: #166534;
+}
+.kit-check {
+  width: 18px;
+  height: 18px;
+  accent-color: #16a34a;
+  cursor: pointer;
+}
+.kit-item-name {
+  font-weight: 800;
+  color: #1e1238;
+  display: block;
+}
+.kit-item-notes {
+  font-size: .8rem;
+  color: #5b5272;
+  display: block;
+  margin-top: 2px;
+}
+.kit-spec {
+  font-family: inherit;
+  color: #2d2344;
+  font-size: .86rem;
+}
+.kit-qty {
+  font-weight: 700;
+  color: #4c1d95;
+  white-space: nowrap;
+}
+.kit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.kit-tag {
+  font-size: .74rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #f3ecff;
+  color: #5b21b6;
+  white-space: nowrap;
+}
+.kit-tag.must {
+  background: #fef2f2;
+  color: #991b1b;
+}
+.kit-tag.opt {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+.kit-buy-link {
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #5b21b6;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbb7f5;
+  background: #faf7ff;
+  white-space: nowrap;
+}
+.kit-buy-link:hover {
+  background: #5b21b6;
+  color: #fff;
+}
+.kit-empty {
+  text-align: center;
+  padding: 30px;
+  color: #5b5272;
+  font-weight: 700;
+}
+@media print {
+  .layout > aside, .hero, .kit-toolbar, .kit-progress-bar .kit-btn { display: none !important; }
+  .layout { display: block !important; }
+  .course-shell { padding: 0 !important; box-shadow: none !important; }
+  .kit-cat { break-inside: avoid; box-shadow: none !important; border-color: #bbb !important; }
+  .site-footer { display: block !important; margin-top: 18px !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#kit-root">לרשימת הציוד</a>
+<div class="layout">
+<main>
+<header class="hero">
+<div class="hero-copy"><h1>אלקטרוניקה<br>בגישה מעשית</h1></div>
+</header>
+
+<div class="course-shell" id="kit-root">
+  <nav class="crumbs" aria-label="פירורי לחם">
+    <a href="../../index.html">ראשי</a>
+    <span aria-hidden="true">/</span>
+    <span>פרויקטים</span>
+    <span aria-hidden="true">/</span>
+    <a href="index.html">ציוד ומכשור</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">ציוד למעבדות חשמל ואלקטרוניקה</span>
+  </nav>
+
+  <header class="course-head">
+    <div class="course-head-main">
+      <h1 id="kit-title">ציוד למעבדות חשמל ואלקטרוניקה</h1>
+      <p class="course-sub" id="kit-subtitle">רשימת הרכיבים, הלוחות וכלי העבודה שהתלמיד צריך לרכוש להרכבת מעגלי הניסויים על מטריצה (Breadboard).</p>
+    </div>
+    <div class="course-meta">
+      <span class="meta-pill accent">רשימת קניות לתלמיד</span>
+      <span class="meta-pill" id="kit-total-pill">טוען פריטים…</span>
+      <span class="meta-pill">תורת חשמל · תקבילית · ליניאריים</span>
+    </div>
+  </header>
+
+  <div class="kit-toolbar" role="region" aria-label="סינון וחיפוש ברשימת הציוד">
+    <div class="kit-filters" id="kit-filters"></div>
+    <div class="kit-actions">
+      <input type="search" id="kit-search" class="kit-search" placeholder="חיפוש רכיב (למשל TL081, 2N2222, נגדים)…" aria-label="חיפוש רכיב">
+      <button type="button" class="kit-btn" id="kit-print-btn">🖨️ הדפסת רשימה / PDF</button>
+    </div>
+  </div>
+
+  <div class="kit-progress-bar" aria-live="polite">
+    <span id="kit-progress-text">סומנו כנרכשים: 0 מתוך 0 פריטים</span>
+    <div class="kit-progress-track" aria-hidden="true"><div class="kit-progress-fill" id="kit-progress-fill"></div></div>
+    <button type="button" class="kit-btn secondary" id="kit-reset-btn">איפוס סימונים</button>
+  </div>
+
+  <div id="kit-categories">
+    <div class="course-loading">טוען את רשימת הציוד…</div>
+  </div>
+</div>
+</main>
+<aside aria-label="אתרים נוספים" data-shell-sidebar data-base-path="../../"></aside>
+</div>
+<footer class="site-footer" dir="ltr" lang="en" role="contentinfo">
+<p class="site-footer-text">Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark <a href="mailto:markalex012@gmail.com">markalex012@gmail.com</a> <a href="https://wa.me/972507612239" target="_blank" rel="noopener">WhatsApp 050-7612239</a></p>
+</footer>
+<script src="../../shared/site-config.js?v=1" defer></script>
+<script src="../../shared/shell.js?v=2" defer></script>
+<script>
+(function () {
+  const STORAGE_KEY = "elecstudy_lab_kit_checked_v1";
+  const COURSE_LABELS = {
+    general: "ציוד בסיסי",
+    electricity: "תורת חשמל",
+    analog: "תקבילית",
+    linear: "ליניאריים"
+  };
+
+  let data = null;
+  let activeCourse = "all";
+  let query = "";
+  let checked = new Set();
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    if (Array.isArray(saved)) checked = new Set(saved);
+  } catch (_) {}
+
+  function saveChecked() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(checked))); } catch (_) {}
+  }
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function allItems() {
+    if (!data) return [];
+    return data.categories.flatMap((cat) => cat.items);
+  }
+
+  function updateProgress() {
+    const items = allItems();
+    const total = items.length;
+    const done = items.filter((it) => checked.has(it.id)).length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    document.getElementById("kit-progress-text").textContent = `סומנו כנרכשים: ${done} מתוך ${total} פריטים (${pct}%)`;
+    document.getElementById("kit-progress-fill").style.width = `${pct}%`;
+    document.getElementById("kit-total-pill").textContent = `${total} פריטים ב-${data.categories.length} קטגוריות`;
+  }
+
+  function matches(item) {
+    if (activeCourse !== "all" && !(item.courses || []).includes(activeCourse)) return false;
+    if (!query) return true;
+    const hay = `${item.name} ${item.spec} ${item.notes} ${item.qty} ${item.priority}`.toLowerCase();
+    return hay.includes(query);
+  }
+
+  function renderFilters() {
+    const host = document.getElementById("kit-filters");
+    host.innerHTML = data.courses.map((c) => `
+      <button type="button" class="kit-filter-btn${c.id === activeCourse ? " is-active" : ""}" data-course="${esc(c.id)}">${esc(c.label)}</button>
+    `).join("");
+    host.querySelectorAll(".kit-filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCourse = btn.dataset.course;
+        renderFilters();
+        renderCategories();
+      });
+    });
+  }
+
+  function renderCategories() {
+    const host = document.getElementById("kit-categories");
+    let shownTotal = 0;
+    const html = data.categories.map((cat) => {
+      const visible = cat.items.filter(matches);
+      if (!visible.length) return "";
+      shownTotal += visible.length;
+      const rows = visible.map((it) => {
+        const isDone = checked.has(it.id);
+        const courseTags = (it.courses || [])
+          .filter((cid) => cid !== "general" || it.courses.length === 1)
+          .map((cid) => `<span class="kit-tag">${esc(COURSE_LABELS[cid] || cid)}</span>`)
+          .join("");
+        const prioClass = it.priority === "חובה" ? "must" : "opt";
+        const buyCell = it.link
+          ? `<a class="kit-buy-link" href="${esc(it.link)}" target="_blank" rel="noopener">קישור לרכישה ↗</a>`
+          : `<span class="kit-item-notes">חנות אלקטרוניקה / אונליין</span>`;
+        return `
+          <tr class="${isDone ? "is-checked" : ""}" data-id="${esc(it.id)}">
+            <td><input type="checkbox" class="kit-check" aria-label="סמן ${esc(it.name)} כנרכש" ${isDone ? "checked" : ""}></td>
+            <td>
+              <span class="kit-item-name">${esc(it.name)}</span>
+              ${it.notes ? `<span class="kit-item-notes">${esc(it.notes)}</span>` : ""}
+            </td>
+            <td class="kit-spec">${esc(it.spec)}</td>
+            <td class="kit-qty">${esc(it.qty)}</td>
+            <td>
+              <div class="kit-tags">
+                <span class="kit-tag ${prioClass}">${esc(it.priority || "חובה")}</span>
+                ${courseTags}
+              </div>
+            </td>
+            <td>${buyCell}</td>
+          </tr>
+        `;
+      }).join("");
+
+      return `
+        <section class="kit-cat">
+          <div class="kit-cat-head">
+            <div>
+              <h2><span aria-hidden="true">${esc(cat.icon)}</span> ${esc(cat.title)}</h2>
+              ${cat.description ? `<p class="kit-cat-desc">${esc(cat.description)}</p>` : ""}
+            </div>
+            <span class="kit-cat-count">${visible.length} פריטים</span>
+          </div>
+          <div class="kit-table-wrap">
+            <table class="kit-table">
+              <thead>
+                <tr>
+                  <th style="width:42px;">יש לי</th>
+                  <th>פריט / רכיב</th>
+                  <th>מפרט וערכים</th>
+                  <th>כמות</th>
+                  <th>קורסים ודחיפות</th>
+                  <th>רכישה</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }).join("");
+
+    host.innerHTML = shownTotal ? html : `<div class="kit-empty">לא נמצאו רכיבים התואמים לחיפוש.</div>`;
+
+    host.querySelectorAll(".kit-check").forEach((cb) => {
+      cb.addEventListener("change", (e) => {
+        const tr = e.target.closest("tr");
+        const id = tr.dataset.id;
+        if (e.target.checked) {
+          checked.add(id);
+          tr.classList.add("is-checked");
+        } else {
+          checked.delete(id);
+          tr.classList.remove("is-checked");
+        }
+        saveChecked();
+        updateProgress();
+      });
+    });
+  }
+
+  document.getElementById("kit-search").addEventListener("input", (e) => {
+    query = e.target.value.trim().toLowerCase();
+    renderCategories();
+  });
+
+  document.getElementById("kit-print-btn").addEventListener("click", () => window.print());
+  document.getElementById("kit-reset-btn").addEventListener("click", () => {
+    checked.clear();
+    saveChecked();
+    updateProgress();
+    renderCategories();
+  });
+
+  fetch("electronics-lab-kit.json?v=1")
+    .then((r) => r.json())
+    .then((json) => {
+      data = json;
+      document.getElementById("kit-title").textContent = data.title;
+      document.getElementById("kit-subtitle").textContent = data.subtitle;
+      renderFilters();
+      renderCategories();
+      updateProgress();
+    })
+    .catch(() => {
+      document.getElementById("kit-categories").innerHTML = `<div class="kit-empty">שגיאה בטעינת רשימת הציוד.</div>`;
+    });
+})();
+</script>
+</body>
+</html>
