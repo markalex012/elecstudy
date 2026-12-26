@@ -7,6 +7,8 @@ HTML_FILES = [
     "courses/electricity/lesson.html",
     "courses/analog/index.html",
     "courses/analog/lesson.html",
+    "courses/digital/index.html",
+    "courses/digital/lesson.html",
     "courses/linear-circuits/index.html",
     "courses/linear-circuits/lesson.html",
     "projects/equipment/index.html",
@@ -47,7 +49,7 @@ if not catalog_match:
     errors.append("index.html: missing #catalog nav")
 else:
     cat_links = re.findall(r'<a[^>]+href="([^"]+)"', catalog_match.group(1))
-    if cat_links != ["courses/electricity/#chapters", "courses/analog/#chapters", "courses/linear-circuits/#chapters", "projects/equipment/"]:
+    if cat_links != ["courses/electricity/#chapters", "courses/analog/#chapters", "courses/digital/#chapters", "courses/linear-circuits/#chapters", "projects/equipment/"]:
         errors.append(f"index.html: #catalog active links mismatch, found {cat_links}")
 tiles = []
 

@@ -1,0 +1,291 @@
+{
+  "slug": "digital",
+  "title": "אלקטרוניקה ספרתית",
+  "subtitle": "אלקטרוניקה ספרתית (סמל 11.9003 · כיתה י״ג · 84 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
+  "heroSummary": "קורס אלקטרוניקה ספרתית לפי תכנית הלימודים המעודכנת 11.9003 (כיתה י״ג, גרסה 1.03, 2020): מעגלי דפקים (RC/RL וקטימה), משווים אנלוגיים ושמיט טריגר, רבי-רטט ו-555, ממירי DAC ו-ADC, מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET) ומשפחות לוגיות (TTL/CMOS) — כולל 10 מעבדות 11.9012, 20 מצגות, נוסחאון 711001 ו-120 תרגילים פתורים.",
+  "groupName": "נושאים בסיסיים",
+  "meta": [
+    { "label": "כיתה י״ג" },
+    { "label": "סמל 11.9003 · 84 שעות" },
+    { "label": "מעבדה 11.9012" },
+    { "label": "שאלון 711001", "accent": true }
+  ],
+  "officialDocs": [
+    {
+      "label": "תכנית לימודים — אלקטרוניקה ספרתית (11.9003 · כיתה י״ג, גרסה 1.03, 2020)",
+      "url": "../../materials/digital/docs/Sifratit_11.9003.pdf",
+      "primary": true
+    },
+    {
+      "label": "תכנית לימודים — מעבדה באלקטרוניקה ספרתית ותקבילית (11.9012 · כיתה י״ג, 2020)",
+      "url": "../../materials/digital/docs/Lab_11.9012.pdf",
+      "primary": true
+    },
+    {
+      "label": "נוסחאון רשמי באלקטרוניקה ספרתית — 711001 (תשפ״ד 2024, PDF)",
+      "url": "../../materials/digital/docs/formula-sheet-digital-711001.pdf",
+      "primary": true
+    },
+    {
+      "label": "אתר תכניות הלימודים לטכנאים והנדסאים (משרד החינוך)",
+      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מעגלי דפקים (RC/RL, קטימה והזזה)",
+      "hours": 16,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 17h4V7h6v10h4V7h6\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch1" },
+        { "kind": "pdf", "label": "מצגת — מעגלי דפקים RC ו-RL", "url": "../../materials/digital/presentations/ch01-pulses-rc-rl.pdf" },
+        { "kind": "pdf", "label": "מצגת — מעגלי קטימה (חלק א׳)", "url": "../../materials/digital/presentations/ch02-clippers-01.pdf" },
+        { "kind": "pdf", "label": "מצגת — מעגלי קטימה (Clipper)", "url": "../../materials/digital/presentations/ch02-clippers-02.pdf" },
+        { "kind": "pdf", "label": "מצגת — מעגל הזזה (Clamper)", "url": "../../materials/digital/presentations/ch02-clamper.pdf" },
+        { "kind": "pdf", "label": "מצגת — מכפיל מתח (Doubler)", "url": "../../materials/digital/presentations/ch02-doubler.pdf" },
+        { "kind": "practice", "label": "תרגול מעגלי דפקים וקטימה", "url": "../../materials/digital/practice/ch01-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — מעגלי דפקים וקטימה", "url": "lesson.html?pack=ch01-solutions&id=sol-dig-01" },
+        { "kind": "video", "label": "וידאו תרגול — משוואת הדפקים", "url": "https://elecstudy.org/wp-content/uploads/Files/Sifratit/Dfakim1.mp4" }
+      ],
+      "subtopics": [
+        "1.1 הכרת צורות גלים: מדרגה, דופק, הלם וגל ריבועי.",
+        "1.2 הצגת משוואת הדפקים כפתרון של רשת בעלת קבוע זמן יחיד.",
+        "1.3 שימוש במשוואת הדפקים לתיאור תופעת מעבר של מתח או זרם במעגל הכולל קבל אחד או סליל אחד בשילוב נגדים ומפסקים.",
+        "1.4 תגובת רשתות HP ו-LP (רשתות RC ו-RL) לדפקים בכניסה, חישוב ושרטוט מתח המוצא בתלות בזמן.",
+        "1.5 תגובת רשתות HP ו-LP לגל ריבועי — תופעת מעבר ומצב מתמיד, חישוב ושרטוט מתח המוצא בתלות בזמן.",
+        "1.6 מעגלי קטימה בסיסיים (חיובית ושלילית, עד 2 דיודות אידיאליות ודיודות זנר) — אופיין מעבר ואות מוצא בתלות בזמן."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "משווים אנלוגיים ומשווה שמיט",
+      "hours": 12,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4l16 8-16 8V4z\"/><path d=\"M7 9h3M7 15h3M8.5 13.5v3\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch2" },
+        { "kind": "pdf", "label": "מצגת — מבוא למשווים אנלוגיים", "url": "../../materials/digital/presentations/ch03-comparators-01.pdf" },
+        { "kind": "pdf", "label": "מצגת — משווים אנלוגיים (יישומים ותרגול)", "url": "../../materials/digital/presentations/ch03-comparators-02.pdf" },
+        { "kind": "practice", "label": "תרגול משווים אנלוגיים ושמיט", "url": "../../materials/digital/practice/ch02-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — משווים אנלוגיים ושמיט", "url": "lesson.html?pack=ch02-solutions&id=sol-dig-02" },
+        { "kind": "video", "label": "וידאו תרגול — תרגול במשווים", "url": "https://elecstudy.org/wp-content/uploads/2026/03/ComparOpAmp1.mp4" },
+        { "kind": "video", "label": "וידאו תיאוריה — משווה עם משוב חיובי (שמיט)", "url": "https://elecstudy.org/wp-content/uploads/Files/Sifratit/Schmitt.mp4" }
+      ],
+      "subtopics": [
+        "2.1 משווה בחוג פתוח, שרטוט אופיין המעבר, תיאור המשווה כמרבע, זמן תגובה ומשווה קולט פתוח (Open Collector).",
+        "2.2 תגובת מוצא המשווה לחיישן התנגדותי (אור LDR, טמפרטורה NTC/PTC, קול) לפי דפי המפרט של החיישן.",
+        "2.3 משווה מסוג שמיט טריגר (ספק אחד ושני ספקים) — חישוב ושרטוט אופיין המעבר, מתחי הסף (V_UTP, V_LTP) ורוחב החשל (V_H).",
+        "2.4 תגובת מעגל השמיט וחסינותו לרעש — חישוב ושרטוט מתח המוצא בתלות בזמן לאותות שונים.",
+        "2.5 משווה חלון (Window Comparator) — הסבר פעולה וחישוב מתחי הסף."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "רבי-רטט ומעגל מוכלל 555",
+      "hours": 14,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\"/><path d=\"M2 9h4M2 15h4M18 9h4M18 15h4M9 12h6\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch3" },
+        { "kind": "pdf", "label": "מצגת — רב-רטט אל-יציב (שמיט + RC)", "url": "../../materials/digital/presentations/ch04-astable.pdf" },
+        { "kind": "pdf", "label": "מצגת — מעגל מוכלל 555 (חד-יציב ואל-יציב)", "url": "../../materials/digital/presentations/ch04-555.pdf" },
+        { "kind": "practice", "label": "תרגול רבי-רטט ו-555", "url": "../../materials/digital/practice/ch03-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — רבי-רטט ו-555", "url": "lesson.html?pack=ch03-solutions&id=sol-dig-03" }
+      ],
+      "subtopics": [
+        "3.1 רב-רטט אל-יציב באמצעות משווה שמיט, נגד וקבל (ספק אחד או שני ספקים): צורות גלים, תנופת האות, תדר התנודות, Duty Cycle ושינוי Duty Cycle עם דיודות אידיאליות.",
+        "3.2 רב-רטט חד-יציב באמצעות מעגל מוכלל 555: מבנה פנימי לפי דפי מפרט, אופן פעולה, צורות גלים וחישוב משך הדופק (T = 1.1·R·C).",
+        "3.3 רב-רטט אל-יציב באמצעות מעגל מוכלל 555: מבנה ואופן פעולה, צורות גלים על הקבל ובמוצא, חישוב תדר התנודות ומחזור הפעולה (Duty Cycle)."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "ממירי DAC ו-ADC",
+      "hours": 22,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 16c2-6 4-6 6 0s4 6 6 0\"/><path d=\"M16 14h2v-4h3v4\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch4" },
+        { "kind": "pdf", "label": "מצגת — ממיר DAC (חלק א׳ — נגדים משוקללים)", "url": "../../materials/digital/presentations/ch05-dac-01.pdf" },
+        { "kind": "pdf", "label": "מצגת — ממיר DAC (חלק ב׳ — סולם R-2R ו-DAC08)", "url": "../../materials/digital/presentations/ch05-dac-02.pdf" },
+        { "kind": "pdf", "label": "מצגת — ממיר ADC (מונה ו-SAR)", "url": "../../materials/digital/presentations/ch05-adc.pdf" },
+        { "kind": "pdf", "label": "מצגת — ממיר ADC Flash", "url": "../../materials/digital/presentations/ch05-adc-flash.pdf" },
+        { "kind": "practice", "label": "תרגול ממירי DAC ו-ADC", "url": "../../materials/digital/practice/ch04-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — ממירי DAC ו-ADC", "url": "lesson.html?pack=ch04-solutions&id=sol-dig-04" }
+      ],
+      "subtopics": [
+        "4.1 תרשים מלבנים של מערכת הכוללת DAC ו-ADC ונחיצות הממירים במערכות משובצות מחשב.",
+        "4.2 כושר אבחנה (Resolution / LSB), ליניאריות ודיוק של ממירים.",
+        "4.3 ממיר DAC עם מסכם ונגדים משוקללים בינארית (Binary Weighted Resistors).",
+        "4.4 ממיר DAC באמצעות רשת נגדים R-2R (Ladder Network).",
+        "4.5 מעגל משולב DAC08 עם יציאת מקור זרם וממיר זרם-מתח (I-to-V).",
+        "4.6 ממיר ADC בשיטת מונה (Counting Converter) — עקרון פעולה, זמן המרה ואופיין.",
+        "4.7 ממיר ADC בשיטת קירוב רציף (SAR — Successive Approximation) — אלגוריתם, זמן המרה ואופיין.",
+        "4.8 ממיר ADC בשיטת Flash — מבנה, משווים, יתרונות וחסרונות.",
+        "4.9 מעגל דגימה והחזקה (Sample & Hold — S/H): זמן רכישה ושגיאת זיכרון.",
+        "4.10 מעגל משולב ADC0804 — תפקיד ההדקים, רזולוציה וחישוב מוצא דיגיטלי לפי דפי נתונים."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET)",
+      "hours": 14,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M4 12h5M9 8v8M9 10l6-4v-2M9 14l6 4v2M13 17l2 1-1-2\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch5" },
+        { "kind": "pdf", "label": "מצגת — טרנזיסטור BJT כמתג (חלק א׳)", "url": "../../materials/digital/presentations/ch06-bjt-switch-01.pdf" },
+        { "kind": "pdf", "label": "מצגת — טרנזיסטור BJT כמתג (חלק ב׳ — ממסר וזמני מיתוג)", "url": "../../materials/digital/presentations/ch06-bjt-switch-02.pdf" },
+        { "kind": "pdf", "label": "מצגת — טרנזיסטור MOSFET כמתג", "url": "../../materials/digital/presentations/ch06-mos-switch.pdf" },
+        { "kind": "practice", "label": "תרגול מעגלי מיתוג טרנזיסטורים", "url": "../../materials/digital/practice/ch05-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — מעגלי מיתוג טרנזיסטורים", "url": "lesson.html?pack=ch05-solutions&id=sol-dig-05" }
+      ],
+      "subtopics": [
+        "5.1 אפיון מתג אידיאלי מול מתג מעשי.",
+        "5.2 טרנזיסטור BJT כמתג: רוויה, קטעון ופעיל; תנאי רוויה (פקטור רוויה); זמני מיתוג (t_d, t_r, t_s, t_f).",
+        "5.3 הפעלת LED באמצעות מתג טרנזיסטור BJT — חישובי זרם ומתח.",
+        "5.4 הפעלת ממסר אלקטרומגנטי באמצעות BJT — צורות גלים (V_CE, I_C, I_L), זמן תפיסה והתרה ותפקיד דיודת ההגנה (Flyback).",
+        "5.5 טרנזיסטור MOSFET מסוג העשרה (Enhancement) כמתג: קטעון ואזור אוהמי, משוואת זרם-מתח ו-R_DS(on).",
+        "5.6 מתג MOS עם עומס התנגדותי — חישובי מתח וזרם במוצא במצב '0' ו-'1' לוגי."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "משפחות לוגיות (TTL ו-CMOS)",
+      "hours": 6,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h4M3 16h4M7 5h5a7 7 0 0 1 0 14H7V5zM19 12h2\"/></svg>",
+      "items": [
+        { "kind": "lesson", "label": "דף שיעור מלא", "url": "lesson.html?id=ch6" },
+        { "kind": "pdf", "label": "מצגת — משפחות לוגיות TTL ו-CMOS", "url": "../../materials/digital/presentations/ch07-ttl-cmos.pdf" },
+        { "kind": "pdf", "label": "מצגת — Fan-In, Fan-Out ושולי רעש", "url": "../../materials/digital/presentations/ch07-fan-in-out.pdf" },
+        { "kind": "pdf", "label": "מצגת — Open Collector, Pull-Up ו-Tri-State", "url": "../../materials/digital/presentations/ch07-pullup-3state.pdf" },
+        { "kind": "pdf", "label": "מצגת — הפעלת LED באמצעות שער לוגי", "url": "../../materials/digital/presentations/ch07-led-drive.pdf" },
+        { "kind": "practice", "label": "תרגול משפחות לוגיות", "url": "../../materials/digital/practice/ch06-practice.pdf" },
+        { "kind": "solution", "label": "פתרון תרגילים — משפחות לוגיות", "url": "lesson.html?pack=ch06-solutions&id=sol-dig-06" }
+      ],
+      "subtopics": [
+        "6.1 מאפיינים חשמליים של TTL ו-CMOS: מתח אספקה, V_OH, V_OL, V_IH, V_IL, זרמי מבוא ומוצא, זמן השהיה (t_pd), הספק ותדר.",
+        "6.2 חישוב חסינות לרעש (Noise Margin — NM_H, NM_L) מתוך נתוני השער.",
+        "6.3 חישוב מניפת המוצא (Fan-Out) מתוך נתוני זרמי המבוא והמוצא.",
+        "6.4 שער עם מוצא קולט פתוח (Open Collector), לוגיקה מתוילת (Wired-AND) וחישוב נגד Pull-Up.",
+        "6.5 לוגיקת שלושה מצבים (Tri-State Logic) וחיבור שערים לעורק משותף (Bus).",
+        "6.6 הפעלת LED באמצעות שער לוגי במצב גבוה (Source) ונמוך (Sink) וחישוב הנגד הטורי."
+      ]
+    }
+  ],
+  "labsTitle": "מעבדה באלקטרוניקה ספרתית (11.9012)",
+  "labsLead": "10 ניסויים רשמיים לפי תכנית 11.9012 (כיתה י״ג, גרסה 1.02, 2020 · 28 שעות): רשתות LP/HP, מעגל קטימה, משווה אנלוגי ושמיט, רבי-רטט עם שמיט ו-555, ממירי DAC (R/2R) ו-ADC (ADC0804) ומתג טרנזיסטורי. כל ניסוי כולל מדריך הכנה ופתרון תיאורטי.",
+  "labsBooklet": {
+    "label": "סילבוס מעבדה 11.9012 (PDF)",
+    "url": "../../materials/digital/docs/Lab_11.9012.pdf"
+  },
+  "labs": [
+    {
+      "title": "ניסוי 1 — רשת מעבירה נמוכים (LP) ורשת מעבירה גבוהים (HP)",
+      "chapterRef": "פרק 1 (מעגלי דפקים)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab1" }
+      ],
+      "tasks": [
+        "מדידת תגובת רשת LP (מעבירה נמוכים) לדפקים ובדיקת השפעת היחס t/τ על צורות הגלים.",
+        "מדידת תגובת רשת HP (מעבירה גבוהים) לדפקים ובדיקת השפעת היחס t/τ על צורות הגלים."
+      ]
+    },
+    {
+      "title": "ניסוי 2 — מעגל קטימה",
+      "chapterRef": "פרק 1 (מעגלי דפקים)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab2" }
+      ],
+      "tasks": [
+        "מימוש מעגל קטימה באמצעות 2 דיודות זנר המחוברות בטור (גב-אל-גב).",
+        "מדידת תגובת מעגל קטימה חיובי ושלילי לגל משולש בכניסה ומדידת אופיין המעבר."
+      ]
+    },
+    {
+      "title": "ניסוי 3 — משווה אנלוגי",
+      "chapterRef": "פרק 2 (משווים אנלוגיים)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab3" }
+      ],
+      "tasks": [
+        "מימוש משווה באמצעות מגבר שרת בחוג פתוח ומדידת אופיין המעבר.",
+        "הפעלת משווה בספק יחיד עם פוטנציומטר בהדק השלילי ומחולל משולש בחיובי — בדיקת השפעת מתח הייחוס על Duty Cycle."
+      ]
+    },
+    {
+      "title": "ניסוי 4 — משווה מסוג שמיט (Schmitt Trigger)",
+      "chapterRef": "פרק 2 (משווים אנלוגיים)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab4" }
+      ],
+      "tasks": [
+        "מימוש משווה מסוג שמיט באמצעות מגבר שרת ומדידת אופיין המעבר (לולאת החשל) ומתחי הסף V_UTP, V_LTP.",
+        "מדידת תגובה בזמן של מעגל השמיט לגל משולש בכניסה."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — רב-רטט אל-יציב באמצעות משווה שמיט",
+      "chapterRef": "פרק 3 (רבי-רטט)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab5" }
+      ],
+      "tasks": [
+        "מימוש רב-רטט אל-יציב עם משווה שמיט ורשת RC, מדידת אות המוצא ומתח הקבל וחישוב התדר וה-Duty Cycle.",
+        "חיבור דיודה או זוג דיודות בנתיב הטעינה/פריקה לשינוי ה-Duty Cycle."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — רב-רטט אל-יציב באמצעות מעגל מוכלל 555",
+      "chapterRef": "פרק 3 (רבי-רטט)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab6" }
+      ],
+      "tasks": [
+        "מימוש רב-רטט אל-יציב באמצעות 555 ומדידת אות המוצא ומתח הקבל בין 1/3 V_CC ל-2/3 V_CC.",
+        "חישוב תדר התנודות ומחזור הפעולה והשוואה למדידה באוסצילוסקופ."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — רב-רטט חד-יציב באמצעות מעגל מוכלל 555",
+      "chapterRef": "פרק 3 (רבי-רטט)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab7" }
+      ],
+      "tasks": [
+        "מימוש רב-רטט חד-יציב עם 555 ומדידת אות המוצא ומתח הקבל כתגובה לדופק דרבון (Trigger).",
+        "אימות הקשר בין רוחב הדופק במוצא לבין קבוע הזמן (T = 1.1·R·C)."
+      ]
+    },
+    {
+      "title": "ניסוי 8 — ממיר DAC מסוג סולם R/2R (סימולציה)",
+      "chapterRef": "פרק 4 (ממירי DAC ו-ADC)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab8" }
+      ],
+      "tasks": [
+        "מימוש ממיר DAC סולם R/2R בן 4 סיביות בעזרת נגדים, מגבר שרת ו-4 מתגים.",
+        "בדיקת הקשר בין המילה הבינארית למתח המוצא האנלוגי וחישוב הרזולוציה ושגיאת הליניאריות."
+      ]
+    },
+    {
+      "title": "ניסוי 9 — ממיר ADC (ADC0804)",
+      "chapterRef": "פרק 4 (ממירי DAC ו-ADC)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab9" }
+      ],
+      "tasks": [
+        "הכרת רכיב ADC0804 מתוך דפי המפרט וחיבורו לבדיקת המוצא הדיגיטלי כתלות במתח הכניסה האנלוגי.",
+        "חישוב הרזולוציה, הקשר למתח הייחוס וזמן ההמרה מתוך נתוני הרכיב."
+      ]
+    },
+    {
+      "title": "ניסוי 10 — מתג טרנזיסטורי",
+      "chapterRef": "פרק 5 (מעגלי מיתוג טרנזיסטורים)",
+      "items": [
+        { "label": "מדריך הכנה ופתרון תיאורטי", "kind": "practice", "url": "lesson.html?id=lab10" }
+      ],
+      "tasks": [
+        "מימוש מתג BJT למיתוג LED ושינוי נגד הבסיס לבדיקת המעבר בין קטעון, פעיל ורוויה.",
+        "חיבור ממסר אלקטרומגנטי למתג הטרנזיסטורי והפעלתו כולל דיודת הגנה (Flyback)."
+      ]
+    }
+  ]
+}

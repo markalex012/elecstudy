@@ -1,0 +1,1590 @@
+{
+  "items": [
+    {
+      "id": "sol-dig-06",
+      "badge": "פרק 6 · פתרון תרגילים (אלקטרוניקה ספרתית 11.9003)",
+      "title": "פתרון 20 תרגילים — פרק 6: משפחות לוגיות (TTL ו-CMOS)",
+      "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 6 באלקטרוניקה ספרתית (11.9003): שולי רעש (NM_H, NM_L) ב-TTL וב-CMOS, מקדם עומס (Fan-Out) אחיד ומעורב, זמן השהיה ומכפלת הספק-השהיה (PDP), דחיפת LED ב-Sink וב-Source, יציאות Open-Collector וחיבור Wired-AND עם תכנון Pull-Up (DC ו-AC), פסים תלת-מצביים (Tri-State) והתנגשות, תיאום רמות מתח (74LS/74HC/74HCT/3.3V), הספק דינמי ו-7447 ל-7 מקטעים — כולל נוסחאות MathML, שרטוטי IEC וקטוריים, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/digital/practice/ch06-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6"
+        }
+      ],
+      "questions": [
+        {
+          "id": "dig06-q01",
+          "label": "שאלה 1 (קל)",
+          "title": "שאלה 1 — חישוב שולי רעש (Noise Margins) למשפחת TTL תקנית (74xx)",
+          "badge": "קל",
+          "statement": "נתונים מתחי המבוא והמוצא המובטחים של שער לוגי ממשפחת TTL תקנית (סדרת 74xx, V_CC = 5 V): V_OHmin = 2.4 V, V_OLmax = 0.4 V, V_IHmin = 2.0 V, V_ILmax = 0.8 V. א. חשב את שולי הרעש במצב גבוה (NM_H) ובמצב נמוך (NM_L). ב. קבע את שול הרעש הכולל (NM) של המשפחה וחשב את רוחב התחום האסור במבוא ובמוצא. ג. בדוק אם הפעולה תקינה כאשר רעש של −0.5 V מתלבש על מוצא בגובה V_OHmin, וכאשר רעש של +0.35 V מתלבש על מוצא בגובה V_OLmax.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 195\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"116.0\" y=\"20\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1f1630\">מוצא 74xx</text><text x=\"266.0\" y=\"20\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1f1630\">מבוא 74xx</text><rect x=\"82\" y=\"34.0\" width=\"68\" height=\"72.8\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.6\"/><rect x=\"82\" y=\"106.8\" width=\"68\" height=\"56.0\" fill=\"#f1eff5\" stroke=\"#8a7ca0\" stroke-width=\"1.2\" stroke-dasharray=\"4 2\"/><rect x=\"82\" y=\"162.8\" width=\"68\" height=\"11.2\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"34.0\" width=\"68\" height=\"84.0\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"118.0\" width=\"68\" height=\"33.6\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"4 2\"/><rect x=\"232\" y=\"151.6\" width=\"68\" height=\"22.4\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.6\"/><text x=\"116.0\" y=\"73.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">HIGH (1)</text><text x=\"116.0\" y=\"171.4\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">LOW (0)</text><text x=\"266.0\" y=\"79.0\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">HIGH (1)</text><text x=\"266.0\" y=\"137.8\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#c62828\">אסור</text><text x=\"266.0\" y=\"165.8\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">LOW (0)</text><text x=\"76\" y=\"38.0\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1f1630\">5V</text><text x=\"76\" y=\"110.8\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">V_OH=2.4V</text><text x=\"76\" y=\"166.8\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">V_OL=0.4V</text><text x=\"76\" y=\"178.0\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1f1630\">0V</text><text x=\"306\" y=\"122.0\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">V_IH=2V</text><text x=\"306\" y=\"155.6\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">V_IL=0.8V</text><line x1=\"150\" y1=\"106.8\" x2=\"232\" y2=\"106.8\" stroke=\"#14804a\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"150\" y1=\"118.0\" x2=\"232\" y2=\"118.0\" stroke=\"#14804a\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"150\" y1=\"162.8\" x2=\"232\" y2=\"162.8\" stroke=\"#1565c0\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"150\" y1=\"151.6\" x2=\"232\" y2=\"151.6\" stroke=\"#1565c0\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"191.0\" y1=\"106.8\" x2=\"191.0\" y2=\"118.0\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"191.0\" y=\"109.4\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#14804a\">NM_H=0.4V</text><line x1=\"191.0\" y1=\"151.6\" x2=\"191.0\" y2=\"162.8\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><text x=\"191.0\" y=\"160.2\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1565c0\">NM_L=0.4V</text></svg>",
+              "caption": "איור 1 — דיאגרמת רמות מתח ושולי רעש של משפחת TTL תקנית (74xx)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב שולי הרעש NM_H ו-NM_L"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><msub><mi>V</mi><mi>OHmin</mi></msub><mo>−</mo><msub><mi>V</mi><mi>IHmin</mi></msub><mo>=</mo><mn>2.4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><msub><mi>V</mi><mi>ILmax</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OLmax</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.4</mn><mo>=</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — שול הרעש הכולל והתחום האסור"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>NM</mi><mo>=</mo><mi>min</mi><mo>(</mo><msub><mi>NM</mi><mi>H</mi></msub><mo>,</mo><msub><mi>NM</mi><mi>L</mi></msub><mo>)</mo><mo>=</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>ΔV</mi><mi>in,forb</mi></msub><mo>=</mo><msub><mi>V</mi><mi>IHmin</mi></msub><mo>−</mo><msub><mi>V</mi><mi>ILmax</mi></msub><mo>=</mo><mn>2</mn><mo>−</mo><mn>0.8</mn><mo>=</mo><mn>1.2</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>ΔV</mi><mi>out,forb</mi></msub><mo>=</mo><mn>2.4</mn><mo>−</mo><mn>0.4</mn><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקת עמידות להפרעות רעש"
+            },
+            {
+              "p": "במצב גבוה, רעש שלילי של −0.5 V מוריד את המתח מתחת ל-V_IHmin = 2.0 V, ולכן המצב הלוגי אינו מובטח (נכנס לתחום האסור):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>in,H</mi></msub><mo>=</mo><mn>2.4</mn><mo>−</mo><mn>0.5</mn><mo>=</mo><mn>1.9</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.4em\"/><mtext>(לא תקין)</mtext></mrow></math>"
+            },
+            {
+              "p": "במצב נמוך, רעש חיובי של +0.35 V משאיר את המתח מתחת ל-V_ILmax = 0.8 V, ולכן הפעולה תקינה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>in,L</mi></msub><mo>=</mo><mn>0.4</mn><mo>+</mo><mn>0.35</mn><mo>=</mo><mn>0.75</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>0.8</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.4em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת עקביות התחומים",
+                "text": "הפרש התחום האסור במוצא שווה לתחום האסור במבוא ועוד שני שולי הרעש:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.2</mn><mo>+</mo><mn>0.4</mn><mo>+</mo><mn>0.4</mn><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — שולי רעש",
+                    "<bdi dir=\"ltr\">NM_H = 0.4 V , NM_L = 0.4 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — כולל ותחום אסור",
+                    "<bdi dir=\"ltr\">NM = 0.4 V , ΔV_in = 1.2 V , ΔV_out = 2 V</bdi>"
+                  ],
+                  [
+                    "ג׳ — הפרעות רעש",
+                    "<bdi dir=\"ltr\">−0.5 V on HIGH: FAIL (1.9 V) | +0.35 V on LOW: PASS (0.75 V)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שולי רעש מחושבים תמיד לפי ערכי הגבול הגרועים ביותר (worst-case): V_OHmin ו-V_OLmax, לא הערכים הטיפוסיים.",
+                  "שול רעש של 0.4 V ב-TTL תקני נחשב נמוך יחסית — לכן בסביבות רועשות מעדיפים CMOS."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q02",
+          "label": "שאלה 2 (קל)",
+          "title": "שאלה 2 — שולי רעש של משפחת CMOS במתח 5V ובמתח 10V",
+          "badge": "קל",
+          "statement": "לשער CMOS מסדרת 74HC במתח אספקה V_CC = 5 V נתונים: V_OHmin = 4.9 V, V_OLmax = 0.1 V, V_IHmin = 3.5 V, V_ILmax = 1.5 V. לשער CMOS מסדרת CD4000 במתח V_DD = 10 V נתונים: V_OHmin = 9.95 V, V_OLmax = 0.05 V, V_IHmin = 7.0 V, V_ILmax = 3.0 V. א. חשב את שולי הרעש NM_H ו-NM_L עבור 74HC ב-5 V. ב. חשב את שולי הרעש NM_H ו-NM_L עבור CD4000 ב-10 V. ג. השווה את שול הרעש של CMOS ב-10 V לזה של TTL תקני (NM = 0.4 V) — פי כמה הוא גדול יותר?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 375 195\" style=\"width:100%;max-width:375px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"100\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1f1630\">CMOS 74HC (5V)</text><rect x=\"55\" y=\"100\" width=\"90\" height=\"2\" fill=\"#14804a\"/><rect x=\"55\" y=\"100\" width=\"90\" height=\"24\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"124\" width=\"90\" height=\"32\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><rect x=\"55\" y=\"156\" width=\"90\" height=\"24\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">NM_H=1.4V</text><text x=\"100\" y=\"144\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#c62828\">1.5V..3.5V</text><text x=\"100\" y=\"172\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">NM_L=1.4V</text><text x=\"50\" y=\"104\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#1f1630\">5V</text><text x=\"50\" y=\"182\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#1f1630\">0V</text><text x=\"275\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1f1630\">CMOS CD4000 (10V)</text><rect x=\"230\" y=\"26\" width=\"90\" height=\"46\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"72\" width=\"90\" height=\"62\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><rect x=\"230\" y=\"134\" width=\"90\" height=\"46\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"275\" y=\"53\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#14804a\">NM_H=2.95V</text><text x=\"275\" y=\"107\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#c62828\">3.0V..7.0V</text><text x=\"275\" y=\"161\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1565c0\">NM_L=2.95V</text><text x=\"224\" y=\"30\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#1f1630\">10V</text><text x=\"224\" y=\"76\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#14804a\">7.0V</text><text x=\"224\" y=\"138\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#1565c0\">3.0V</text><text x=\"224\" y=\"182\" text-anchor=\"end\" font-size=\"9.2\" fill=\"#1f1630\">0V</text></svg>",
+              "caption": "איור 1 — השוואת שולי רעש של CMOS ב-5V לעומת 10V (בקנה מידה אחיד)."
+            },
+            {
+              "subheading": "סעיף א׳ — שולי רעש עבור 74HC במתח 5 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>4.9</mn><mo>−</mo><mn>3.5</mn><mo>=</mo><mn>1.4</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.9em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>1.5</mn><mo>−</mo><mn>0.1</mn><mo>=</mo><mn>1.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — שולי רעש עבור CD4000 במתח 10 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>9.95</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>2.95</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.9em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>3</mn><mo>−</mo><mn>0.05</mn><mo>=</mo><mn>2.95</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — השוואה מול TTL תקני"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>NM</mi><mi>CMOS,10V</mi></msub></mrow><mrow><msub><mi>NM</mi><mi>TTL</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2.95</mn></mrow><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>7.375</mn></mrow></math>"
+            },
+            {
+              "p": "שול הרעש של CMOS ב-10 V גדול פי 7.375 מזה של TTL תקני (כמעט 30% ממתח האספקה בכל מצב)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת אחוז ממתח האספקה",
+                "text": "במשפחת CMOS שולי הרעש הם סימטריים וקרובים ל-30% מ-V_DD:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>1.4</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mn>28</mn><mo>%</mo><mspace width=\"0.9em\"/><mfrac><mrow><mn>2.95</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mn>29.5</mn><mo>%</mo><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / משפחה",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — 74HC (5V)",
+                    "<bdi dir=\"ltr\">NM_H = NM_L = 1.4 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — CD4000 (10V)",
+                    "<bdi dir=\"ltr\">NM_H = NM_L = 2.95 V</bdi>"
+                  ],
+                  [
+                    "ג׳ — יחס מול TTL",
+                    "<bdi dir=\"ltr\">2.95 / 0.4 = 7.375×</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "ב-CMOS המבואות סימטריים סביב V_DD/2 (V_IL ≈ 0.3·V_DD ו-V_IH ≈ 0.7·V_DD), ולכן שולי הרעש גדלים פרופורציונית למתח האספקה.",
+                  "העלאת V_DD מגדילה את שולי הרעש ומקטינה השהיה, אך מגדילה את ההספק הדינמי לפי V_DD²."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q03",
+          "label": "שאלה 3 (קל)",
+          "title": "שאלה 3 — חישוב מקדם עומס (Fan-Out) לשער TTL מסדרת 74LS",
+          "badge": "קל",
+          "statement": "לשער לוגי ממשפחת 74LS נתונים זרמי המוצא והמבוא המרביים: I_OHmax = −400 μA, I_OLmax = 8 mA, I_IHmax = 20 μA, I_ILmax = −0.4 mA. א. חשב את מקדם העומס במצב גבוה (N_H). ב. חשב את מקדם העומס במצב נמוך (N_L). ג. קבע את מקדם העומס הכולל (Fan-Out = N) והסבר מה יקרה אם נחבר למוצא השער 25 מבואות 74LS.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 162\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"28\" y=\"52\" width=\"62\" height=\"46\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"59.0\" y=\"79.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">&amp;</text><circle cx=\"94.5\" cy=\"75.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"59.0\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74LS דוחף</text><line x1=\"12\" y1=\"64\" x2=\"28\" y2=\"64\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"12\" y1=\"86\" x2=\"28\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"99\" y1=\"75\" x2=\"188\" y2=\"75\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"188\" y1=\"26\" x2=\"188\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"75\" r=\"3\" fill=\"#1f1630\"/><line x1=\"112\" y1=\"63\" x2=\"164\" y2=\"63\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"138\" y=\"57\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">I_OH=400μA</text><line x1=\"164\" y1=\"87\" x2=\"112\" y2=\"87\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#aG)\"/><text x=\"138\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">I_OL=8mA</text><line x1=\"188\" y1=\"26\" x2=\"235\" y2=\"26\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"235\" y=\"12\" width=\"84\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"277\" y=\"30\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\">עומס 1 (74LS)</text><line x1=\"188\" y1=\"68\" x2=\"235\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"235\" y=\"54\" width=\"84\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"277\" y=\"72\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\">עומס 2 (74LS)</text><text x=\"277\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#4b3e62\">⋮</text><line x1=\"188\" y1=\"128\" x2=\"235\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"235\" y=\"114\" width=\"84\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"277\" y=\"132\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\">עומס N (74LS)</text><text x=\"277\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#4b3e62\">I_IH=20μA | I_IL=−0.4mA</text></svg>",
+              "caption": "איור 1 — שער 74LS המזין N מבואות 74LS במקביל (כיווני זרם במצב HIGH ובמצב LOW)."
+            },
+            {
+              "subheading": "סעיף א׳ — מקדם עומס במצב גבוה (N_H)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>H</mi></msub><mo>=</mo><mfenced open=\"|\" close=\"|\"><mfrac><mrow><msub><mi>I</mi><mi>OHmax</mi></msub></mrow><mrow><msub><mi>I</mi><mi>IHmax</mi></msub></mrow></mfrac></mfenced><mo>=</mo><mfrac><mrow><mn>400</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow><mrow><mn>20</mn><mspace width=\"0.25em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>20</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מקדם עומס במצב נמוך (N_L)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>L</mi></msub><mo>=</mo><mfenced open=\"|\" close=\"|\"><mfrac><mrow><msub><mi>I</mi><mi>OLmax</mi></msub></mrow><mrow><msub><mi>I</mi><mi>ILmax</mi></msub></mrow></mfrac></mfenced><mo>=</mo><mfrac><mrow><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow><mrow><mn>0.4</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>20</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מקדם העומס הכולל וחריגת עומס (25 מבואות)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>N</mi><mo>=</mo><mi>min</mi><mo>(</mo><msub><mi>N</mi><mi>H</mi></msub><mo>,</mo><msub><mi>N</mi><mi>L</mi></msub><mo>)</mo><mo>=</mo><mi>min</mi><mo>(</mo><mn>20</mn><mo>,</mo><mn>20</mn><mo>)</mo><mo>=</mo><mn>20</mn></mrow></math>"
+            },
+            {
+              "p": "בחיבור 25 מבואות, במצב LOW נדרש זרם של 25 × 0.4 mA = 10 mA > 8 mA (ובמצב HIGH נדרש 500 μA > 400 μA). המוצא יוצא מהרוויה, מתח V_OL עולה מעל V_OLmax = 0.5 V (ו-V_OH יורד), שולי הרעש נפגעים ועלולה להתרחש שגיאה לוגית או התחממות השער."
+            },
+            {
+              "verify": {
+                "title": "בדיקת זרמים בעומס מרבי N = 20",
+                "text": "עבור 20 מבואות בדיוק מתקיים שוויון לגבולות הזרם המותרים:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>20</mn><mo>×</mo><mn>20</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>400</mn><mspace width=\"0.25em\"/><mi>μA</mi><mspace width=\"0.9em\"/><mn>20</mn><mo>×</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מצב גבוה",
+                    "<bdi dir=\"ltr\">N_H = 20</bdi>"
+                  ],
+                  [
+                    "ב׳ — מצב נמוך",
+                    "<bdi dir=\"ltr\">N_L = 20</bdi>"
+                  ],
+                  [
+                    "ג׳ — Fan-Out כולל",
+                    "<bdi dir=\"ltr\">N = 20 (25 loads -> 10 mA > 8 mA, overload)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "הסימן השלילי בדפי נתונים (כגון I_OH = −400 μA) מציין שהזרם יוצא מהרכיב החוצה (Source), וסימן חיובי מציין זרם הנכנס לרכיב (Sink).",
+                  "מקדם העומס תמיד מעוגל כלפי מטה (floor) ונקבע לפי המינימום בין N_H ל-N_L."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q04",
+          "label": "שאלה 4 (קל)",
+          "title": "שאלה 4 — זמן השהיה ממוצע (t_pd) ומכפלת הספק-השהיה (PDP)",
+          "badge": "קל",
+          "statement": "ברכיב 74LS00 (המכיל 4 שערי NAND במארז אחד, V_CC = 5 V) נמדדו הנתונים הבאים: t_pLH = 9 ns, t_pHL = 10 ns, זרם אספקה לכל הרכיב כאשר כל המוצאים גבוהים I_CCH = 0.8 mA, וכאשר כל המוצאים נמוכים I_CCL = 2.4 mA. א. חשב את זמן ההשהיה הממוצע t_pd של שער בודד. ב. חשב את ההספק הממוצע P_D של שער בודד (במחזור פעולה של 50%). ג. חשב את מכפלת ההספק-השהיה (PDP — Power-Delay Product) ביחידות pJ.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 365 170\" style=\"width:100%;max-width:365px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"16\" y=\"42\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_in</text><polyline points=\"48,58 100,58 108,22 210,22 218,58 330,58\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><line x1=\"48\" y1=\"40\" x2=\"330\" y2=\"40\" stroke=\"#9aa0a6\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"334\" y=\"43\" font-size=\"8.8\" fill=\"#4b3e62\">50%</text><text x=\"16\" y=\"122\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">V_out</text><polyline points=\"48,100 132,100 140,136 240,136 248,100 330,100\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.2\"/><line x1=\"48\" y1=\"118\" x2=\"330\" y2=\"118\" stroke=\"#9aa0a6\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"334\" y=\"121\" font-size=\"8.8\" fill=\"#4b3e62\">50%</text><line x1=\"104\" y1=\"40\" x2=\"104\" y2=\"148\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"136\" y1=\"118\" x2=\"136\" y2=\"148\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"104\" y1=\"145\" x2=\"134\" y2=\"145\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR)\"/><text x=\"120\" y=\"160\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#c62828\">t_pHL=10ns</text><line x1=\"214\" y1=\"40\" x2=\"214\" y2=\"148\" stroke=\"#6b2ca0\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"244\" y1=\"118\" x2=\"244\" y2=\"148\" stroke=\"#6b2ca0\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><line x1=\"214\" y1=\"145\" x2=\"242\" y2=\"145\" stroke=\"#6b2ca0\" stroke-width=\"1.8\" marker-end=\"url(#aP)\"/><text x=\"229\" y=\"160\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#6b2ca0\">t_pLH=9ns</text></svg>",
+              "caption": "איור 1 — צורות גל של כניסה ויציאה בשער מהפך ומדידת זמני ההשהיה t_pHL ו-t_pLH בגובה 50%."
+            },
+            {
+              "subheading": "סעיף א׳ — זמן השהיה ממוצע (t_pd)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>pd</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>t</mi><mi>pLH</mi></msub><mo>+</mo><msub><mi>t</mi><mi>pHL</mi></msub></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>9</mn><mo>+</mo><mn>10</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>9.5</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הספק ממוצע לשער בודד (P_D)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>CC,avg</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>CCH</mi></msub><mo>+</mo><msub><mi>I</mi><mi>CCL</mi></msub></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.8</mn><mo>+</mo><mn>2.4</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>1.6</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>pkg</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>·</mo><msub><mi>I</mi><mi>CC,avg</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>1.6</mn><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.9em\"/><msub><mi>P</mi><mi>D</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>pkg</mi></msub></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>mW/gate</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מכפלת הספק-השהיה (PDP)"
+            },
+            {
+              "p": "נזכור כי 1 mW × 1 ns = 10⁻³ W × 10⁻⁹ s = 10⁻¹² J = 1 pJ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>PDP</mi><mo>=</mo><msub><mi>P</mi><mi>D</mi></msub><mo>·</mo><msub><mi>t</mi><mi>pd</mi></msub><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>mW</mi><mo>×</mo><mn>9.5</mn><mspace width=\"0.25em\"/><mi>ns</mi><mo>=</mo><mn>19</mn><mspace width=\"0.25em\"/><mi>pJ</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת יחידות SI",
+                "text": "המרת הספק לוואט וזמן לשניות נותנת ג׳אול:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>×</mo><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup><mo>=</mo><mn>1.9</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>11</mn></mrow></msup><mspace width=\"0.25em\"/><mi>J</mi><mo>=</mo><mn>19</mn><mspace width=\"0.25em\"/><mi>pJ</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זמן השהיה ממוצע",
+                    "<bdi dir=\"ltr\">t_pd = 9.5 ns</bdi>"
+                  ],
+                  [
+                    "ב׳ — הספק לשער בודד",
+                    "<bdi dir=\"ltr\">P_D = 2 mW (package: 8 mW)</bdi>"
+                  ],
+                  [
+                    "ג׳ — מכפלת הספק-השהיה",
+                    "<bdi dir=\"ltr\">PDP = 19 pJ</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "ככל ש-PDP קטן יותר, המשפחה הלוגית יעילה יותר (מהירה יותר באותו הספק, או חסכונית יותר באותה מהירות).",
+                  "שימו לב בדף הנתונים אם I_CCH ו-I_CCL נתונים לכל המארז (4 שערים ב-74LS00) או לשער בודד!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q05",
+          "label": "שאלה 5 (קל)",
+          "title": "שאלה 5 — הפעלת LED בחיבור פעיל-נמוך (Active-Low / Sink) עם שער 74LS",
+          "badge": "קל",
+          "statement": "נורת LED אדומה (V_F = 1.8 V, זרם רצוי I_F = 6 mA) מחוברת דרך נגד מגביל R_s בין מקור V_CC = 5 V לבין מוצא שער מהפך 74LS04 (V_OLmax = 0.4 V, I_OLmax = 8 mA) בחיבור Sink (אנודה ל-R_s, קתודה למוצא). א. איזו רמה לוגית בכניסת המהפך (A) תדליק את הנורה? ב. חשב את הנגד R_s הדרוש ובחר ערך תקני קרוב מסדרת E12. ג. חשב את הזרם בפועל I_F עם הנגד התקני ובדוק שאינו חורג מ-I_OLmax.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 330 130\" style=\"width:100%;max-width:330px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"50\" y=\"74\" width=\"58\" height=\"42\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"79.0\" y=\"99.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"112.5\" cy=\"95.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"79.0\" y=\"69\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74LS04</text><line x1=\"20\" y1=\"95\" x2=\"50\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"16\" y=\"99\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">A=1</text><line x1=\"117\" y1=\"95\" x2=\"215\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"166\" y=\"112\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">V_OL=0.4V</text><line x1=\"196\" y1=\"86\" x2=\"136\" y2=\"86\" stroke=\"#14804a\" stroke-width=\"1.9\" marker-end=\"url(#aG)\"/><text x=\"166\" y=\"80\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">I_OL (Sink)</text><line x1=\"215\" y1=\"24\" x2=\"215\" y2=\"12\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"206\" y1=\"12\" x2=\"224\" y2=\"12\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"215\" y=\"8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"215\" y1=\"24\" x2=\"215\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"208\" y=\"30\" width=\"14\" height=\"32\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"226\" y=\"50.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_s=470Ω</text><line x1=\"215\" y1=\"62\" x2=\"215\" y2=\"70\" stroke=\"#1f1630\" stroke-width=\"2\"/><polygon points=\"207,70 223,70 215,86\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"207\" y1=\"86\" x2=\"223\" y2=\"86\" stroke=\"#c62828\" stroke-width=\"2.2\"/><line x1=\"224\" y1=\"74\" x2=\"232\" y2=\"68\" stroke=\"#c62828\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><line x1=\"226\" y1=\"81\" x2=\"234\" y2=\"75\" stroke=\"#c62828\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><text x=\"203\" y=\"82\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#c62828\">LED 1.8V</text><line x1=\"215\" y1=\"86\" x2=\"215\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"95\" r=\"3\" fill=\"#1f1630\"/></svg>",
+              "caption": "איור 1 — הפעלת LED בחיבור Active-Low (Sink) באמצעות שער 74LS04."
+            },
+            {
+              "subheading": "סעיף א׳ — תנאי ההדלקה של הנורה"
+            },
+            {
+              "p": "כדי שיעבור זרם מה-+5 V דרך הנגד וה-LED אל מוצא השער, מוצא המהפך חייב להיות ב-LOW (0 לוגי). מאחר שזהו שער מהפך (NOT), נדרשת כניסה A = 1 (HIGH)."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הנגד R_s ובחירת ערך תקני"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>F</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub></mrow><mrow><msub><mi>I</mi><mi>F</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.8</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>6</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>466.7</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "p": "הערך התקני הקרוב ביותר מסדרת E12 הוא R_s = 470 Ω."
+            },
+            {
+              "subheading": "סעיף ג׳ — זרם בפועל ובדיקת עמידה במגבלת I_OLmax"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>F,act</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.8</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>470</mn></mrow></mfrac><mo>=</mo><mn>5.96</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><msub><mi>I</mi><mi>OLmax</mi></msub><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת KVL בלולאת המוצא",
+                "text": "סכום מפלי המתח על R_s, ה-LED והמוצא שווה ל-V_CC:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>470</mn><mo>×</mo><mn>5.957</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>+</mo><mn>1.8</mn><mo>+</mo><mn>0.4</mn><mo>=</mo><mn>2.80</mn><mo>+</mo><mn>1.8</mn><mo>+</mo><mn>0.4</mn><mo>=</mo><mn>5.00</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — תנאי הדלקה",
+                    "<bdi dir=\"ltr\">Input A = 1 (HIGH) -> Output = 0 (LOW)</bdi>"
+                  ],
+                  [
+                    "ב׳ — נגד מגביל",
+                    "<bdi dir=\"ltr\">R_s,calc = 466.7 Ω -> E12: 470 Ω</bdi>"
+                  ],
+                  [
+                    "ג׳ — זרם בפועל",
+                    "<bdi dir=\"ltr\">I_F = 5.96 mA < 8 mA (PASS)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "אל תשכח להחסיר גם את V_OL של השער (0.4 V) ולא רק את V_F של ה-LED!",
+                  "במשפחת TTL חיבור Sink (פעיל-נמוך) הוא השיטה המומלצת להפעלת LED כי I_OLmax גדול פי 20 מ-I_OHmax."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q06",
+          "label": "שאלה 6 (קל)",
+          "title": "שאלה 6 — הפעלת LED בחיבור פעיל-גבוה (Active-High / Source) עם שער 74HC CMOS",
+          "badge": "קל",
+          "statement": "שער מהפך 74HC04 (V_CC = 5 V, V_OH = 4.6 V בעומס, I_OHmax = 20 mA) מפעיל נורת LED ירוקה (V_F = 2.1 V) בחיבור פעיל-גבוה (Source): מוצא השער מחובר דרך נגד R_s אל אנודת ה-LED, והקתודה מחוברת לאדמה (GND). א. איזו רמה לוגית בכניסת המהפך (A) תדליק את הנורה? ב. חשב את הנגד R_s הדרוש לזרם I_F = 5 mA ובחר ערך תקני קרוב מסדרת E12 (470 Ω). ג. חשב את הזרם בפועל ואת ההספקים המתפזרים בנגד R_s ובנורת ה-LED.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 315 118\" style=\"width:100%;max-width:315px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"36\" y=\"40\" width=\"58\" height=\"42\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"65.0\" y=\"65.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"98.5\" cy=\"61.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"65.0\" y=\"35\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74HC04</text><line x1=\"12\" y1=\"61\" x2=\"36\" y2=\"61\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"9\" y=\"65\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">A=0</text><line x1=\"103\" y1=\"61\" x2=\"146\" y2=\"61\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"108\" y1=\"51\" x2=\"142\" y2=\"51\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"125\" y=\"45\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">I_OH</text><rect x=\"146\" y=\"54\" width=\"46\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"169.0\" y=\"50\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_s=470Ω</text><line x1=\"192\" y1=\"61\" x2=\"225\" y2=\"61\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><polygon points=\"225,53 225,69 241,61\" fill=\"#e8f5e9\" stroke=\"#14804a\" stroke-width=\"2\"/><line x1=\"241\" y1=\"53\" x2=\"241\" y2=\"69\" stroke=\"#14804a\" stroke-width=\"2.2\"/><line x1=\"231\" y1=\"51\" x2=\"237\" y2=\"43\" stroke=\"#14804a\" stroke-width=\"1.4\" marker-end=\"url(#aG)\"/><line x1=\"237\" y1=\"53\" x2=\"243\" y2=\"45\" stroke=\"#14804a\" stroke-width=\"1.4\" marker-end=\"url(#aG)\"/><text x=\"233\" y=\"81\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">LED 2.1V</text><line x1=\"241\" y1=\"61\" x2=\"275\" y2=\"61\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"275\" y1=\"61\" x2=\"275\" y2=\"85\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"275\" y1=\"85\" x2=\"275\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"265\" y1=\"95\" x2=\"285\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"269\" y1=\"99.5\" x2=\"281\" y2=\"99.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"272.5\" y1=\"104\" x2=\"277.5\" y2=\"104\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"125\" y=\"78\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1565c0\">V_OH=4.6V</text></svg>",
+              "caption": "איור 1 — הפעלת LED בחיבור Active-High (Source) באמצעות שער 74HC04."
+            },
+            {
+              "subheading": "סעיף א׳ — תנאי ההדלקה"
+            },
+            {
+              "p": "כדי שמוצא השער ידחוף זרם אל ה-LED והאדמה, המוצא חייב להיות HIGH (1 לוגי). כיוון שזהו מהפך, נדרשת כניסה A = 0 (LOW)."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב R_s"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>F</mi></msub></mrow><mrow><msub><mi>I</mi><mi>F</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.6</mn><mo>−</mo><mn>2.1</mn></mrow><mrow><mn>5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>500</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "p": "נבחר את הערך התקני הקרוב מסדרת E12: R_s = 470 Ω (הנותן זרם מעט גבוה מ-5 mA ובטוח לחלוטין ביחס ל-20 mA)."
+            },
+            {
+              "subheading": "סעיף ג׳ — זרם בפועל והספקים"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>F,act</mi></msub><mo>=</mo><mfrac><mrow><mn>4.6</mn><mo>−</mo><mn>2.1</mn></mrow><mrow><mn>470</mn></mrow></mfrac><mo>=</mo><mn>5.32</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Rs</mi></msub><mo>=</mo><mo>(</mo><mn>4.6</mn><mo>−</mo><mn>2.1</mn><mo>)</mo><mo>×</mo><mn>5.32</mn><mo>=</mo><mn>13.3</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.9em\"/><msub><mi>P</mi><mi>LED</mi></msub><mo>=</mo><mn>2.1</mn><mo>×</mo><mn>5.32</mn><mo>=</mo><mn>11.17</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן הספקים במוצא השער",
+                "text": "סכום ההספקים בנגד וב-LED שווה להספק המסופק על-ידי מוצא השער:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>13.3</mn><mo>+</mo><mn>11.17</mn><mo>=</mo><mn>24.47</mn><mspace width=\"0.25em\"/><mi>mW</mi><mo>=</mo><mn>4.6</mn><mo>×</mo><mn>5.32</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — תנאי הדלקה",
+                    "<bdi dir=\"ltr\">Input A = 0 (LOW) -> Output = 1 (HIGH)</bdi>"
+                  ],
+                  [
+                    "ב׳ — נגד מגביל",
+                    "<bdi dir=\"ltr\">R_s,calc = 500 Ω -> E12: 470 Ω</bdi>"
+                  ],
+                  [
+                    "ג׳ — זרם והספקים",
+                    "<bdi dir=\"ltr\">I_F = 5.32 mA , P_Rs = 13.3 mW , P_LED = 11.17 mW</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בשונה מ-TTL, דרגת המוצא של 74HC CMOS היא סימטרית (PMOS ו-NMOS בעלי יכולת זרם שווה), ולכן ניתן לדחוף LED גם ב-Source וגם ב-Sink.",
+                  "וודא שסך הזרמים של כל המוצאים במארז 74HC אינו חורג ממגבלת I_CC הכוללת של המארז (בד״כ 50 mA)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q07",
+          "label": "שאלה 7 (בינוני)",
+          "title": "שאלה 7 — מקדם עומס (Fan-Out) בין משפחות שונות: 74LS המזין 74xx ו-74HCT",
+          "badge": "בינוני",
+          "statement": "שער דוחף ממשפחת 74LS (I_OHmax = −400 μA, I_OLmax = 8 mA) מזין מבואות של שערי TTL תקניים מסדרת 74xx (I_IHmax = 40 μA, I_ILmax = −1.6 mA). א. חשב את N_H ו-N_L במעגל זה. ב. קבע את מקדם העומס המרבי N וציין איזה מצב (HIGH או LOW) מהווה את צוואר הבקבוק. ג. כעת החלף את העומסים בשערי 74HCT CMOS (I_IHmax = |I_ILmax| = 1 μA, C_in = 5 pF): חשב את ה-Fan-Out התיאורטי ב-DC והסבר מה מגביל את מספר המבואות בפועל בתדר גבוה.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 138\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"26\" y=\"46\" width=\"62\" height=\"46\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"57.0\" y=\"73.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">&amp;</text><circle cx=\"92.5\" cy=\"69.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"57.0\" y=\"41\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74LS00</text><text x=\"57\" y=\"106\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#1565c0\">I_OH=400μA</text><text x=\"57\" y=\"117\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#14804a\">I_OL=8mA</text><line x1=\"97\" y1=\"69\" x2=\"175\" y2=\"69\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"175\" y1=\"24\" x2=\"175\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"69\" r=\"3\" fill=\"#1f1630\"/><line x1=\"175\" y1=\"24\" x2=\"220\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"220\" y=\"10\" width=\"110\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"1.8\"/><text x=\"275\" y=\"28\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"700\" fill=\"#c62828\">74xx (I_IL=−1.6mA)</text><line x1=\"175\" y1=\"69\" x2=\"220\" y2=\"69\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"220\" y=\"55\" width=\"110\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"1.8\"/><text x=\"275\" y=\"73\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"700\" fill=\"#c62828\">74xx (I_IH=40μA)</text><line x1=\"175\" y1=\"114\" x2=\"220\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"220\" y=\"100\" width=\"110\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"1.8\"/><text x=\"275\" y=\"118\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"700\" fill=\"#c62828\">... עומס N (74xx)</text></svg>",
+              "caption": "איור 1 — שער 74LS המזין מבואות TTL תקניים (74xx)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב N_H ו-N_L עבור 74LS -> 74xx"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>H</mi></msub><mo>=</mo><mfrac><mrow><mn>400</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow><mrow><mn>40</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>10</mn><mspace width=\"1.0em\"/><msub><mi>N</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><mn>8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>1.6</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>5</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מקדם העומס וצוואר הבקבוק"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>N</mi><mo>=</mo><mi>min</mi><mo>(</mo><mn>10</mn><mo>,</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>5</mn></mrow></math>"
+            },
+            {
+              "p": "מצב LOW מהווה את צוואר הבקבוק (N_L = 5 לעומת N_H = 10), משום שמבוא 74xx תקני צורך זרם I_IL גבוה פי 4 ממבוא 74LS."
+            },
+            {
+              "subheading": "סעיף ג׳ — עומסי 74HCT CMOS (DC לעומת AC)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>H,HCT</mi></msub><mo>=</mo><mfrac><mrow><mn>400</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow><mrow><mn>1</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>400</mn><mspace width=\"0.9em\"/><msub><mi>N</mi><mi>L,HCT</mi></msub><mo>=</mo><mfrac><mrow><mn>8000</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow><mrow><mn>1</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>8000</mn><mspace width=\"0.9em\"/><msub><mi>N</mi><mi>DC</mi></msub><mo>=</mo><mn>400</mn></mrow></math>"
+            },
+            {
+              "p": "בפועל בתדרים גבוהים לא מחברים 400 מבואות CMOS לשער אחד, מפני שכל מבוא מוסיף קיבול כניסה C_in ≈ 5 pF. חיבור 100 מבואות יוצר C_L = 500 pF, מה שמאט דרמטית את זמני העלייה/ירידה ומגדיל מאוד את זרמי הטעינה הדינמיים (AC Fan-Out מוגבל לרוב ל-10–50 מבואות)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת עומס במצב LOW עבור N = 5",
+                "text": "זרם 5 מבואות 74xx במצב LOW שווה בדיוק ל-I_OLmax של 74LS:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>5</mn><mo>×</mo><mn>1.6</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>8.0</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><msub><mi>I</mi><mi>OLmax</mi></msub><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / שילוב",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳–ב׳ — 74LS -> 74xx",
+                    "<bdi dir=\"ltr\">N_H = 10 , N_L = 5 -> Fan-Out = 5 (LOW-limited)</bdi>"
+                  ],
+                  [
+                    "ג׳ — 74LS -> 74HCT (DC)",
+                    "<bdi dir=\"ltr\">N_DC = 400 (practical AC limit ~10–50 due to C_in)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בחיבור בין משפחות שונות חובה לבדוק גם תאימות מתחים (V_OH/V_OL מול V_IH/V_IL) וגם תאימות זרמים (Fan-Out).",
+                  "74HCT תוכנן במיוחד עם ספי מבוא של TTL כדי להתחבר ישירות למוצא 74LS ללא נגד Pull-Up."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q08",
+          "label": "שאלה 8 (בינוני)",
+          "title": "שאלה 8 — שערים עם קולקטור פתוח (Open-Collector 7405) וחיבור Wired-AND",
+          "badge": "בינוני",
+          "statement": "שלושה מהפכים בעלי קולקטור פתוח (7405) שמוצאיהם מחוברים יחד לצומת משותף Y דרך נגד משיכה למעלה R_p ל-+5 V, מקבלים את הכניסות A, B, C בהתאמה. א. רשום את הביטוי הבוליאני של המוצא Y ופשט אותו בעזרת משפט דה-מורגן — איזה שער לוגי מתקבל? ב. בנה את טבלת האמת של Y עבור כל 8 צירופי (A,B,C) וציין באילו מצבים לפחות טרנזיסטור מוצא אחד ברוויה (ON). ג. הסבר מדוע אסור לחבר ישירות יחד מוצאים של שערים רגילים בעלי דרגת Totem-Pole.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 152\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"52\" y=\"16\" width=\"48\" height=\"32\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"36.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"89,33 94,38 89,43 84,38\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"84\" y1=\"45\" x2=\"94\" y2=\"45\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"104.5\" cy=\"32.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"11\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U1 (7405)</text><rect x=\"52\" y=\"62\" width=\"48\" height=\"32\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"82.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"89,79 94,84 89,89 84,84\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"84\" y1=\"91\" x2=\"94\" y2=\"91\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"104.5\" cy=\"78.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"57\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U2 (7405)</text><rect x=\"52\" y=\"108\" width=\"48\" height=\"32\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"128.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"89,125 94,130 89,135 84,130\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"84\" y1=\"137\" x2=\"94\" y2=\"137\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"104.5\" cy=\"124.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"76.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U3 (7405)</text><line x1=\"22\" y1=\"32\" x2=\"52\" y2=\"32\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"16\" y=\"36\" text-anchor=\"end\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">A</text><line x1=\"22\" y1=\"78\" x2=\"52\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"16\" y=\"82\" text-anchor=\"end\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">B</text><line x1=\"22\" y1=\"124\" x2=\"52\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"16\" y=\"128\" text-anchor=\"end\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">C</text><line x1=\"109\" y1=\"32\" x2=\"185\" y2=\"32\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"109\" y1=\"78\" x2=\"268\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"109\" y1=\"124\" x2=\"185\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"185\" y1=\"32\" x2=\"185\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><circle cx=\"185\" cy=\"78\" r=\"3.5\" fill=\"#6b2ca0\"/><line x1=\"225\" y1=\"22\" x2=\"225\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"216\" y1=\"10\" x2=\"234\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"225\" y=\"6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"225\" y1=\"22\" x2=\"225\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"218\" y=\"28\" width=\"14\" height=\"34\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"236\" y=\"49.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_p</text><line x1=\"225\" y1=\"62\" x2=\"225\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"78\" r=\"3.2\" fill=\"#1f1630\"/><circle cx=\"268\" cy=\"78\" r=\"3.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"276\" y=\"82\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14804a\">Y = A̅·B̅·C̅</text></svg>",
+              "caption": "איור 1 — חיבור Wired-AND של שלושה מהפכי Open-Collector (7405) עם נגד Pull-Up."
+            },
+            {
+              "subheading": "סעיף א׳ — הביטוי הבוליאני ומשפט דה-מורגן"
+            },
+            {
+              "p": "צומת Wired-AND יהיה ב-HIGH רק אם כל שלושת המוצאים נמצאים ב-HIGH (כלומר כל הטרנזיסטורים בקיטעון). לכן מתבצעת פעולת AND על מוצאי המהפכים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Y</mi><mo>=</mo><mover><mi>A</mi><mo>¯</mo></mover><mo>·</mo><mover><mi>B</mi><mo>¯</mo></mover><mo>·</mo><mover><mi>C</mi><mo>¯</mo></mover><mo>=</mo><mover><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>+</mo><mi>C</mi></mrow><mo>¯</mo></mover></mrow></math>"
+            },
+            {
+              "p": "מתקבל שער NOR בעל 3 כניסות."
+            },
+            {
+              "subheading": "סעיף ב׳ — טבלת אמת ומצב טרנזיסטורי המוצא"
+            },
+            {
+              "p": "רק כאשר A = B = C = 0 כל שלושת טרנזיסטורי המוצא כבויים (OFF/קיטעון) ונגד ה-Pull-Up מושך את Y ל-+5 V (Y = 1). בכל 7 הצירופים האחרים (כאשר לפחות כניסה אחת היא 1), לפחות טרנזיסטור מוצא אחד ברוויה (ON) ומקצר את Y לאדמה (Y = 0)."
+            },
+            {
+              "subheading": "סעיף ג׳ — איסור חיבור מוצאי Totem-Pole"
+            },
+            {
+              "p": "בדרגת Totem-Pole קיימים שני טרנזיסטורים: עליון (מושך ל-V_CC) ותחתון (מושך ל-GND). אם נחבר שני מוצאי Totem-Pole יחד ואחד יוציא 1 בזמן שהשני מוציא 0, ייווצר מסלול קצר ישיר מ-V_CC דרך הטרנזיסטור העליון של שער א׳ אל הטרנזיסטור התחתון של שער ב׳ לאדמה — זרם קצר גבוה שיגרום למתח בלתי מוגדר ולשריפת הרכיבים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מקרה קצה (A=0, B=1, C=0)",
+                "text": "המהפך U2 מקבל B=1 ולכן הטרנזיסטור שלו ברוויה ומושך את Y ל-0, בהתאם ל-NOR:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Y</mi><mo>=</mo><mover><mrow><mn>0</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn></mrow><mo>¯</mo></mover><mo>=</mo><mn>0</mn><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "(A, B, C)",
+                  "טרנזיסטורים ברוויה",
+                  "מוצא Y"
+                ],
+                "rows": [
+                  [
+                    "<bdi dir=\"ltr\">0, 0, 0</bdi>",
+                    "אף אחד (כולם OFF)",
+                    "<bdi dir=\"ltr\">1 (HIGH via R_p)</bdi>"
+                  ],
+                  [
+                    "<bdi dir=\"ltr\">0, 0, 1 .. 1, 1, 1 (7 states)</bdi>",
+                    "לפחות אחד ON",
+                    "<bdi dir=\"ltr\">0 (LOW)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "חיבור Wired-AND של מהפכי Open-Collector הוא הדרך הקלאסית לממש פס בקשת פסיקה (IRQ) או I²C שבו כל רכיב יכול למשוך את הקו ל-LOW.",
+                  "בסמל IEC, יציאת Open-Collector מסומנת במעוין עם קו תחתון."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q09",
+          "label": "שאלה 9 (בינוני)",
+          "title": "שאלה 9 — חישוב תחום נגד משיכה למעלה (R_p,min ו-R_p,max) ביציאת Open-Collector",
+          "badge": "בינוני",
+          "statement": "שער Open-Collector בודד מסוג 7405 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 16 mA, זרם זליגה במצב גבוה I_OH = 250 μA) מזין 2 מבואות TTL תקניים (V_IHmin = 2.0 V, I_IH = 40 μA, I_IL = −1.6 mA לכל מבוא). א. חשב את הערך המזערי המותר לנגד המשיכה R_p,min (ממגבלת מצב LOW). ב. חשב את הערך המרבי המותר R_p,max (ממגבלת מצב HIGH). ג. בחר ערך תקני מומלץ בתחום (R_p = 2.2 kΩ) וחשב את ההספק המתפזר בו במצב LOW.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 136\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"32\" y=\"68\" width=\"54\" height=\"38\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"59.0\" y=\"91.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"75,91 80,96 75,101 70,96\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"103\" x2=\"80\" y2=\"103\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"90.5\" cy=\"87.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"59.0\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">7405 OC</text><line x1=\"95\" y1=\"87\" x2=\"215\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"151\" y1=\"10\" x2=\"169\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"160\" y=\"6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"153\" y=\"28\" width=\"14\" height=\"36\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"149\" y=\"50.0\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_p</text><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"87\" r=\"3.2\" fill=\"#1f1630\"/><line x1=\"173\" y1=\"34\" x2=\"173\" y2=\"62\" stroke=\"#c62828\" stroke-width=\"1.6\" marker-end=\"url(#aR)\"/><text x=\"178\" y=\"51\" font-size=\"9.2\" font-weight=\"800\" fill=\"#c62828\">I_Rp</text><line x1=\"215\" y1=\"54\" x2=\"215\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"87\" r=\"3\" fill=\"#1f1630\"/><line x1=\"215\" y1=\"54\" x2=\"245\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"245\" y=\"40\" width=\"90\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"290\" y=\"58\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"700\" fill=\"#1f1630\">עומס 1 (74xx)</text><line x1=\"215\" y1=\"112\" x2=\"245\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"245\" y=\"98\" width=\"90\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"290\" y=\"116\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"700\" fill=\"#1f1630\">עומס 2 (74xx)</text></svg>",
+              "caption": "איור 1 — שער 7405 Open-Collector עם נגד משיכה R_p המזין 2 מבואות TTL."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב R_p,min (מצב LOW)"
+            },
+            {
+              "p": "במצב LOW השער בולע גם את זרם הנגד I_Rp וגם את זרמי I_IL משני העומסים. סכומם אסור שיעלה על I_OLmax:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,min</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OLmax</mi></msub></mrow><mrow><msub><mi>I</mi><mi>OLmax</mi></msub><mo>−</mo><mi>N</mi><mo>·</mo><mo>|</mo><msub><mi>I</mi><mi>IL</mi></msub><mo>|</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>16</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>1.6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>12.8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>359.4</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב R_p,max (מצב HIGH)"
+            },
+            {
+              "p": "במצב HIGH זורם דרך R_p סכום זרם הזליגה I_OH וזרמי I_IH של שני העומסים. מתח המוצא חייב להישאר לפחות V_IHmin = 2.0 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>IHmin</mi></msub></mrow><mrow><msub><mi>I</mi><mi>OH</mi></msub><mo>+</mo><mi>N</mi><mo>·</mo><msub><mi>I</mi><mi>IH</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.0</mn></mrow><mrow><mn>250</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>40</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3.0</mn></mrow><mrow><mn>330</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>9.09</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — בחירת R_p = 2.2 kΩ והספק במצב LOW"
+            },
+            {
+              "p": "התחום המותר הוא 359.4 Ω ≤ R_p ≤ 9.09 kΩ. הערך R_p = 2.2 kΩ נמצא היטב באמצע התחום ומאזן בין הספק למהירות:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>Rp</mi></msub><mo>=</mo><mfrac><mrow><msup><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub></mrow><mn>2</mn></msup></mrow><mrow><msub><mi>R</mi><mi>p</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mrow><mn>4.6</mn></mrow><mn>2</mn></msup></mrow><mrow><mn>2200</mn></mrow></mfrac><mo>=</mo><mn>9.62</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מתחים וזרמים עבור R_p = 2.2 kΩ",
+                "text": "נבדוק את הזרם ב-LOW ואת המתח ב-HIGH:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>OL</mi></msub><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>2.2</mn></mrow></mfrac><mo>+</mo><mn>3.2</mn><mo>=</mo><mn>5.29</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>V</mi><mi>OH</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>2.2</mn><mo>×</mo><mn>0.33</mn><mo>=</mo><mn>4.27</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&gt;</mo><mn>2.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — גבול תחתון",
+                    "<bdi dir=\"ltr\">R_p,min = 359.4 Ω</bdi>"
+                  ],
+                  [
+                    "ב׳ — גבול עליון",
+                    "<bdi dir=\"ltr\">R_p,max = 9.09 kΩ (9091 Ω)</bdi>"
+                  ],
+                  [
+                    "ג׳ — בחירה והספק",
+                    "<bdi dir=\"ltr\">R_p = 2.2 kΩ , P_Rp(LOW) = 9.62 mW</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "נגד קטן מדי מ-R_p,min יגרום לזרם יתר במוצא במצב LOW; נגד גדול מדי מ-R_p,max יפיל יותר מדי מתח במצב HIGH.",
+                  "R_p קרוב ל-R_p,min נותן עלייה מהירה יותר (RC קטן) אך הספק גבוה יותר במצב LOW."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — פס נתונים תלת-מצבי (Tri-State Bus) ומניעת התנגשות",
+          "badge": "בינוני",
+          "statement": "שלושה חוצצים תלת-מצביים (Tri-State Buffers: U1, U2, U3) בעלי כניסות אפשור פעילות-גבוה (EN1, EN2, EN3) מחוברים לפס נתונים משותף BUS. כניסות הנתונים שלהם הן D1, D2, D3. א. רשום את טבלת האמת של חוצץ תלת-מצבי בודד (EN, D -> OUT). ב. מהם צירופי הבקרה התקינים של (EN1, EN2, EN3), ומה יהיה מצב הפס BUS כאשר EN1=0, EN2=1, EN3=0 ו-D1=1, D2=0, D3=1? ג. מה יקרה אם בטעות EN1=1 (עם D1=1) וגם EN2=1 (עם D2=0), וכיצד מפענח 2-ל-4 מונע תקלה זו?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 156\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"82\" y=\"16\" width=\"48\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"106.0\" y=\"35.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"115,33 125,33 120,42\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.4\"/><text x=\"106.0\" y=\"11\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U1</text><rect x=\"82\" y=\"62\" width=\"48\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"106.0\" y=\"81.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"115,79 125,79 120,88\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.4\"/><text x=\"106.0\" y=\"57\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U2</text><rect x=\"82\" y=\"108\" width=\"48\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"106.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"115,125 125,125 120,134\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.4\"/><text x=\"106.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">U3</text><line x1=\"52\" y1=\"31\" x2=\"82\" y2=\"31\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"46\" y=\"35\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">D1=1</text><line x1=\"52\" y1=\"77\" x2=\"82\" y2=\"77\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"46\" y=\"81\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">D2=0</text><line x1=\"52\" y1=\"123\" x2=\"82\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"46\" y=\"127\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">D3=1</text><line x1=\"106\" y1=\"46\" x2=\"106\" y2=\"54\" stroke=\"#6b2ca0\" stroke-width=\"1.6\"/><text x=\"112\" y=\"54\" font-size=\"8.8\" font-weight=\"700\" fill=\"#6b2ca0\">EN1=0</text><line x1=\"106\" y1=\"92\" x2=\"106\" y2=\"100\" stroke=\"#14804a\" stroke-width=\"1.6\"/><text x=\"112\" y=\"100\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">EN2=1</text><line x1=\"106\" y1=\"138\" x2=\"106\" y2=\"146\" stroke=\"#6b2ca0\" stroke-width=\"1.6\"/><text x=\"112\" y=\"146\" font-size=\"8.8\" font-weight=\"700\" fill=\"#6b2ca0\">EN3=0</text><line x1=\"130\" y1=\"31\" x2=\"210\" y2=\"31\" stroke=\"#1f1630\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/><line x1=\"130\" y1=\"77\" x2=\"275\" y2=\"77\" stroke=\"#14804a\" stroke-width=\"2.5\"/><line x1=\"130\" y1=\"123\" x2=\"210\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/><line x1=\"210\" y1=\"31\" x2=\"210\" y2=\"123\" stroke=\"#1f1630\" stroke-width=\"2.4\"/><circle cx=\"210\" cy=\"77\" r=\"3.5\" fill=\"#14804a\"/><text x=\"168\" y=\"25\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#6b2ca0\">Hi-Z</text><text x=\"168\" y=\"71\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">ACTIVE (0)</text><text x=\"168\" y=\"117\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#6b2ca0\">Hi-Z</text><circle cx=\"275\" cy=\"77\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"283\" y=\"81\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14804a\">BUS = 0</text></svg>",
+              "caption": "איור 1 — שלושה חוצצים תלת-מצביים על פס משותף (רק U2 מאופשר, U1 ו-U3 במצב Hi-Z)."
+            },
+            {
+              "subheading": "סעיף א׳ — טבלת אמת של חוצץ תלת-מצבי"
+            },
+            {
+              "p": "כאשר EN = 0 המוצא נמצא במצב עכבה גבוהה (Hi-Z, מנותק חשמלית מהפס) ללא תלות בכניסה D. כאשר EN = 1 המוצא עוקב אחר הכניסה (OUT = D)."
+            },
+            {
+              "subheading": "סעיף ב׳ — צירופי בקרה תקינים ומצב הפס"
+            },
+            {
+              "p": "בכל רגע נתון מותר שלכל היותר חוצץ אחד יהיה מאופשר (קידוד One-Hot או כולם 0): (0,0,0), (1,0,0), (0,1,0), (0,0,1)."
+            },
+            {
+              "p": "במצב הנתון EN1=0, EN2=1, EN3=0: החוצצים U1 ו-U3 נמצאים ב-Hi-Z (מנותקים), ורק U2 שולט בפס ולכן:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>BUS</mi><mo>=</mo><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — התנגשות בפס (Bus Contention) ומניעה באמצעות מפענח"
+            },
+            {
+              "p": "אם EN1=1 (D1=1) וגם EN2=1 (D2=0) בו-זמנית, U1 מנסה למשוך את הפס ל-V_CC בעוד U2 מנסה למשוך אותו ל-GND. נוצרת התנגשות בפס (Bus Contention): זורם זרם קצר גדול בין דרגות המוצא של שני הרכיבים, המתח על הפס בלתי מוגדר, והרכיבים עלולים להינזק."
+            },
+            {
+              "p": "שימוש במפענח 2-ל-4 (כגון 74LS139) להפקת אותות EN1, EN2, EN3 מבטיח מתמטית כי לכל צירוף כתובת (S1, S0) לכל היותר יציאה אחת פעילה, ולכן התנגשות בלתי אפשרית."
+            },
+            {
+              "verify": {
+                "title": "בדיקת תנאי אי-התנגשות",
+                "text": "סכום אותות האפשור חייב לקיים תמיד:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>EN</mi><mn>1</mn></msub><mo>+</mo><msub><mi>EN</mi><mn>2</mn></msub><mo>+</mo><msub><mi>EN</mi><mn>3</mn></msub><mo>≤</mo><mn>1</mn><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / מצב",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — חוצץ בודד",
+                    "<bdi dir=\"ltr\">EN=0 -> Hi-Z | EN=1, D=0 -> 0 | EN=1, D=1 -> 1</bdi>"
+                  ],
+                  [
+                    "ב׳ — EN=(0,1,0)",
+                    "<bdi dir=\"ltr\">U1=Hi-Z, U3=Hi-Z, BUS = D2 = 0</bdi>"
+                  ],
+                  [
+                    "ג׳ — מניעת התנגשות",
+                    "<bdi dir=\"ltr\">2-to-4 Decoder guarantees One-Hot enables</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "מצב Hi-Z אינו '0' ואינו '1' — זהו נתק חשמלי המאפשר לרכיב אחר לשלוט בקו.",
+                  "אם כל החוצצים ב-Hi-Z בו-זמנית, הפס 'צף' (Floating) — מומלץ להוסיף נגד Pull-Up/Pull-Down חלש (10–100 kΩ) למניעת רעשים."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — בדיקת תאימות מתחים: 74LS המזין 74HC לעומת 74HCT",
+          "badge": "בינוני",
+          "statement": "במערכת משולבת (V_CC = 5 V) מעוניינים לחבר מוצא שער 74LS (V_OHmin = 2.7 V, V_OLmax = 0.5 V) למבוא של שער CMOS. נתונים ספי המבוא של שתי משפחות: 74HC: V_IHmin = 3.5 V, V_ILmax = 1.5 V; 74HCT: V_IHmin = 2.0 V, V_ILmax = 0.8 V. א. בדוק תאימות מתחים בחיבור ישיר 74LS -> 74HC באמצעות חישוב NM_H ו-NM_L. ב. בדוק תאימות מתחים בחיבור ישיר 74LS -> 74HCT. ג. כיצד ניתן בכל זאת לחבר 74LS ל-74HC באמצעות רכיב פסיבי יחיד?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"68\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">מוצא 74LS</text><text x=\"190\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#c62828\">מבוא 74HC (כשל!)</text><text x=\"312\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">מבוא 74HCT (תקין)</text><rect x=\"40\" y=\"30\" width=\"56\" height=\"64.4\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"94.4\" width=\"56\" height=\"61.6\" fill=\"#f1eff5\" stroke=\"#8a7ca0\" stroke-width=\"1.1\" stroke-dasharray=\"3 2\"/><rect x=\"40\" y=\"156\" width=\"56\" height=\"14\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"36\" y=\"98\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">2.7V</text><text x=\"36\" y=\"160\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">0.5V</text><rect x=\"162\" y=\"30\" width=\"56\" height=\"42\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.5\"/><rect x=\"162\" y=\"72\" width=\"56\" height=\"56\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/><rect x=\"162\" y=\"128\" width=\"56\" height=\"42\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"190\" y=\"104\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#c62828\">אסור</text><text x=\"158\" y=\"75\" text-anchor=\"end\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">3.5V</text><text x=\"158\" y=\"131\" text-anchor=\"end\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">1.5V</text><line x1=\"96\" y1=\"94.4\" x2=\"162\" y2=\"94.4\" stroke=\"#c62828\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/><text x=\"129\" y=\"88\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">NM_H=−0.8V</text><rect x=\"284\" y=\"30\" width=\"56\" height=\"84\" fill=\"#d4edda\" stroke=\"#14804a\" stroke-width=\"1.5\"/><rect x=\"284\" y=\"114\" width=\"56\" height=\"33.6\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><rect x=\"284\" y=\"147.6\" width=\"56\" height=\"22.4\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"344\" y=\"118\" text-anchor=\"start\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">2.0V</text><text x=\"344\" y=\"151\" text-anchor=\"start\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">0.8V</text><text x=\"312\" y=\"75\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">NM_H=+0.7V</text></svg>",
+              "caption": "איור 1 — השוואת תאימות רמות מתח: 74LS מול 74HC (כשל במצב HIGH) ומול 74HCT (תקין)."
+            },
+            {
+              "subheading": "סעיף א׳ — בדיקת 74LS -> 74HC"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>2.7</mn><mo>−</mo><mn>3.5</mn><mo>=</mo><mo>−</mo><mn>0.8</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>0</mn><mspace width=\"0.5em\"/><mtext>(כשל!)</mtext></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>1.5</mn><mo>−</mo><mn>0.5</mn><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&gt;</mo><mn>0</mn></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-NM_H שלילי (−0.8 V), מתח HIGH המובטח של 74LS (2.7 V) נופל בתוך התחום האסור של 74HC (1.5–3.5 V) — החיבור הישיר אסור!"
+            },
+            {
+              "subheading": "סעיף ב׳ — בדיקת 74LS -> 74HCT"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>2.7</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>0.7</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.9em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.5</mn><mo>=</mo><mn>0.3</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "שני שולי הרעש חיוביים — ניתן לחבר 74LS ישירות ל-74HCT ללא רכיבים נוספים."
+            },
+            {
+              "subheading": "סעיף ג׳ — פתרון ל-74LS -> 74HC באמצעות נגד Pull-Up"
+            },
+            {
+              "p": "חיבור נגד משיכה למעלה (Pull-Up) של 2.2 kΩ (או 4.7 kΩ) בין מוצא ה-74LS ל-+5 V מושך את מתח המוצא במצב HIGH קרוב מאוד ל-+5 V (מעל 4.5 V > 3.5 V), וכך מבטיח פעולה אמינה מול 74HC. במצב LOW הנגד מוסיף רק כ-2 mA לזרם I_OL (מתוך 8 mA מותרים)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת זרם נגד Pull-Up של 2.2 kΩ במצב LOW",
+                "text": "זרם הנגד במצב LOW קטן בהרבה מ-I_OLmax = 8 mA של 74LS:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>Rp</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.5</mn></mrow><mrow><mn>2200</mn></mrow></mfrac><mo>=</mo><mn>2.05</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "חיבור",
+                  "NM_H",
+                  "NM_L",
+                  "תקינות"
+                ],
+                "rows": [
+                  [
+                    "<bdi dir=\"ltr\">74LS -> 74HC (direct)</bdi>",
+                    "<bdi dir=\"ltr\">−0.8 V</bdi>",
+                    "<bdi dir=\"ltr\">+1.0 V</bdi>",
+                    "לא תקין (דרוש Pull-Up)"
+                  ],
+                  [
+                    "<bdi dir=\"ltr\">74LS -> 74HCT (direct)</bdi>",
+                    "<bdi dir=\"ltr\">+0.7 V</bdi>",
+                    "<bdi dir=\"ltr\">+0.3 V</bdi>",
+                    "תקין ישירות ✓"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "האות 'T' ב-74HCT מסמלת 'TTL-compatible inputs' — זוהי משפחת CMOS עם ספי מבוא של TTL.",
+                  "נגד Pull-Up עובד טוב בתדרים בינוניים; בתדרים גבוהים עדיף להשתמש ב-74HCT כדי לא להוסיף השהיית RC."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — הספק דינמי לעומת הספק סטטי במעגלי CMOS",
+          "badge": "בינוני",
+          "statement": "לשער 74HC00 הפועל במתח V_CC = 5 V נתונים: זרם סטטי I_CC = 2 μA, קיבול הספק פנימי C_pd = 22 pF, וקיבול עומס חיצוני C_L = 50 pF. א. חשב את ההספק הסטטי P_static. ב. חשב את ההספק הדינמי P_dyn = (C_pd + C_L)·V_CC²·f בתדר f = 1 MHz ובתדר f = 20 MHz. ג. מצא את התדר f_eq שבו ההספק הדינמי שווה להספק הסטטי, וחשב בכמה אחוזים ירד P_dyn ב-20 MHz אם נוריד את V_CC מ-5 V ל-3.3 V.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 370 160\" style=\"width:100%;max-width:370px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"88\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">מודל טעינה דינמי</text><rect x=\"24\" y=\"52\" width=\"48\" height=\"38\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"48.0\" y=\"75.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"76.5\" cy=\"71.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"48.0\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74HC</text><line x1=\"81\" y1=\"71\" x2=\"145\" y2=\"71\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"125\" y1=\"71\" x2=\"125\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"113\" y1=\"95\" x2=\"137\" y2=\"95\" stroke=\"#6b2ca0\" stroke-width=\"2.5\"/><line x1=\"113\" y1=\"103\" x2=\"137\" y2=\"103\" stroke=\"#6b2ca0\" stroke-width=\"2.5\"/><line x1=\"125\" y1=\"103\" x2=\"125\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"125\" y1=\"122\" x2=\"125\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"115\" y1=\"132\" x2=\"135\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"119\" y1=\"136.5\" x2=\"131\" y2=\"136.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"122.5\" y1=\"141\" x2=\"127.5\" y2=\"141\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"142\" y=\"102\" font-size=\"9.5\" font-weight=\"700\" fill=\"#6b2ca0\">C_L=50pF</text><text x=\"52\" y=\"108\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4b3e62\">C_pd=22pF</text><line x1=\"210\" y1=\"138\" x2=\"355\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><line x1=\"210\" y1=\"138\" x2=\"210\" y2=\"26\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><text x=\"355\" y=\"152\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1f1630\">f (MHz)</text><text x=\"206\" y=\"24\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1f1630\">P (mW)</text><line x1=\"210\" y1=\"136\" x2=\"345\" y2=\"38\" stroke=\"#c62828\" stroke-width=\"2.2\"/><text x=\"305\" y=\"54\" font-size=\"9.5\" font-weight=\"800\" fill=\"#c62828\">5V (36mW)</text><line x1=\"210\" y1=\"136\" x2=\"345\" y2=\"92\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"305\" y=\"114\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">3.3V (15.7mW)</text></svg>",
+              "caption": "איור 1 — שער 74HC המטעין קיבול עומס C_L וגרף תלות ההספק הדינמי בתדר ובמתח."
+            },
+            {
+              "subheading": "סעיף א׳ — הספק סטטי (P_static)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>static</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>·</mo><msub><mi>I</mi><mi>CC</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>μW</mi><mo>=</mo><mn>0.01</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הספק דינמי ב-1 MHz וב-20 MHz"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>C</mi><mi>tot</mi></msub><mo>=</mo><msub><mi>C</mi><mi>pd</mi></msub><mo>+</mo><msub><mi>C</mi><mi>L</mi></msub><mo>=</mo><mn>22</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>72</mn><mspace width=\"0.25em\"/><mi>pF</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>dyn</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>72</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mo>×</mo><msup><mn>5</mn><mn>2</mn></msup><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mo>=</mo><mn>1.8</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>dyn</mi></msub><mo>(</mo><mn>20</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>20</mn><mo>×</mo><mn>1.8</mn><mo>=</mo><mn>36</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — תדר השוויון f_eq והשפעת הורדת V_CC ל-3.3 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>f</mi><mi>eq</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>static</mi></msub></mrow><mrow><msub><mi>C</mi><mi>tot</mi></msub><mo>·</mo><msup><mrow><msub><mi>V</mi><mi>CC</mi></msub></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow><mrow><mn>72</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mo>×</mo><mn>25</mn></mrow></mfrac><mo>=</mo><mn>5.56</mn><mspace width=\"0.25em\"/><mi>kHz</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>dyn,3.3V</mi></msub><mo>=</mo><mn>72</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mo>×</mo><msup><mn>3.3</mn><mn>2</mn></msup><mo>×</mo><mn>20</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mo>=</mo><mn>15.68</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ירידת הספק</mtext><mo>=</mo><mfenced><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><msup><mrow><mn>3.3</mn></mrow><mn>2</mn></msup></mrow><mrow><msup><mrow><mn>5</mn></mrow><mn>2</mn></msup></mrow></mfrac></mrow></mfenced><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>56.44</mn><mo>%</mo></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת יחס ריבועי של המתח",
+                "text": "יחס ההספקים שווה בדיוק ליחס ריבועי המתחים:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>15.68</mn></mrow><mrow><mn>36</mn></mrow></mfrac><mo>=</mo><mn>0.4356</mn><mo>=</mo><msup><mfenced><mfrac><mrow><mn>3.3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mfenced><mn>2</mn></msup><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — הספק סטטי",
+                    "<bdi dir=\"ltr\">P_static = 10 μW (0.01 mW)</bdi>"
+                  ],
+                  [
+                    "ב׳ — הספק דינמי",
+                    "<bdi dir=\"ltr\">1 MHz: 1.8 mW | 20 MHz: 36 mW</bdi>"
+                  ],
+                  [
+                    "ג׳ — f_eq ו-3.3V",
+                    "<bdi dir=\"ltr\">f_eq = 5.56 kHz | P(3.3V) = 15.68 mW (−56.44%)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "התלות הריבועית ב-V_CC² היא הסיבה המרכזית לכך שמעבדים מודרניים עברו מ-5 V ל-3.3 V, 1.8 V ומתחת ל-1 V.",
+                  "בתדרים גבוהים (מעל כמה MHz) ההספק של CMOS יכול לעלות אף על ההספק של 74LS TTL!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — שרשרת שערים לוגיים: זמן השהיה מצטבר ותדר שעון מרבי (f_max)",
+          "badge": "בינוני",
+          "statement": "מסלול צירופי בין שני דלגלגים (t_cq = 12 ns, t_su = 15 ns) מורכב מ-4 שערים בטור: G1 מהפך 74LS04 (t_pLH=9 ns, t_pHL=10 ns), G2 שער AND 74LS08 (t_pLH=8 ns, t_pHL=10 ns), G3 שער OR 74LS32 (t_pLH=14 ns, t_pHL=14 ns), G4 שער NAND 74LS00 (t_pLH=9 ns, t_pHL=10 ns). הכניסות האחרות של G2, G3, G4 קבועות במצב מאפשר (1, 0, 1 בהתאמה). א. חשב את זמן ההשהיה הכולל עבור מעבר עולה (↑) בכניסת G1 ועבור מעבר יורד (↓) בכניסת G1. ב. קבע את ההשהיה הקריטית המרבית t_comb,max. ג. חשב את זמן המחזור המזערי T_min ואת תדר השעון המרבי f_max של המערכת.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 360 118\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"32\" y=\"34\" width=\"42\" height=\"36\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"53.0\" y=\"56.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"78.5\" cy=\"52.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"53.0\" y=\"29\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">G1</text><rect x=\"112\" y=\"34\" width=\"42\" height=\"36\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"133.0\" y=\"56.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">&amp;</text><text x=\"133.0\" y=\"29\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">G2</text><rect x=\"186\" y=\"34\" width=\"42\" height=\"36\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"207.0\" y=\"56.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">≥1</text><text x=\"207.0\" y=\"29\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">G3</text><rect x=\"260\" y=\"34\" width=\"42\" height=\"36\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"281.0\" y=\"56.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">&amp;</text><circle cx=\"306.5\" cy=\"52.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"281.0\" y=\"29\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">G4</text><line x1=\"10\" y1=\"52\" x2=\"32\" y2=\"52\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"16\" y=\"44\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">↑</text><line x1=\"83\" y1=\"45\" x2=\"112\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"96\" y1=\"60\" x2=\"112\" y2=\"60\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"93\" y=\"64\" text-anchor=\"end\" font-size=\"9\" fill=\"#4b3e62\">1</text><text x=\"97\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#c62828\">↓</text><line x1=\"154\" y1=\"45\" x2=\"186\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"170\" y1=\"60\" x2=\"186\" y2=\"60\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"167\" y=\"64\" text-anchor=\"end\" font-size=\"9\" fill=\"#4b3e62\">0</text><text x=\"170\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#c62828\">↓</text><line x1=\"228\" y1=\"45\" x2=\"260\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"244\" y1=\"60\" x2=\"260\" y2=\"60\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"241\" y=\"64\" text-anchor=\"end\" font-size=\"9\" fill=\"#4b3e62\">1</text><text x=\"244\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#c62828\">↓</text><line x1=\"311\" y1=\"52\" x2=\"345\" y2=\"52\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"330\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14804a\">↑</text><text x=\"53\" y=\"88\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#c62828\">HL: 10ns</text><text x=\"133\" y=\"88\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#c62828\">HL: 10ns</text><text x=\"207\" y=\"88\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#c62828\">HL: 14ns</text><text x=\"281\" y=\"88\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#14804a\">LH: 9ns</text><text x=\"180\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1f1630\">סה״כ מסלול קריטי: 10+10+14+9 = 43 ns</text></svg>",
+              "caption": "איור 1 — עקיבת קוטביות המעבר וזמני ההשהיה בשרשרת 4 השערים עבור כניסה עולה (↑)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב ההשהיה עבור כניסה עולה (↑) וכניסה יורדת (↓)"
+            },
+            {
+              "p": "עבור כניסה עולה (↑) ב-G1: G1 הופך ל-↓ (t_pHL), G2 מעביר ↓ (t_pHL), G3 מעביר ↓ (t_pHL), G4 הופך ל-↑ (t_pLH):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>comb,↑</mi></msub><mo>=</mo><mn>10</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>43</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "p": "עבור כניסה יורדת (↓) ב-G1: G1 הופך ל-↑ (t_pLH), G2 מעביר ↑ (t_pLH), G3 מעביר ↑ (t_pLH), G4 הופך ל-↓ (t_pHL):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>comb,↓</mi></msub><mo>=</mo><mn>9</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>41</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — ההשהיה הקריטית המרבית"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>comb,max</mi></msub><mo>=</mo><mi>max</mi><mo>(</mo><mn>43</mn><mo>,</mo><mn>41</mn><mo>)</mo><mo>=</mo><mn>43</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — זמן מחזור מזערי ותדר שעון מרבי"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>T</mi><mi>min</mi></msub><mo>=</mo><msub><mi>t</mi><mi>cq</mi></msub><mo>+</mo><msub><mi>t</mi><mi>comb,max</mi></msub><mo>+</mo><msub><mi>t</mi><mi>su</mi></msub><mo>=</mo><mn>12</mn><mo>+</mo><mn>43</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>70</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>f</mi><mi>max</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>T</mi><mi>min</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>70</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>14.29</mn><mspace width=\"0.25em\"/><mi>MHz</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת חסם עליון גס",
+                "text": "סכום ה-max של כל שער (10+10+14+10 = 44 ns) גדול או שווה למסלול המדויק (43 ns), מאשר את החישוב:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>43</mn><mspace width=\"0.25em\"/><mi>ns</mi><mo>≤</mo><mn>44</mn><mspace width=\"0.25em\"/><mi>ns</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — השהיית כניסה ↑ / ↓",
+                    "<bdi dir=\"ltr\">t_↑ = 43 ns , t_↓ = 41 ns</bdi>"
+                  ],
+                  [
+                    "ב׳ — השהיה קריטית",
+                    "<bdi dir=\"ltr\">t_comb,max = 43 ns</bdi>"
+                  ],
+                  [
+                    "ג׳ — תדר שעון מרבי",
+                    "<bdi dir=\"ltr\">T_min = 70 ns , f_max = 14.29 MHz</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "עקיבת קוטביות המעבר (↑/↓) דרך שערים מהפכים (NOT, NAND, NOR) היא המפתח לחישוב מדויק של ההשהיה המצטברת.",
+                  "זכור תמיד להוסיף את t_cq של דלגלג המקור ואת t_su של דלגלג היעד בחישוב f_max."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — השוואת דחיפת LED בשיטת Sink לעומת Source בשער TTL",
+          "badge": "בינוני",
+          "statement": "סטודנט מעוניין להדליק נורת LED צהובה (V_F = 2.0 V, זרם רצוי I_F = 5 mA) באמצעות שער 74LS04 (V_CC = 5 V, V_OHmin = 2.7 V, I_OHmax = −0.4 mA, V_OLmax = 0.4 V, I_OLmax = 8 mA). א. בדוק תכנון בחיבור Source (פעיל-גבוה): חשב את R_source והראה פי כמה הזרם חורג מ-I_OHmax. ב. תכנן את המעגל בחיבור Sink (פעיל-נמוך), בחר נגד תקני מסדרת E12 (560 Ω) וחשב את הזרם בפועל. ג. הסבר מבנית (דרגת Totem-Pole) מדוע שער TTL מסוגל לבלוע זרם גדול בהרבה משהוא מסוגל לדחוף.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 372 138\" style=\"width:100%;max-width:372px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"8\" y=\"8\" width=\"168\" height=\"122\" rx=\"6\" fill=\"#fff5f5\" stroke=\"#c62828\" stroke-width=\"1.4\" stroke-dasharray=\"4 2\"/><text x=\"92\" y=\"24\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#c62828\">Source (אסור ב-TTL! ✗)</text><rect x=\"18\" y=\"42\" width=\"36\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"36.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"58.5\" cy=\"57.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"36.0\" y=\"37\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74LS</text><line x1=\"63\" y1=\"57\" x2=\"78\" y2=\"57\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"78\" y=\"50\" width=\"30\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"93.0\" y=\"46\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">140Ω</text><line x1=\"108\" y1=\"57\" x2=\"120\" y2=\"57\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><polygon points=\"120,49 120,65 136,57\" fill=\"#fde8e8\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"136\" y1=\"49\" x2=\"136\" y2=\"65\" stroke=\"#c62828\" stroke-width=\"2.2\"/><line x1=\"126\" y1=\"47\" x2=\"132\" y2=\"39\" stroke=\"#c62828\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><line x1=\"132\" y1=\"49\" x2=\"138\" y2=\"41\" stroke=\"#c62828\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><text x=\"128\" y=\"77\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#c62828\">LED</text><line x1=\"136\" y1=\"57\" x2=\"156\" y2=\"57\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"156\" y1=\"57\" x2=\"156\" y2=\"75\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"156\" y1=\"75\" x2=\"156\" y2=\"85\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"146\" y1=\"85\" x2=\"166\" y2=\"85\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"150\" y1=\"89.5\" x2=\"162\" y2=\"89.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"153.5\" y1=\"94\" x2=\"158.5\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"92\" y=\"114\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#c62828\">5mA &gt; I_OHmax(0.4mA)!</text><rect x=\"190\" y=\"8\" width=\"174\" height=\"122\" rx=\"6\" fill=\"#f3fbf6\" stroke=\"#14804a\" stroke-width=\"1.4\"/><text x=\"277\" y=\"24\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">Sink (מומלץ ב-TTL ✓)</text><rect x=\"204\" y=\"72\" width=\"36\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"222.0\" y=\"91.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><circle cx=\"244.5\" cy=\"87.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"222.0\" y=\"67\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74LS</text><line x1=\"249\" y1=\"87\" x2=\"314\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"314\" y1=\"38\" x2=\"314\" y2=\"26\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"305\" y1=\"26\" x2=\"323\" y2=\"26\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"314\" y=\"22\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><rect x=\"307\" y=\"38\" width=\"14\" height=\"24\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"325\" y=\"54.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">560Ω</text><polygon points=\"306,64 322,64 314,80\" fill=\"#fde8e8\" stroke=\"#14804a\" stroke-width=\"2\"/><line x1=\"306\" y1=\"80\" x2=\"322\" y2=\"80\" stroke=\"#14804a\" stroke-width=\"2.2\"/><line x1=\"323\" y1=\"68\" x2=\"331\" y2=\"62\" stroke=\"#14804a\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><line x1=\"325\" y1=\"75\" x2=\"333\" y2=\"69\" stroke=\"#14804a\" stroke-width=\"1.4\" marker-end=\"url(#aR)\"/><text x=\"302\" y=\"76\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">LED</text><line x1=\"314\" y1=\"80\" x2=\"314\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"277\" y=\"118\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">4.64mA &lt; I_OLmax(8mA)</text></svg>",
+              "caption": "איור 1 — השוואה בין חיבור Source (עומס יתר 12.5×) לבין חיבור Sink (תקין) בשער 74LS."
+            },
+            {
+              "subheading": "סעיף א׳ — ניסיון תכנון בחיבור Source"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>source</mi></msub><mo>=</mo><mfrac><mrow><mn>2.7</mn><mo>−</mo><mn>2.0</mn></mrow><mrow><mn>5</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>140</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.9em\"/><mfrac><mrow><msub><mi>I</mi><mi>F</mi></msub></mrow><mrow><mo>|</mo><msub><mi>I</mi><mi>OHmax</mi></msub><mo>|</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>12.5</mn><mo>×</mo></mrow></math>"
+            },
+            {
+              "p": "זרם ה-LED הנדרש (5 mA) גדול פי 12.5 ממגבלת I_OHmax = 0.4 mA! מתח המוצא יקרוס והנורה כמעט לא תאיר (או שהשער יינזק)."
+            },
+            {
+              "subheading": "סעיף ב׳ — תכנון תקין בחיבור Sink"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>sink</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.0</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>5</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2.6</mn></mrow><mrow><mn>0.005</mn></mrow></mfrac><mo>=</mo><mn>520</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "p": "נבחר את הערך התקני הקרוב מסדרת E12: R_sink = 560 Ω. הזרם בפועל:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>F,act</mi></msub><mo>=</mo><mfrac><mrow><mn>2.6</mn></mrow><mrow><mn>560</mn></mrow></mfrac><mo>=</mo><mn>4.64</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — הסבר מבני (דרגת Totem-Pole)"
+            },
+            {
+              "p": "במצב LOW הטרנזיסטור התחתון בדרגת ה-Totem-Pole מחובר ישירות לאדמה ונכנס לרוויה עמוקה ללא נגד טורי — לכן הוא מסוגל לבלוע 8 mA (או 16 mA ב-74xx) תוך שמירה על V_OL ≤ 0.4 V. לעומת זאת, במצב HIGH הטרנזיסטור העליון פועל כעוקב פולט דרך נגד קולקטור פנימי (כ-120 Ω) ודיודת הגנה, ולכן יכולת אספקת הזרם שלו נמוכה מאוד (0.4 mA בלבד)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מרווח בטיחות בזרם Sink",
+                "text": "הזרם בפועל מהווה רק 58% מהזרם המרבי המותר:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>4.64</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mo>×</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>58</mn><mo>%</mo><mo>&lt;</mo><mn>100</mn><mo>%</mo><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "שיטת חיבור",
+                  "R מחושב / תקני",
+                  "סטטוס מול דף נתונים"
+                ],
+                "rows": [
+                  [
+                    "א׳ — Source (פעיל-גבוה)",
+                    "<bdi dir=\"ltr\">140 Ω</bdi>",
+                    "<bdi dir=\"ltr\">FAIL: 5 mA = 12.5× I_OHmax</bdi>"
+                  ],
+                  [
+                    "ב׳ — Sink (פעיל-נמוך)",
+                    "<bdi dir=\"ltr\">520 Ω -> 560 Ω</bdi>",
+                    "<bdi dir=\"ltr\">PASS: 4.64 mA < 8 mA</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "כלל אצבע במעבדת ספרתית: ב-TTL תמיד מחברים LED בחיבור Sink (+5V -> R -> LED -> Output).",
+                  "ב-74HC/74AC CMOS ניתן להשתמש גם ב-Source וגם ב-Sink כי יכולות הזרם סימטריות."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q15",
+          "label": "שאלה 15 (מתקדם)",
+          "title": "שאלה 15 — תכנון נגד Pull-Up תחת מגבלות DC וזמן עלייה (RC Rise Time)",
+          "badge": "מתקדם",
+          "statement": "חוצץ Open-Collector מסוג 7406 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 30 mA, I_OH = 250 μA) מזין פס בעל קיבול טפילי C_L = 120 pF ו-3 מבואות 74LS (I_IH = 20 μA, I_IL = −0.4 mA, V_IHmin = 2.0 V). נדרש זמן עלייה (10% עד 90%) שלא יעלה על t_r,max = 100 ns. א. חשב את R_p,min ממגבלת הזרם במצב LOW. ב. חשב את R_p,max(DC) ממגבלת המתח במצב HIGH. ג. חשב את R_p,max(AC) ממגבלת זמן העלייה t_r = 2.2·R_p·C_L ≤ 100 ns. ד. קבע את התחום המשותף המותר, בחר נגד תקני מסדרת E12 (330 Ω) וחשב את t_r, I_OL ו-P_Rp בפועל.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 375 152\" style=\"width:100%;max-width:375px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"22\" y=\"68\" width=\"52\" height=\"38\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"48.0\" y=\"91.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"63,91 68,96 63,101 58,96\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"103\" x2=\"68\" y2=\"103\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"78.5\" cy=\"87.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"48.0\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">7406 OC</text><line x1=\"83\" y1=\"87\" x2=\"215\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"135\" y1=\"22\" x2=\"135\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"126\" y1=\"10\" x2=\"144\" y2=\"10\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"135\" y=\"6\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"135\" y1=\"22\" x2=\"135\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"128\" y=\"28\" width=\"14\" height=\"36\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"124\" y=\"50.0\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_p=330Ω</text><line x1=\"135\" y1=\"64\" x2=\"135\" y2=\"87\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"87\" r=\"3\" fill=\"#1f1630\"/><line x1=\"178\" y1=\"87\" x2=\"178\" y2=\"106\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"87\" r=\"3\" fill=\"#1f1630\"/><line x1=\"166\" y1=\"106\" x2=\"190\" y2=\"106\" stroke=\"#6b2ca0\" stroke-width=\"2.4\"/><line x1=\"166\" y1=\"113\" x2=\"190\" y2=\"113\" stroke=\"#6b2ca0\" stroke-width=\"2.4\"/><line x1=\"178\" y1=\"113\" x2=\"178\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"178\" y1=\"128\" x2=\"178\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"168\" y1=\"138\" x2=\"188\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"172\" y1=\"142.5\" x2=\"184\" y2=\"142.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"175.5\" y1=\"147\" x2=\"180.5\" y2=\"147\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"194\" y=\"114\" font-size=\"9.2\" font-weight=\"700\" fill=\"#6b2ca0\">C_L=120pF</text><rect x=\"215\" y=\"70\" width=\"66\" height=\"34\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"248\" y=\"85\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">3× 74LS</text><text x=\"248\" y=\"98\" text-anchor=\"middle\" font-size=\"8.6\" fill=\"#4b3e62\">עומסים</text><rect x=\"215\" y=\"10\" width=\"150\" height=\"52\" rx=\"4\" fill=\"#f7f4fb\" stroke=\"#6b2ca0\" stroke-width=\"1.2\"/><path d=\"M 225 54 Q 252 54 275 30 Q 295 18 355 18\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2\"/><line x1=\"225\" y1=\"50\" x2=\"355\" y2=\"50\" stroke=\"#9aa0a6\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"/><line x1=\"225\" y1=\"22\" x2=\"355\" y2=\"22\" stroke=\"#9aa0a6\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"/><text x=\"352\" y=\"47\" text-anchor=\"end\" font-size=\"8.2\" fill=\"#4b3e62\">10%</text><text x=\"352\" y=\"31\" text-anchor=\"end\" font-size=\"8.2\" fill=\"#4b3e62\">90%</text><text x=\"290\" y=\"59\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#14804a\">t_r = 2.2·R_p·C_L ≤ 100ns</text></svg>",
+              "caption": "איור 1 — מעגל Open-Collector עם קיבול פס C_L = 120 pF ודרישת זמן עלייה t_r ≤ 100 ns."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב R_p,min (מגבלת DC במצב LOW)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,min</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>30</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>0.4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>28.8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>159.7</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב R_p,max(DC) (מגבלת DC במצב HIGH)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,max(DC)</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.0</mn></mrow><mrow><mn>250</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3.0</mn></mrow><mrow><mn>310</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>9.68</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב R_p,max(AC) (מגבלת זמן העלייה)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,max(AC)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>t</mi><mi>r,max</mi></msub></mrow><mrow><mn>2.2</mn><mo>·</mo><msub><mi>C</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup></mrow><mrow><mn>2.2</mn><mo>×</mo><mn>120</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>378.8</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — תחום משותף, בחירת 330 Ω וביצועים בפועל"
+            },
+            {
+              "p": "הגבול העליון המחמיר הוא מגבלת ה-AC (378.8 Ω << 9.68 kΩ), ולכן התחום המותר הוא: 159.7 Ω ≤ R_p ≤ 378.8 Ω. נבחר R_p = 330 Ω (תקני E12):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>r</mi></msub><mo>=</mo><mn>2.2</mn><mo>×</mo><mn>330</mn><mo>×</mo><mn>120</mn><mspace width=\"0.25em\"/><mi>pF</mi><mo>=</mo><mn>87.12</mn><mspace width=\"0.25em\"/><mi>ns</mi><mo>&lt;</mo><mn>100</mn><mspace width=\"0.25em\"/><mi>ns</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>OL</mi></msub><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>330</mn></mrow></mfrac><mo>+</mo><mn>1.2</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>15.14</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>30</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>P</mi><mi>Rp</mi></msub><mo>=</mo><mfrac><mrow><msup><mrow><mn>4.6</mn></mrow><mn>2</mn></msup></mrow><mrow><mn>330</mn></mrow></mfrac><mo>=</mo><mn>64.12</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מרווח בכל שלושת האילוצים",
+                "text": "הנגד 330 Ω מקיים את כל הדרישות במקביל:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>159.7</mn><mo>&lt;</mo><mn>330</mn><mo>&lt;</mo><mn>378.8</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><msub><mi>t</mi><mi>r</mi></msub><mo>=</mo><mn>87.12</mn><mspace width=\"0.25em\"/><mi>ns</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / אילוץ",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — R_p,min (LOW DC)",
+                    "<bdi dir=\"ltr\">159.7 Ω</bdi>"
+                  ],
+                  [
+                    "ב׳ — R_p,max (HIGH DC)",
+                    "<bdi dir=\"ltr\">9.68 kΩ</bdi>"
+                  ],
+                  [
+                    "ג׳ — R_p,max (AC t_r)",
+                    "<bdi dir=\"ltr\">378.8 Ω (bottleneck)</bdi>"
+                  ],
+                  [
+                    "ד׳ — R_p = 330 Ω",
+                    "<bdi dir=\"ltr\">t_r = 87.12 ns , I_OL = 15.14 mA , P_Rp = 64.12 mW</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בפסי תקשורת מהירים (כגון I²C Fast-Mode), מגבלת זמן העלייה (AC) כמעט תמיד מחמירה בהרבה ממגבלת ה-DC!",
+                  "המקדם 2.2 נובע מ-ln(0.9/0.1) = ln(9) ≈ 2.197 בזמן טעינה אקספוננציאלי מ-10% ל-90%."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q16",
+          "label": "שאלה 16 (מתקדם)",
+          "title": "שאלה 16 — פס Wired-AND עם 4 יציאות Open-Collector המזין 3 עומסי TTL",
+          "badge": "מתקדם",
+          "statement": "ארבע יציאות Open-Collector של 7405 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 16 mA, I_OH = 250 μA לכל יציאה) מחוברות לפס Wired-AND משותף עם נגד R_p ומזינות 3 מבואות 74xx תקניים (V_IHmin = 2.0 V, I_IH = 40 μA, I_IL = −1.6 mA). א. חשב את R_p,min במקרה הגרוע ביותר (כאשר רק יציאת OC אחת מושכת ל-LOW ובולעת את כל הזרם). ב. חשב את R_p,max במקרה הגרוע ביותר במצב HIGH (כל 4 היציאות כבויות וזולגות במקביל). ג. בחר נגד תקני R_p = 1.5 kΩ וחשב את מתח המוצא המובטח V_OH ואת שול הרעש NM_H.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 360 144\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"20\" y=\"12\" width=\"42\" height=\"24\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"41.0\" y=\"28.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"51,21 56,26 51,31 46,26\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"66.5\" cy=\"24.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"20\" y=\"44\" width=\"42\" height=\"24\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"41.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"51,53 56,58 51,63 46,58\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"65\" x2=\"56\" y2=\"65\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"66.5\" cy=\"56.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"20\" y=\"76\" width=\"42\" height=\"24\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"41.0\" y=\"92.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"51,85 56,90 51,95 46,90\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"97\" x2=\"56\" y2=\"97\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"66.5\" cy=\"88.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"20\" y=\"108\" width=\"42\" height=\"24\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"41.0\" y=\"124.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><polygon points=\"51,117 56,122 51,127 46,122\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"129\" x2=\"56\" y2=\"129\" stroke=\"#6b2ca0\" stroke-width=\"1.4\"/><circle cx=\"66.5\" cy=\"120.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"14\" y=\"28\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">U1</text><text x=\"14\" y=\"60\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">U2</text><text x=\"14\" y=\"92\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">U3</text><text x=\"14\" y=\"124\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">U4</text><line x1=\"71\" y1=\"24\" x2=\"122\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"71\" y1=\"56\" x2=\"122\" y2=\"56\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"71\" y1=\"88\" x2=\"122\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"71\" y1=\"120\" x2=\"122\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"122\" y1=\"24\" x2=\"122\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"122\" y1=\"72\" x2=\"232\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><circle cx=\"122\" cy=\"72\" r=\"3.2\" fill=\"#6b2ca0\"/><line x1=\"176\" y1=\"18\" x2=\"176\" y2=\"6\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"167\" y1=\"6\" x2=\"185\" y2=\"6\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"176\" y=\"2\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"176\" y1=\"18\" x2=\"176\" y2=\"23\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"169\" y=\"23\" width=\"14\" height=\"30\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"187\" y=\"42.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_p=1.5kΩ</text><line x1=\"176\" y1=\"53\" x2=\"176\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"72\" r=\"3\" fill=\"#1f1630\"/><line x1=\"232\" y1=\"30\" x2=\"232\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"72\" r=\"3\" fill=\"#1f1630\"/><line x1=\"232\" y1=\"30\" x2=\"258\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"258\" y=\"18\" width=\"84\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"300\" y=\"34\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">74xx #1</text><line x1=\"232\" y1=\"72\" x2=\"258\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"258\" y=\"60\" width=\"84\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"300\" y=\"76\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">74xx #2</text><line x1=\"232\" y1=\"114\" x2=\"258\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"258\" y=\"102\" width=\"84\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"300\" y=\"118\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">74xx #3</text></svg>",
+              "caption": "איור 1 — פס Wired-AND עם 4 יציאות Open-Collector (7405) ו-3 עומסי 74xx."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב R_p,min (מצב LOW — יציאה אחת בולעת הכל)"
+            },
+            {
+              "p": "במקרה הגרוע ביותר רק שער OC אחד נמצא ברוויה ולכן הוא לבדו חייב לבלוע את I_Rp ואת זרמי 3 עומסי ה-TTL:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,min</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>16</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>1.6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>11.2</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>410.7</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב R_p,max (מצב HIGH — 4 זרמי זליגה במקביל)"
+            },
+            {
+              "p": "כאשר כל 4 השערים כבויים, זרם הזליגה הכולל הוא 4·I_OH ועוד 3·I_IH של העומסים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>HIGH,tot</mi></msub><mo>=</mo><mn>4</mn><mo>×</mo><mn>250</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>+</mo><mn>3</mn><mo>×</mo><mn>40</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>1120</mn><mspace width=\"0.25em\"/><mi>μA</mi><mo>=</mo><mn>1.12</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,max</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.0</mn></mrow><mrow><mn>1.12</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>2.68</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — בחירת R_p = 1.5 kΩ, מתח V_OH ושול רעש NM_H"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>R</mi><mi>p</mi></msub><mo>·</mo><msub><mi>I</mi><mi>HIGH,tot</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>1.5</mn><mo>×</mo><mn>1.12</mn><mo>=</mo><mn>3.32</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>IHmin</mi></msub><mo>=</mo><mn>3.32</mn><mo>−</mo><mn>2.0</mn><mo>=</mo><mn>1.32</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת זרם LOW עבור R_p = 1.5 kΩ",
+                "text": "הזרם שייבלע על-ידי שער בודד במצב LOW קטן משמעותית מ-16 mA:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>OL</mi></msub><mo>=</mo><mfrac><mrow><mn>4.6</mn></mrow><mrow><mn>1.5</mn></mrow></mfrac><mo>+</mo><mn>4.8</mn><mo>=</mo><mn>7.87</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — גבול תחתון",
+                    "<bdi dir=\"ltr\">R_p,min = 410.7 Ω</bdi>"
+                  ],
+                  [
+                    "ב׳ — גבול עליון",
+                    "<bdi dir=\"ltr\">R_p,max = 2.68 kΩ (I_HIGH = 1.12 mA)</bdi>"
+                  ],
+                  [
+                    "ג׳ — R_p = 1.5 kΩ",
+                    "<bdi dir=\"ltr\">V_OH = 3.32 V , NM_H = 1.32 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימו לב לסימטריה ההפוכה: ב-R_p,min מניחים שרק שער OC אחד מוליך (M לא מופיע בנוסחה!), בעוד ב-R_p,max כל M שערי ה-OC זולגים יחד!",
+                  "הוספת יותר מדי שערי OC לאותו פס מצמצמת את R_p,max ועלולה לבטל את התחום המותר."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q17",
+          "label": "שאלה 17 (מתקדם)",
+          "title": "שאלה 17 — התנגשות בפס תלת-מצבי (Bus Contention): זרם קצר, מתח פס והספקים",
+          "badge": "מתקדם",
+          "statement": "שני משדרי-מקלטי פס (Tri-State Transceivers) ממשפחת CMOS (V_CC = 5 V) מחוברים לקו נתונים דו-כיווני משותף. לדרגת המוצא של כל רכיב התנגדות הולכה R_on,P = 45 Ω (טרנזיסטור PMOS עליון) ו-R_on,N = 35 Ω (טרנזיסטור NMOS תחתון). עקב באג בבקרה, U1 מוציא 1 (HIGH) ו-U2 מוציא 0 (LOW) בו-זמנית. א. תאר את המעגל השקול בזמן ההתנגשות. ב. חשב את זרם ההתנגשות I_cont ואת מתח הפס המתקבל V_bus. ג. חשב את ההספק המתפזר בכל רכיב (P_U1, P_U2) ואת ההספק הכולל, והסבר מדוע V_bus גורם לבעיה נוספת במקלטים המאזינים לפס.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 360 182\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"24\" y=\"32\" width=\"108\" height=\"72\" rx=\"6\" fill=\"#fff5f5\" stroke=\"#c62828\" stroke-width=\"1.5\"/><text x=\"78\" y=\"24\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#c62828\">U1 (OUT=1, PMOS ON)</text><line x1=\"64\" y1=\"48\" x2=\"64\" y2=\"36\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"55\" y1=\"36\" x2=\"73\" y2=\"36\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"64\" y=\"32\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text><line x1=\"64\" y1=\"48\" x2=\"64\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"57\" y=\"54\" width=\"14\" height=\"34\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"75\" y=\"75.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_on,P=45Ω</text><line x1=\"64\" y1=\"88\" x2=\"64\" y2=\"104\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"64\" y1=\"104\" x2=\"264\" y2=\"104\" stroke=\"#c62828\" stroke-width=\"2.6\"/><line x1=\"138\" y1=\"94\" x2=\"196\" y2=\"94\" stroke=\"#c62828\" stroke-width=\"2\" marker-end=\"url(#aR)\"/><text x=\"167\" y=\"88\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#c62828\">I_cont = 62.5 mA</text><circle cx=\"167\" cy=\"104\" r=\"3.8\" fill=\"#6b2ca0\"/><text x=\"167\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#6b2ca0\">V_bus = 2.19 V (אסור!)</text><rect x=\"224\" y=\"104\" width=\"114\" height=\"66\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.5\"/><text x=\"281\" y=\"96\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">U2 (OUT=0, NMOS ON)</text><line x1=\"264\" y1=\"104\" x2=\"264\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"257\" y=\"114\" width=\"14\" height=\"34\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"275\" y=\"135.0\" text-anchor=\"start\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R_on,N=35Ω</text><line x1=\"264\" y1=\"148\" x2=\"264\" y2=\"156\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"264\" y1=\"156\" x2=\"264\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"254\" y1=\"166\" x2=\"274\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"258\" y1=\"170.5\" x2=\"270\" y2=\"170.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"261.5\" y1=\"175\" x2=\"266.5\" y2=\"175\" stroke=\"#1f1630\" stroke-width=\"1.8\"/></svg>",
+              "caption": "איור 1 — המעגל השקול בזמן התנגשות בפס בין PMOS של U1 ל-NMOS של U2."
+            },
+            {
+              "subheading": "סעיף א׳ — המעגל השקול בזמן התנגשות"
+            },
+            {
+              "p": "ה-PMOS העליון של U1 מחבר את הפס ל-+5 V דרך R_on,P = 45 Ω, בעוד ה-NMOS התחתון של U2 מחבר את הפס ל-GND דרך R_on,N = 35 Ω. מתקבל מחלק מתח טורי ישיר בין +5 V ל-GND."
+            },
+            {
+              "subheading": "סעיף ב׳ — זרם ההתנגשות ומתח הפס"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>cont</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub></mrow><mrow><msub><mi>R</mi><mi>on,P</mi></msub><mo>+</mo><msub><mi>R</mi><mi>on,N</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>45</mn><mo>+</mo><mn>35</mn></mrow></mfrac><mo>=</mo><mn>62.5</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>bus</mi></msub><mo>=</mo><msub><mi>I</mi><mi>cont</mi></msub><mo>·</mo><msub><mi>R</mi><mi>on,N</mi></msub><mo>=</mo><mn>62.5</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>×</mo><mn>35</mn><mspace width=\"0.25em\"/><mi>Ω</mi><mo>=</mo><mn>2.19</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — הספקים והשפעה על מקלטי CMOS מאזינים"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>U1</mi></msub><mo>=</mo><msup><mrow><msub><mi>I</mi><mi>cont</mi></msub></mrow><mn>2</mn></msup><mo>·</mo><msub><mi>R</mi><mi>on,P</mi></msub><mo>=</mo><msup><mn>0.0625</mn><mn>2</mn></msup><mo>×</mo><mn>45</mn><mo>=</mo><mn>175.78</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>U2</mi></msub><mo>=</mo><msup><mrow><msub><mi>I</mi><mi>cont</mi></msub></mrow><mn>2</mn></msup><mo>·</mo><msub><mi>R</mi><mi>on,N</mi></msub><mo>=</mo><msup><mn>0.0625</mn><mn>2</mn></msup><mo>×</mo><mn>35</mn><mo>=</mo><mn>136.72</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.8em\"/><msub><mi>P</mi><mi>tot</mi></msub><mo>=</mo><mn>312.5</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "p": "הזרם 62.5 mA גבוה פי 3 ממגבלת הזרם הרגילה של 74HC (20 mA) ומחמם את הדרגות (כ-312.5 mW לקו בודד — ובפס של 8 סיביות זה 2.5 W!). בנוסף, המתח V_bus = 2.19 V נופל בלב התחום האסור של CMOS (1.5–3.5 V), ולכן בכל המקלטים המאזינים לפס שני הטרנזיסטורים (PMOS ו-NMOS) מוליכים בו-זמנית (זרם Shoot-Through גבוה ומתנדנד)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן הספקים",
+                "text": "סכום ההספקים בשני הטרנזיסטורים שווה להספק הנלקח ממקור 5 V:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>175.78</mn><mo>+</mo><mn>136.72</mn><mo>=</mo><mn>312.5</mn><mspace width=\"0.25em\"/><mi>mW</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>62.5</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "ב׳ — זרם ומתח פס",
+                    "<bdi dir=\"ltr\">I_cont = 62.5 mA , V_bus = 2.19 V</bdi>"
+                  ],
+                  [
+                    "ג׳ — הספקי קצר",
+                    "<bdi dir=\"ltr\">P_U1 = 175.78 mW , P_U2 = 136.72 mW , P_tot = 312.5 mW</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בתכנון פסים דו-כיווניים מוסיפים 'זמן מת' (Dead-Time / Bus Turnaround Cycle) של מחזור שעון אחד בין שחרור משדר אחד להפעלת משדר אחר.",
+                  "בפסים רחבים (8/16/32 סיביות) התנגשות קצרה אפילו במיקרו-שניות עלולה לגרום לנפילות מתח (Ground Bounce) ולאיפוס המערכת."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q18",
+          "label": "שאלה 18 (מתקדם)",
+          "title": "שאלה 18 — תיאום רמות מתח (Interfacing): 74HC ל-74LS ו-5V ל-3.3V",
+          "badge": "מתקדם",
+          "statement": "חלק א׳: שער 74HC (V_CC = 5 V, V_OHmin = 4.9 V, V_OLmax = 0.1 V, I_OHmax = −4 mA, I_OLmax = 4 mA) מזין ישירות מבואות 74LS (V_IHmin = 2.0 V, V_ILmax = 0.8 V, I_IH = 20 μA, I_IL = −0.4 mA). חלק ב׳: מוצא 5 V של 74HC מזין כניסת 3.3 V LVCMOS שאינה סובלת 5 V (V_IHmin = 2.31 V, V_max = 3.6 V, C_in = 10 pF) באמצעות מחלק מתח R₁ = 1.8 kΩ ו-R₂ = 3.3 kΩ. א. בדוק תאימות מתחים וחשב את ה-Fan-Out המדויק עבור 74HC -> 74LS. ב. חשב את מתח המוצא של מחלק המתח V_out(HIGH) ובדוק שהוא בתחום התקין [2.31 V, 3.6 V]. ג. חשב את זמן העלייה t_r שמוסיף מחלק המתח עקב קיבול הכניסה C_in = 10 pF.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 365 180\" style=\"width:100%;max-width:365px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"180\" y=\"16\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#14804a\">חלק א׳: 74HC -> 74LS (חיבור ישיר, Fan-Out = 10)</text><rect x=\"46\" y=\"24\" width=\"52\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"72.0\" y=\"43.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><text x=\"72.0\" y=\"19\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">74HC</text><line x1=\"98\" y1=\"39\" x2=\"225\" y2=\"39\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"162\" y=\"34\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#14804a\">ישיר ✓</text><rect x=\"225\" y=\"24\" width=\"94\" height=\"30\" rx=\"3\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"272\" y=\"43\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1f1630\">עד 10× 74LS</text><line x1=\"15\" y1=\"68\" x2=\"350\" y2=\"68\" stroke=\"#d0c8dc\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1565c0\">חלק ב׳: הנחתת 5V -> 3.3V במחלק מתח</text><rect x=\"24\" y=\"96\" width=\"48\" height=\"30\" rx=\"3\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"48.0\" y=\"115.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1f1630\">1</text><text x=\"48.0\" y=\"91\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#4b3e62\">5V HC</text><line x1=\"72\" y1=\"111\" x2=\"104\" y2=\"111\" stroke=\"#1f1630\" stroke-width=\"2\"/><rect x=\"104\" y=\"104\" width=\"44\" height=\"14\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"126.0\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R₁=1.8kΩ</text><line x1=\"148\" y1=\"111\" x2=\"232\" y2=\"111\" stroke=\"#1f1630\" stroke-width=\"2\"/><circle cx=\"182\" cy=\"111\" r=\"3\" fill=\"#1f1630\"/><line x1=\"182\" y1=\"111\" x2=\"182\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"175\" y=\"120\" width=\"14\" height=\"30\" rx=\"2.5\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"171\" y=\"139.0\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"700\" fill=\"#1f1630\">R₂=3.3kΩ</text><line x1=\"182\" y1=\"150\" x2=\"182\" y2=\"156\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"182\" y1=\"156\" x2=\"182\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"172\" y1=\"166\" x2=\"192\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"176\" y1=\"170.5\" x2=\"188\" y2=\"170.5\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"179.5\" y1=\"175\" x2=\"184.5\" y2=\"175\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><rect x=\"232\" y=\"96\" width=\"106\" height=\"32\" rx=\"3\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"285\" y=\"110\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">3.3V LVCMOS</text><text x=\"285\" y=\"122\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#4b3e62\">V_in=3.24V, C_in=10pF</text></svg>",
+              "caption": "איור 1 — (למעלה) חיבור ישיר 74HC -> 74LS; (למטה) הנחתת רמות 5V -> 3.3V באמצעות מחלק מתח."
+            },
+            {
+              "subheading": "סעיף א׳ — תאימות מתחים ו-Fan-Out עבור 74HC -> 74LS"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>4.9</mn><mo>−</mo><mn>2.0</mn><mo>=</mo><mn>2.9</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.9em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.1</mn><mo>=</mo><mn>0.7</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>H</mi></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>20</mn><mspace width=\"0.2em\"/><mi>μA</mi></mrow></mfrac><mo>=</mo><mn>200</mn><mspace width=\"0.8em\"/><msub><mi>N</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>0.4</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>10</mn><mspace width=\"0.8em\"/><mi>N</mi><mo>=</mo><mn>10</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — בדיקת מחלק המתח 5V -> 3.3V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out,H</mi></msub><mo>=</mo><mn>5</mn><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>5</mn><mo>×</mo><mfrac><mrow><mn>3.3</mn></mrow><mrow><mn>1.8</mn><mo>+</mo><mn>3.3</mn></mrow></mfrac><mo>=</mo><mn>3.24</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "המתח 3.24 V גדול מ-V_IHmin = 2.31 V (שול רעש 0.93 V) וקטן מ-V_max = 3.6 V — תקין ובטוח!"
+            },
+            {
+              "subheading": "סעיף ג׳ — השפעת קיבול הכניסה על זמן העלייה"
+            },
+            {
+              "p": "התנגדות תבנין של מחלק המתח היא R_th = R₁ ∥ R₂:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><mfrac><mrow><mn>1.8</mn><mo>×</mo><mn>3.3</mn></mrow><mrow><mn>1.8</mn><mo>+</mo><mn>3.3</mn></mrow></mfrac><mo>=</mo><mn>1.165</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>1164.7</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>r</mi></msub><mo>=</mo><mn>2.2</mn><mo>·</mo><msub><mi>R</mi><mi>th</mi></msub><mo>·</mo><msub><mi>C</mi><mi>in</mi></msub><mo>=</mo><mn>2.2</mn><mo>×</mo><mn>1164.7</mn><mo>×</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>pF</mi><mo>=</mo><mn>25.62</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת עומס מחלק המתח על מוצא 74HC",
+                "text": "הזרם במחלק המתח במצב HIGH נמוך בהרבה מ-I_OHmax = 4 mA:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>div</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>5.1</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.98</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><mn>4</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / ממשק",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — 74HC -> 74LS",
+                    "<bdi dir=\"ltr\">NM_H = 2.9 V , NM_L = 0.7 V , Fan-Out = 10</bdi>"
+                  ],
+                  [
+                    "ב׳ — מחלק 5V -> 3.3V",
+                    "<bdi dir=\"ltr\">V_out(HIGH) = 3.24 V (in [2.31, 3.6] V ✓)</bdi>"
+                  ],
+                  [
+                    "ג׳ — זמן עלייה RC",
+                    "<bdi dir=\"ltr\">R_th = 1164.7 Ω , t_r = 25.62 ns</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בעוד ש-74LS -> 74HC דורש Pull-Up, בכיוון ההפוך (74HC -> 74LS) החיבור הישיר תקין לחלוטין עם Fan-Out = 10.",
+                  "מחלק נגדים מתאים להנחתת 5V ל-3.3V באותות חד-כיווניים עד כמה MHz; לתדרים גבוהים יותר משתמשים ברכיב Level Shifter (כגון 74LVC245)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q19",
+          "label": "שאלה 19 (מתקדם)",
+          "title": "שאלה 19 — ניתוח דף נתונים והשוואת משפחות: 74LS00 מול 74HC00 מול 74HCT00",
+          "badge": "מתקדם",
+          "statement": "נתונים פרמטרים מדפי הנתונים של שלוש משפחות ב-V_CC = 5 V (ועומס קיבולי C_L = 15 pF): 74LS00: V_OHmin=2.7 V, V_OLmax=0.5 V, V_IHmin=2.0 V, V_ILmax=0.8 V, t_pd=9.5 ns, P_D≈2 mW (קבוע בקירוב). 74HC00: V_OHmin=4.9 V, V_OLmax=0.1 V, V_IHmin=3.5 V, V_ILmax=1.5 V, t_pd=8 ns, P_stat=0.01 mW, C_pd=22 pF. 74HCT00: V_OHmin=4.9 V, V_OLmax=0.1 V, V_IHmin=2.0 V, V_ILmax=0.8 V, t_pd=9 ns, P_stat=0.01 mW, C_pd=24 pF. א. חשב את NM_H, NM_L ו-NM לכל שלוש המשפחות. ב. חשב את ההספק הכולל לשער ב-1 MHz וב-10 MHz לכל משפחה, וחשב את ה-PDP בתדר 1 MHz. ג. על איזו משפחה תמליץ עבור: (1) מערכת ניידת על סוללה ב-100 kHz, (2) חיבור ישיר אחרי מוצאי 74LS?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 368 156\" style=\"width:100%;max-width:368px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><text x=\"86\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">שול רעש כולל NM (V)</text><line x1=\"26\" y1=\"132\" x2=\"152\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"114\" width=\"28\" height=\"18\" fill=\"#c62828\"/><text x=\"48\" y=\"110\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">0.3V</text><text x=\"48\" y=\"145\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">74LS</text><rect x=\"74\" y=\"48\" width=\"28\" height=\"84\" fill=\"#14804a\"/><text x=\"88\" y=\"44\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">1.4V</text><text x=\"88\" y=\"145\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">74HC</text><rect x=\"114\" y=\"90\" width=\"28\" height=\"42\" fill=\"#1565c0\"/><text x=\"128\" y=\"86\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">0.7V</text><text x=\"128\" y=\"145\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#1f1630\">74HCT</text><text x=\"274\" y=\"18\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1f1630\">הספק לשער מול תדר</text><line x1=\"196\" y1=\"132\" x2=\"352\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.6\" marker-end=\"url(#aK)\"/><line x1=\"196\" y1=\"132\" x2=\"196\" y2=\"26\" stroke=\"#1f1630\" stroke-width=\"1.6\" marker-end=\"url(#aK)\"/><text x=\"350\" y=\"145\" text-anchor=\"end\" font-size=\"9\" fill=\"#1f1630\">f (0..10 MHz)</text><line x1=\"196\" y1=\"112\" x2=\"344\" y2=\"112\" stroke=\"#c62828\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"342\" y=\"107\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#c62828\">74LS (2mW)</text><line x1=\"196\" y1=\"131\" x2=\"344\" y2=\"39\" stroke=\"#14804a\" stroke-width=\"2.2\"/><text x=\"342\" y=\"54\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">74HC (9.26mW)</text><line x1=\"196\" y1=\"131\" x2=\"344\" y2=\"34\" stroke=\"#1565c0\" stroke-width=\"1.8\" stroke-dasharray=\"2 2\"/><text x=\"275\" y=\"34\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">74HCT</text></svg>",
+              "caption": "איור 1 — השוואה גרפית של שולי הרעש (משמאל) ושל ההספק כתלות בתדר (מימין) עבור 74LS, 74HC ו-74HCT."
+            },
+            {
+              "subheading": "סעיף א׳ — שולי רעש לכל משפחה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>74LS00: </mtext><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>0.7</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>0.3</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>⇒</mo><mi>NM</mi><mo>=</mo><mn>0.3</mn><mspace width=\"0.2em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>74HC00: </mtext><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>1.4</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>1.4</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>⇒</mo><mi>NM</mi><mo>=</mo><mn>1.4</mn><mspace width=\"0.2em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>74HCT00: </mtext><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><mn>2.9</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>0.7</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>⇒</mo><mi>NM</mi><mo>=</mo><mn>0.7</mn><mspace width=\"0.2em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הספק ב-1 MHz, ב-10 MHz ו-PDP ב-1 MHz"
+            },
+            {
+              "p": "עבור 74HC00 הקיבול הכולל הוא C_tot = 22 + 15 = 37 pF, ועבור 74HCT00 הוא C_tot = 24 + 15 = 39 pF:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>HC</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>0.01</mn><mo>+</mo><mn>37</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mo>×</mo><mn>25</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mo>=</mo><mn>0.935</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.7em\"/><msub><mi>P</mi><mi>HC</mi></msub><mo>(</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>9.26</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>HCT</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>0.01</mn><mo>+</mo><mn>39</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>12</mn></mrow></msup><mo>×</mo><mn>25</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mo>=</mo><mn>0.985</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.7em\"/><msub><mi>P</mi><mi>HCT</mi></msub><mo>(</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>)</mo><mo>=</mo><mn>9.76</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>PDP</mi><mi>LS</mi></msub><mo>=</mo><mn>19</mn><mspace width=\"0.25em\"/><mi>pJ</mi><mspace width=\"0.7em\"/><msub><mi>PDP</mi><mi>HC</mi></msub><mo>=</mo><mn>7.48</mn><mspace width=\"0.25em\"/><mi>pJ</mi><mspace width=\"0.7em\"/><msub><mi>PDP</mi><mi>HCT</mi></msub><mo>=</mo><mn>8.87</mn><mspace width=\"0.25em\"/><mi>pJ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — המלצות הנדסיות"
+            },
+            {
+              "p": "(1) למערכת סוללה ב-100 kHz: מומלץ 74HC00 — ההספק שלו ב-100 kHz הוא כ-0.1 mW בלבד (פי 20 פחות מ-74LS!), ושול הרעש שלו הוא הגבוה ביותר (1.4 V). (2) לחיבור ישיר אחרי 74LS: חובה לבחור ב-74HCT00 בזכות תאימות המבוא ל-TTL (V_IHmin = 2.0 V) ללא צורך בנגדי Pull-Up."
+            },
+            {
+              "verify": {
+                "title": "בדיקת נקודת חציית ההספק בין 74HC ל-74LS",
+                "text": "הספק 74HC משתווה להספק 74LS (2 mW) סביב תדר 2.15 MHz:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>f</mi><mi>cross</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mo>−</mo><mn>0.01</mn></mrow><mrow><mn>0.925</mn></mrow></mfrac><mo>=</mo><mn>2.15</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "משפחה",
+                  "NM",
+                  "P (1 MHz / 10 MHz)",
+                  "PDP (1 MHz)"
+                ],
+                "rows": [
+                  [
+                    "<bdi dir=\"ltr\">74LS00</bdi>",
+                    "<bdi dir=\"ltr\">0.3 V</bdi>",
+                    "<bdi dir=\"ltr\">2.00 mW / 2.00 mW</bdi>",
+                    "<bdi dir=\"ltr\">19 pJ</bdi>"
+                  ],
+                  [
+                    "<bdi dir=\"ltr\">74HC00</bdi>",
+                    "<bdi dir=\"ltr\">1.4 V</bdi>",
+                    "<bdi dir=\"ltr\">0.935 mW / 9.26 mW</bdi>",
+                    "<bdi dir=\"ltr\">7.48 pJ</bdi>"
+                  ],
+                  [
+                    "<bdi dir=\"ltr\">74HCT00</bdi>",
+                    "<bdi dir=\"ltr\">0.7 V</bdi>",
+                    "<bdi dir=\"ltr\">0.985 mW / 9.76 mW</bdi>",
+                    "<bdi dir=\"ltr\">8.87 pJ</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימו לב לתובנה המפתיעה: ב-10 MHz שער 74HC צורך יותר הספק מ-74LS (9.26 mW מול 2 mW), אך במערכת אמיתית רוב השערים אינם מתמתגים בכל מחזור שעון ולכן CMOS עדיין חסכוני יותר בממוצע.",
+                  "74HC עדיף למערכות CMOS טהורות (שול רעש סימטרי 1.4 V), ו-74HCT עדיף כגשר מול TTL."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q20",
+          "label": "שאלה 20 (מתקדם)",
+          "title": "שאלה 20 — תכנון מפענח BCD ל-7 מקטעים (7447 Open-Collector) ומאזן הספקים מלא",
+          "badge": "מתקדם",
+          "statement": "מפענח BCD ל-7 מקטעים מסוג 7447 בעל 7 יציאות Open-Collector פעילות-נמוך (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 40 mA למקטע, זרם אספקה פנימי I_CC = 64 mA) מפעיל תצוגת 7 מקטעים משותפת-אנודה (Common Anode ל-+5 V, V_F = 1.9 V למקטע) באמצעות 7 נגדים מגבילי זרם R_seg לזרם I_seg = 15 mA בכל מקטע. א. חשב את הערך המדויק של הנגד R_seg לכל מקטע ובדוק עמידה ב-I_OLmax. ב. חשב את הזרם הכולל מהספק (I_total) במצב הגרוע ביותר — הצגת הספרה '8' (כל 7 המקטעים דולקים). ג. חשב את ההספק בנגד בודד, בכל 7 הנגדים, בכל 7 ה-LEDים, ואת ההספק הכולל המתפזר בתוך רכיב ה-7447 עצמו (P_IC). ד. הסבר מדוע אסור להחליף את 7 הנגדים בנגד יחיד משותף על קו האנודה המשותפת.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 355 165\" style=\"width:100%;max-width:355px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"26\" y=\"20\" width=\"84\" height=\"136\" rx=\"4\" fill=\"#f7f4fb\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"68\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1f1630\">7447</text><text x=\"68\" y=\"54\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#6b2ca0\">BCD -> 7-Seg</text><text x=\"68\" y=\"66\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#4b3e62\">OC Active-Low</text><text x=\"68\" y=\"144\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#14804a\">I_OLmax=40mA</text><line x1=\"8\" y1=\"78\" x2=\"26\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"94\" x2=\"26\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"110\" x2=\"26\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"126\" x2=\"26\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"16\" y=\"72\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1565c0\">BCD</text><circle cx=\"113.5\" cy=\"30\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"30\" x2=\"144\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"25\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"30\" x2=\"232\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"33\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">a</text><circle cx=\"113.5\" cy=\"48\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"48\" x2=\"144\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"43\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"48\" x2=\"232\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"51\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">b</text><circle cx=\"113.5\" cy=\"66\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"66\" x2=\"144\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"61\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"66\" x2=\"232\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"69\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">c</text><circle cx=\"113.5\" cy=\"84\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"84\" x2=\"144\" y2=\"84\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"79\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"84\" x2=\"232\" y2=\"84\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"87\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">d</text><circle cx=\"113.5\" cy=\"102\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"102\" x2=\"144\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"97\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"102\" x2=\"232\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"105\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">e</text><circle cx=\"113.5\" cy=\"120\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"120\" x2=\"144\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"115\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"120\" x2=\"232\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"123\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">f</text><circle cx=\"113.5\" cy=\"138\" r=\"3.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"117\" y1=\"138\" x2=\"144\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"133\" width=\"32\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"138\" x2=\"232\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"103\" y=\"141\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">g</text><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1f1630\">7× 180Ω</text><rect x=\"232\" y=\"24\" width=\"102\" height=\"128\" rx=\"6\" fill=\"#1f1630\" stroke=\"#4b3e62\" stroke-width=\"2\"/><line x1=\"283\" y1=\"24\" x2=\"283\" y2=\"12\" stroke=\"#c62828\" stroke-width=\"2\"/><line x1=\"274\" y1=\"12\" x2=\"292\" y2=\"12\" stroke=\"#c62828\" stroke-width=\"2.6\"/><text x=\"283\" y=\"8\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">+5V (CA)</text><rect x=\"260\" y=\"40\" width=\"46\" height=\"7\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"307\" y=\"48\" width=\"7\" height=\"34\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"307\" y=\"90\" width=\"7\" height=\"34\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"260\" y=\"125\" width=\"46\" height=\"7\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"252\" y=\"90\" width=\"7\" height=\"34\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"252\" y=\"48\" width=\"7\" height=\"34\" rx=\"3\" fill=\"#ff3b30\"/><rect x=\"260\" y=\"83\" width=\"46\" height=\"7\" rx=\"3\" fill=\"#ff3b30\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#fde8e8\">15mA × 7 = 105mA</text></svg>",
+              "caption": "איור 1 — מפענח 7447 המפעיל תצוגת 7 מקטעים משותפת-אנודה (הצגת הספרה '8') עם 7 נגדי 180 Ω."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב הנגד R_seg למקטע"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>seg</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>F</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub></mrow><mrow><msub><mi>I</mi><mi>seg</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.9</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>15</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2.7</mn></mrow><mrow><mn>0.015</mn></mrow></mfrac><mo>=</mo><mn>180</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "p": "180 Ω הוא ערך תקני מדויק מסדרת E12, והזרם 15 mA קטן משמעותית ממגבלת I_OLmax = 40 mA של ה-7447."
+            },
+            {
+              "subheading": "סעיף ב׳ — זרם כולל מהספק בהצגת הספרה '8'"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>disp</mi></msub><mo>=</mo><mn>7</mn><mo>×</mo><mn>15</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>105</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.9em\"/><msub><mi>I</mi><mi>total</mi></msub><mo>=</mo><msub><mi>I</mi><mi>CC</mi></msub><mo>+</mo><msub><mi>I</mi><mi>disp</mi></msub><mo>=</mo><mn>64</mn><mo>+</mo><mn>105</mn><mo>=</mo><mn>169</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — פירוט הספקים ומאזן בתוך רכיב ה-7447"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>R,1</mi></msub><mo>=</mo><mn>2.7</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>40.5</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.8em\"/><msub><mi>P</mi><mi>R,tot</mi></msub><mo>=</mo><mn>7</mn><mo>×</mo><mn>40.5</mn><mo>=</mo><mn>283.5</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>LED,tot</mi></msub><mo>=</mo><mn>7</mn><mo>×</mo><mn>1.9</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>199.5</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>IC</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>·</mo><msub><mi>I</mi><mi>CC</mi></msub><mo>+</mo><mn>7</mn><mo>·</mo><msub><mi>V</mi><mi>OL</mi></msub><mo>·</mo><msub><mi>I</mi><mi>seg</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>64</mn><mo>+</mo><mn>7</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>320</mn><mo>+</mo><mn>42</mn><mo>=</mo><mn>362</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — מדוע נדרשים 7 נגדים נפרדים ולא נגד יחיד משותף"
+            },
+            {
+              "p": "בשימוש בנגד יחיד משותף על קו האנודה המשותפת, הזרם הקבוע דרכו מתחלק בין מספר המקטעים הדולקים: בספרה '1' (2 מקטעים) כל מקטע יקבל פי 3.5 יותר זרם מאשר בספרה '8' (7 מקטעים), מה שיגרום להבדלי בהירות חריפים מאוד ואף לשריפת מקטעי הספרה '1'."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מאזן הספקים הכולל מהספק (5 V)",
+                "text": "סכום כל ההספקים במערכת שווה בדיוק להספק הנלקח ממקור 5 V:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>283.5</mn><mo>+</mo><mn>199.5</mn><mo>+</mo><mn>362</mn><mo>=</mo><mn>845</mn><mspace width=\"0.25em\"/><mi>mW</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>169</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — נגד למקטע",
+                    "<bdi dir=\"ltr\">R_seg = 180 Ω (E12 exact), I_seg = 15 mA < 40 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם כולל ('8')",
+                    "<bdi dir=\"ltr\">I_total = 64 + 105 = 169 mA</bdi>"
+                  ],
+                  [
+                    "ג׳ — פילוג הספקים",
+                    "<bdi dir=\"ltr\">P_R,1 = 40.5 mW | P_R,tot = 283.5 mW | P_LED,tot = 199.5 mW | P_IC = 362 mW</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "מפענח 7447 מיועד תמיד לתצוגה משותפת-אנודה (Common Anode) כי יציאותיו הן Open-Collector Active-Low (Sink).",
+                  "נגדי 1/4 W (250 mW) מספיקים ברווח גדול לכל מקטע (40.5 mW בלבד), וההספק בתוך ה-7447 (362 mW) נמצא היטב מתחת למגבלת המארז DIP."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
