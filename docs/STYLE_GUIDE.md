@@ -51,6 +51,12 @@ This document defines the unified visual, structural, and technical standards fo
 
 ---
 
-## 6. Official Exam Banks (711001 / 815381)
+## 6. Video Lesson Cards on Course Pages
+- **Approved UI Component Style:** **Style #5 — YouTube-Style Mini Thumbnail** (`.video-thumb-grid` / `.video-thumb-card` in `course.js` & `course.css`).
+- Clean 16:9 light circuit-schematic thumbnail card, centered play badge (crimson `#d92d20` for theory videos, plum `#7533a3` for practice videos), dark category/duration pill in the bottom corner, and bold Hebrew title underneath.
+
+---
+
+## 7. Official Exam Banks (711001 / 815381)
 - Every exam question includes: official exam page scan (`img`) + clean Hebrew question statement (`נוסח השאלה`) + full step-by-step solution + verification & summary table.
 - Always verify official subject codes, hours, chapters, and labs from the MoE Electronics Curriculum portal (`י״ג` / `י״ד`).

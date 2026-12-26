@@ -348,11 +348,58 @@
           );
         }
 
+        const allItems = ch.items || [];
+        const regularItems = allItems.filter((it) => (it.kind || "lesson") !== "video");
+        const videoItems = allItems.filter((it) => it.kind === "video");
+
         const subpages = el(
           "div",
           { className: "subpage-grid" },
-          (ch.items || []).map(makeTileBtn)
+          regularItems.map(makeTileBtn)
         );
+
+        const makeVideoThumbCard = (v) => {
+          const rawLabel = v.label || "וידאו הסבר";
+          const isPractice = /תרגול/.test(rawLabel);
+          const cleanTitle = rawLabel
+            .replace(/^וידאו\s+(תיאוריה|תרגול)\s*[—–-]\s*/i, "")
+            .trim();
+          const badgeText = v.duration || (isPractice ? "וידאו תרגול" : "וידאו תיאוריה");
+          const circuitSvg =
+            '<svg class="video-thumb-bg" viewBox="0 0 240 135" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">' +
+            '<defs><pattern id="vg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4e8f0" stroke-width="0.7"/></pattern></defs>' +
+            '<rect width="240" height="135" fill="url(#vg)"/>' +
+            '<g fill="none" stroke="#364152" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.58">' +
+            '<path d="M24 68h32l6-12 10 24 10-24 10 24 6-12h28"/>' +
+            '<path d="M126 68h26M152 48v40M162 48v40M162 68h54"/>' +
+            '<circle cx="24" cy="68" r="3" fill="#fff"/><circle cx="216" cy="68" r="3" fill="#fff"/>' +
+            '<path d="M40 104c18-24 36-24 54 0s36 24 54 0 36-24 54 0" stroke="#7533a3" stroke-width="1.4" opacity="0.55"/>' +
+            '</g></svg>';
+          return el(
+            "a",
+            {
+              className: `video-thumb-card${isPractice ? " is-practice" : ""}`,
+              href: v.url,
+              target: "_blank",
+              rel: "noopener"
+            },
+            [
+              el("div", { className: "video-thumb-box" }, [
+                el("div", { className: "video-thumb-art", innerHTML: circuitSvg }),
+                el("span", { className: "video-thumb-play", "aria-hidden": "true" }, "▶"),
+                el("span", { className: "video-thumb-badge" }, badgeText)
+              ]),
+              el("span", { className: "video-thumb-title" }, cleanTitle)
+            ]
+          );
+        };
+
+        const videoSection = videoItems.length
+          ? el("div", { className: "video-thumb-section" }, [
+              el("div", { className: "video-thumb-heading" }, `סרטוני וידאו (${videoItems.length})`),
+              el("div", { className: "video-thumb-grid" }, videoItems.map(makeVideoThumbCard))
+            ])
+          : null;
 
         const syllabusFold =
           ch.subtopics && ch.subtopics.length
@@ -387,6 +434,7 @@
           ]),
           el("div", { className: "topic-card-body" }, [
             subpages,
+            videoSection,
             crossChips.length ? el("div", { className: "card-cross-row" }, crossChips) : null,
             syllabusFold
           ])

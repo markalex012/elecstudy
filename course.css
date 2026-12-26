@@ -448,6 +448,103 @@ a.subpage-btn.pdf:hover {
   filter: brightness(1.1);
 }
 
+/* Style #5 — YouTube-Style Mini Thumbnail Video Cards (STYLE_GUIDE.md) */
+.video-thumb-section {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed #d8c8ec;
+}
+
+.video-thumb-heading {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #5b2e86;
+  margin-bottom: 7px;
+}
+
+.video-thumb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 9px;
+}
+
+.video-thumb-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.15s ease;
+}
+
+.video-thumb-card:hover {
+  transform: translateY(-2px);
+}
+
+.video-thumb-box {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  border: 1px solid #d5c7e8;
+  background: linear-gradient(145deg, #ffffff, #f5f7fb);
+  overflow: hidden;
+  box-shadow: 0 2px 6px #2d145214;
+}
+
+.video-thumb-art,
+.video-thumb-bg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.video-thumb-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38px;
+  height: 27px;
+  border-radius: 7px;
+  background: #d92d20;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 0.78rem;
+  padding-left: 2px;
+  box-shadow: 0 3px 10px #00000033;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.video-thumb-card.is-practice .video-thumb-play {
+  background: #7533a3;
+}
+
+.video-thumb-card:hover .video-thumb-play {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-thumb-badge {
+  position: absolute;
+  bottom: 5px;
+  left: 6px;
+  background: rgba(24, 16, 38, 0.82);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 5px;
+  line-height: 1.2;
+}
+
+.video-thumb-title {
+  font-size: 0.82rem;
+  font-weight: 750;
+  line-height: 1.25;
+  color: var(--ink);
+  text-align: center;
+}
+
 /* Distinct rose/coral dashed styling for empty / missing materials */
 .subpage-btn.pending {
   border: 1.5px dashed #d67f98;
