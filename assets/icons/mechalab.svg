@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fdfbf8"/><stop offset="100%" stop-color="#f1ebe4"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dfe5ee"/><stop offset="55%" stop-color="#9aa4b4"/><stop offset="100%" stop-color="#5d6675"/></linearGradient>
+    <linearGradient id="org" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff844b"/><stop offset="100%" stop-color="#c94a16"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="#e2d9ce" stroke-width="2"/>
+  <g transform="translate(46,56)">
+    <circle r="24" fill="url(#steel)" stroke="#424a57" stroke-width="2.2"/>
+    <g fill="url(#steel)" stroke="#424a57" stroke-width="1.6">
+      <rect x="-5" y="-31" width="10" height="9" rx="2"/><rect x="-5" y="22" width="10" height="9" rx="2"/>
+      <rect x="-31" y="-5" width="9" height="10" rx="2"/><rect x="22" y="-5" width="9" height="10" rx="2"/>
+      <rect x="-5" y="-31" width="10" height="9" rx="2" transform="rotate(45)"/><rect x="-5" y="22" width="10" height="9" rx="2" transform="rotate(45)"/>
+      <rect x="-31" y="-5" width="9" height="10" rx="2" transform="rotate(45)"/><rect x="22" y="-5" width="9" height="10" rx="2" transform="rotate(45)"/>
+    </g>
+    <circle r="11" fill="#fdfbf8" stroke="#424a57" stroke-width="2"/>
+    <circle r="5" fill="url(#org)"/>
+  </g>
+  <g transform="translate(84,84)">
+    <circle r="16" fill="url(#steel)" stroke="#424a57" stroke-width="2"/>
+    <g fill="url(#steel)" stroke="#424a57" stroke-width="1.4">
+      <rect x="-3.5" y="-21" width="7" height="6" rx="1.5"/><rect x="-3.5" y="15" width="7" height="6" rx="1.5"/>
+      <rect x="-21" y="-3.5" width="6" height="7" rx="1.5"/><rect x="15" y="-3.5" width="6" height="7" rx="1.5"/>
+      <rect x="-3.5" y="-21" width="7" height="6" rx="1.5" transform="rotate(45)"/><rect x="-3.5" y="15" width="7" height="6" rx="1.5" transform="rotate(45)"/>
+    </g>
+    <circle r="7" fill="#fdfbf8" stroke="#424a57" stroke-width="1.8"/>
+  </g>
+  <path d="M88 30 L102 44 L86 64" fill="none" stroke="url(#steel)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="30" r="7" fill="url(#org)" stroke="#7c2808" stroke-width="1.8"/>
+  <circle cx="102" cy="44" r="6" fill="url(#org)" stroke="#7c2808" stroke-width="1.8"/>
+</svg>

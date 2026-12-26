@@ -22,32 +22,32 @@
     directLinks: [
       {
         title: "ElectronLab",
-        iconImg: "assets/icons/electronlab.png",
-        href: "https://markalex012.github.io/elecstudy/",
+        iconImg: "assets/icons/electronlab.svg",
+        href: "./",
         bidi: true
       },
       {
         title: "ElectricLab",
-        iconImg: "assets/icons/electriclab.png",
-        href: "https://markalex012.github.io/electrolab-he/electriclab2036/index.html",
+        iconImg: "assets/icons/electriclab.svg",
+        href: "electriclab/",
         bidi: true
       },
       {
         title: "MechaLab",
-        iconImg: "assets/icons/mechalab.png",
-        href: "#mechatronics-track",
+        iconImg: "assets/icons/mechalab.svg",
+        href: "mechalab/",
         bidi: true
       },
       {
         title: "קורסים AI",
-        iconImg: "assets/icons/ai-courses.png",
-        href: "https://markalex012.github.io/academic-writing-lab/"
+        iconImg: "assets/icons/ai-courses.svg",
+        href: "ai-courses/"
       }
     ],
     groups: [
       {
         title: "פרויקטים אישיים",
-        iconImg: "assets/icons/personal-projects.png",
+        iconImg: "assets/icons/personal-projects.svg",
         links: [
           { label: "סטודיו ביתי להתעמלות", href: "https://markalex012.github.io/forma-home-studio/" },
           { label: "קריוקה", href: "https://markalex012.github.io/karaoke/" }
@@ -56,7 +56,7 @@
     ],
     youtube: {
       title: "MyYouTube",
-      iconImg: "assets/icons/myyoutube.png",
+      iconImg: "assets/icons/myyoutube.svg",
       links: [
         { label: "לערוץ YouTube", href: "https://www.youtube.com/@markalex012", bidi: false },
         { label: "C Language Course", href: "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ferR-mnLwaVYHDRpZrD3C", bidi: true },

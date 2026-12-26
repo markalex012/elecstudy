@@ -3,6 +3,9 @@ import json, os, re
 ROOT = r"D:\Development\elecstudy"
 HTML_FILES = [
     "index.html",
+    "electriclab/index.html",
+    "mechalab/index.html",
+    "ai-courses/index.html",
     "courses/electricity/index.html",
     "courses/electricity/lesson.html",
     "courses/analog/index.html",

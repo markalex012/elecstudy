@@ -27,28 +27,26 @@
       );
     }
 
+    const resolveHref = (raw) =>
+      raw === "./"
+        ? base
+        : /^(https?:\/\/|#|mailto:)/i.test(raw)
+          ? raw
+          : `${base}${raw}`;
+
     for (const d of (s.directLinks || [])) {
       const titleHtml = d.bidi ? `<bdi>${d.title}</bdi>` : d.title;
-      const isExt = /^https?:\/\//i.test(d.href);
-      const attrs = isExt
-        ? `href="${d.href}" target="_blank" rel="noopener"`
-        : `href="${d.href}"`;
+      const href = resolveHref(d.href);
       parts.push(
-        `<a class="side-direct-link" ${attrs}>${renderIcon(d)}<span class="side-link-label">${titleHtml}</span></a>`
+        `<a class="side-direct-link" href="${href}">${renderIcon(d)}<span class="side-link-label">${titleHtml}</span></a>`
       );
     }
 
     for (const g of (s.groups || [])) {
       const linksHtml = g.links
         .map((l) => {
-          const href =
-            l.href === "./"
-              ? base
-              : /^(https?:\/\/|#|mailto:)/i.test(l.href)
-                ? l.href
-                : `${base}${l.href}`;
-          const ext = /^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener"' : "";
-          return `<a href="${href}"${ext}>${l.label}<span aria-hidden="true">‹</span></a>`;
+          const href = resolveHref(l.href);
+          return `<a href="${href}">${l.label}<span aria-hidden="true">‹</span></a>`;
         })
         .join("");
       const titleHtml = g.bidi ? `<bdi>${g.title}</bdi>` : g.title;
@@ -60,7 +58,7 @@
     const ytHtml = s.youtube.links
       .map((l) => {
         const inner = l.bidi ? `<bdi>${l.label}</bdi>` : l.label;
-        return `<a href="${l.href}" target="_blank" rel="noopener">${inner}<span aria-hidden="true">‹</span></a>`;
+        return `<a href="${l.href}">${inner}<span aria-hidden="true">‹</span></a>`;
       })
       .join("");
     parts.push(

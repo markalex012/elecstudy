@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#eef1f6"/></linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3c424f"/><stop offset="100%" stop-color="#1b1f27"/></linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e9edf4"/><stop offset="50%" stop-color="#b9c2d0"/><stop offset="100%" stop-color="#8b95a5"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff6b35"/><stop offset="100%" stop-color="#c81e2b"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="#dce2ec" stroke-width="2"/>
+  <g stroke="#d49b38" stroke-width="4.5" stroke-linecap="round">
+    <line x1="38" y1="18" x2="38" y2="30"/><line x1="51" y1="18" x2="51" y2="30"/><line x1="64" y1="18" x2="64" y2="30"/><line x1="77" y1="18" x2="77" y2="30"/><line x1="90" y1="18" x2="90" y2="30"/>
+    <line x1="38" y1="98" x2="38" y2="110"/><line x1="51" y1="98" x2="51" y2="110"/><line x1="64" y1="98" x2="64" y2="110"/><line x1="77" y1="98" x2="77" y2="110"/><line x1="90" y1="98" x2="90" y2="110"/>
+    <line x1="18" y1="38" x2="30" y2="38"/><line x1="18" y1="51" x2="30" y2="51"/><line x1="18" y1="64" x2="30" y2="64"/><line x1="18" y1="77" x2="30" y2="77"/><line x1="18" y1="90" x2="30" y2="90"/>
+    <line x1="98" y1="38" x2="110" y2="38"/><line x1="98" y1="51" x2="110" y2="51"/><line x1="98" y1="64" x2="110" y2="64"/><line x1="98" y1="77" x2="110" y2="77"/><line x1="98" y1="90" x2="110" y2="90"/>
+  </g>
+  <rect x="28" y="28" width="72" height="72" rx="12" fill="url(#chip)" stroke="#11141a" stroke-width="2"/>
+  <g stroke="url(#glow)" stroke-width="2.2" fill="none" opacity="0.9">
+    <path d="M36 46h12M36 64h10M36 82h12M92 46H80M92 64H82M92 82H80M46 36v12M64 36v10M82 36v12M46 92V80M64 92V82M82 92V80"/>
+  </g>
+  <rect x="45" y="45" width="38" height="38" rx="8" fill="url(#lid)" stroke="#f8fafc" stroke-width="1.5"/>
+  <circle cx="37" cy="64" r="3" fill="#ff5a2c"/><circle cx="91" cy="64" r="3" fill="#ff5a2c"/><circle cx="64" cy="37" r="3" fill="#ff5a2c"/><circle cx="64" cy="91" r="3" fill="#ff5a2c"/>
+</svg>
