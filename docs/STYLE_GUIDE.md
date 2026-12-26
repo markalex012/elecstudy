@@ -15,7 +15,7 @@ This document defines the unified visual, structural, and technical standards fo
 
 ## 2. Course Hero Banners
 - Each course has its own custom widescreen hero banner (`~4.2:1`, `2000×473`) stored in `assets/banners/<course>-hero.jpg`, rendered via `<header class="hero hero-banner">` (no duplicate `.course-summary` paragraph below the banner).
-- Active banners: `electricity-hero.jpg`, `analog-hero.jpg`, `digital-hero.jpg`.
+- Active banners: `home-hero.jpg`, `electricity-hero.jpg`, `analog-hero.jpg`, `digital-hero.jpg`, `linear-circuits-hero.jpg`, `equipment-hero.jpg`, `projects-hero.jpg` (100% of site pages covered).
 
 ---
 
@@ -38,7 +38,7 @@ This document defines the unified visual, structural, and technical standards fo
 - **SVG Schematic Standard:**
   - Strokes/components `#1f1630`, voltage/current sources `#1565c0`, currents/results `#14804a`, highlights `#c62828`, fills `#f3ecfb`, `direction:ltr`.
   - **Op-Amp & Comparator Rule (Mandatory):** Inverting input (`−`) MUST ALWAYS be on **TOP**, and non-inverting input (`+`) MUST ALWAYS be on **BOTTOM**.
-- **Practice PDFs (`chXX-practice.pdf`):** Generated directly from verified `chXX-solutions.json` via `tools/json_to_practice_pdf.py` (A4 RTL, purple header, difficulty badges, final answer key page, CS-001 footer on every page).
+- **Practice PDFs (`chXX-practice.pdf`):** Generated directly from verified `chXX-solutions.json` via `tools/json_to_practice_pdf.py --style 2|4|7` using the **same Engineering Trio** as Lab Worksheets (`#2 Snow White & Crimson` for Analog/Digital, `#4 Cloud Grey & Electric Orange` for Electricity/Linear Circuits, `#7 Classic Monochrome` for B&W print), with difficulty badges, final answer key page, and CS-001 footer on every page.
 
 ---
 
