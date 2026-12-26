@@ -307,7 +307,6 @@
       el("h2", {}, course.title),
       course.subtitle ? el("p", { className: "course-subtitle" }, course.subtitle) : null
     ]),
-    course.heroSummary ? el("p", { className: "course-summary" }, course.heroSummary) : null,
     el("div", { className: "course-search-row" }, [searchInput, searchStatus]),
     tablist
   ]);
