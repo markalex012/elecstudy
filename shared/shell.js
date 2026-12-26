@@ -16,19 +16,27 @@
       `<button type="button" class="sidebar-toggle" aria-label="כווץ או הרחב תפריט צד" title="כווץ / הרחב תפריט צד">»</button>` +
       `</div>`
     );
-    parts.push(
-      `<a class="featured" href="${s.featured.href}"><i aria-hidden="true">${s.featured.icon}</i><strong dir="ltr">${s.featured.title}</strong><span>${s.featured.subtitle}</span></a>`
-    );
+    if (s.featured) {
+      parts.push(
+        `<a class="featured" href="${s.featured.href}"><i aria-hidden="true">${s.featured.icon}</i><strong dir="ltr">${s.featured.title}</strong><span>${s.featured.subtitle}</span></a>`
+      );
+    }
 
     for (const g of s.groups) {
       const linksHtml = g.links
         .map((l) => {
-          const href = l.href === "./" ? base : l.href;
+          const href =
+            l.href === "./"
+              ? base
+              : /^(https?:\/\/|#|mailto:)/i.test(l.href)
+                ? l.href
+                : `${base}${l.href}`;
           return `<a href="${href}">${l.label}<span aria-hidden="true">‹</span></a>`;
         })
         .join("");
+      const titleHtml = g.bidi ? `<bdi>${g.title}</bdi>` : g.title;
       parts.push(
-        `<details class="side-group"><summary><span class="side-icon" aria-hidden="true">${g.icon}</span>${g.title}</summary>${linksHtml}</details>`
+        `<details class="side-group"><summary><span class="side-icon" aria-hidden="true">${g.icon}</span>${titleHtml}</summary>${linksHtml}</details>`
       );
     }
 

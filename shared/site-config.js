@@ -18,37 +18,47 @@
   const SIDEBAR = Object.freeze({
     brandTitle: "ElecStudy",
     brandIcon: "Icon.jpg",
-    featured: {
-      title: "ElectricLab 2036",
-      subtitle: "30 פרויקטים להנדסת חשמל",
-      href: "https://markalex012.github.io/electrolab-he/electriclab2036/index.html",
-      icon: "ϟ"
-    },
+    featured: null,
     groups: [
       {
-        title: "מגמות לימוד",
-        icon: "🎓",
+        title: "ElectronLab",
+        icon: "◈",
+        bidi: true,
         links: [
-          { label: "הנדסת אלקטרוניקה ומחשבים", href: "./" },
-          { label: "הנדסת חשמל (בקרוב)", href: "#electrical-track" },
+          { label: "דף הבית — אלקטרוניקה ומחשבים", href: "./" },
+          { label: "תורת חשמל", href: "courses/electricity/#chapters" },
+          { label: "אלקטרוניקה תקבילית", href: "courses/analog/#chapters" },
+          { label: "אלקטרוניקה ספרתית", href: "courses/digital/#chapters" },
+          { label: "מעגלים ליניאריים", href: "courses/linear-circuits/#chapters" },
+          { label: "ציוד, ערכות ופרויקטים", href: "projects/equipment/" }
+        ]
+      },
+      {
+        title: "ElectricLab",
+        icon: "ϟ",
+        bidi: true,
+        links: [
+          { label: "ElectricLab 2036 — 30 פרויקטים להנדסת חשמל", href: "https://markalex012.github.io/electrolab-he/electriclab2036/index.html" },
+          { label: "הנדסת חשמל (בקרוב)", href: "#electrical-track" }
+        ]
+      },
+      {
+        title: "MechaLab",
+        icon: "⚙",
+        bidi: true,
+        links: [
           { label: "הנדסת מכטרוניקה (בקרוב)", href: "#mechatronics-track" }
         ]
       },
       {
-        title: "קורסי AI",
+        title: "קורסים AI",
         icon: "AI",
         links: [
           { label: "הנדסת פרומטים להנדסת חשמל", href: "https://markalex012.github.io/academic-writing-lab/prompt-engineering-electrical/" },
-          { label: "הנדסת פרומטים לניהול ושיווק", href: "https://markalex012.github.io/academic-writing-lab/prompt-engineering-business/" }
-        ]
-      },
-      {
-        title: "מעבדות אקדמיות",
-        icon: "⚗",
-        links: [
-          { label: "הפער המחקרי", href: "https://markalex012.github.io/research-gap-lab/" },
-          { label: "קריאה ביקורתית", href: "https://markalex012.github.io/academic-reading-lab/" },
-          { label: "חקירת תוצאות מחקר", href: "https://markalex012.github.io/data-analysis-lab/" },
+          { label: "הנדסת פרומטים לניהול ושיווק", href: "https://markalex012.github.io/academic-writing-lab/prompt-engineering-business/" },
+          { label: "מעבדת הפער המחקרי", href: "https://markalex012.github.io/research-gap-lab/" },
+          { label: "מעבדת קריאה ביקורתית", href: "https://markalex012.github.io/academic-reading-lab/" },
+          { label: "מעבדת חקירת תוצאות מחקר", href: "https://markalex012.github.io/data-analysis-lab/" },
           { label: "לומדים לכתוב טענה שאפשר לבדוק", href: "https://markalex012.github.io/academic-writing-lab/" }
         ]
       },
@@ -62,7 +72,7 @@
       }
     ],
     youtube: {
-      title: "YouTube",
+      title: "MyYouTube",
       links: [
         { label: "לערוץ YouTube", href: "https://www.youtube.com/@markalex012", bidi: false },
         { label: "C Language Course", href: "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ferR-mnLwaVYHDRpZrD3C", bidi: true },
