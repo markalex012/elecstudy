@@ -49,6 +49,32 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 }
 .hero-copy { max-width: 48%; padding: 8px 14px; }
 .hero h1 { font-size: clamp(26px, 3.2vw, 52px); line-height: 1.06; }
+.hero.hero-banner {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 5px 17px #47247626;
+  overflow: hidden;
+}
+.hero.hero-banner .hero-banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 .catalog { margin-top: 8px; gap: 8px; }
 .group { border-radius: 18px; }
 .group h2 { padding: 4px 3px; line-height: 1.25; font-size: clamp(19px, 2.05vw, 33px); }
