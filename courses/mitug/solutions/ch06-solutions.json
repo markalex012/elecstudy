@@ -1,0 +1,672 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "sol-mit-06",
+      "badge": "פרק 6 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 6 — מערכות צירופיות אריתמטיות: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 6 במיתוג ומערכות ספרתיות (11.9007): Half Adder, Full Adder, מחבר 4-bit, מחסר 2C, גלישה, משווה, ALU ו-Carry Look Ahead — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch06-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit06-q01",
+          "label": "שאלה 1",
+          "title": "Half Adder — משוואות",
+          "badge": "קל",
+          "statement": "מהן משוואות ה-Half Adder (S, C)?",
+          "blocks": [
+            {
+              "subheading": "HA"
+            },
+            {
+              "p": "S = A⊕B (XOR), C = A·B (AND)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A⊕B, C = A·B</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "S",
+                    "<bdi dir=\"ltr\">A⊕B</bdi>"
+                  ],
+                  [
+                    "C",
+                    "<bdi dir=\"ltr\">A·B</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q02",
+          "label": "שאלה 2",
+          "title": "Half Adder — מימוש",
+          "badge": "קל",
+          "statement": "בנו Half Adder משערים.",
+          "blocks": [
+            {
+              "subheading": "HA gates"
+            },
+            {
+              "p": "שער XOR אחד ושער AND אחד — 2 שערים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>HA = XOR + AND</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שערים",
+                    "<bdi dir=\"ltr\">1 XOR + 1 AND</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q03",
+          "label": "שאלה 3",
+          "title": "Full Adder — משוואות",
+          "badge": "קל",
+          "statement": "כתבו את משוואות ה-Full Adder (S, Cout) עבור A,B,Cin.",
+          "blocks": [
+            {
+              "subheading": "FA"
+            },
+            {
+              "p": "S = A⊕B⊕Cin; Cout = AB + Cin(A⊕B)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A⊕B⊕Cin, Cout = AB + Cin(A⊕B)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "S",
+                    "<bdi dir=\"ltr\">A⊕B⊕Cin</bdi>"
+                  ],
+                  [
+                    "Cout",
+                    "<bdi dir=\"ltr\">AB + Cin(A⊕B)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q04",
+          "label": "שאלה 4",
+          "title": "Full Adder — 2 HA + OR",
+          "badge": "קל",
+          "statement": "כיצד בונים FA משני HA ושער OR?",
+          "blocks": [
+            {
+              "subheading": "FA hierarchy"
+            },
+            {
+              "p": "HA1(A,B)→S1,C1; HA2(S1,Cin)→S,C2; Cout=C1+C2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>FA = 2×HA + OR</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "מבנה",
+                    "<bdi dir=\"ltr\">2 HA + OR</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q05",
+          "label": "שאלה 5",
+          "title": "4-Bit Adder — Carry ripple",
+          "badge": "קל",
+          "statement": "כיצד משרשרים ארבעה FA למחבר 4 סיביות?",
+          "blocks": [
+            {
+              "subheading": "4-bit adder"
+            },
+            {
+              "p": "C0=0; FA0→C1→FA1→C2→FA2→C3→FA3→C4."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>4×FA ripple-carry</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "סיביות",
+                    "<bdi dir=\"ltr\">4 FA + C0</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q06",
+          "label": "שאלה 6",
+          "title": "4-Bit Adder — דוגמה",
+          "badge": "קל",
+          "statement": "חשבו 1011₂ + 0110₂ במחבר 4 סיביות.",
+          "blocks": [
+            {
+              "subheading": "addition"
+            },
+            {
+              "p": "11 + 6 = 17 → 1 0001₂ (C4=1)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1011 + 0110 = 1 0001₂ (17)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">1 0001₂ (17)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q07",
+          "label": "שאלה 7",
+          "title": "Overflow Unsigned",
+          "badge": "קל",
+          "statement": "מתי מתקבל Carry=1 בחיבור ללא סימן 4 סיביות?",
+          "blocks": [
+            {
+              "subheading": "carry"
+            },
+            {
+              "p": "כאשר הסכום ≥ 16 (2⁴); Carry=1 מסמן גלישה ללא סימן."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>sum ≥ 2^n → carry=1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "גלישה",
+                    "<bdi dir=\"ltr\">sum ≥ 16</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q08",
+          "label": "שאלה 8",
+          "title": "Comparator — שוויון 1-bit",
+          "badge": "קל",
+          "statement": "מהי משוואת השוויון (EQ) לשני ביטים A,B?",
+          "blocks": [
+            {
+              "subheading": "EQ"
+            },
+            {
+              "p": "EQ = (A⊕B)̄ = A·B + Ā·B̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ = A·B + Ā·B̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "EQ",
+                    "<bdi dir=\"ltr\">AB + ĀB̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q09",
+          "label": "שאלה 9",
+          "title": "Comparator — A > B (1-bit)",
+          "badge": "בינוני",
+          "statement": "כתבו את A > B עבור ביט בודד.",
+          "blocks": [
+            {
+              "subheading": "GT"
+            },
+            {
+              "p": "A > B מתקיים רק עבור A=1,B=0 → A·B̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>GT = A·B̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "GT",
+                    "<bdi dir=\"ltr\">A·B̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q10",
+          "label": "שאלה 10",
+          "title": "Comparator — 4-bit",
+          "badge": "בינוני",
+          "statement": "כיצד משווים 4-ביט A, B?",
+          "blocks": [
+            {
+              "subheading": "comparator"
+            },
+            {
+              "p": "השוואה מהסיבית הגבוהה; EQ4 = Π EQ_i על כל 4 הביטים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ4 = (A3≡B3)(A2≡B2)(A1≡B1)(A0≡B0)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "EQ4",
+                    "<bdi dir=\"ltr\">AND של 4 XNOR</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q11",
+          "label": "שאלה 11",
+          "title": "2C Adder-Subtractor",
+          "badge": "בינוני",
+          "statement": "כיצד ממירים מחבר 4-ביט למחבר-מחסר בשיטת 2C?",
+          "blocks": [
+            {
+              "subheading": "adder-sub"
+            },
+            {
+              "p": "B → B⊕Sub, ו-Cin=Sub: חיבור כשמחסירים משלים 2C."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A + (B⊕Sub) + Sub</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שיטה",
+                    "<bdi dir=\"ltr\">B⊕Sub + Cin=Sub</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q12",
+          "label": "שאלה 12",
+          "title": "Adder-Subtractor — דוגמה",
+          "badge": "בינוני",
+          "statement": "חשבו 9 − 3 (4-bit 2C) = 1001 − 0011.",
+          "blocks": [
+            {
+              "subheading": "sub"
+            },
+            {
+              "p": "2C(−3)=1101; 1001+1101=1 0110₂? 9+(-3)=6 → 0110 (C4=1)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1001 + 1101 = 1 0110₂ → 6</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">0110₂ (6)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q13",
+          "label": "שאלה 13",
+          "title": "Two's Complement — שלילה",
+          "badge": "בינוני",
+          "statement": "כיצד מתקבל 2C של מספר (שכחת סימן)?",
+          "blocks": [
+            {
+              "subheading": "2C"
+            },
+            {
+              "p": "היפוך כל הסיביות + 1 (1C + 1)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>2C(N) = N̄ + 1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שיטה",
+                    "<bdi dir=\"ltr\">NOT + 1</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q14",
+          "label": "שאלה 14",
+          "title": "Unsigned vs Signed Overflow",
+          "badge": "בינוני",
+          "statement": "בחיבור 0111 + 0001 (4-bit), האם יש Overflow מסומן?",
+          "blocks": [
+            {
+              "subheading": "overflow"
+            },
+            {
+              "p": "7+1=8 → 1000; 8 > 7 → גלישה חיובית מסומנת (V=1)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>V = C_in(MSB) XOR C_out(MSB) = 1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "V",
+                    "<bdi dir=\"ltr\">1 (גלישה)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q15",
+          "label": "שאלה 15",
+          "title": "Absolute Value",
+          "badge": "בינוני",
+          "statement": "כיצד מחושב הערך המוחלט של מספר 2C 4-bit?",
+          "blocks": [
+            {
+              "subheading": "|N|"
+            },
+            {
+              "p": "אם MSB=1 → 2C(N)=N̄+1; אחרת N."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>|N| = (MSB) ? (N̄+1) : N</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "|N|",
+                    "<bdi dir=\"ltr\">MSB=1 → NOT+1</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q16",
+          "label": "שאלה 16",
+          "title": "4-bit MUX ALU",
+          "badge": "בינוני",
+          "statement": "אילו פעולות ALU 4-bit בסיסיות?",
+          "blocks": [
+            {
+              "subheading": "ALU"
+            },
+            {
+              "p": "חיבור, חיסור, AND, OR, XOR, NOT/תזוזה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>ALU ops: ADD/SUB/AND/OR/XOR/NOT</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "פעולות",
+                    "<bdi dir=\"ltr\">ADD, SUB, AND, OR, XOR, NOT</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q17",
+          "label": "שאלה 17",
+          "title": "Carry Look-Ahead — מהיר",
+          "badge": "מתקדם",
+          "statement": "כיצד Carry Look Ahead מקצר את זמן ההשהיה?",
+          "blocks": [
+            {
+              "subheading": "CLA"
+            },
+            {
+              "p": "מחשבים Carry ישירות באמצעות G=AB, P=A⊕B ללא  המתנה לשרשרת."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>G_i=A_iB_i, P_i=A_i⊕B_i; C_{i+1}=G_i+P_iC_i</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יתרון",
+                    "<bdi dir=\"ltr\">חישוב נשא במקביל</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q18",
+          "label": "שאלה 18",
+          "title": "Comparator — '=' כשוויון 4-bit (דוגמה)",
+          "badge": "מתקדם",
+          "statement": "מה תוצאת המשווה EQ4 עבור A=1010, B=1010?",
+          "blocks": [
+            {
+              "subheading": "EQ4"
+            },
+            {
+              "p": "הביטים שווים לכל אורך → EQ4=1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ4 = 1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "EQ4",
+                    "<bdi dir=\"ltr\">1 (שוויון)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q19",
+          "label": "שאלה 19",
+          "title": "4-bit Adder — Carry Out",
+          "badge": "מתקדם",
+          "statement": "חשבו 1100 + 1010 (4-bit). האם יש Carry?",
+          "blocks": [
+            {
+              "subheading": "addition"
+            },
+            {
+              "p": "12+10=22 > 15 → Carry=1; 22−16=6 → 0110₂."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1100+1010 = 1 0110₂ (22)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">0110₂, Carry=1</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit06-q20",
+          "label": "שאלה 20",
+          "title": "Arithmetic — חיסור 2C",
+          "badge": "מתקדם",
+          "statement": "חשבו 5 − 7 (4-bit 2C).",
+          "blocks": [
+            {
+              "subheading": "2C math"
+            },
+            {
+              "p": "5=0101; −7=1001; 0101+1001=1110₂=−2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>0101 + 1001 = 1110₂ = −2</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">1110₂ (−2)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

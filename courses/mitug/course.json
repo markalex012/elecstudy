@@ -1,0 +1,739 @@
+{
+  "slug": "mitug",
+  "title": "מיתוג ומערכות ספרתיות",
+  "subtitle": "מערכות ספרתיות / מיתוג (סמל 11.9007 · כיתה י״ג · 84 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
+  "heroSummary": "קורס מיתוג ומערכות ספרתיות לפי תכנית הלימודים המעודכנת 11.9007 (כיתה י״ג, גרסה 1.02, 2020 · 84 שעות): שיטות ספירה וקודים, אלגברה בוליאנית, מפות קרנו, תיכון לוגי (NAND/NOR/XOR), מערכות צירופיות אריתמטיות וניתוב מידע (MUX/DMUX/Decoder), פליפ-פלופים, אילוצי תזמון, אוגרים ומונים — כולל 7 מעבדות Quartus/FPGA (11.9014), 10 מצגות, נוסחאון 711911 ו-200 תרגילים פתורים.",
+  "groupName": "נושאים בסיסיים",
+  "meta": [
+    {
+      "label": "כיתה י״ג"
+    },
+    {
+      "label": "סמל 11.9007 · 84 שעות"
+    },
+    {
+      "label": "מעבדה 11.9014 · 56 שעות"
+    },
+    {
+      "label": "שאלון 711911",
+      "accent": true
+    }
+  ],
+  "officialDocs": [
+    {
+      "label": "תכנית לימודים — מערכות ספרתיות (11.9007 · כיתה י״ג, גרסה 1.02, 2020)",
+      "url": "../../materials/mitug/docs/curriculum-mitug.pdf",
+      "primary": true
+    },
+    {
+      "label": "תכנית לימודים — מעבדה במערכות ספרתיות (11.9014 · כיתה י״ג, 2020)",
+      "url": "../../materials/mitug/docs/lab-mitug.pdf",
+      "primary": true
+    },
+    {
+      "label": "נוסחאון רשמי במערכות ספרתיות — 711911 (תשפ״ג 2023, PDF)",
+      "url": "../../materials/mitug/docs/formula-sheet-mitug.pdf",
+      "primary": true
+    },
+    {
+      "label": "שאלות דוגמא במערכות ספרתיות — משרד החינוך (PDF)",
+      "url": "../../materials/mitug/docs/sample-questions-mitug.pdf",
+      "primary": true
+    },
+    {
+      "label": "אתר תכניות הלימודים לטכנאים והנדסאים (משרד החינוך)",
+      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92"
+    }
+  ],
+  "formulas": {
+    "title": "מיפוי נוסחאון מערכות ספרתיות — שאלון 711911 (7 עמודים)",
+    "lead": "הנוסחאון הרשמי המצורף לשאלון 711911 (אביב תשפ״ג, 2023). לחצו על הכפתור לפתיחת הקובץ המלא, או עיינו במיפוי לפי עמודים ופרקים.",
+    "pdfUrl": "../../materials/mitug/docs/formula-sheet-mitug.pdf",
+    "pdfLabel": "פתיחת הנוסחאון המלא (PDF)",
+    "pages": [
+      {
+        "page": 1,
+        "title": "שיטות ספירה וקוד Gray",
+        "summary": "נוסחת מעבר מבסיס b לעשרוני (כולל שברים), כללי המרה בין קוד Gray לבינארי ובחזרה (XOR).",
+        "chapterRef": "פרק 2"
+      },
+      {
+        "page": 2,
+        "title": "חוקי האלגברה הבוליאנית",
+        "summary": "משלים, שלילה כפולה, אידמפוטנטיות, יחידה, אפס, חילוף, פילוג, קיבוץ, ספיגה, צמצום וחוקי דה-מורגן.",
+        "chapterRef": "פרק 3–4"
+      },
+      {
+        "page": 3,
+        "title": "ייצוגים קנוניים (SOP/POS) ומפות קרנו",
+        "summary": "סכום מכפלות קנוני (Σm), מכפלת סכומים קנונית (ΠM) ומיספור תאים במפות קרנו ל-3 ו-4 משתנים.",
+        "chapterRef": "פרק 3–4"
+      },
+      {
+        "page": 4,
+        "title": "מסכמים — Half Adder ו-Full Adder",
+        "summary": "טבלאות אמת וסמלים לוגיים של מסכם למחצה (H.A) ומסכם מלא (F.A) עם נשא כניסה ויציאה.",
+        "chapterRef": "פרק 6"
+      },
+      {
+        "page": 5,
+        "title": "מרבבים (MUX) ומפלגים (DMUX)",
+        "summary": "סמלים, משוואות וטבלאות אמת עבור MUX 2:1, 4:1, 2^n:1 ו-DMUX 1:2, 1:4, 1:2^n.",
+        "chapterRef": "פרק 7"
+      },
+      {
+        "page": 6,
+        "title": "רכיבי זיכרון — Latch ו-Flip-Flops",
+        "summary": "סמלים וטבלאות אמת עבור D-Latch, DFF, TFF, JKFF ו-SRFF.",
+        "chapterRef": "פרק 8"
+      },
+      {
+        "page": 7,
+        "title": "טבלאות עירור ומבואות ישירים (SET/CLR)",
+        "summary": "טבלת עירור משולבת (PS → NS) לכל סוגי ה-FF, ודוגמאות ל-SET/CLR אסינכרוני (JKFF) וסינכרוני (DFF).",
+        "chapterRef": "פרק 8–10"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מבוא למערכות ספרתיות",
+      "hours": 2,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h3V8h4v8h4V8h4v8h5\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מבוא למיתוג ומערכות ספרתיות",
+          "url": "../../materials/mitug/presentations/ch01-intro.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — מבוא למערכות ספרתיות",
+          "url": "../../materials/mitug/practice/ch01-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — מבוא למערכות ספרתיות",
+          "url": "lesson.html?pack=ch01-solutions&id=sol-mit-01"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — פלייליסט 55 סרטונים במערכות ספרתיות",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ"
+        }
+      ],
+      "subtopics": [
+        "1.1 הגדרת מערכת ספרתית (Digital System), תכונות של מערכת ספרתית לעומת מערכת תקבילית (Analog System), אותות ספרתיים אופייניים והיתרונות של מערכת ספרתית."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "שיטות ספירה וקודים",
+      "hours": 12,
+      "formulaPages": "עמ׳ 1",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><path d=\"M15 4h2v7M14 11h6M4 17c0-2 1.5-3 3-3s3 1 3 3-1.5 3-3 3-3-1-3-3zM14 14h6v6h-6z\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch2"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — שיטות ספירה ובסיסים",
+          "url": "../../materials/mitug/presentations/ch02-bases.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — פעולות מתמטיות ו-BCD",
+          "url": "../../materials/mitug/presentations/ch02-bcd-math.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — שיטות קידוד (Gray, BCD, ASCII)",
+          "url": "../../materials/mitug/presentations/ch02-codes.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — שיטות ספירה וקודים",
+          "url": "../../materials/mitug/practice/ch02-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — שיטות ספירה וקודים",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-mit-02"
+        }
+      ],
+      "subtopics": [
+        "2.1 ייצוג מספרים בבסיסי ספירה שונים: עשרוני (10), בינארי (2), אוקטלי (8) והקסדצימלי (16).",
+        "2.2 מושגי MSD, LSD, Bit, MSB ו-LSB.",
+        "2.3 המרת מספרים (שלמים ושברים) מבסיס לא עשרוני לעשרוני ובחזרה.",
+        "2.4 המרה ישירה של מספרים שלמים ושברים בין הבסיסים 2, 8 ו-16.",
+        "2.5 פעולות חשבוניות פשוטות (חיבור, חיסור, כפל וחילוק) בבסיס הבינארי.",
+        "2.6 הצגת מספרים מכוונים (Signed): גודל וסימן (SM), משלים ל-1 (1C) ומשלים ל-2 (2C).",
+        "2.7 חיבור וחיסור של מספרים בשיטות משלים ל-1 ומשלים ל-2.",
+        "2.8 טווחי מספרים מסוג Signed ו-Unsigned ברוחבים 8, 16, 32 ו-64 סיביות.",
+        "2.9 קודים בינאריים: 8421, קוד Gray (ומעבר בינו לבינארי), קוד BCD ואזכור קוד ASCII."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "יסודות האלגברה הבוליאנית",
+      "hours": 13,
+      "formulaPages": "עמ׳ 2–3",
+      "relatedLabs": "ניסוי 1–2",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h4M3 16h4M7 5h5a7 7 0 0 1 0 14H7V5zM19 12h2\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — פונקציות לוגיות בסיסיות",
+          "url": "../../materials/mitug/presentations/ch03-basic-functions.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — טבלאות אמת וייצוג קנוני",
+          "url": "../../materials/mitug/presentations/ch03-truth-tables.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — יסודות האלגברה הבוליאנית",
+          "url": "../../materials/mitug/practice/ch03-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — יסודות האלגברה הבוליאנית",
+          "url": "lesson.html?pack=ch03-solutions&id=sol-mit-03"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — 7 סרטונים בנושא לוגיקה ושערים לוגיים",
+          "url": "https://www.youtube.com/playlist?list=PLDePDSMx8-9MSFOAs_L8pcSPpVdHNjxT9"
+        }
+      ],
+      "subtopics": [
+        "3.1 מושגי יסוד והגדרת הפעולות OR, AND ו-NOT; מימוש באמצעות מתגים ושערים לוגיים.",
+        "3.2 ביטויים בוליאניים וסדר קדימויות לפעולות בוליאניות.",
+        "3.3 אוסף משפטי היסוד באלגברה בוליאנית.",
+        "3.4 עקרון הדואליות באלגברה בוליאנית.",
+        "3.5 הוכחת זהויות באמצעות משפטים ובאמצעות טבלת אמת.",
+        "3.6 Minterm, Maxterm, ביטויים קנוניים (SOP/POS), ייצוג מקוצר (Σ/Π) ומצבי ברירה (Don't Care).",
+        "3.7 מימוש פונקציה לוגית באופן קנוני מתוך טבלת אמת באמצעות שערי AND, OR ו-NOT.",
+        "3.8 מימוש פונקציה לוגית לבעיה מילולית עם וללא טבלת אמת."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "פונקציות בוליאניות ופישוטן",
+      "hours": 8,
+      "formulaPages": "עמ׳ 2–3",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18M3 15h18M9 3v18M15 3v18\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.18\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — משפטים בוליאניים",
+          "url": "../../materials/mitug/presentations/ch04-theorems.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — צמצום בוליאני פשוט",
+          "url": "../../materials/mitug/presentations/ch04-simplification.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — צמצום עם חוקי דה-מורגן",
+          "url": "../../materials/mitug/presentations/ch04-demorgan.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — מפות קרנו (2, 3, 4 משתנים ו-Don't Care)",
+          "url": "../../materials/mitug/presentations/ch04-karnaugh.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — פונקציות בוליאניות ופישוטן",
+          "url": "../../materials/mitug/practice/ch04-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — פונקציות בוליאניות ופישוטן",
+          "url": "lesson.html?pack=ch04-solutions&id=sol-mit-04"
+        }
+      ],
+      "subtopics": [
+        "4.1 צמצום אלגברי והבעייתיות שלו.",
+        "4.2 ההבדל בין צמצום (Reduction) למינימיזציה (Minimization).",
+        "4.3 מפות קרנו ל-2, 3 ו-4 משתנים לקבלת SOP מינימלי או POS מינימלי.",
+        "4.4 שימוש בפונקציה ההפוכה ובחירת קוטביות אופטימלית.",
+        "4.5 ניצול צירופים אדישים (Don't Care) במפת קרנו.",
+        "4.6 צמצום באמצעות מפת קרנו עם משתנים בתוך הטבלה (Map Entered Variables — MEV)."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "תיכון לוגי באמצעות שערים שונים",
+      "hours": 6,
+      "formulaPages": "עמ׳ 2",
+      "relatedLabs": "ניסוי 2",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 8h4M2 16h4M6 5h5a7 7 0 0 1 0 14H6V5z\"/><circle cx=\"19.5\" cy=\"12\" r=\"1.8\"/><path d=\"M21.3 12H23\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch5"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — תיכון לוגי (NAND, NOR, XOR)",
+          "url": "../../materials/mitug/practice/ch05-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — תיכון לוגי (NAND, NOR, XOR)",
+          "url": "lesson.html?pack=ch05-solutions&id=sol-mit-05"
+        }
+      ],
+      "subtopics": [
+        "5.1 מערכות שלמות: {AND, OR, NOT}, {OR, NOT}, {AND, NOT}.",
+        "5.2 דוגמאות לשערים אחרים כמערכת שלמה.",
+        "5.3 מימוש מערכת באמצעות שערי NAND בלבד (מ-SOP רגיל והפוך).",
+        "5.4 מימוש מערכת באמצעות שערי NOR בלבד (מ-POS רגיל והפוך).",
+        "5.5 פעולת XOR ומערכת שלמה {AND, XOR}.",
+        "5.6 חוקי XOR ויישומים: גילוי זוגיות (Parity), גילוי שוויון, הפיכת קוטביות והצפנה."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "מערכות צירופיות אריתמטיות",
+      "hours": 10,
+      "formulaPages": "עמ׳ 4",
+      "relatedLabs": "ניסוי 3–4, 6",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2.5\"/><path d=\"M9 9h4M11 7v4M9 16h6\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — מערכות צירופיות אריתמטיות",
+          "url": "../../materials/mitug/practice/ch06-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — מערכות צירופיות אריתמטיות",
+          "url": "lesson.html?pack=ch06-solutions&id=sol-mit-06"
+        }
+      ],
+      "subtopics": [
+        "6.1 מימוש פעולות חשבוניות והצורך ביחידות אריתמטיות מודולריות.",
+        "6.2 מסכם למחצה (Half Adder) ומסכם מלא לסיבית אחת (Full Adder).",
+        "6.3 מחבר מקבילי ל-4 סיביות (4-Bit Adder) ושרשור לרוחב כלשהו (+ רשות: Carry Look Ahead).",
+        "6.4 מחבר-מחסר בשיטת משלים ל-2 (4-Bit Adder + שערי XOR) וזיהוי גלישה (Overflow עם וללא סימן).",
+        "6.5 משווה (Comparator), שרשור משווים ומשווה עם סימן (Signed) באמצעות המרת 2C ל-BO.",
+        "6.6 תרגילי תכן אריתמטי (חיבור, חיסור, ערך מוחלט, שינוי סימן, פסוקי if) עם רכיבי 4 סיביות.",
+        "6.7 דוגמה ליחידה אריתמטית-לוגית (ALU)."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "מערכות צירופיות לניתוב, קידוד ופענוח מידע",
+      "hours": 6,
+      "formulaPages": "עמ׳ 5",
+      "relatedLabs": "ניסוי 5",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4l12 3v10L6 20V4zM2 7h4M2 12h4M2 17h4M18 12h4M12 18.5V22\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — מרבבים (MUX), מפלגים (DMUX) ומפענחים",
+          "url": "../../materials/mitug/practice/ch07-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — MUX, DMUX ומפענחים",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-mit-07"
+        }
+      ],
+      "subtopics": [
+        "7.1 בורר (Multiplexer — MUX) ומפלג (De-Multiplexer — DMUX).",
+        "7.2 הרחבת MUX ו-DMUX במבנה עץ.",
+        "7.3 צמצום MUX ו-DMUX לקבלת רכיב קטן יותר.",
+        "7.4 הרחבה דו-ממדית של Demultiplexer (מיפוי זיכרון).",
+        "7.5 מימוש פונקציה לוגית באמצעות Multiplexer.",
+        "7.6 מימוש מספר פונקציות באמצעות Demultiplexer (יציאות Active-High ו-Active-Low עם OR/NOR/NAND/AND).",
+        "7.7 מפענח (Decoder) כמתרגם בין קוד בינארי לקוד ישיר והזהות בין Decoder עם Enable ל-DMUX."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "התקני זיכרון בסיסיים (Latch ו-Flip-Flop)",
+      "hours": 9,
+      "formulaPages": "עמ׳ 6–7",
+      "relatedLabs": "ניסוי 7",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"4\" width=\"12\" height=\"16\" rx=\"2\"/><path d=\"M2 8h4M2 16h4M18 8h4M18 16h4M6 14l2.5 2L6 18\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch8"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — Latch ו-Flip-Flops",
+          "url": "../../materials/mitug/practice/ch08-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — Latch ו-Flip-Flops",
+          "url": "lesson.html?pack=ch08-solutions&id=sol-mit-08"
+        }
+      ],
+      "subtopics": [
+        "8.1 מבנה ועקרון פעולה של נועל (Latch): טעינת 0, טעינת 1, שמירת מצב ומצב אסור.",
+        "8.2 טבלת מצבים וטבלת מעברים של התקני זיכרון.",
+        "8.3 נועל מבוקר שעון (Gated / Transparent / D-Latch) ובעיית מרוצים במשוב צירופי.",
+        "8.4 סוגי פליפ-פלופים: SR, D, T ו-JK — טבלת מצבים, טבלת עירור, סימון ודיאגרמת זמנים.",
+        "8.5 פליפ-פלופ D עם אפשור (Enable) באמצעות FF ובורר (MUX).",
+        "8.6 מבואות ישירים Preset (SET) ו-Clear (CLR) לאתחול מצב התחלתי."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "אילוצי תזמון של Flip-Flops",
+      "hours": 6,
+      "relatedLabs": "ניסוי 7",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h5V8h5v8h5V8h5\"/><path d=\"M12 4v16\" stroke-dasharray=\"2 2\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch9"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — אילוצי תזמון (Setup, Hold, f_max)",
+          "url": "../../materials/mitug/practice/ch09-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — אילוצי תזמון של Flip-Flops",
+          "url": "lesson.html?pack=ch09-solutions&id=sol-mit-09"
+        }
+      ],
+      "subtopics": [
+        "9.1 אילוצי תזמון של פליפ-פלופים: זמן הכנה (Setup Time — t_su) וזמן החזקה (Hold Time — t_h).",
+        "9.2 תוצאות הפרת אילוצי התזמון: החטאות ומצבים מטא-סטביליים (Meta-Stable states — דיון איכותי).",
+        "9.3 תדר שעון מרבי (f_max), זמני פולס שעון מינימליים, השהיית שעון-ליציאה (t_co) וזמן התאוששות (Recovery Time)."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "אוגרים ומונים מוכנים (ללא תכנון)",
+      "hours": 12,
+      "formulaPages": "עמ׳ 6–7",
+      "relatedLabs": "ניסוי 7",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><rect x=\"9.5\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><rect x=\"17\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><path d=\"M7 12h2.5M14.5 12H17\"/></svg>",
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch10"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — אוגרים (Registers) ומונים מוכנים",
+          "url": "../../materials/mitug/practice/ch10-practice.pdf"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — אוגרים ומונים מוכנים",
+          "url": "lesson.html?pack=ch10-solutions&id=sol-mit-10"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — מרתון בגרויות במערכות ספרתיות",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6"
+        }
+      ],
+      "subtopics": [
+        "10.1 אוגרים מקביליים (Parallel Registers) — פשוט ועם אפשור סינכרוני.",
+        "10.2 אוגרי הזזה (Shift Registers) — פשוט ועם אפשור סינכרוני.",
+        "10.3 אוגר אוניברסלי (הזזה ימינה, הזזה שמאלה, טעינה במקביל ושמירת מצב) באמצעות D-FF ובוררים.",
+        "10.4 הכרת התקן מעשי מדפי יצרן (74194).",
+        "10.5 דוגמה למונה בינארי סינכרוני פשוט עם פליפ-פלופים מסוג T."
+      ]
+    }
+  ],
+  "labsTitle": "מעבדה במערכות ספרתיות (11.9014 · Quartus / FPGA)",
+  "labsLead": "7 פרקי מעבדה רשמיים לפי תכנית 11.9014 (כיתה י״ג, גרסה 1.02, 2020 · 56 שעות) בתכן גרפי ממוחשב (Quartus) ולוח פיתוח FPGA: הכרת הכלי, רכיבים צירופיים, היררכיה (HA→FA→4-Bit Adder), רכיבי LPM, ניתוב מידע, המרת 2C→BCD ותצוגת 7-Segment, ופליפ-פלופים/רגיסטרים/מונים.",
+  "labsBooklet": {
+    "label": "סילבוס מעבדה 11.9014 (PDF)",
+    "url": "../../materials/mitug/docs/lab-mitug.pdf"
+  },
+  "labs": [
+    {
+      "title": "ניסוי 1 — הכרת כלי הפיתוח (Quartus) ותרגול בסיסי",
+      "chapterRef": "פרק 3",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab1"
+        }
+      ],
+      "tasks": [
+        "יצירת פרויקט חדש ב-Quartus, שרטוט מערכת צירופית פשוטה (MUX 2:1) והקצאת הדקים למתגים ונורות LED.",
+        "קומפילציה, עיון ב-Report File ובתזמונים, סימולציית Gate-Level וצריבה ללוח התרגול."
+      ]
+    },
+    {
+      "title": "ניסוי 2 — תרגול עם רכיבים צירופיים בסיסיים",
+      "chapterRef": "פרק 3–5",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab2"
+        }
+      ],
+      "tasks": [
+        "תכן מפלג DMUX 1:2, מערכת רוב (Majority) והפעלת מנורה מ-3 חדרים (XOR).",
+        "מימוש משווה שוויון (Comparator) ל-3–4 סיביות (eq = '1' רק בשוויון)."
+      ]
+    },
+    {
+      "title": "ניסוי 3 — יצירת היררכיה (HA → FA → 4-Bit Adder)",
+      "chapterRef": "פרק 6",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab3"
+        }
+      ],
+      "tasks": [
+        "בניית Half-Adder משני שערים, המרתו לסמל גרפי ובניית Full-Adder משני HA ושער OR.",
+        "שרשור 4 רכיבי Full-Adder ליצירת 4-Bit Adder, בדיקת משאבי חומרה וזמן השהיה t_pd."
+      ]
+    },
+    {
+      "title": "ניסוי 4 — שימוש ברכיבי ספרייה קשוחים וגמישים (LPM)",
+      "chapterRef": "פרק 6",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab4"
+        }
+      ],
+      "tasks": [
+        "מימוש מחבר 4 סיביות באמצעות רכיב קשוח (7483/74283) והשוואתו לרכיב גמיש LPM_ADD_SUB.",
+        "שימוש ב-MegaWizard, סימולציה והורדה ללוח התרגול (9 מתגים ו-5 נורות LED)."
+      ]
+    },
+    {
+      "title": "ניסוי 5 — תרגול עם רכיבי ניתוב, קידוד והזזה",
+      "chapterRef": "פרק 7",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab5"
+        }
+      ],
+      "tasks": [
+        "תרגול LPM_MUX, BUSMUX, LPM_COMPARE (פעולות Swap/Sort) ויצירת ALU בסיסי.",
+        "תרגול LPM_DECODE (מפענחים ומפלגים) ורכיב הזזה/סיבוב LPM_CLSHIFT (כפל וחילוק ב-2)."
+      ]
+    },
+    {
+      "title": "ניסוי 6 — חישובים והפעלת תצוגת Seven-Segment (2C → BCD)",
+      "chapterRef": "פרק 2, 6",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab6"
+        }
+      ],
+      "tasks": [
+        "הפעלת תצוגת 7-Segment, מימוש ממיר בינארי ל-BCD באמצעות LPM_DIVIDE וממיר 2C ל-SM.",
+        "שילוב שלוש המערכות להצגת מספר מכוון (2C) עם סימן על תצוגות Seven-Segment."
+      ]
+    },
+    {
+      "title": "ניסוי 7 — פליפ-פלופים, רגיסטרים ומונים מוכנים",
+      "chapterRef": "פרק 8–10",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "practice",
+          "url": "lesson.html?id=lab7"
+        }
+      ],
+      "tasks": [
+        "מימוש אוגר הזזה 4 סיביות (DFF/DFFE) ושלושה גוזרים סינכרוניים (עלייה, ירידה ודו-כיווני) עם לחצן Debounce.",
+        "מימוש מונה 1 Hz מ-25 MHz באמצעות LPM_COUNTER + TFF (Scaled-Down Simulation + בדיקה בחומרה)."
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "tabLabel": "בחינות גמר 711911",
+      "code": "711911",
+      "heading": "בחינות גמר משרד החינוך — שאלון 711911 (מערכות אלקטרוניות ומחשבים ט׳)",
+      "lead": "כל 10 שאלוני הבגרות הרשמיים של שאלון 711911 (2016–2025) כפי שהם מופיעים במאגר משרד החינוך (bagmgr). השאלונים משמשים לתרגול לקראת הבחינה בפורמט המקורי.",
+      "portalUrl": "https://meyda.education.gov.il/bagmgr/default.html#/",
+      "portalLabel": "מאגר משרד החינוך (bagmgr)",
+      "items": [
+        {
+          "year": "2025",
+          "code": "711911",
+          "session": "אביב תשפ\"ה 2025",
+          "pdfUrl": "../../materials/mitug/exams/711911-2025-04.pdf"
+        },
+        {
+          "year": "2024",
+          "code": "711911",
+          "session": "אביב תשפ\"ד 2024",
+          "pdfUrl": "../../materials/mitug/exams/711911-2024-04.pdf"
+        },
+        {
+          "year": "2023",
+          "code": "711911",
+          "session": "אביב תשפ\"ג 2023",
+          "pdfUrl": "../../materials/mitug/exams/711911-2023-04.pdf"
+        },
+        {
+          "year": "2022",
+          "code": "711911",
+          "session": "אביב תשפ\"ב 2022",
+          "pdfUrl": "../../materials/mitug/exams/711911-2022-04.pdf"
+        },
+        {
+          "year": "2021",
+          "code": "711911",
+          "session": "אביב תשפ\"א 2021",
+          "pdfUrl": "../../materials/mitug/exams/711911-2021-04.pdf"
+        },
+        {
+          "year": "2020",
+          "code": "711911",
+          "session": "אביב תש\"ף 2020",
+          "pdfUrl": "../../materials/mitug/exams/711911-2020-04.pdf"
+        },
+        {
+          "year": "2019",
+          "code": "711911",
+          "session": "אביב תשע\"ט 2019",
+          "pdfUrl": "../../materials/mitug/exams/711911-2019-04.pdf"
+        },
+        {
+          "year": "2018",
+          "code": "711911",
+          "session": "אביב תשע\"ח 2018",
+          "pdfUrl": "../../materials/mitug/exams/711911-2018-04.pdf"
+        },
+        {
+          "year": "2017",
+          "code": "711911",
+          "session": "אביב תשע\"ז 2017",
+          "pdfUrl": "../../materials/mitug/exams/711911-2017-04.pdf"
+        },
+        {
+          "year": "2016",
+          "code": "711911",
+          "session": "אביב תשע\"ו 2016",
+          "pdfUrl": "../../materials/mitug/exams/711911-2016-04.pdf"
+        }
+      ]
+    }
+  ],
+  "extraExams": [
+    {
+      "tabLabel": "בחינות 711001 (ספרתית)",
+      "code": "711001",
+      "heading": "שאלוני 711001 — פרק אלקטרוניקה ספרתית (מקביל לקורס אלקטרוניקה ספרתית)",
+      "lead": "שאלות אלקטרוניקה ספרתית משאלוני 711001 (2014–2025) עם פתרונות מלאים, רלוונטיים גם לפרקי המיתוג והמעגלים הספרתיים של 11.9007.",
+      "items": [
+        {
+          "year": "2025",
+          "code": "711001",
+          "session": "אביב תשפ״ה · כולל נספח LM555",
+          "pdfUrl": "../../materials/digital/exams/711001-2025-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2025"
+        },
+        {
+          "year": "2024",
+          "code": "711001",
+          "session": "אביב תשפ״ד",
+          "pdfUrl": "../../materials/digital/exams/711001-2024-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2024"
+        },
+        {
+          "year": "2021",
+          "code": "711001",
+          "session": "אביב תשפ״א",
+          "pdfUrl": "../../materials/digital/exams/711001-2021-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2021"
+        },
+        {
+          "year": "2020",
+          "code": "711001",
+          "session": "אביב תש״ף · כולל נספח CD4511",
+          "pdfUrl": "../../materials/digital/exams/711001-2020-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2020"
+        },
+        {
+          "year": "2019",
+          "code": "711001",
+          "session": "אביב תשע״ט",
+          "pdfUrl": "../../materials/digital/exams/711001-2019-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2019"
+        },
+        {
+          "year": "2017",
+          "code": "711001",
+          "session": "אביב תשע״ז",
+          "pdfUrl": "../../materials/digital/exams/711001-2017-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2017"
+        },
+        {
+          "year": "2015",
+          "code": "711001",
+          "session": "אביב תשע״ה",
+          "pdfUrl": "../../materials/digital/exams/711001-2015-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2015"
+        },
+        {
+          "year": "2014",
+          "code": "711001",
+          "session": "אביב תשע״ד",
+          "pdfUrl": "../../materials/digital/exams/711001-2014-digital.pdf",
+          "solutionUrl": "../digital/lesson.html?pack=exams-711001&id=exam-711001-2014"
+        }
+      ]
+    }
+  ]
+}

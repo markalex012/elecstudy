@@ -1,0 +1,1396 @@
+{
+  "items": [
+    {
+      "id": "sol-mit-01",
+      "badge": "פרק 1 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 1 — מבוא למערכות ספרתיות: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 1 במיתוג ומערכות ספרתיות (11.9007): הגדרת מערכות אנלוגיות, ספרתיות ומשולבות, יתרונות וחסרונות, רמות מתח לוגי ושולי רעש, יחידות מידע ומספר מצבים, מבנה מערכת ספרתית, דגימה, קוונטיזציה (ADC), רעש ו-SQNR, שידור ספרתי, מערכות דוגמה (שעון, רמזור, DSP, Data Logger) — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch01-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit01-q01",
+          "label": "שאלה 1 (קל)",
+          "title": "שאלה 1 — סיווג מערכות: אנלוגי, ספרתי ומשולב",
+          "badge": "קל",
+          "statement": "סווגו את המערכות הבאות לאנלוגית, ספרתית או משולבת (היברידית) ונמקו: א. מדחום כספית. ב. מדחום דיגיטלי עם חיישן LM35 ובקר. ג. שעון יד מכני. ד. מחשבון כיס.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 500 130\" style=\"width:100%;max-width:500px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"492\" height=\"122\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"35\" width=\"135\" height=\"65\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"87.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">אנלוגית</text><text x=\"87.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">רציף</text><line x1=\"158\" y1=\"68\" x2=\"185\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"188\" y=\"35\" width=\"135\" height=\"65\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"255.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">ספרתית</text><text x=\"255.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">0/1</text><line x1=\"326\" y1=\"68\" x2=\"353\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"356\" y=\"35\" width=\"125\" height=\"65\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"418.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">משולבת</text><text x=\"418.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">ADC+DSP+DAC</text><text x=\"250\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">סיווג לפי אופי האות</text></svg>",
+              "caption": "איור 1 — שלושת סוגי המערכות."
+            },
+            {
+              "subheading": "סעיף א׳ — הגדרות"
+            },
+            {
+              "p": "מערכת <b>אנלוגית</b> פועלת על אותות רציפים בזמן ובאמפליטודה; <b>ספרתית</b> מבדילה בין שתי רמות 0/1 ופועלת על קודים בינאריים; <b>משולבת</b> ממירה אנלוגי לספרתי (ADC) ומחזרה (DAC) ומעבדת דיגיטלית."
+            },
+            {
+              "subheading": "סעיף ב׳ — סיווג כל מקרה"
+            },
+            {
+              "p": "<b>א.</b> מדחום כספית: התפשטות רציפה ⇐ אנלוגית. <b>ב.</b> מדחום דיגיטלי: חיישן אנלוגי 10mV/°C + ADC + LCD ⇐ משולבת. <b>ג.</b> שעון מכני: גלגלי שיניים ⇐ אנלוגית. <b>ד.</b> מחשבון: מקלדת + מיקרו-מעבד + LCD ⇐ ספרתית."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mtext>אנלוגי</mtext><mo>→</mo><mtext>ADC</mtext><mo>→</mo><mtext>ספרתי</mtext><mo>→</mo><mtext>DAC</mtext><mo>→</mo><mtext>אנלוגי</mtext></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "בכל מערכת משולבת קיים ADC בכניסה ו-DAC בפלט כי העולם הפיזי אנלוגי.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mtext>ADC</mtext><mo>:</mo><mi>x</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>∈</mo><mi>ℝ</mi><mo>→</mo><mi>n</mi><mo>∈</mo><mi>{</mi><mn>0</mn><mo>,</mo><mn>1</mn><mo>}</mo><msup><mrow><mn></mn></mrow><mrow><mi>k</mi></mrow></msup><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אם יש חיישן או צג פיזי רציף + עיבוד ⇐ משולבת.",
+                  "ספרתי ≠ פיזי: מתח של לוגי 1 הוא מתח פיזי, אך ערכו מוגבל לשתי רמות."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">אנלוגית</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">משולבת (LM35 + ADC + MCU)</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">אנלוגית</bdi>"
+                  ],
+                  [
+                    "ד׳",
+                    "<bdi dir=\"ltr\">ספרתית</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q02",
+          "label": "שאלה 2 (קל)",
+          "title": "שאלה 2 — דוגמאות מערכות ספרתיות בחיי היומיום",
+          "badge": "קל",
+          "statement": "לכל אחת מהמערכות: (1) שעון ספרתי, (2) מצלמה דיגיטלית, (3) מערכת רמזורים חכמה, (4) נגן MP3 — כתבו: קלט, עיבוד, פלט, ויחידת ADC/DAC אם קיימת.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 520 120\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"512\" height=\"112\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"18\" y=\"40\" width=\"100\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"68.0\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">קלט</text><text x=\"68.0\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">חיישן/כפתור</text><line x1=\"120\" y1=\"68\" x2=\"150\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"153\" y=\"40\" width=\"120\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"213.0\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">עיבוד</text><text x=\"213.0\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">בקר/מיקרו-מעבד</text><line x1=\"275\" y1=\"68\" x2=\"305\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"308\" y=\"40\" width=\"100\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"67.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">בקר</text><line x1=\"410\" y1=\"68\" x2=\"440\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"443\" y=\"40\" width=\"65\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"475.5\" y=\"67.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">פלט</text><text x=\"260\" y=\"108\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">מבנה כללי של מערכת ספרתית</text></svg>",
+              "caption": "איור 1 — מבנה כללי: קלט → עיבוד → פלט."
+            },
+            {
+              "p": "<b>(1) שעון:</b> קלט = מתנד 32.768 kHz + לחצנים; עיבוד = שרשרת מונים; פלט = LCD; אין ADC. <b>(2) מצלמה:</b> חיישן CCD/CMOS (אנלוגי) → ADC → DSP → JPEG. <b>(3) רמזור:</b> חיישני קרבה/זמן → בקר FSM → נורות LED. <b>(4) MP3:</b> קובץ דיגיטלי → DSP → DAC → רמקול."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>N</mi></mrow><mrow><mtext>שעון</mtext></mrow></msub><mo>=</mo><mn>32768</mn><mo>=</mo><msup><mrow><mn>2</mn></mrow><mrow><mn>15</mn></mrow></msup><mspace width=\"0.25em\"/><mtext>מחזורים/שנייה</mtext></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "32.768 kHz = 2^15 — מאפשר חלוקה מדויקת ל-1Hz.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>f</mi></mrow><mrow><mtext>out</mtext></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mn>32768</mn></mrow></mrow><mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>15</mn></mrow></msup></mrow></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mtext>Hz</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "בכל שאלה מסוג זה חפשו: קלט, עיבוד ספרתי, פלט.",
+                  "רמזור = מערכת סדרתית עם מצב (Sequential FSM)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שעון",
+                    "<bdi dir=\"ltr\">מתנד+מונה → LCD ; ללא ADC</bdi>"
+                  ],
+                  [
+                    "מצלמה",
+                    "<bdi dir=\"ltr\">CCD → ADC → DSP → JPEG</bdi>"
+                  ],
+                  [
+                    "רמזור",
+                    "<bdi dir=\"ltr\">חיישנים → FSM → LED</bdi>"
+                  ],
+                  [
+                    "MP3",
+                    "<bdi dir=\"ltr\">קובץ → DSP → DAC → רמקול</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q03",
+          "label": "שאלה 3 (קל)",
+          "title": "שאלה 3 — יתרונות של מערכות ספרתיות",
+          "badge": "קל",
+          "statement": "ציינו חמישה יתרונות מרכזיים של עיבוד ספרתי על-פני אנלוגי, והסבירו כל אחד בדוגמה מעשית.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 500 160\" style=\"width:100%;max-width:500px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"492\" height=\"152\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"35\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"90.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">חסינות לרעש</text><text x=\"90.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Noise Immunity</text><rect x=\"180\" y=\"35\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"250.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">דיוק ושחזור</text><text x=\"250.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Reproducibility</text><rect x=\"340\" y=\"35\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"410.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">אחסון</text><text x=\"410.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Storage</text><rect x=\"20\" y=\"105\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"90.0\" y=\"123.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">מהירות</text><text x=\"90.0\" y=\"138.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Speed</text><rect x=\"180\" y=\"105\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"250.0\" y=\"123.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">תכנות</text><text x=\"250.0\" y=\"138.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Programmability</text><rect x=\"340\" y=\"105\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"410.0\" y=\"123.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">עלות וגודל</text><text x=\"410.0\" y=\"138.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Low cost</text></svg>",
+              "caption": "איור 1 — ששת היתרונות המרכזיים."
+            },
+            {
+              "p": "<b>1. חסינות לרעש:</b> אות דיגיטלי יישאר 0 או 1 גם עם רעש של 0.5V. <b>2. דיוק ושחזור:</b> העתקת קובץ זהה ב-100% (bit-perfect), בעוד העתקת קלטת אנלוגית מוסיפה רעש בכל דור. <b>3. אחסון:</b> מידע נאחס ב-RAM/Flash ומעובד לפי דרישה."
+            },
+            {
+              "p": "<b>4. מהירות:</b> שערים לוגיים פועלים ב-ns/GHz, הרבה מעבר למעגלים אנלוגיים. <b>5. תכנות וגמישות:</b> שינוי קושחה משנה התנהגות בלי שינוי חומרה. <b>6. עלות וגודל:</b> מעגלים משולבים זולים ו-compact."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>analog</mtext></mrow></msub><mo>≈</mo><mn>40</mn><mo>–</mo><mn>60</mn><mspace width=\"0.25em\"/><mtext>dB</mtext><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>digital</mtext></mrow></msub><mo>→∞</mo><mspace width=\"0.25em\"/><mtext>בתוך העיבוד</mtext></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "שכפול 3 פעמים של אות אנלוגי מוסיף ריטוט ~3 dB; בשכפול ספרתי האות זהה עד לרמת ביט.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>1</mn><mo>⊕</mo><mn>0</mn><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mtext>גם עם רעש 0.3V</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "במבחן: יתרון תמיד מלווה בדוגמה — למשל ״חסינות לרעש״ ⇐ שידור 1000 ק״מ עם repeaters."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "רעש",
+                    "<bdi dir=\"ltr\">חסינות: אות דיגיטלי נשאר 0/1</bdi>"
+                  ],
+                  [
+                    "דיוק",
+                    "<bdi dir=\"ltr\">שכפול זהה לחלוטין (bit-perfect)</bdi>"
+                  ],
+                  [
+                    "אחסון",
+                    "<bdi dir=\"ltr\">RAM/Flash</bdi>"
+                  ],
+                  [
+                    "מהירות",
+                    "<bdi dir=\"ltr\">שערים ב-ns/GHz</bdi>"
+                  ],
+                  [
+                    "תכנות",
+                    "<bdi dir=\"ltr\">שינוי קושחה = שינוי פונקציה</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q04",
+          "label": "שאלה 4 (קל)",
+          "title": "שאלה 4 — חסרונות ומגבלות של מערכות ספרתיות",
+          "badge": "קל",
+          "statement": "הסבירו שלושה חסרונות של מערכות ספרתיות ופרטו כיצד כל אחד בא לידי ביטוי בעולם הפיזי.",
+          "blocks": [
+            {
+              "p": "<b>1. רזולוציה סופית (קוונטיזציה):</b> ADC עם n ביטים מייצג רק 2<sup>n</sup> רמות, וכל אות אנלוגי מקבל שגיאת עיגול של ±½LSB. <b>2. דגימה ואליאסינג:</b> דגימה ב-f<sub>s</sub> מפספסת תוכן מעל f<sub>s</sub>/2 (Nyquist). <b>3. צריכת הספק ו-EMI:</b> שערים מהירים צורכים זרם ופולטים רעש אלקטרומגנטי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>LSB</mi><mo>=</mo><mfrac><mrow><mi>V</mi></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac><mo>,</mo><mspace width=\"0.25em\"/><mo>|</mo><msub><mrow><mi>e</mi></mrow><mrow><mtext>q</mtext></mrow></msub><mo>|</mo><mo>≤</mo><mfrac><mrow><mrow><mi>LSB</mi></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mrow></math>"
+            },
+            {
+              "p": "בנוסף נדרש <b>ADC/DAC</b> בכל ממשק אל העולם האנלוגי, מה שמוסיף עלות ועיכוב המרה."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "ADC 8 ביטים על 0–5V: LSB = 19.5 mV, שגיאה מקסימלית ≈ 9.8 mV.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mtext>LSB</mtext><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>8</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>19.5</mn><mspace width=\"0.25em\"/><mtext>mV</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "קוונטיזציה היא חסרון מובנה של כל ADC.",
+                  "דוגמה: אודיו CD של 16bit/44.1kHz."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "רזולוציה",
+                    "<bdi dir=\"ltr\">LSB = V/2^n ; שגיאה ±LSB/2</bdi>"
+                  ],
+                  [
+                    "דגימה",
+                    "<bdi dir=\"ltr\">צריך f_s > 2·f_max אחרת Aliasing</bdi>"
+                  ],
+                  [
+                    "ממשק",
+                    "<bdi dir=\"ltr\">נדרשים ADC/DAC ומעגלים נוספים</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q05",
+          "label": "שאלה 5 (קל)",
+          "title": "שאלה 5 — רמות מתח לוגי 0/1 ושולי רעש",
+          "badge": "קל",
+          "statement": "במערכת CMOS במתח אספקה V_DD = 5V: V_OL = 0.1V, V_OH = 4.9V, V_IL = 1.5V, V_IH = 3.5V. א. חשב NM_L ו-NM_H. ב. האם אות קלט ברמה 2.0V מזוהה כלוגי 0, 1 או אסור?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 500 150\" style=\"width:100%;max-width:500px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"492\" height=\"142\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"40\" x2=\"440\" y2=\"40\" stroke=\"#1565c0\" stroke-width=\"1.4\"/><text x=\"20\" y=\"44\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"ltr\">5V</text><line x1=\"40\" y1=\"105\" x2=\"440\" y2=\"105\" stroke=\"#c62828\" stroke-width=\"1.4\"/><text x=\"20\" y=\"109\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"ltr\">0V</text><text x=\"240\" y=\"70\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">תחום אסור: V_IL &lt; Vin &lt; V_IH</text><text x=\"240\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"ltr\">NM_L = V_IL − V_OL = 1.4V ; NM_H = V_OH − V_IH = 1.4V</text></svg>",
+              "caption": "איור 1 — רמות מתח ונקודות סף."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב שולי הרעש"
+            },
+            {
+              "p": "NM_L = V_IL − V_OL = 1.5 − 0.1 = 1.4V ; NM_H = V_OH − V_IH = 4.9 − 3.5 = 1.4V."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>NM</mi></mrow><mrow><mi>L</mi></mrow></msub><mo>=</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>IL</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>OL</mtext></mrow></msub><mo>=</mo><mn>1.4</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>NM</mi></mrow><mrow><mi>H</mi></mrow></msub><mo>=</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>OH</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>IH</mtext></mrow></msub><mo>=</mo><mn>1.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — אות 2.0V"
+            },
+            {
+              "p": "1.5V < 2.0V < 3.5V ⇐ האות בתחום האסור (undefined). הוא אינו מוגדר כ-0 או 1, והמעגל עלול לצרוך זרם גדול או להפיק פלט לא צפוי."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "במערכת CMOS תקנית NM_L ≈ NM_H ≈ 0.4·V_DD = 2V. הערכים 1.4V סבירים.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>0.4</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≈</mo><msub><mrow><mi>NM</mi></mrow><mrow><mi>L</mi></mrow></msub><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "בבעיית NM_err תמיד חשב NM_L ו-NM_H ובדוק שהקלט מחוץ לתחום האסור.",
+                  "אם NM = 0, המעגל פגיע לכל רעש — לא תקין."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "NM_L",
+                    "<bdi dir=\"ltr\">1.4 V</bdi>"
+                  ],
+                  [
+                    "NM_H",
+                    "<bdi dir=\"ltr\">1.4 V</bdi>"
+                  ],
+                  [
+                    "V_in = 2.0V",
+                    "<bdi dir=\"ltr\">תחום אסור (לא 0 ולא 1)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q06",
+          "label": "שאלה 6 (קל)",
+          "title": "שאלה 6 — יחידות מידע: ביט, ניבל, בייט, מילה",
+          "badge": "קל",
+          "statement": "א. כמה ערכים שונים ניתן לייצג ב-1 ביט, ב-4 ביטים, ב-8 ביטים וב-16 ביטים? ב. כמה בייטים זה 2 KiB? ג. אם מילה של מעבד היא 32 ביט, כמה ניבלים יש בה?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 520 120\" style=\"width:100%;max-width:520px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"512\" height=\"112\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"14\" y=\"35\" width=\"80\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"54.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">1 bit</text><text x=\"54.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">2</text><rect x=\"110\" y=\"35\" width=\"100\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"160.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">nibble 4b</text><text x=\"160.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">16</text><rect x=\"230\" y=\"35\" width=\"110\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"285.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">byte 8b</text><text x=\"285.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">256</text><rect x=\"360\" y=\"35\" width=\"140\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"430.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">word 32b</text><text x=\"430.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">4 Gi</text><text x=\"250\" y=\"105\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">יחידות מידע בינאריות</text></svg>",
+              "caption": "איור 1 — יחידות מידע."
+            },
+            {
+              "subheading": "סעיף א׳ — מספר הערכים"
+            },
+            {
+              "p": "ב-k ביטים יש 2<sup>k</sup> צירופים. 1 ביט ⇐ 2 ; 4 ביטים (ניבל) ⇐ 16 ; 8 ביטים (בייט) ⇐ 256 ; 16 ביטים ⇐ 65,536."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>N</mi><mo>=</mo><msup><mrow><mn>2</mn></mrow><mrow><mi>k</mi></mrow></msup><mspace width=\"0.25em\"/><mo>→</mo><mn>2</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>256</mn><mo>,</mo><mn>65536</mn></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — KiB"
+            },
+            {
+              "p": "1 KiB = 1024 בתים ⇒ 2 KiB = 2048 בתים."
+            },
+            {
+              "subheading": "סעיף ג׳ — ניבלים במילה"
+            },
+            {
+              "p": "32 ביט / 4 ביט = 8 ניבלים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "256 = 16×16 ; 65,536 = 256×256.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>16</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>256</mn><mo>,</mo><mspace width=\"0.25em\"/><mn>256</mn><mo>×</mo><mn>256</mn><mo>=</mo><mn>65536</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "KiB = 1024 בתים ; kB = 1000 בתים.",
+                  "Word = רוחב הנתון הטבעי של המעבד (x86 = 32/64b, מיקרו-בקר 8/16b)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "1/4/8/16 ביט",
+                    "<bdi dir=\"ltr\">2 / 16 / 256 / 65,536</bdi>"
+                  ],
+                  [
+                    "2 KiB",
+                    "<bdi dir=\"ltr\">2048 בתים</bdi>"
+                  ],
+                  [
+                    "32-bit word",
+                    "<bdi dir=\"ltr\">8 nibbles</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q07",
+          "label": "שאלה 7 (קל)",
+          "title": "שאלה 7 — מבנה בלוק דיאגרמה של מערכת ספרתית",
+          "badge": "קל",
+          "statement": "הסבירו את הבלוקים המרכזיים במערכת ספרתית טיפוסית: קלט, עיבוד צירופי (Combinational), עיבוד סדרתי (Sequential), זיכרון/משוב, ופלט. תנו דוגמה לכל חלק.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 560 170\" style=\"width:100%;max-width:560px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"552\" height=\"162\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"14\" y=\"45\" width=\"90\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"59.0\" y=\"71.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">קלט</text><text x=\"59.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">Keypad/Sensor</text><line x1=\"106\" y1=\"75\" x2=\"140\" y2=\"75\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"143\" y=\"30\" width=\"130\" height=\"45\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"208.0\" y=\"48.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">Combinational</text><text x=\"208.0\" y=\"63.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">שערים לוגיים</text><rect x=\"143\" y=\"95\" width=\"130\" height=\"45\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"208.0\" y=\"113.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">Sequential</text><text x=\"208.0\" y=\"128.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">FF + Feedback</text><line x1=\"276\" y1=\"65\" x2=\"315\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"318\" y=\"45\" width=\"110\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"373.0\" y=\"71.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">Memory</text><text x=\"373.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">RAM/ROM</text><line x1=\"430\" y1=\"75\" x2=\"465\" y2=\"75\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"468\" y=\"45\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"508.0\" y=\"71.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">פלט</text><text x=\"508.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">LED/LCD/DAC</text><line x1=\"208\" y1=\"94\" x2=\"208\" y2=\"80\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR)\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">משוב ממצב נוכחי לקלט של Sequential</text></svg>",
+              "caption": "איור 1 — בלוקים של מערכת ספרתית."
+            },
+            {
+              "p": "<b>קלט:</b> ממיר העולם הפיזי לספרות — מקלדת, מיקרופון+ADC, חיישן. <b>Combinational:</b> פונקציה של קלטים נוכחיים בלבד (AND/OR/NOT), ללא זיכרון (למשל ALU). <b>Sequential:</b> מכיל Flip-Flops ; הפלט תלוי בקלט <b>ובמצב הקודם</b> (למשל מונה, FSM)."
+            },
+            {
+              "p": "<b>Memory:</b> שמירת נתונים (RAM) או הוראות (ROM/Flash). <b>פלט:</b> הצגה או הפעלה פיזית (LCD, מנוע, DAC). <b>משוב:</b> חיבור פלט ה-Sequential לכניסתו יוצר מצב ומאפשר רצפים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>Y</mi></mrow><mrow><mtext>comb</mtext></mrow></msub><mo>=</mo><mi>f</mi><mo>(</mo><mi>X</mi><mo>)</mo><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>Y</mi></mrow><mrow><mtext>seq</mtext></mrow></msub><mo>=</mo><mi>f</mi><mo>(</mo><mi>X</mi><mo>,</mo><msub><mrow><mi>Q</mi></mrow><mrow><mtext>prev</mtext></mrow></msub><mo>)</mo></mrow></mrow></math>"
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "סדר לזכור: קלט → לוגיקה (צירופית + סדרתית) → זיכרון → פלט, עם משוב לזיכרון.",
+                  "בדיאגרמה סמנו חצים דו-כיווניים בארכיטקטורות עם אפיק (Bus)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Combinational",
+                    "<bdi dir=\"ltr\">פונקציה של קלט נוכחי בלבד ; ALU</bdi>"
+                  ],
+                  [
+                    "Sequential",
+                    "<bdi dir=\"ltr\">תלוי בקלט ובמצב קודם (FF) ; מונה</bdi>"
+                  ],
+                  [
+                    "Memory",
+                    "<bdi dir=\"ltr\">RAM/ROM לאחסון נתונים והוראות</bdi>"
+                  ],
+                  [
+                    "ADC/DAC",
+                    "<bdi dir=\"ltr\">ממשק בין הספרתי לעולם האנלוגי</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q08",
+          "label": "שאלה 8 (קל)",
+          "title": "שאלה 8 — מספר המצבים של מערכת n-ביטית",
+          "badge": "קל",
+          "statement": "א. מערכת עם 10 ביטים — כמה מצבים שונים היא יכולה לייצג? ב. דרושה מערכת המבחינה בין 1000 מצבים — כמה ביטים לפחות נדרשים? ג. כמה ביטים ל-1 מיליון מצבים?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — 10 ביטים"
+            },
+            {
+              "p": "מספר המצבים של n ביטים הוא 2<sup>n</sup>. ל-n = 10: 2<sup>10</sup> = 1024 מצבים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>N</mi><mo>=</mo><msup><mrow><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msup><mo>=</mo><msup><mrow><mn>2</mn></mrow><mrow><mn>10</mn></mrow></msup><mo>=</mo><mn>1024</mn></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — 1000 מצבים"
+            },
+            {
+              "p": "2<sup>9</sup> = 512 < 1000 ; 2<sup>10</sup> = 1024 ≥ 1000 ⇒ n = 10 ביטים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>9</mn></mrow></msup><mo>=</mo><mn>512</mn><mo>&lt;</mo><mn>1000</mn><mo>≤</mo><msup><mrow><mn>2</mn></mrow><mrow><mn>10</mn></mrow></msup><mo>=</mo><mn>1024</mn><mo>⇒</mo><mi>n</mi><mo>=</mo><mn>10</mn></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מיליון מצבים"
+            },
+            {
+              "p": "2<sup>20</sup> = 1,048,576 ≥ 1,000,000 ; 2<sup>19</sup> = 524,288 < 1,000,000 ⇒ n = 20 ביטים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "log₂(1000) = 9.97 ⇒ ceil = 10 ; log₂(10⁶) = 19.93 ⇒ ceil = 20.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>log</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>(</mo><mn>1000</mn><mo>)</mo><mo>=</mo><mn>9.97</mn><mo>⇒</mo><mn>10</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "נוסחה: n = ⌈log₂ N⌉ — עיגול כלפי מעלה.",
+                  "זכור: 2^10 ≈ 10^3, 2^20 ≈ 10^6, 2^30 ≈ 10^9."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "10 ביטים",
+                    "<bdi dir=\"ltr\">1024 מצבים</bdi>"
+                  ],
+                  [
+                    "1000 מצבים",
+                    "<bdi dir=\"ltr\">10 ביטים</bdi>"
+                  ],
+                  [
+                    "1,000,000 מצבים",
+                    "<bdi dir=\"ltr\">20 ביטים</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q09",
+          "label": "שאלה 9 (בינוני)",
+          "title": "שאלה 9 — רזולוציית ADC וקוונטיזציה",
+          "badge": "בינוני",
+          "statement": "ADC של 10 ביטים קולט אות מ-0V ל-10V. א. חשב את גודל המדרגה (LSB) ושגיאת הקוונטיזציה המקסימלית. ב. אם האות האמיתי הוא 3.141V, איזה קוד עשרוני מתקבל ומה השגיאה?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — גודל המדרגה"
+            },
+            {
+              "p": "טווח כניסה 10V, 2<sup>10</sup>=1024 רמות. LSB = 10/1024 = 9.766 mV. שגיאה מקסימלית = ±LSB/2 ≈ ±4.88 mV."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>LSB</mi><mo>=</mo><mfrac><mrow><mrow><mn>10</mn><mi>V</mi></mrow></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>10</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>9.766</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>e</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>=</mo><mn>4.88</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — קוד עבור 3.141V"
+            },
+            {
+              "p": "N = round(3.141 / 0.009766) = round(321.6) = 322 (עשרוני). הייצוג: V_rep = 322 × 9.766mV = 3.1446V, שגיאה +3.6 mV."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>N</mi><mo>=</mo><mi>round</mi><mo>(</mo><mfrac><mrow><mrow><mn>3.141</mn></mrow></mrow><mrow><mrow><mn>0.009766</mn></mrow></mrow></mfrac><mo>)</mo><mo>=</mo><mn>322</mn><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>V</mi></mrow><mrow><mtext>rep</mtext></mrow></msub><mo>=</mo><mn>3.145</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "השגיאה |3.145−3.141| = 4mV < 4.88mV.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mo>|</mo><mn>3.145</mn><mo>−</mo><mn>3.141</mn><mo>|</mo><mo>=</mo><mn>0.004</mn><mo>&lt;</mo><mn>0.00488</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "N = round(V_in / LSB) ; 322 עשרוני = 0101000010 (10 ביט).",
+                  "דיוק גבוה יותר ⇐ n גדול יותר או טווח קטן יותר."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "LSB",
+                    "<bdi dir=\"ltr\">9.766 mV</bdi>"
+                  ],
+                  [
+                    "e_max",
+                    "<bdi dir=\"ltr\">±4.88 mV</bdi>"
+                  ],
+                  [
+                    "קוד ל-3.141V",
+                    "<bdi dir=\"ltr\">N = 322 ; V_rep = 3.145 V</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — תדירות דגימה וטווח נייקוויסט",
+          "badge": "בינוני",
+          "statement": "אות אודיו מכיל תדרים עד 20 kHz. א. מהי תדירות הדגימה המינימלית לפי Nyquist? ב. מדוע CD משתמש ב-44.1 kHz ולא ב-40 kHz? ג. אם דוגמים אות 15 kHz ב-20 kHz — מה יקרה?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 500 140\" style=\"width:100%;max-width:500px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"492\" height=\"132\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"110\" x2=\"460\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"330\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"ltr\">f [kHz]</text><line x1=\"40\" y1=\"50\" x2=\"460\" y2=\"50\" stroke=\"#c62828\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"230\" y=\"30\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">שיקוף (Aliasing) מעל f_s/2</text><text x=\"400\" y=\"75\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">אות שמע (עד 20k)</text></svg>",
+              "caption": "איור 1 — Nyquist: f_s > 2·f_max."
+            },
+            {
+              "subheading": "סעיף א׳ — תדר מינימלי"
+            },
+            {
+              "p": "לפי משפט Nyquist-Shannon: f_s > 2·f_max. ל-f_max=20kHz ⇐ f_s > 40kHz."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>f</mi></mrow><mrow><mi>s</mi></mrow></msub><mo>&gt;</mo><mn>2</mn><mo>·</mo><msub><mrow><mi>f</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>=</mo><mn>2</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>40</mn><mspace width=\"0.25em\"/><mtext>kHz</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מדוע 44.1 kHz"
+            },
+            {
+              "p": "נוספים ~10% מרווח ביטחון למסנן אנטי-אליאסינג בעל מעבר רך ⇐ f_s = 44.1 kHz."
+            },
+            {
+              "subheading": "סעיף ג׳ — אות 15kHz ב-20kHz"
+            },
+            {
+              "p": "f_s/2 = 10 kHz. האות 15 kHz מעל f_s/2 ⇐ שורטון (aliasing) לתדר |20−15| = 5 kHz."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "44.1 > 40 ✓ ; 20 < 30 ✗ (האות מעל f_s/2).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>44.1</mn><mo>&gt;</mo><mn>40</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Nyquist: f_s > 2·f_max — אי-שוויון חמור.",
+                  "Aliasing = שורטון של תדר גבוה לתדר נמוך."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "f_s מינימלי",
+                    "<bdi dir=\"ltr\">>40 kHz</bdi>"
+                  ],
+                  [
+                    "CD",
+                    "<bdi dir=\"ltr\">44.1 kHz — מרווח 10% ל-AA filter</bdi>"
+                  ],
+                  [
+                    "15 kHz ב-20 kHz",
+                    "<bdi dir=\"ltr\">Aliasing: 5 kHz</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — מערכת היברידית: מיקרופון → ADC → DSP → DAC → רמקול",
+          "badge": "בינוני",
+          "statement": "בשרשרת עיבוד קול: מיקרופון (RMS 20mV, 20Hz–20kHz) → קד-מגבר → ADC 16bit/48kHz → DSP → DAC → מגבר → רמקול. א. חשב את יחס ההגבר הנדרש בקד-מגבר אל מול טווח ADC של 2V RMS. ב. כמה בתים לשנייה מפיק ה-ADC (מונו)? ג. מדוע 48kHz?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 560 130\" style=\"width:100%;max-width:560px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"552\" height=\"122\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"12\" y=\"40\" width=\"75\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"49.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">מיקרופון</text><text x=\"49.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">20mV</text><line x1=\"89\" y1=\"68\" x2=\"105\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"108\" y=\"40\" width=\"85\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"150.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">קדמגבר</text><text x=\"150.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">×100</text><line x1=\"195\" y1=\"68\" x2=\"215\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"220\" y=\"40\" width=\"75\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"257.5\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">ADC</text><text x=\"257.5\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">16b/48k</text><line x1=\"297\" y1=\"68\" x2=\"315\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"320\" y=\"40\" width=\"90\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"365.0\" y=\"63.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">DSP</text><text x=\"365.0\" y=\"78.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">עיבוד</text><line x1=\"412\" y1=\"68\" x2=\"430\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"433\" y=\"40\" width=\"60\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"463.0\" y=\"67.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">DAC</text><line x1=\"495\" y1=\"68\" x2=\"515\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"518\" y=\"40\" width=\"65\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"550.5\" y=\"67.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">רמקול</text></svg>",
+              "caption": "איור 1 — שרשרת קול היברידית."
+            },
+            {
+              "subheading": "סעיף א׳ — קד-מגבר"
+            },
+            {
+              "p": "יחס ההגבר: G = 2V / 20mV = 100 (40 dB)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>G</mi><mo>=</mo><mfrac><mrow><mrow><mtext>2 V</mtext></mrow></mrow><mrow><mrow><mtext>20 mV</mtext></mrow></mrow></mfrac><mo>=</mo><mn>100</mn><mo>=</mo><mn>40</mn><mspace width=\"0.25em\"/><mtext>dB</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — קצב נתונים"
+            },
+            {
+              "p": "16 ביט = 2 בתים/דגימה. קצב = 48000 × 2 = 96 kB/s למונו (192 kB/s לסטריאו)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>R</mi></mrow><mrow><mi>b</mi></mrow></msub><mo>=</mo><msub><mrow><mi>f</mi></mrow><mrow><mi>s</mi></mrow></msub><mo>·</mo><mi>n</mi><mo>·</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mo>=</mo><mn>48000</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>96</mn><mspace width=\"0.25em\"/><mtext>kB/s</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — 48kHz"
+            },
+            {
+              "p": "f_max = 20 kHz ⇐ f_s > 40 kHz ; 48 kHz נותן מרווח 20% למסנן ה-AA."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "96 kB/s × 60s = 5.76 MB לדקת מונו.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>96</mn><mo>·</mo><mn>60</mn><mo>=</mo><mn>5760</mn><mspace width=\"0.25em\"/><mtext>kB/דקה</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "מיקרופון אנלוגי, DSP ספרתי, רמקול אנלוגי ⇐ שרשרת משולבת.",
+                  "dB = 20·log₁₀(G)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "הגבר",
+                    "<bdi dir=\"ltr\">G = 100 (40 dB)</bdi>"
+                  ],
+                  [
+                    "קצב ADC",
+                    "<bdi dir=\"ltr\">96 kB/s מונו ; 192 kB/s סטריאו</bdi>"
+                  ],
+                  [
+                    "48 kHz",
+                    "<bdi dir=\"ltr\">מעל 40kHz לנצ'יסט + מרווח למסנן</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — שידור ספרתי עם חיזוקים (Repeaters) לעומת אנלוגי",
+          "badge": "בינוני",
+          "statement": "אות אנלוגי (SNR_in = 40dB) מועבר בקו 1000km עם 20 מחזקים; כל מחזק מוסיף NF = 10dB. אות דיגיטלי 5V עובר באותם מחזקים (regenerators). א. חשב SNR בקצה האנלוגי. ב. מדוע אות דיגיטלי לא סובל מרעש מצטבר? ג. מה קורה ליד הסף?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — SNR אנלוגי"
+            },
+            {
+              "p": "כל מחזק מוסיף NF = 10dB ואינו מפצה. אחרי 20 מחזקים: SNR = 40 − 20×10 = −160 dB — האות נעלם."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>out</mtext></mrow></msub><mo>=</mo><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>in</mtext></mrow></msub><mo>−</mo><mn>20</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>40</mn><mo>−</mo><mn>200</mn><mo>=</mo><mn>-160</mn><mspace width=\"0.25em\"/><mtext>dB</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — Regenerator דיגיטלי"
+            },
+            {
+              "p": "המחזק הדיגיטלי מזהה את הרמה (0 או 1) ומשחזר אות חדש — הרעש הנצבר נמחק בכל שלב."
+            },
+            {
+              "subheading": "סעיף ג׳ — סף"
+            },
+            {
+              "p": "ליד הסף (רעש > NM), המחזק עלול לפענח ביט שגוי ואז השגיאה מתפשטת. לכן מערכת דיגיטלית מוגבלת על ידי BER."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "אנלוגי: SNR יורד ליניארית ; ספרתי: SNR נשמר, BER עולה ליד הסף.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>out</mtext></mrow></msub><mo>=</mo><mn>-160</mn><mspace width=\"0.25em\"/><mtext>dB</mtext><mo>⇒</mo><mtext>אות נעלם</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "repeater דיגיטלי = decoder + regenerator + encoder.",
+                  "הרעש הנצבר לכל מחזק = 10dB אם NF = 10dB."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "SNR אנלוגי",
+                    "<bdi dir=\"ltr\">40 − 200 = −160 dB (כמעט אפס)</bdi>"
+                  ],
+                  [
+                    "ספרתי",
+                    "<bdi dir=\"ltr\">רעש מהודר בכל repeater ; SNR נשמר</bdi>"
+                  ],
+                  [
+                    "גבול",
+                    "<bdi dir=\"ltr\">BER / שולי רעש בקטע בודד</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — דגימה וקוונטיזציה — דוגמה מפורטת",
+          "badge": "בינוני",
+          "statement": "אות cosine עם אמפליטודה A = 5V ותדר f = 1Hz נדגם ב-f_s = 8Hz. א. כמה דגימות בשנייה? ב. רזולוציה של 3 ביט על טווח 0–8V — חשב LSB. ג. מהי שגיאת הדגימה המקסימלית ב-V?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — דגימות"
+            },
+            {
+              "p": "8 דגימות לכל מחזור (כל 0.125s), כי f_s = 8Hz ו-f = 1Hz."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>f</mi></mrow><mrow><mi>s</mi></mrow></msub><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mtext>Hz</mtext><mo>⇒</mo><mn>8</mn><mspace width=\"0.25em\"/><mtext>דגימות/שנייה</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — LSB"
+            },
+            {
+              "p": "רמות: 2<sup>3</sup> = 8 ; LSB = 8V/8 = 1V."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>LSB</mi><mo>=</mo><mfrac><mrow><mrow><mn>8</mn><mi>V</mi></mrow></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — שגיאה מקסימלית"
+            },
+            {
+              "p": "e_max = ±LSB/2 = ±0.5V. מאחר ש-A = 5V, השגיאה היחסית = 0.5/5 = 10%."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "3bit מייצג 8 רמות ; 0.5V = 0.5 LSB.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn><mo>=</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אות 1Hz ב-8Hz ⇒ 8 דגימות למחזור — מספיק לנצ'יסט (8 > 2).",
+                  "רזולוציה נמוכה = LSB גדול = שגיאה גדולה."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "דגימות",
+                    "<bdi dir=\"ltr\">8 דגימות/שנייה</bdi>"
+                  ],
+                  [
+                    "LSB",
+                    "<bdi dir=\"ltr\">1 V (3-bit)</bdi>"
+                  ],
+                  [
+                    "e_max",
+                    "<bdi dir=\"ltr\">±0.5 V (10% מ-A=5V)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — השוואה: מערכת אנלוגית מול ספרתית",
+          "badge": "בינוני",
+          "statement": "בנו טבלת השוואה בין מערכת אנלוגית למערכת ספרתית בחמישה מאפיינים (דיוק, רעש, אחסון, גמישות, הספק) והסיקו איזה סוג מתאים לכל מקרה: (א) מד-לחץ לידיים, (ב) מחשב נייד.",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — טבלת השוואה"
+            },
+            {
+              "subheading": "סעיף ב׳ — התאמה"
+            },
+            {
+              "p": "<b>(א) מד-לחץ:</b> אנלוגי (מכני/הידראולי) — זול, פשוט, עמיד. <b>(ב) מחשב נייד:</b> ספרתי (עם ADC/DAC peripheral) — גמישות, אחסון, רשת."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>digital</mtext></mrow></msub><mo>&gt;</mo><msub><mrow><mtext>SNR</mtext></mrow><mrow><mtext>analog</mtext></mrow></msub><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mtext>flex</mtext></mrow><mrow><mtext>digital</mtext></mrow></msub><mo>&gt;</mo><msub><mrow><mtext>flex</mtext></mrow><mrow><mtext>analog</mtext></mrow></msub><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>P</mi></mrow><mrow><mtext>digital</mtext></mrow></msub><mo>&gt;</mo><msub><mrow><mi>P</mi></mrow><mrow><mtext>analog</mtext></mrow></msub></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "מחשב נייד ~20–50W, מד-לחץ ~0W — ההשוואה עקבית.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>P</mi></mrow><mrow><mtext>laptop</mtext></mrow></msub><mo>≈</mo><mn>20</mn><mo>–</mo><mn>50</mn><mspace width=\"0.25em\"/><mi>W</mi><mo>></mo><msub><mrow><mi>P</mi></mrow><mrow><mtext>gauge</mtext></mrow></msub><mo>≈</mo><mn>0</mn><mspace width=\"0.25em\"/><mi>W</mi><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "טבלת השוואה = 5 שורות; המבחן לרוב שואל על דיוק אחרי שכפול.",
+                  "ספרתי לא מנצח בכל המאפיינים — הספק הוא עדיין יקר יחסית."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "מאפיין",
+                  "אנלוגי",
+                  "ספרתי"
+                ],
+                "rows": [
+                  [
+                    "דיוק",
+                    "תלוי ברכיב (drift)",
+                    "מובנה ; 2^n"
+                  ],
+                  [
+                    "רעש",
+                    "מצטבר",
+                    "חסין (NM)"
+                  ],
+                  [
+                    "אחסון",
+                    "סרט/דיסק",
+                    "RAM/Flash"
+                  ],
+                  [
+                    "גמישות",
+                    "קשה",
+                    "קושחה"
+                  ],
+                  [
+                    "הספק",
+                    "נמוך (פאסיבי)",
+                    "גבוה יותר (שערים)"
+                  ]
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "דיוק/רעש",
+                    "<bdi dir=\"ltr\">ספרתי עדיף</bdi>"
+                  ],
+                  [
+                    "הספק",
+                    "<bdi dir=\"ltr\">אנלוגי חסכוני יותר</bdi>"
+                  ],
+                  [
+                    "התאמה",
+                    "<bdi dir=\"ltr\">(א) אנלוגי ; (ב) ספרתי</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q15",
+          "label": "שאלה 15 (בינוני)",
+          "title": "שאלה 15 — שעון דיגיטלי: מתנד 32.768 kHz ו-15 מונים",
+          "badge": "בינוני",
+          "statement": "שעון דיגיטלי בנוי ממתנד גביש 32.768 kHz, שרשרת 15 מונים, ו-LCD. א. מדוע נבחר 32.768 kHz? ב. כמה מונים נדרשים לקבלת 1Hz? ג. כמה ביטים לכל מונה?",
+          "blocks": [
+            {
+              "p": "<b>א.</b> 32.768 kHz = 2<sup>15</sup> Hz — מאפשר חלוקה מדויקת ב-2 חמש-עשרה פעמים לקבלת 1Hz. <b>ב.</b> 15 מונים בינאריים. <b>ג.</b> כל מונה 1 ביט (toggle flip-flop): סה״כ 15 FF."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mfrac><mrow><mrow><msub><mrow><mi>f</mi></mrow><mrow><mtext>osc</mtext></mrow></msub></mrow></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>15</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>32768</mn></mrow></mrow><mrow><mrow><mn>32768</mn></mrow></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mtext>Hz</mtext></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "2^15 = 32768 ✓ ; 2^14 = 16384 ⇒ פלט 2Hz.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>15</mn></mrow></msup><mo>=</mo><mn>32768</mn><mspace width=\"0.25em\"/><mtext>Hz</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "32768 = 2^15 הוא השיקול המרכזי ; שעון גביש זול ויציב.",
+                  "שרשרת 15 מונים = דוגמה נפוצה למערכת סדרתית."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "32.768 kHz",
+                    "<bdi dir=\"ltr\">2^15 — חלוקה מדויקת ל-1Hz</bdi>"
+                  ],
+                  [
+                    "מונים",
+                    "<bdi dir=\"ltr\">15 בינאריים</bdi>"
+                  ],
+                  [
+                    "ביטים",
+                    "<bdi dir=\"ltr\">15 FF (1 ביט למונה)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q16",
+          "label": "שאלה 16 (בינוני)",
+          "title": "שאלה 16 — רמזור צומת — מערכת סדרתית (FSM)",
+          "badge": "בינוני",
+          "statement": "רמזור מפעיל: (R,Y,G) = (1,0,0) ל-30s, (1,1,0) ל-3s, (0,0,1) ל-25s, (0,1,0) ל-3s. א. בנה 4 מצבים (FSM). ב. כמה ביטים נדרש לאחסון המצב? ג. מהו המחזור הכולל?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — FSM"
+            },
+            {
+              "p": "S0=(1,0,0) 30s → S1=(1,1,0) 3s → S2=(0,0,1) 25s → S3=(0,1,0) 3s → S0 (מחזור)."
+            },
+            {
+              "subheading": "סעיף ב׳ — ביטים"
+            },
+            {
+              "p": "4 מצבים ⇒ log₂(4) = 2 ביטים (2 Flip-Flops)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>n</mi><mo>=</mo><msub><mrow><mi>log</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mtext>ביטים</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מחזור"
+            },
+            {
+              "p": "T = 30 + 3 + 25 + 3 = 61s."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "4 מצבים = 2 FF ; מחזור 61s.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mspace width=\"0.25em\"/><mn>30</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>25</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>61</mn><mspace width=\"0.25em\"/><mtext>s</mtext><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "רמזור = FSM טיפוסי: הפלט הוא פונקציה של המצב.",
+                  "בדוק שאין state עודף — 2 ביטים = 4 מצבים בדיוק."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "מצבים",
+                    "<bdi dir=\"ltr\">4 (S0..S3)</bdi>"
+                  ],
+                  [
+                    "ביטים",
+                    "<bdi dir=\"ltr\">2 (2 FF)</bdi>"
+                  ],
+                  [
+                    "מחזור",
+                    "<bdi dir=\"ltr\">61 s</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q17",
+          "label": "שאלה 17 (מתקדם)",
+          "title": "שאלה 17 — ADC — ניתוח טווח, רעש ו-bit-depth לאודיו",
+          "badge": "מתקדם",
+          "statement": "אות סינוס 2Vpp נדגם ב-ADC של 12 ביט, טווח ±2.5V, קלט 10kHz. א. חשב LSB ו-SQNR תיאורטי. ב. חשב SQNR ב-dB ואם תגדיל ל-14bit. ג. האם 12 ביט מספיקים לאודיו Hi-Fi (96dB)?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — LSB ו-SQNR"
+            },
+            {
+              "p": "טווח 5V (מ-−2.5V ל-+2.5V). LSB = 5/2^12 = 1.221 mV. SQNR = 6.02·n + 1.76 = 6.02·12 + 1.76 = 74.0 dB."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>LSB</mi><mo>=</mo><mfrac><mrow><mrow><mn>5</mn><mi>V</mi></mrow></mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mn>12</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>1.221</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>,</mo><mspace width=\"0.25em\"/><mtext>SQNR</mtext><mo>=</mo><mn>6.02</mn><mo>·</mo><mn>12</mn><mo>+</mo><mn>1.76</mn><mo>=</mo><mn>74</mn><mspace width=\"0.25em\"/><mtext>dB</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — 14 ביט"
+            },
+            {
+              "p": "SQNR = 6.02·14 + 1.76 = 86.0 dB — שיפור של 12 dB (2 ביט ⇒ +12 dB)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mtext>SQNR</mtext></mrow><mrow><mn>14</mn></mrow></msub><mo>=</mo><mn>6.02</mn><mo>·</mo><mn>14</mn><mo>+</mo><mn>1.76</mn><mo>=</mo><mn>86</mn><mspace width=\"0.25em\"/><mtext>dB</mtext><mo>,</mo><mspace width=\"0.25em\"/><mo>Δ</mo><mo>=</mo><mn>12</mn><mspace width=\"0.25em\"/><mtext>dB</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — אודיו"
+            },
+            {
+              "p": "נדרש SQNR ≥ 96dB ⇒ n ≥ (96−1.76)/6.02 ≈ 15.7 ⇒ 16 ביט (CD) או 24 ביט (אולפן). לכן 12 ביט לא מספיקים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "12bit ⇒ 74dB < 96dB ; 16bit ⇒ 98.1dB ≥ 96dB ✓.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>6.02</mn><mo>·</mo><mn>16</mn><mo>+</mo><mn>1.76</mn><mo>=</mo><mn>98.1</mn><mo>≥</mo><mn>96</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "נוסחה: SQNR = 6.02n + 1.76 dB (לאות סינוס).",
+                  "כל תוספת ביט = +6 dB (פי 2 ברזולוציה)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "LSB",
+                    "<bdi dir=\"ltr\">1.221 mV</bdi>"
+                  ],
+                  [
+                    "SQNR 12b",
+                    "<bdi dir=\"ltr\">74.0 dB</bdi>"
+                  ],
+                  [
+                    "SQNR 14b",
+                    "<bdi dir=\"ltr\">86.0 dB (Δ = 12 dB)</bdi>"
+                  ],
+                  [
+                    "אודיו",
+                    "<bdi dir=\"ltr\">16bit CD / 24bit Studio</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q18",
+          "label": "שאלה 18 (מתקדם)",
+          "title": "שאלה 18 — DSP — פילטר FIR ודרישת ביצועים",
+          "badge": "מתקדם",
+          "statement": "מערכת DSP דורשת פילטר FIR בסדר 64, קלט 16 ביט ב-48kHz. א. כמה מכפלות (MAC) ב-1ms? ב. המעבד מבצע 100M MAC/s — האם עומד בדרישה?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — מכפלות"
+            },
+            {
+              "p": "FIR בסדר 64 = 64 מכפלות/דגימה. ב-1ms יש 48 דגימות ⇒ 48×64 = 3072 MAC/ms."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>N</mi></mrow><mrow><mtext>MAC</mtext></mrow></msub><mo>=</mo><msub><mrow><mi>f</mi></mrow><mrow><mi>s</mi></mrow></msub><mo>·</mo><mi>T</mi><mo>·</mo><mn>64</mn><mo>=</mo><mn>48</mn><mo>×</mo><mn>64</mn><mo>=</mo><mn>3072</mn><mspace width=\"0.25em\"/><mtext>MAC/ms</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — ביצועים"
+            },
+            {
+              "p": "דרישה = 3072/1ms = 3.072M MAC/s. המעבד (100M MAC/s) מהיר פי ~32 ⇒ מספיק עם שוליים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mfrac><mrow><mrow><mn>3072</mn></mrow></mrow><mrow><mrow><mn>1</mn><mtext>ms</mtext></mrow></mrow></mfrac><mo>=</mo><mn>3.072</mn><mspace width=\"0.25em\"/><mtext>M MAC/s</mtext><mo>&lt;</mo><mn>100</mn><mspace width=\"0.25em\"/><mtext>M MAC/s</mtext><mo>⇒</mo><mtext>מתאים</mtext></mrow></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "100/3.072 = 32.6 — שוליים נוחים גם תמורת.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mfrac><mrow><mrow><mn>100</mn></mrow></mrow><mrow><mrow><mn>3.072</mn></mrow></mrow></mfrac><mo>≈</mo><mn>32.6</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "FIR: Y[n] = Σ h[k]·X[n−k], k=0..N−1.",
+                  "קצב MAC = f_s × N (N = מספר הטפ'ס)."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "MAC/ms",
+                    "<bdi dir=\"ltr\">3072</bdi>"
+                  ],
+                  [
+                    "M MAC/s",
+                    "<bdi dir=\"ltr\">3.072</bdi>"
+                  ],
+                  [
+                    "מתאים?",
+                    "<bdi dir=\"ltr\">כן — פי ~32 מהדרישה</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q19",
+          "label": "שאלה 19 (מתקדם)",
+          "title": "שאלה 19 — תכנון מערכת איסוף נתונים: מיקרופון + טמפרטורה",
+          "badge": "מתקדם",
+          "statement": "נדרשת מערכת Data Logger ממיקרופון: 16bit, 8kHz, 10 שניות, + טמפרטורה 0–100°C (±0.5°C), אחסון ל-SD, תצוגה LCD. א. חשב דרישת זיכרון. ב. בחר ADC לטמפרטורה. ג. רשום ארכיטקטורה.",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — זיכרון"
+            },
+            {
+              "p": "מיקרופון: 8000 × 10 × 2(byte) = 160 kB. טמפרטורה: 1Hz × 10s × 2byte = 20 byte. סה״כ ≈ 160 kB."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mi>M</mi><mo>=</mo><mn>8000</mn><mo>×</mo><mn>10</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>160000</mn><mspace width=\"0.25em\"/><mtext>bytes</mtext><mo>≈</mo><mn>156</mn><mspace width=\"0.25em\"/><mtext>KiB</mtext></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — ADC לטמפרטורה"
+            },
+            {
+              "p": "טווח 100°C ; דרישה ±0.5°C ⇒ LSB ≤ 1°C ⇒ 100/2^n ≤ 1 ⇒ 2^n ≥ 100 ⇒ n = 8 ביט (LSB = 0.39°C)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msup><mrow><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msup><mo>≥</mo><mn>100</mn><mo>⇒</mo><mi>n</mi><mo>=</mo><mn>8</mn><mo>,</mo><mspace width=\"0.25em\"/><mtext>LSB</mtext><mo>=</mo><mn>0.39</mn><mspace width=\"0.25em\"/><mo>°</mo><mi>C</mi></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — ארכיטקטורה"
+            },
+            {
+              "p": "(1) קלט: MIC → PGA → ADC16@8kHz ; חיישן LM35 → ADC8. (2) עיבוד: MCU קורא ADC ב-DMA, דוגם טמפ׳ כל 1s. (3) אחסון: SD SPI. (4) פלט: LCD + USB. (5) תזמון: RTC 32.768kHz."
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 560 120\" style=\"width:100%;max-width:560px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Segoe UI,Arial,sans-serif\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"552\" height=\"112\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><rect x=\"12\" y=\"35\" width=\"90\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">MIC+PGA</text><text x=\"57.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">אנלוגי</text><line x1=\"104\" y1=\"62\" x2=\"125\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"128\" y=\"35\" width=\"80\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"168.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">ADC16</text><text x=\"168.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">8kHz</text><line x1=\"210\" y1=\"62\" x2=\"230\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"233\" y=\"35\" width=\"90\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"278.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">MCU/DMA</text><text x=\"278.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">עיבוד</text><line x1=\"325\" y1=\"62\" x2=\"345\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"348\" y=\"35\" width=\"70\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"383.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">SD Card</text><text x=\"383.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">אחסון</text><line x1=\"420\" y1=\"62\" x2=\"440\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.8\" marker-end=\"url(#aK)\"/><rect x=\"443\" y=\"35\" width=\"70\" height=\"55\" rx=\"6\" fill=\"#f4f7ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"478.0\" y=\"58.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">LCD</text><text x=\"478.0\" y=\"73.5\" text-anchor=\"middle\" font-size=\"9\" fill=\"#4a5160\" direction=\"rtl\" unicode-bidi=\"plaintext\">תצוגה</text><text x=\"280\" y=\"105\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1f1630\" direction=\"rtl\" unicode-bidi=\"plaintext\">ארכיטקטורת Data Logger</text></svg>",
+              "caption": "איור 1 — ארכיטקטורת מערכת איסוף."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "156 KiB ≪ קיבולת SD (GB) ✓ ; 8bit מספיק ל-±0.5°C (LSB 0.39°C).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mn>0.39</mn><mo>&lt;</mo><mn>0.5</mn><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "לפני תכנון ADC: חשב LSB מהדרישה ובדוק את שגיאת הדרישה.",
+                  "DMA חוסך CPU ; RTC שומר על זמן."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "זיכרון",
+                    "<bdi dir=\"ltr\">160 kB ≈ 156 KiB</bdi>"
+                  ],
+                  [
+                    "ADC טמפ׳",
+                    "<bdi dir=\"ltr\">8 ביט (LSB = 0.39°C)</bdi>"
+                  ],
+                  [
+                    "ארכיטקטורה",
+                    "<bdi dir=\"ltr\">MIC→ADC→MCU→SD/LCD</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit01-q20",
+          "label": "שאלה 20 (מתקדם)",
+          "title": "שאלה 20 — אות מעורב: ניתוח ספקטרום ו-BER בערוץ רועש",
+          "badge": "מתקדם",
+          "statement": "אות דיגיטלי 5V (NM = 1.5V) נשלח בערוץ שבו רעש גאוסי σ = 0.5V. א. חשב את יחס NM/σ. ב. ההסתברות לביט שגוי BER ≈ Q(NM/σ) — חשב את הערך. ג. כיצד ניתן להקטין BER בלי להקטין רעש?",
+          "blocks": [
+            {
+              "subheading": "סעיף א׳ — יחס שוליים ל-σ"
+            },
+            {
+              "p": "NM/σ = 1.5V / 0.5V = 3 ⇒ רעש נדיר (3σ) יגרום לשגיאה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mfrac><mrow><mrow><mtext>NM</mtext></mrow></mrow><mrow><mrow><mi>σ</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>1.5</mn><mi>V</mi></mrow></mrow><mrow><mrow><mn>0.5</mn><mi>V</mi></mrow></mrow></mfrac><mo>=</mo><mn>3</mn></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — BER"
+            },
+            {
+              "p": "BER ≈ Q(NM/σ) = Q(3) ≈ 1.35×10⁻³ — ל-1Mbit אחד ~1350 שגיאות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mtext>BER</mtext><mo>≈</mo><mi>Q</mi><mo>(</mo><mn>3</mn><mo>)</mo><mo>≈</mo><mn>1.35</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>-3</mn></mrow></msup></mrow></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — הקטנת BER"
+            },
+            {
+              "p": "(1) הגדלת NM (שוליים גדולים יותר / רמות מתח מוגדרות). (2) קידוד תיקון שגיאות (ECC/FEC) — מקטין BER אפקטיבי. (3) קידוד חוזר (Repetition coding) — משפר יחס אות לרעש. (4) הורדת רוחב פס הערוץ או הגברת עוצמת השידור."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Q(3) ≈ 1.35e-3 ; Q(5) ≈ 2.9e-7 — העלאת NM/σ ב-2 מורידה BER פי ~10^4.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><mtext>Q</mtext><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>1.35</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>-3</mn></mrow></msup><mspace width=\"0.3em\"/><mo>✓</mo></mrow></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Q(x) = (1/√2π)∫_x^∞ e^(−t²/2)dt — התפלגות גאוסית סטנדרטית.",
+                  "קשר: NM/σ = 3 ≈ 9.5 dB SNR."
+                ]
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "NM/σ",
+                    "<bdi dir=\"ltr\">3</bdi>"
+                  ],
+                  [
+                    "BER",
+                    "<bdi dir=\"ltr\">≈ 1.35×10⁻³</bdi>"
+                  ],
+                  [
+                    "שיפור",
+                    "<bdi dir=\"ltr\">NM↑, FEC/ECC, הגברת SNR</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

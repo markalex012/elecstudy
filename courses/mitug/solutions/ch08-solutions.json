@@ -1,0 +1,664 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "sol-mit-08",
+      "badge": "פרק 8 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 8 — מעגלים עוקבים: Latches, פליפ-פלופים וטבלאות עירור: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 8 במיתוג ומערכות ספרתיות (11.9007): Latch SR/D, FF SR/D/T/JK, טבלאות עירור, Preset/Clear, המרות ותרשימי זמנים — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch08-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch8"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit08-q01",
+          "label": "שאלה 1",
+          "title": "שאלה 1 — מהו מעגל עוקב (Sequential)?",
+          "badge": "קל",
+          "statement": "הסבירו במשפט את ההבדל בין מעגל צירופי למעגל עוקב.",
+          "blocks": [
+            {
+              "subheading": "הגדרה"
+            },
+            {
+              "p": "במעגל צירופי המוצא תלוי רק בקלט הנוכחי; במעגל עוקב המוצא תלוי גם בהיסטוריה (מצב נשמר)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y(t) = f(X(t), Q(t))</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "הבדל",
+                    "תלות בזיכרון / מצב קודם"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q02",
+          "label": "שאלה 2",
+          "title": "שאלה 2 — Latch SR (NOR)",
+          "badge": "קל",
+          "statement": "כתבו את טבלת האמת של Latch SR הבנוי מ-2 שערי NOR (כניסות S,R פעילות-גבוה).",
+          "blocks": [
+            {
+              "subheading": "SR NOR"
+            },
+            {
+              "p": "S=1,R=0 → Q=1 (Set); S=0,R=1 → Q=0 (Reset); S=0,R=0 → זכירה; S=1,R=1 → אסור (Q=Q̄=0)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = S + R̄Q</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "מצבים",
+                    "Set / Reset / Hold / אסור"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q03",
+          "label": "שאלה 3",
+          "title": "שאלה 3 — Latch D",
+          "badge": "קל",
+          "statement": "מה תפקיד Latch D ומה המשוואה שלו?",
+          "blocks": [
+            {
+              "subheading": "D Latch"
+            },
+            {
+              "p": "מונע מצב אסור: D=S, R=S̄. כאשר EN=1 → Q+=D; כאשר EN=0 → Q+=Q."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = EN·D + EN̄·Q</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Q+",
+                    "EN·D + EN̄·Q"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q04",
+          "label": "שאלה 4",
+          "title": "שאלה 4 — Flip-Flop D",
+          "badge": "קל",
+          "statement": "במה שונה Flip-Flop D מ-Latch D?",
+          "blocks": [
+            {
+              "subheading": "D-FF"
+            },
+            {
+              "p": "FF מעדכן מצב רק ברגע הקצה (Edge) של השעון — לא כל זמן שה-Enable גבוה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = D @ rising CLK</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "הבדל",
+                    "מופעל בקצה שעון (Edge-triggered)"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q05",
+          "label": "שאלה 5",
+          "title": "שאלה 5 — Flip-Flop T",
+          "badge": "קל",
+          "statement": "כתבו את משוואת ה-Flip-Flop T והסבירו.",
+          "blocks": [
+            {
+              "subheading": "T-FF"
+            },
+            {
+              "p": "כש-T=0 שומר; כש-T=1 מהפך (Toggle)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = T⊕Q</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Q+",
+                    "T ⊕ Q"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q06",
+          "label": "שאלה 6",
+          "title": "שאלה 6 — Flip-Flop JK",
+          "badge": "קל",
+          "statement": "מה היתרון של JK על SR?",
+          "blocks": [
+            {
+              "subheading": "JK-FF"
+            },
+            {
+              "p": "כש-J=K=1 המצב מתהפך (Toggle) במקום מצב אסור."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = JQ̄ + K̄Q</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יתרון",
+                    "אין מצב אסור; J=K=1 → Toggle"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q07",
+          "label": "שאלה 7",
+          "title": "שאלה 7 — JK ממצבים אסורים",
+          "badge": "קל",
+          "statement": "מדוע JK נחשב כללי יותר מ-SR?",
+          "blocks": [
+            {
+              "subheading": "JK"
+            },
+            {
+              "p": "SR הוא מקרה פרטי של JK (ללא Toggle); JK מאפשר גם Set, Reset, Hold ו-Toggle."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>SR ⊂ JK</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יחס",
+                    "SR מקרה פרטי של JK"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q08",
+          "label": "שאלה 8",
+          "title": "שאלה 8 — טבלת עירור D",
+          "badge": "קל",
+          "statement": "מהי טבלת העירור (Excitation Table) של D-FF?",
+          "blocks": [
+            {
+              "subheading": "Excitation D"
+            },
+            {
+              "p": "עבור Q→0: D=0; עבור Q→1: D=1. כלומר D = Q+."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D = Q+</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "D",
+                    "שווה למצב הבא Q+"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q09",
+          "label": "שאלה 9",
+          "title": "שאלה 9 — טבלת עירור T",
+          "badge": "בינוני",
+          "statement": "מהי טבלת העירור של T-FF?",
+          "blocks": [
+            {
+              "subheading": "Excitation T"
+            },
+            {
+              "p": "ללא שינוי → T=0; הפיכה → T=1. כלומר T = Q⊕Q+."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T = Q⊕Q+</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "T",
+                    "0 אם נשמר, 1 אם מתהפך"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q10",
+          "label": "שאלה 10",
+          "title": "שאלה 10 — טבלת עירור JK",
+          "badge": "בינוני",
+          "statement": "מהי טבלת העירור של JK-FF?",
+          "blocks": [
+            {
+              "subheading": "Excitation JK"
+            },
+            {
+              "p": "0→0: J=0,K=X; 0→1: J=1,K=X; 1→0: J=X,K=1; 1→1: J=X,K=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J = Q+, K = Q̄+ (כאשר X=don't care)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "X",
+                    "מצב \"לא אכפת\""
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q11",
+          "label": "שאלה 11",
+          "title": "שאלה 11 — SR-Latch NAND",
+          "badge": "בינוני",
+          "statement": "כיצד בנוי Latch SR משערי NAND (S̄,R̄ פעילים-נמוך)?",
+          "blocks": [
+            {
+              "subheading": "SR NAND"
+            },
+            {
+              "p": "כניסות אקטיביות נמוך: S̄=0 → Set; R̄=0 → Reset; שניהם 1 → Hold; אסור: שניהם 0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = S̄ + R·Q (S=1,R=0→Set)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "פעילות",
+                    "כניסות אקטיביות-נמוך"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q12",
+          "label": "שאלה 12",
+          "title": "שאלה 12 — Flip-Flop D עם Enable (DFFE)",
+          "badge": "בינוני",
+          "statement": "כיצד בונים D-FF עם Enable (DFFE) בעזרת MUX 2:1?",
+          "blocks": [
+            {
+              "subheading": "DFFE"
+            },
+            {
+              "p": "D_in של FF = EN?D:Q. ה-MUX בוחר בין D ל-Q לפי EN."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D_FF = EN·D + EN̄·Q</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "מימוש",
+                    "MUX 2:1 לפני D-FF"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q13",
+          "label": "שאלה 13",
+          "title": "שאלה 13 — Preset/Clear אסינכרוני",
+          "badge": "בינוני",
+          "statement": "מה תפקיד כניסות Preset ו-Clear אסינכרוניות?",
+          "blocks": [
+            {
+              "subheading": "Async"
+            },
+            {
+              "p": "קובעות את Q ל-1 (Preset) או ל-0 (Clear) מיד, ללא תלות בשעון; פעילות-נמוך לרוב."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>PRE=0 → Q=1, CLR=0 → Q=0</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תפקיד",
+                    "קביעה מיידית של Q"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q14",
+          "label": "שאלה 14",
+          "title": "שאלה 14 — Preset/Clear סינכרוני",
+          "badge": "בינוני",
+          "statement": "מה ההבדל בין Preset/Clear סינכרוני לאסינכרוני?",
+          "blocks": [
+            {
+              "subheading": "Sync"
+            },
+            {
+              "p": "סינכרוני פועל רק בקצה השעון; אסינכרוני פועל מיד."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Sync: only at CLK edge</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "הבדל",
+                    "תלות בשעון"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q15",
+          "label": "שאלה 15",
+          "title": "שאלה 15 — JK → D",
+          "badge": "בינוני",
+          "statement": "כיצד ממירים JK-FF ל-D-FF?",
+          "blocks": [
+            {
+              "subheading": "Conversion"
+            },
+            {
+              "p": "J=D, K=D̄. ואז J=K → Q+=Q, אחרת Q+=D."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J=D, K=D̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "חיווט",
+                    "J=D, K=D̄"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q16",
+          "label": "שאלה 16",
+          "title": "שאלה 16 — תרשים זמנים",
+          "badge": "בינוני",
+          "statement": "FF D מקבל CLK עם קצה עולה, D=1 לפני הקצה ואחריו D=0. מה Q?",
+          "blocks": [
+            {
+              "subheading": "Timing"
+            },
+            {
+              "p": "הדגימה מתרחשת ברגע הקצה: Q=1 (למרות ש-D ירד אחרי)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q = D(CLK↑) = 1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Q",
+                    "1"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q17",
+          "label": "שאלה 17",
+          "title": "שאלה 17 — זמן מינימלי לשעון",
+          "badge": "מתקדם",
+          "statement": "מדוע נדרש זמן mínimal pulse width לשעון ב-FF?",
+          "blocks": [
+            {
+              "subheading": "Pulse width"
+            },
+            {
+              "p": "ה-FF זקוק למשך מינימלי כדי להעביר את המצב הפנימי; אחרת עלול להיות metastable."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_W ≥ t_pw(min)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "סיבה",
+                    "מגבלת rוחב דופק מינימלי"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q18",
+          "label": "שאלה 18",
+          "title": "שאלה 18 — JK Toggle Mode",
+          "badge": "מתקדם",
+          "statement": "כיצד מחברים JK-FF למצב Toggle?",
+          "blocks": [
+            {
+              "subheading": "Toggle"
+            },
+            {
+              "p": "J=1, K=1 תמיד; או J=K=T."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J=K=1 → Q+=Q̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "חיווט",
+                    "J=K=1"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q19",
+          "label": "שאלה 19",
+          "title": "שאלה 19 — SR → D",
+          "badge": "מתקדם",
+          "statement": "כיצד ממירים SR-FF ל-D-FF?",
+          "blocks": [
+            {
+              "subheading": "Conversion"
+            },
+            {
+              "p": "S=D, R=D̄ (מונע S=R=1)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S=D, R=D̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "חיווט",
+                    "S=D, R=D̄"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit08-q20",
+          "label": "שאלה 20",
+          "title": "שאלה 20 — Latch SR אסור",
+          "badge": "מתקדם",
+          "statement": "מה קורה ל-Latch SR מ-NOR כאשר S=R=1 ואז עוברים ל-S=R=0?",
+          "blocks": [
+            {
+              "subheading": "Race"
+            },
+            {
+              "p": "שני המוצאים 0; במעבר ל-0-0 עלול להיווצר מצב לא-מוגדר/תחרות בין השערים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S=R=1 → forbidden; S=R=0 → race</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "מצב לא-מוגדר (race)"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

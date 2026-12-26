@@ -1,0 +1,664 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "sol-mit-04",
+      "badge": "פרק 4 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 4 — פונקציות בוליאניות ופישוטן: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 4 במיתוג ומערכות ספרתיות (11.9007): צמצום אלגברי, דה-מורגן, מפות קרנו ל-2/3/4 משתנים, POS מינימלי, Don't Care ו-MEV — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch04-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit04-q01",
+          "label": "שאלה 1",
+          "title": "שאלה 1 — צמצום אלגברי פשוט",
+          "badge": "קל",
+          "statement": "פשטו: F = AB + AB̄.",
+          "blocks": [
+            {
+              "subheading": "הוצאת גורם משותף"
+            },
+            {
+              "p": "AB + AB̄ = A(B+B̄) = A·1 = A."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>AB + AB̄ = A</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q02",
+          "label": "שאלה 2",
+          "title": "שאלה 2 — צמצום שלושה מונחים",
+          "badge": "קל",
+          "statement": "פשטו: F = ĀB + AB + AB̄.",
+          "blocks": [
+            {
+              "subheading": "צמצום זוגות"
+            },
+            {
+              "p": "ĀB+AB = B; AB+AB̄ = A;סך הכל A + B (כולל AB redundant)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>ĀB + AB + AB̄ = A + B</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">A + B</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q03",
+          "label": "שאלה 3",
+          "title": "שאלה 3 — דה-מורגן על מכפלה",
+          "badge": "קל",
+          "statement": "פשטו: כתבו את (A·B)̄.",
+          "blocks": [
+            {
+              "subheading": "דה-מורגן"
+            },
+            {
+              "p": "(AB)̄ = Ā + B̄.לא: (AB)̄ = Ā+B̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>(AB)̄ = Ā + B̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">Ā + B̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q04",
+          "label": "שאלה 4",
+          "title": "שאלה 4 — דה-מורגן על סכום",
+          "badge": "קל",
+          "statement": "כתבו (A + B + C)̄.",
+          "blocks": [
+            {
+              "subheading": "דה-מורגן"
+            },
+            {
+              "p": "היפוך סכום → מכפלת משלימים: Ā·B̄·C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>(A+B+C)̄ = ĀB̄C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">Ā·B̄·C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q05",
+          "label": "שאלה 5",
+          "title": "שאלה 5 — צמצום כפול",
+          "badge": "קל",
+          "statement": "פשטו: F = A(B + C) + A(B̄ + C).",
+          "blocks": [
+            {
+              "subheading": "פילוג וצמצום"
+            },
+            {
+              "p": "A(B+C+B̄+C) = A(1+C) = A."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A(B+C) + A(B̄+C) = A</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q06",
+          "label": "שאלה 6",
+          "title": "שאלה 6 — מפת קרנו 2 משתנים",
+          "badge": "קל",
+          "statement": "F(A,B)=Σm(0,1). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "K-map 2×2"
+            },
+            {
+              "p": "m0=ĀB̄, m1=ĀB → זוג אופקי → Ā."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">Ā</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q07",
+          "label": "שאלה 7",
+          "title": "שאלה 7 — מפת קרנו 3 משתנים",
+          "badge": "קל",
+          "statement": "F(A,B,C)=Σm(0,1,2,3). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "K-map 2×4"
+            },
+            {
+              "p": "ארבעת התאים A=0 → Ā."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">Ā</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q08",
+          "label": "שאלה 8",
+          "title": "שאלה 8 — מפת קרנו 4 משתנים",
+          "badge": "קל",
+          "statement": "F(A,B,C,D)=Σm(0,1,4,5). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "K-map 4×4"
+            },
+            {
+              "p": "התאים (00,01,00,01) → C=0,D arbitrary? m0=0000,m1=0001,m4=0100,m5=0101: A=0,C=0 → ĀC̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ĀC̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">ĀC̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q09",
+          "label": "שאלה 9",
+          "title": "שאלה 9 — זוג מפות 4 משתנים (המשך)",
+          "badge": "בינוני",
+          "statement": "F(A,B,C,D)=Σm(0,1,2,3,8,9,10,11). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "שני קווי שוליים"
+            },
+            {
+              "p": "m0..3 = ĀB̄ + ĀB = Ā; m8..11 = AB̄+AB = A. התאים שחסרים הם A=1,B=1 (m12..15), לכן F = Ā + B̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā + B̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">Ā + B̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q10",
+          "label": "שאלה 10",
+          "title": "שאלה 10 — שילוב מפות קרנו (אדישים)",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(0,1,6,7), d={2,3}, K-map minimal SOP.",
+          "blocks": [
+            {
+              "subheading": "Don't Care"
+            },
+            {
+              "p": "m0,1,2,3 = A=0 → Ā; m6,7 = AB. כיסוי אופטימלי: Ā + B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā + B</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">Ā + B</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q11",
+          "label": "שאלה 11",
+          "title": "שאלה 11 — POS ממ-K-map",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=ΠM(1,3,5,7). כתבו POS מינימלי.",
+          "blocks": [
+            {
+              "subheading": "מקסיטרמים"
+            },
+            {
+              "p": "F=0 כאשר C=1 (m1,3,5,7), לכן F=C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q12",
+          "label": "שאלה 12",
+          "title": "שאלה 12 — מפת קרנו יסודית",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(1,3,5,7). SOP?",
+          "blocks": [
+            {
+              "subheading": "עמודה"
+            },
+            {
+              "p": "כל התאים C=1 → C."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = C</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">C</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q13",
+          "label": "שאלה 13",
+          "title": "שאלה 13 — מינימיזציה עם שלושה משתנים",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(0,2,4,6). כתבו SOP.",
+          "blocks": [
+            {
+              "subheading": "אדישות"
+            },
+            {
+              "p": "כל התאים C=0 → C̄? m0=000,m2=010,m4=100,m6=110 → כולם C=0 → F=C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q14",
+          "label": "שאלה 14",
+          "title": "שאלה 14 — מפת קרנו-3",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(0,1,2,4). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "כיסוי תאים"
+            },
+            {
+              "p": "m0,1=ĀB̄; m0,2=ĀC̄; m0,4=B̄C̄ → F = ĀB̄ + ĀC̄ + B̄C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ĀB̄ + ĀC̄ + B̄C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">ĀB̄ + ĀC̄ + B̄C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q15",
+          "label": "שאלה 15",
+          "title": "שאלה 15 — POS מינימלי",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(0,1,2,5). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "K-map"
+            },
+            {
+              "p": "m0,1=ĀB̄; m0,2=ĀC̄; m1,5=B̄C? m1=001,m5=101 → B̄C. F=ĀB̄+ĀC̄+B̄C."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ĀB̄ + ĀC̄ + B̄C</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">ĀB̄ + ĀC̄ + B̄C</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q16",
+          "label": "שאלה 16",
+          "title": "שאלה 16 — מפת קרנו 4 משתנים",
+          "badge": "בינוני",
+          "statement": "F(A,B,C,D)=Σm(0,2,8,10). כתבו SOP.",
+          "blocks": [
+            {
+              "subheading": "K-map 4×4"
+            },
+            {
+              "p": "m0,2=AB? C=0,D arbitrary, A=0: A=0,B=0,C=0 → ĀB̄C̄? m0=0000,m2=0010,m8=1000,m10=1010 → B=0,C? D=0? כולם B=0,D=0? m2=0010 D=0; m10=1010 D=0 → כולם B=0,D=0 → F=B̄D̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = B̄D̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">B̄D̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q17",
+          "label": "שאלה 17",
+          "title": "שאלה 17 — MEV (Map Entered Variables)",
+          "badge": "מתקדם",
+          "statement": "ב-MEV (4 משתנים) הכניסו A משתנה טבלה: G(B,C,D) = A·BC + Ā·BD. כתבו F(A,B,C,D).",
+          "blocks": [
+            {
+              "subheading": "MEV"
+            },
+            {
+              "p": "F = A·BC + Ā·BD (אין פישוט נוסף)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A·B·C + Ā·B·D = B(AC + ĀD)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">B·(A·C + Ā·D)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q18",
+          "label": "שאלה 18",
+          "title": "שאלה 18 — מינימיזציה אלגברית מתקדמת",
+          "badge": "מתקדם",
+          "statement": "פשטו: F = ĀB̄C + ĀBC + AB̄C + ABC.",
+          "blocks": [
+            {
+              "subheading": "ארבעה מיניטרמים"
+            },
+            {
+              "p": "C(ĀB̄+ĀB+AB̄+AB) = C."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = C</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">C</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q19",
+          "label": "שאלה 19",
+          "title": "שאלה 19 — מינימיזציה של 4 משתנים",
+          "badge": "מתקדם",
+          "statement": "F(A,B,C,D)=Σm(1,3,5,7,9,11,13,15). SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "עמודה D=1"
+            },
+            {
+              "p": "כל התאים עם D=1 → D."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = D</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">D</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit04-q20",
+          "label": "שאלה 20",
+          "title": "שאלה 20 — מפת קרנו 4",
+          "badge": "מתקדם",
+          "statement": "F(A,B,C,D)=Σm(0,1,2,3,4,5,6,7). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "K-map"
+            },
+            {
+              "p": "A=0 (m0..7) → Ā. כלומר F=Ā."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">Ā</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

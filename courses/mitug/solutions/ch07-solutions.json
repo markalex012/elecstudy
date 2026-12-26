@@ -1,0 +1,668 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "sol-mit-07",
+      "badge": "פרק 7 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 7 — מערכות צירופיות לניתוב, קידוד ופענוח מידע: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 7 במיתוג ומערכות ספרתיות (11.9007): MUX/DMUX, הרחבה בעץ, מימוש פונקציות לוגיות, מפענחים (Decoder) ויישומי זיכרון — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch07-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit07-q01",
+          "label": "שאלה 1",
+          "title": "שאלה 1 — MUX 2:1",
+          "badge": "קל",
+          "statement": "הגדירו MUX 2:1 וכתבו את משוואת המוצא.",
+          "blocks": [
+            {
+              "subheading": "MUX 2:1"
+            },
+            {
+              "p": "בורר בין 2 כניסות בעזרת בקרה S אחת: Y = S̄·D0 + S·D1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y = S̄D0 + SD1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Y",
+                    "<bdi dir=\"ltr\">S̄·D0 + S·D1</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q02",
+          "label": "שאלה 2",
+          "title": "שאלה 2 — MUX 4:1",
+          "badge": "קל",
+          "statement": "מהו מספר כניסות הבקרה של MUX 4:1?",
+          "blocks": [
+            {
+              "subheading": "MUX 4:1"
+            },
+            {
+              "p": "2 כניסות בקרה (2²=4)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S: 2 bits → 4 inputs</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "בקרה",
+                    "<bdi dir=\"ltr\">2 סיביות</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q03",
+          "label": "שאלה 3",
+          "title": "שאלה 3 — MUX 8:1",
+          "badge": "קל",
+          "statement": "כמה כניסות בקרה ב-MUX 8:1?",
+          "blocks": [
+            {
+              "subheading": "MUX 8:1"
+            },
+            {
+              "p": "3 סיביות (2³=8)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>n=3</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "בקרה",
+                    "<bdi dir=\"ltr\">3 סיביות</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q04",
+          "label": "שאלה 4",
+          "title": "שאלה 4 — DMUX 1:2",
+          "badge": "קל",
+          "statement": "הגדירו DMUX 1:2 וכתבו משוואות.",
+          "blocks": [
+            {
+              "subheading": "DMUX"
+            },
+            {
+              "p": "Y0 = D·S̄, Y1 = D·S."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y0 = D·S̄, Y1 = D·S</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Y0/Y1",
+                    "<bdi dir=\"ltr\">D·S̄ / D·S</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q05",
+          "label": "שאלה 5",
+          "title": "שאלה 5 — DMUX 1:4",
+          "badge": "קל",
+          "statement": "כמה יציאות ומספר ביטי בקרה ב-DMUX 1:4?",
+          "blocks": [
+            {
+              "subheading": "DMUX 1:4"
+            },
+            {
+              "p": "4 יציאות, 2 ביטי בקרה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>4 outputs, 2 select bits</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יציאות",
+                    "<bdi dir=\"ltr\">4</bdi>"
+                  ],
+                  [
+                    "בקרה",
+                    "<bdi dir=\"ltr\">2 ביטים</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q06",
+          "label": "שאלה 6",
+          "title": "שאלה 6 — MUX כפונקציה לוגית (SOP)",
+          "badge": "קל",
+          "statement": "כיצד ממשים F(A,B) = Σm(1,2) ב-MUX 4:1?",
+          "blocks": [
+            {
+              "subheading": "MUX realization"
+            },
+            {
+              "p": "D0=0,D1=1,D2=1,D3=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=0101? D0=0,D1=1,D2=1,D3=0</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "D0..D3",
+                    "<bdi dir=\"ltr\">0,1,1,0</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q07",
+          "label": "שאלה 7",
+          "title": "שאלה 7 — Decoder 2:4",
+          "badge": "קל",
+          "statement": "הגדירו מפענח 2:4.",
+          "blocks": [
+            {
+              "subheading": "Decoder"
+            },
+            {
+              "p": "Y_i=1 רק עבור הקלט A1A0=i (2 ביטים → 4 יציאות)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y_i = m_i</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יציאות",
+                    "<bdi dir=\"ltr\">Y0..Y3 (one-hot)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q08",
+          "label": "שאלה 8",
+          "title": "שאלה 8 — Decoder + Enable = DMUX",
+          "badge": "קל",
+          "statement": "מדוע מפענח עם Enable שקול ל-DMUX?",
+          "blocks": [
+            {
+              "subheading": "Decoder=DMUX"
+            },
+            {
+              "p": "כאשר Enable=D, היציאה הפעילה מעבירה את D — בדיוק DMUX."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Decoder(E=D) ≡ DMUX</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שקילות",
+                    "<bdi dir=\"ltr\">Decoder+Enable = DMUX</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q09",
+          "label": "שאלה 9",
+          "title": "שאלה 9 — הרחבת MUX בעץ",
+          "badge": "בינוני",
+          "statement": "כיצד ממשים MUX 8:1 משני MUX 4:1?",
+          "blocks": [
+            {
+              "subheading": "tree"
+            },
+            {
+              "p": "שני MUX 4:1 עם בקרה S0,S1 ואז MUX 2:1 על S2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>8:1 = 2×(4:1) + (2:1)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "עץ",
+                    "<bdi dir=\"ltr\">2×MUX4:1 + MUX2:1</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q10",
+          "label": "שאלה 10",
+          "title": "שאלה 10 — DMUX דו-ממדי",
+          "badge": "בינוני",
+          "statement": "כיצד ממשים DMUX 1:8 בו-זמנית?",
+          "blocks": [
+            {
+              "subheading": "2D"
+            },
+            {
+              "p": "3 כניסות בקרה, 8 יציאות; גזירה משתי שכבות DMUX."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1:8 = 3-to-8 decoder with D</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יציאות",
+                    "<bdi dir=\"ltr\">8</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q11",
+          "label": "שאלה 11",
+          "title": "שאלה 11 — מימוש F ב-MUX 8:1",
+          "badge": "בינוני",
+          "statement": "F(A,B,C)=Σm(0,3,5,7) ב-MUX 8:1 — מה ערכי D?",
+          "blocks": [
+            {
+              "subheading": "MUX8"
+            },
+            {
+              "p": "D0=1,D3=1,D5=1,D7=1, השאר 0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=10010101? D indices 0,3,5,7 = 1</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "D=1",
+                    "<bdi dir=\"ltr\">0,3,5,7</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q12",
+          "label": "שאלה 12",
+          "title": "שאלה 12 — MUX כמתורגמן",
+          "badge": "בינוני",
+          "statement": "הסבירו את השימוש ב-MUX כממיר מקבילי-לטורי.",
+          "blocks": [
+            {
+              "subheading": "PISO"
+            },
+            {
+              "p": "הקלט המקבילי נרשם, ובקרה S בוחרת סדר-כתובת לטורי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>MUX → PISO serializer</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יישום",
+                    "<bdi dir=\"ltr\">Parallel→Serial</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q13",
+          "label": "שאלה 13",
+          "title": "שאלה 13 — Decoder 3:8",
+          "badge": "בינוני",
+          "statement": "כמה יציאות למפענח 3:8?",
+          "blocks": [
+            {
+              "subheading": "Decoder"
+            },
+            {
+              "p": "8 יציאות; כל קלט מפעיל יציאה אחת."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>2³=8</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "יציאות",
+                    "<bdi dir=\"ltr\">8</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q14",
+          "label": "שאלה 14",
+          "title": "שאלה 14 — מימוש F ב-Decoder",
+          "badge": "בינוני",
+          "statement": "כיצד ממשים F(A,B,C)=Σm(1,4,6) עם Decoder 3:8 ו-OR?",
+          "blocks": [
+            {
+              "subheading": "Decoder+SOP"
+            },
+            {
+              "p": "Y1+Y4+Y6 באמצעות OR אחד."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Y1+Y4+Y6</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "מימוש",
+                    "<bdi dir=\"ltr\">OR(Y1,Y4,Y6)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q15",
+          "label": "שאלה 15",
+          "title": "שאלה 15 — Active-Low",
+          "badge": "בינוני",
+          "statement": "מה משתנה במימוש Active-Low ב-Decoder?",
+          "blocks": [
+            {
+              "subheading": "NAND"
+            },
+            {
+              "p": "הפיכת OR ל-NAND על מיניטרמים (בגלל יציאות 0 פעילות)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>NAND over chosen Y_i</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שער",
+                    "<bdi dir=\"ltr\">NAND</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q16",
+          "label": "שאלה 16",
+          "title": "שאלה 16 — MUX 4:1 — עומס",
+          "badge": "בינוני",
+          "statement": "מהו הסיכון בעומס יציאות MUX כשמחברים MUX רבים?",
+          "blocks": [
+            {
+              "subheading": "loading"
+            },
+            {
+              "p": "עומס קיבולי/זרם גדל; נדרש buffers."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>fan-out → buffers</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "פתרון",
+                    "<bdi dir=\"ltr\">מאגרים (buffers)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q17",
+          "label": "שאלה 17",
+          "title": "שאלה 17 — מימוש F ב-MUX 4:1",
+          "badge": "מתקדם",
+          "statement": "F(A,B)=A⊕B — ערכי D0..D3 ב-MUX 4:1?",
+          "blocks": [
+            {
+              "subheading": "XOR MUX"
+            },
+            {
+              "p": "0,1,1,0 → D0=0,D1=1,D2=1,D3=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=0110</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "D",
+                    "<bdi dir=\"ltr\">0,1,1,0</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q18",
+          "label": "שאלה 18",
+          "title": "שאלה 18 — Decoder כמיפוי זיכרון",
+          "badge": "מתקדם",
+          "statement": "כיצד Decoder משמש למיפוי זיכרון?",
+          "blocks": [
+            {
+              "subheading": "memory"
+            },
+            {
+              "p": "כל כתובת מפעילה שורה (Word Line) אחת בזיכרון."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>address → one word line</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תפקיד",
+                    "<bdi dir=\"ltr\">בחירת מילה בכתובת</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q19",
+          "label": "שאלה 19",
+          "title": "שאלה 19 — MUX 2:1 עם Enable",
+          "badge": "מתקדם",
+          "statement": "מהי המשוואה ל-MUX 2:1 עם Enable E?",
+          "blocks": [
+            {
+              "subheading": "MUX+EN"
+            },
+            {
+              "p": "Y = E·(S̄D0 + SD1) (אם E=0 → Y=0)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y = E(S̄D0 + SD1)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Y",
+                    "<bdi dir=\"ltr\">E·(S̄D0 + SD1)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit07-q20",
+          "label": "שאלה 20",
+          "title": "שאלה 20 — DMUX 1:8 עם Enable",
+          "badge": "מתקדם",
+          "statement": "כיצד בנוי DMUX 1:8 מ-DMUX 1:2 ו-1:4?",
+          "blocks": [
+            {
+              "subheading": "tree DMUX"
+            },
+            {
+              "p": "השכבה הראשונה מפצלת ל-2 ענפים, כל ענף DMUX 1:4."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1:8 = 1:2 + 2×(1:4)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שכבות",
+                    "<bdi dir=\"ltr\">1:2 → 2×1:4</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

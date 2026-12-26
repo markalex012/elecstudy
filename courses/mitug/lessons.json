@@ -1,0 +1,1330 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "slug": "mitug",
+  "items": [
+    {
+      "id": "ch1",
+      "group": "chapters",
+      "shortTitle": "פרק 1: מבוא למערכות ספרתיות",
+      "title": "פרק 1 — מבוא למערכות ספרתיות (סמל 11.9007)",
+      "lead": "1.1 הגדרת מערכת ספרתית (Digital System), תכונות של מערכת ספרתית לעומת מערכת תקבילית (Analog System), אותות ספרתיים אופייניים והיתרונות של מערכת ספרתית.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 1 · 11.9007"
+        },
+        {
+          "label": "2 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch1",
+          "kind": "lesson"
+        },
+        {
+          "label": "מצגת — מבוא למיתוג ומערכות ספרתיות",
+          "url": "../../materials/mitug/presentations/ch01-intro.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "תרגול — מבוא למערכות ספרתיות",
+          "url": "../../materials/mitug/practice/ch01-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — מבוא למערכות ספרתיות",
+          "url": "lesson.html?pack=ch01-solutions&id=sol-mit-01",
+          "kind": "solution"
+        },
+        {
+          "label": "וידאו תיאוריה — פלייליסט 55 סרטונים במערכות ספרתיות",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ",
+          "kind": "video"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1.1–1.2 מערכת ספרתית לעומת תקבילית",
+          "paragraphs": [
+            "מערכת ספרתית (Digital System) מעבדת אותות בדידים (0/1) הנקראים סיביות (Bit), בעוד מערכת תקבילית (Analog) מעבדת אותות רציפים.",
+            "יתרונות: עמידות לרעשים (Noise Margin), דיוק מוחלט, אפשרות לשמירה ועיבוד לוגי, גמישות תכנותית ומחיר יורד; חסרונות: צריכת מדויקת של ממירים (ADC/DAC) לעולם הפיזיקלי."
+          ],
+          "formulas": [
+            {
+              "label": "מבוא — רמות לוגיות",
+              "eq": "0 = LOW (0V), 1 = HIGH (5V/3.3V)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>0 = LOW (0V), 1 = HIGH (5V/3.3V)</mtext></mrow></math>",
+              "note": "מתחים טיפוסיים במשפחת TTL/CMOS"
+            }
+          ]
+        },
+        {
+          "heading": "1.3 סוגי מערכות ספרתיות",
+          "paragraphs": [
+            "מערכת צירופית (Combinational): המוצא תלוי רק בקלט הנוכחי — שערים, מסכמים, מפענחים.",
+            "מערכת עוקבת (Sequential): המוצא תלוי בקלט ובמצב הפנימי — פליפ-פלופים, אוגרים ומונים."
+          ],
+          "formulas": [
+            {
+              "label": "סיווג",
+              "eq": "Combinational vs. Sequential",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Combinational vs. Sequential</mtext></mrow></math>",
+              "note": "זיהוי לפי קיומו של זיכרון/משוב"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch2",
+      "group": "chapters",
+      "shortTitle": "פרק 2: שיטות ספירה וקודים",
+      "title": "פרק 2 — שיטות ספירה וקודים (סמל 11.9007)",
+      "lead": "2.1 ייצוג מספרים בבסיסי ספירה שונים: עשרוני (10), בינארי (2), אוקטלי (8) והקסדצימלי (16). 2.2 מושגי MSD, LSD, Bit, MSB ו-LSB. 2.3 המרת מספרים (שלמים ושברים) מבסיס לא עשרוני לעשרוני ובחזרה. 2.4 המרה ישירה של מספרים שלמים ושברים בין הבסיסים 2, 8 ו-16. 2.5 פעולות חשבוניות פשוטות (חיבור, חיסור, כפל וחילוק) בבסיס הבינארי. 2.6 הצגת מספרים מכוונים (Signed): גודל וסימן (SM), משלים ל-1 (1C) ומשלים ל-2 (2C). 2.7 חיבור וחיסור של מספרים בשיטות משלים ל-1 ומשלים ל-2. 2.8 טווחי מספרים מסוג Signed ו-Unsigned ברוחבים 8, 16, 32 ו-64 סיביות. 2.9 קודים בינאריים: 8421, קוד Gray (ומעבר בינו לבינארי), קוד BCD ואזכור קוד ASCII.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 2 · 11.9007"
+        },
+        {
+          "label": "12 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch2",
+          "kind": "lesson"
+        },
+        {
+          "label": "מצגת — שיטות ספירה ובסיסים",
+          "url": "../../materials/mitug/presentations/ch02-bases.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — פעולות מתמטיות ו-BCD",
+          "url": "../../materials/mitug/presentations/ch02-bcd-math.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — שיטות קידוד (Gray, BCD, ASCII)",
+          "url": "../../materials/mitug/presentations/ch02-codes.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "תרגול — שיטות ספירה וקודים",
+          "url": "../../materials/mitug/practice/ch02-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — שיטות ספירה וקודים",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-mit-02",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "2.1–2.4 מערכות ספירה והמרות",
+          "paragraphs": [
+            "בבסיס r, המספר מיוצג כסכום ספרות כפול חזקות r: N = Σ d_i·r^i. הספרה הימנית ביותר היא LSD (Least Significant Digit) והשמאלית MSB/MSD.",
+            "המרה מ-base r לעשרוני: הכפלת כל ספרה במשקל r^i. מהעשרוני ל-base r: חלוקה חוזרת ב-r (שלמים — שאריות) והכפלה חוזרת ב-r (שברים).",
+            "המרה ישירה בין 2, 8, 16: כל 3 סיביות = ספרה אוקטלית, כל 4 סיביות = ספרה הקסדצימלית."
+          ],
+          "formulas": [
+            {
+              "label": "משקל",
+              "eq": "d_3·r³ + d_2·r² + d_1·r + d_0",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>d_3·r³ + d_2·r² + d_1·r + d_0</mtext></mrow></math>",
+              "note": "d_i == ספרה"
+            }
+          ]
+        },
+        {
+          "heading": "2.5–2.8 חשבון בינארי ומספרים מכוונים",
+          "paragraphs": [
+            "חיבור בינארי: 1+1=10 (carry). חיסור באמצעות משלים ל-2: A−B = A + (B̄ + 1).",
+            "ייצוגים מכוונים: Sign-Magnitude (SM), Ones' Complement (1C), Twos' Complement (2C). 2C מועדף בחומרה — פעולת חיסור זהה לחיבור.",
+            "טווח Unsigned ל-n סיביות: 0 עד 2^n−1; Signed 2C: −2^(n−1) עד 2^(n−1)−1."
+          ],
+          "formulas": [
+            {
+              "label": "משלים ל-2",
+              "eq": "A − B = A + (2^n − B) mod 2^n",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A − B = A + (2^n − B) mod 2^n</mtext></mrow></math>",
+              "note": "גלישה (Overflow) כאשר תוצאת החיבור חורגת מהטווח המכוון"
+            }
+          ]
+        },
+        {
+          "heading": "2.9 קודים בינאריים",
+          "paragraphs": [
+            "8421/BCD: כל ספרה עשרונית מיוצגת ב-4 סיביות. Gray: שני ערכים עוקבים שונים בסיבית אחת בלבד (ממיר B→G: g_i = b_i ⊕ b_{i+1}).",
+            "ASCII: קידוד תווים 7 סיביות (נפוץ 8 עם Parity)."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch3",
+      "group": "chapters",
+      "shortTitle": "פרק 3: יסודות האלגברה הבוליאנית",
+      "title": "פרק 3 — יסודות האלגברה הבוליאנית (סמל 11.9007)",
+      "lead": "3.1 מושגי יסוד והגדרת הפעולות OR, AND ו-NOT; מימוש באמצעות מתגים ושערים לוגיים. 3.2 ביטויים בוליאניים וסדר קדימויות לפעולות בוליאניות. 3.3 אוסף משפטי היסוד באלגברה בוליאנית. 3.4 עקרון הדואליות באלגברה בוליאנית. 3.5 הוכחת זהויות באמצעות משפטים ובאמצעות טבלת אמת. 3.6 Minterm, Maxterm, ביטויים קנוניים (SOP/POS), ייצוג מקוצר (Σ/Π) ומצבי ברירה (Don't Care). 3.7 מימוש פונקציה לוגית באופן קנוני מתוך טבלת אמת באמצעות שערי AND, OR ו-NOT. 3.8 מימוש פונקציה לוגית לבעיה מילולית עם וללא טבלת אמת.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 3 · 11.9007"
+        },
+        {
+          "label": "13 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3",
+          "kind": "lesson"
+        },
+        {
+          "label": "מצגת — פונקציות לוגיות בסיסיות",
+          "url": "../../materials/mitug/presentations/ch03-basic-functions.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — טבלאות אמת וייצוג קנוני",
+          "url": "../../materials/mitug/presentations/ch03-truth-tables.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "תרגול — יסודות האלגברה הבוליאנית",
+          "url": "../../materials/mitug/practice/ch03-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — יסודות האלגברה הבוליאנית",
+          "url": "lesson.html?pack=ch03-solutions&id=sol-mit-03",
+          "kind": "solution"
+        },
+        {
+          "label": "וידאו תיאוריה — 7 סרטונים בנושא לוגיקה ושערים לוגיים",
+          "url": "https://www.youtube.com/playlist?list=PLDePDSMx8-9MSFOAs_L8pcSPpVdHNjxT9",
+          "kind": "video"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "3.1–3.3 פעולות בוליאניות ומשפטי יסוד",
+          "paragraphs": [
+            "פעולות: OR (+), AND (·), NOT (⁻). קדימויות: NOT → AND → OR (סוגריים קודמים).",
+            "משפטי יסוד: קומוטטיבי, אסוציאטיבי, דיסטריבוטיבי, זהות, היפוך (A·Ā=0, A+Ā=1), זיהוי (A·1=A, A+0=A), דה-מורגן: (A·B)̄ = Ā+B̄, (A+B)̄ = Ā·B̄."
+          ],
+          "formulas": [
+            {
+              "label": "דה-מורגן",
+              "eq": "(A·B)̄ = Ā + B̄",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>(A·B)̄ = Ā + B̄</mtext></mrow></math>",
+              "note": "שער NAND ≡ OR עם כניסות הפוכות"
+            }
+          ]
+        },
+        {
+          "heading": "3.4–3.5 דואליות והוכחות",
+          "paragraphs": [
+            "עקרון הדואליות: החלפת AND↔OR ו-0↔1 נותנת את הביטוי הדואלי הנכון.",
+            "הוכחת זהויות: פישוט אלגברי או טבלת אמת (Truth Table)."
+          ]
+        },
+        {
+          "heading": "3.6–3.8 צורות קנוניות (SOP/POS) ומימוש",
+          "paragraphs": [
+            "Minterm (m_i): מכפלה שבה כל משתנה מופיע פעם אחת (רגיל=1, הפוך=0). Maxterm (M_i): סכום. SOP = Σm, POS = ΠM.",
+            "Don't Care (X): מצבים אדישים שלא מופיעים או שמתירים בחירה חופשית — מאפשרים פישוט."
+          ],
+          "formulas": [
+            {
+              "label": "SOP מינימלי",
+              "eq": "F = Σ m_i",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Σ m_i</mtext></mrow></math>",
+              "note": "מימוש: AND לכל minterm ואז OR ואז OR"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch4",
+      "group": "chapters",
+      "shortTitle": "פרק 4: פונקציות בוליאניות ופישוטן",
+      "title": "פרק 4 — פונקציות בוליאניות ופישוטן (סמל 11.9007)",
+      "lead": "4.1 צמצום אלגברי והבעייתיות שלו. 4.2 ההבדל בין צמצום (Reduction) למינימיזציה (Minimization). 4.3 מפות קרנו ל-2, 3 ו-4 משתנים לקבלת SOP מינימלי או POS מינימלי. 4.4 שימוש בפונקציה ההפוכה ובחירת קוטביות אופטימלית. 4.5 ניצול צירופים אדישים (Don't Care) במפת קרנו. 4.6 צמצום באמצעות מפת קרנו עם משתנים בתוך הטבלה (Map Entered Variables — MEV).",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 4 · 11.9007"
+        },
+        {
+          "label": "8 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch4",
+          "kind": "lesson"
+        },
+        {
+          "label": "מצגת — משפטים בוליאניים",
+          "url": "../../materials/mitug/presentations/ch04-theorems.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — צמצום בוליאני פשוט",
+          "url": "../../materials/mitug/presentations/ch04-simplification.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — צמצום עם חוקי דה-מורגן",
+          "url": "../../materials/mitug/presentations/ch04-demorgan.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "מצגת — מפות קרנו (2, 3, 4 משתנים ו-Don't Care)",
+          "url": "../../materials/mitug/presentations/ch04-karnaugh.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "תרגול — פונקציות בוליאניות ופישוטן",
+          "url": "../../materials/mitug/practice/ch04-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — פונקציות בוליאניות ופישוטן",
+          "url": "lesson.html?pack=ch04-solutions&id=sol-mit-04",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "4.1–4.2 צמצום אלגברי לעומת מינימיזציה",
+          "paragraphs": [
+            "צמצום אלגברי (Reduction): שימוש במשפטים — אינו מובטח להגיע למינימום ואינו שיטתי. מינימיזציה (Minimization): שיטה שיטתית (קרנו) המבטיחה את המספר המינימלי של איברים ושערים."
+          ]
+        },
+        {
+          "heading": "4.3–4.6 מפות קרנו (K-map)",
+          "paragraphs": [
+            "מפה ל-n משתנים: 2^n תאים, סדר גריי. קיבוץ של 1, 2, 4, 8 תאים סמוכים → איבר SOP; קיבוץ אפסים → POS. תאים בקצוות נחשבים סמוכים (גלישה).",
+            "Don't Care (X): יכולים להיכלל בקיבוץ אם משפרים. MEV: משתנה בתוך הטבלה מאפשר מפה קטנה יותר."
+          ],
+          "formulas": [
+            {
+              "label": "איבר SOP",
+              "eq": "2^k תאים → 2 משתנים שנותרו",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2^k תאים → 2 משתנים שנותרו</mtext></mrow></math>",
+              "note": "k = log2(גודל הקיבוץ)"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch5",
+      "group": "chapters",
+      "shortTitle": "פרק 5: תיכון לוגי באמצעות שערים שונים",
+      "title": "פרק 5 — תיכון לוגי באמצעות שערים שונים (סמל 11.9007)",
+      "lead": "5.1 מערכות שלמות: {AND, OR, NOT}, {OR, NOT}, {AND, NOT}. 5.2 דוגמאות לשערים אחרים כמערכת שלמה. 5.3 מימוש מערכת באמצעות שערי NAND בלבד (מ-SOP רגיל והפוך). 5.4 מימוש מערכת באמצעות שערי NOR בלבד (מ-POS רגיל והפוך). 5.5 פעולת XOR ומערכת שלמה {AND, XOR}. 5.6 חוקי XOR ויישומים: גילוי זוגיות (Parity), גילוי שוויון, הפיכת קוטביות והצפנה.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 5 · 11.9007"
+        },
+        {
+          "label": "6 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch5",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — תיכון לוגי (NAND, NOR, XOR)",
+          "url": "../../materials/mitug/practice/ch05-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — תיכון לוגי (NAND, NOR, XOR)",
+          "url": "lesson.html?pack=ch05-solutions&id=sol-mit-05",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "5.1–5.2 מערכות שלמות (Universal Sets)",
+          "paragraphs": [
+            "מערכת שלמה: קבוצת שערים שממנה ניתן לממש כל פונקציה בוליאנית. {AND, OR, NOT}, {NAND}, {NOR}, {AND, XOR} (עם הקבוע 1) הן מערכות שלמות.",
+            "שער NAND או NOR לבדו הוא שער 'אוניברסלי'."
+          ],
+          "formulas": [
+            {
+              "label": "אוניברסליות",
+              "eq": "NAND = NOT(AND); NOR = NOT(OR)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>NAND = NOT(AND); NOR = NOT(OR)</mtext></mrow></math>",
+              "note": "לאוניברסלי"
+            }
+          ]
+        },
+        {
+          "heading": "5.3–5.4 מימוש ב-NAND או NOR בלבד",
+          "paragraphs": [
+            "SOP → NAND-NAND: כל מכפלה ב-NAND ואז NAND על התוצאות. F̄ (SOP של ההפוכה) → NAND בודד.",
+            "POS → NOR-NOR: כל סכום ב-NOR ואז NOR. הפחתת שערים על ידי ביטול inversions כפולים — display 'בועות'."
+          ],
+          "formulas": [
+            {
+              "label": "NAND-NAND",
+              "eq": "F = Σm → NAND( NAND(m_i) )",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Σm → NAND( NAND(m_i) )</mtext></mrow></math>",
+              "note": "כל שורה לוגית"
+            }
+          ]
+        },
+        {
+          "heading": "5.5–5.6 XOR ויישומים",
+          "paragraphs": [
+            "XOR: A⊕B = A·B̄ + Ā·B (שונה = 1). XNOR: שוויון. חוקים: A⊕0=A, A⊕1=Ā, A⊕A=0, A⊕Ā=1, אסוציאטיבי וקומוטטיבי.",
+            "יישומים: Parity (גילוי שגיאות), משווה שוויון, ממיר קוטביות, הצפנה (כאשר המפתח)."
+          ],
+          "formulas": [
+            {
+              "label": "XOR",
+              "eq": "A⊕B = A·B̄ + Ā·B",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A⊕B = A·B̄ + Ā·B</mtext></mrow></math>",
+              "note": "1 אם הכניסות שונות"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch6",
+      "group": "chapters",
+      "shortTitle": "פרק 6: מערכות צירופיות אריתמטיות",
+      "title": "פרק 6 — מערכות צירופיות אריתמטיות (סמל 11.9007)",
+      "lead": "6.1 מימוש פעולות חשבוניות והצורך ביחידות אריתמטיות מודולריות. 6.2 מסכם למחצה (Half Adder) ומסכם מלא לסיבית אחת (Full Adder). 6.3 מחבר מקבילי ל-4 סיביות (4-Bit Adder) ושרשור לרוחב כלשהו (+ רשות: Carry Look Ahead). 6.4 מחבר-מחסר בשיטת משלים ל-2 (4-Bit Adder + שערי XOR) וזיהוי גלישה (Overflow עם וללא סימן). 6.5 משווה (Comparator), שרשור משווים ומשווה עם סימן (Signed) באמצעות המרת 2C ל-BO. 6.6 תרגילי תכן אריתמטי (חיבור, חיסור, ערך מוחלט, שינוי סימן, פסוקי if) עם רכיבי 4 סיביות. 6.7 דוגמה ליחידה אריתמטית-לוגית (ALU).",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 6 · 11.9007"
+        },
+        {
+          "label": "10 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch6",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — מערכות צירופיות אריתמטיות",
+          "url": "../../materials/mitug/practice/ch06-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — מערכות צירופיות אריתמטיות",
+          "url": "lesson.html?pack=ch06-solutions&id=sol-mit-06",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "6.2–6.3 מסכמים ומחברים",
+          "paragraphs": [
+            "Half Adder (HA): S = A⊕B, C = A·B. Full Adder (FA): S = A⊕B⊕Cin, Cout = A·B + Cin·(A⊕B).",
+            "מחבר 4-סיביות: שרשור 4 FA (Ripple Carry) — השהיה t_pd = 4·t_FA; Carry Look AHEAD משפר ביצועים."
+          ],
+          "formulas": [
+            {
+              "label": "FA",
+              "eq": "S = A⊕B⊕Cin; Cout = AB + Cin(A⊕B)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S = A⊕B⊕Cin; Cout = AB + Cin(A⊕B)</mtext></mrow></math>",
+              "note": "שני HA + OR"
+            }
+          ]
+        },
+        {
+          "heading": "6.4–6.5 חיסור, גלישה ומשווה",
+          "paragraphs": [
+            "Adder-Subtractor: כניסת SUB נכנסת כ-Cin ומופעלת ב-XOR על B (SUB=1 → B̄+1).",
+            "Overflow מכוון: V = C_in(n-1) ⊕ C_out(n-1) — סימן לא תקין. Unsigned Carry = C_out.",
+            "משווה (Comparator): eq = ∏(A_i XNOR B_i); מצב Signed מומר ל-Bias/BO או משלים."
+          ],
+          "formulas": [
+            {
+              "label": "Overflow",
+              "eq": "V = Cn ⊕ C(n-1)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>V = Cn ⊕ C(n-1)</mtext></mrow></math>",
+              "note": "גלישה במספרים מכוונים"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch7",
+      "group": "chapters",
+      "shortTitle": "פרק 7: מערכות צירופיות לניתוב, קידוד ופענוח מידע",
+      "title": "פרק 7 — מערכות צירופיות לניתוב, קידוד ופענוח מידע (סמל 11.9007)",
+      "lead": "7.1 בורר (Multiplexer — MUX) ומפלג (De-Multiplexer — DMUX). 7.2 הרחבת MUX ו-DMUX במבנה עץ. 7.3 צמצום MUX ו-DMUX לקבלת רכיב קטן יותר. 7.4 הרחבה דו-ממדית של Demultiplexer (מיפוי זיכרון). 7.5 מימוש פונקציה לוגית באמצעות Multiplexer. 7.6 מימוש מספר פונקציות באמצעות Demultiplexer (יציאות Active-High ו-Active-Low עם OR/NOR/NAND/AND). 7.7 מפענח (Decoder) כמתרגם בין קוד בינארי לקוד ישיר והזהות בין Decoder עם Enable ל-DMUX.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 7 · 11.9007"
+        },
+        {
+          "label": "6 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch7",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — מרבבים (MUX), מפלגים (DMUX) ומפענחים",
+          "url": "../../materials/mitug/practice/ch07-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — MUX, DMUX ומפענחים",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-mit-07",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "7.1–7.3 Multiplexer (MUX)",
+          "paragraphs": [
+            "MUX 2^n:1 בוחר אחת מ-2^n כניסות לפי n סיביות בקרה: Y = Σ D_i·m_i.",
+            "הרחבה בעץ: MUX 8:1 = שני MUX 4:1 + MUX 2:1. יישום כ-PISO או כמתורגמן לוגי — כל פונקציה ממומשת ע\"י MUX."
+          ],
+          "formulas": [
+            {
+              "label": "MUX 2:1",
+              "eq": "Y = S̄·D0 + S·D1",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y = S̄·D0 + S·D1</mtext></mrow></math>",
+              "note": "S = סיבית הבקרה"
+            }
+          ]
+        },
+        {
+          "heading": "7.4–7.5 Demultiplexer (DMUX) ומימוש פונקציות",
+          "paragraphs": [
+            "DMUX 1:2^n: מפנה קלט D לאחת מ-2^n יציאות: Y_i = D·m_i. תפקיד: הפצת מידע/טורי/מקבילי.",
+            "מימוש F בעזרת DMUX ו-OR: F = Σ(Y_i) על ה-minterms הפעילים."
+          ],
+          "formulas": [
+            {
+              "label": "DMUX 1:2",
+              "eq": "Y0 = D·S̄; Y1 = D·S",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y0 = D·S̄; Y1 = D·S</mtext></mrow></math>",
+              "note": "הפוך של MUX"
+            }
+          ]
+        },
+        {
+          "heading": "7.6–7.7 Decoder",
+          "paragraphs": [
+            "מפענח (Decoder) n→2^n: יציאה אחת פעילה (one-hot) לפי הקוד הבינארי בכניסה. מפענח עם Enable ≡ DMUX כאשר Enable=D.",
+            "יישום: מיפוי זיכרון (Word Line), מימוש פונקציות עם OR/NOR."
+          ],
+          "formulas": [
+            {
+              "label": "Decoder 2:4",
+              "eq": "Y_i = 1 ⇔ A1A0 = i",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y_i = 1 ⇔ A1A0 = i</mtext></mrow></math>",
+              "note": "יציאות אקטיביות-גבוה או נמוך"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch8",
+      "group": "chapters",
+      "shortTitle": "פרק 8: התקני זיכרון בסיסיים (Latch ו-Flip-Flop)",
+      "title": "פרק 8 — התקני זיכרון בסיסיים (Latch ו-Flip-Flop) (סמל 11.9007)",
+      "lead": "8.1 מבנה ועקרון פעולה של נועל (Latch): טעינת 0, טעינת 1, שמירת מצב ומצב אסור. 8.2 טבלת מצבים וטבלת מעברים של התקני זיכרון. 8.3 נועל מבוקר שעון (Gated / Transparent / D-Latch) ובעיית מרוצים במשוב צירופי. 8.4 סוגי פליפ-פלופים: SR, D, T ו-JK — טבלת מצבים, טבלת עירור, סימון ודיאגרמת זמנים. 8.5 פליפ-פלופ D עם אפשור (Enable) באמצעות FF ובורר (MUX). 8.6 מבואות ישירים Preset (SET) ו-Clear (CLR) לאתחול מצב התחלתי.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 8 · 11.9007"
+        },
+        {
+          "label": "9 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch8",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — Latch ו-Flip-Flops",
+          "url": "../../materials/mitug/practice/ch08-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — Latch ו-Flip-Flops",
+          "url": "lesson.html?pack=ch08-solutions&id=sol-mit-08",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "8.1–8.3 Latches",
+          "paragraphs": [
+            "Latch משמר מצב ללא שעון. SR (NOR): Set S=1, Reset R=1, Hold 0-0, אסור 1-1 (Q=Q̄=0). SR מ-NAND: כניסות פעילות-נמוך.",
+            "Gated/D-Latch: S=D, R=D̄; כאשר EN=1 → Q=D (שקוף); כאשר EN=0 → Q=Q̄."
+          ],
+          "formulas": [
+            {
+              "label": "D-Latch",
+              "eq": "Q+ = EN·D + EN̄·Q",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q+ = EN·D + EN̄·Q</mtext></mrow></math>",
+              "note": "עודכן בזמן EN=1"
+            }
+          ]
+        },
+        {
+          "heading": "8.4–8.6 Flip-Flops וטבלאות עירור",
+          "paragraphs": [
+            "FF מעדכן מצב רק בקצה השעון (Edge). סוגים: SR, D, T, JK.",
+            "משוואות: D → Q+=D; T → Q+=T⊕Q; JK → Q+=JQ̄ + K̄Q (J=K=1 → Toggle). טבלת עירור: D=Q+; T=Q⊕Q+; JK: J=Q+, K=Q̄+ (X=don't care).",
+            "Preset/Clear: אסינכרוני (מיידי) או סינכרוני (בקצה). DFFE = FF + MUX 2:1 בוחר EN?D:Q."
+          ],
+          "formulas": [
+            {
+              "label": "JK",
+              "eq": "Q+ = J·Q̄ + K̄·Q",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q+ = J·Q̄ + K̄·Q</mtext></mrow></math>",
+              "note": "J=K=1 → היפוך (Toggle)"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch9",
+      "group": "chapters",
+      "shortTitle": "פרק 9: אילוצי תזמון של Flip-Flops",
+      "title": "פרק 9 — אילוצי תזמון של Flip-Flops (סמל 11.9007)",
+      "lead": "9.1 אילוצי תזמון של פליפ-פלופים: זמן הכנה (Setup Time — t_su) וזמן החזקה (Hold Time — t_h). 9.2 תוצאות הפרת אילוצי התזמון: החטאות ומצבים מטא-סטביליים (Meta-Stable states — דיון איכותי). 9.3 תדר שעון מרבי (f_max), זמני פולס שעון מינימליים, השהיית שעון-ליציאה (t_co) וזמן התאוששות (Recovery Time).",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 9 · 11.9007"
+        },
+        {
+          "label": "6 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch9",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — אילוצי תזמון (Setup, Hold, f_max)",
+          "url": "../../materials/mitug/practice/ch09-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — אילוצי תזמון של Flip-Flops",
+          "url": "lesson.html?pack=ch09-solutions&id=sol-mit-09",
+          "kind": "solution"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "9.1–9.2 Setup/Hold ומטא-סטביליות",
+          "paragraphs": [
+            "Setup Time (t_su): הקלט חייב להיות יציב זמן מינימלי לפני קצה השעון. Hold Time (t_h): זמן מינימלי לאחר הקצה.",
+            "הפרתם גורמת לחטאות (glitch) או למצב מטא-סטבילי — FF לא מוגדר שיכול להתייצב אקראית."
+          ],
+          "formulas": [
+            {
+              "label": "אילוץ",
+              "eq": "t_setup + t_hold חלון יציבות",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_setup + t_hold חלון יציבות</mtext></mrow></math>",
+              "note": "מסביב לקצה CLK"
+            }
+          ]
+        },
+        {
+          "heading": "9.3 תדר מרבי ורוחב דופק",
+          "paragraphs": [
+            "t_co = השהיית שעון-ליציאה. רוחב דופק מינימלי t_pw_min. Recovery time: שחרור Preset/Clear לפני השעון.",
+            "T_min = t_co + t_pd,max + t_su (+skew); f_max = 1/T_min. Hold: t_co + t_pd,min ≥ t_h + skew."
+          ],
+          "formulas": [
+            {
+              "label": "f_max",
+              "eq": "1 / (t_co + t_pd,max + t_su)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1 / (t_co + t_pd,max + t_su)</mtext></mrow></math>",
+              "note": "ללא skew"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch10",
+      "group": "chapters",
+      "shortTitle": "פרק 10: אוגרים ומונים מוכנים (ללא תכנון)",
+      "title": "פרק 10 — אוגרים ומונים מוכנים (ללא תכנון) (סמל 11.9007)",
+      "lead": "10.1 אוגרים מקביליים (Parallel Registers) — פשוט ועם אפשור סינכרוני. 10.2 אוגרי הזזה (Shift Registers) — פשוט ועם אפשור סינכרוני. 10.3 אוגר אוניברסלי (הזזה ימינה, הזזה שמאלה, טעינה במקביל ושמירת מצב) באמצעות D-FF ובוררים. 10.4 הכרת התקן מעשי מדפי יצרן (74194). 10.5 דוגמה למונה בינארי סינכרוני פשוט עם פליפ-פלופים מסוג T.",
+      "backHash": "#chapters",
+      "badges": [
+        {
+          "label": "פרק 10 · 11.9007"
+        },
+        {
+          "label": "12 שעות לימוד",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch10",
+          "kind": "lesson"
+        },
+        {
+          "label": "תרגול — אוגרים (Registers) ומונים מוכנים",
+          "url": "../../materials/mitug/practice/ch10-practice.pdf",
+          "kind": "practice"
+        },
+        {
+          "label": "פתרון תרגילים — אוגרים ומונים מוכנים",
+          "url": "lesson.html?pack=ch10-solutions&id=sol-mit-10",
+          "kind": "solution"
+        },
+        {
+          "label": "וידאו תרגול — מרתון בגרויות במערכות ספרתיות",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6",
+          "kind": "video"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "10.1–10.2 אוגרים מקביליים ואוגרי הזזה",
+          "paragraphs": [
+            "Parallel Register: D-FF במקביל עם אפשרות אפשור (DFFE). Shift Register: SISO, SIPO, PISO, PIPO — הזזה בכל שעון.",
+            "אפשור סינכרוני: MUX בוחר בין נתון חדש לקודם."
+          ],
+          "formulas": [
+            {
+              "label": "SIPO",
+              "eq": "N שעונים → N סיביות",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>N שעונים → N סיביות</mtext></mrow></math>",
+              "note": "המרה טורית-מקבילה"
+            }
+          ]
+        },
+        {
+          "heading": "10.3–10.4 אוגר אוניברסלי 74194",
+          "paragraphs": [
+            "74194 (4-bit): Hold (S1S0=00), Shift Right (01), Shift Left (10), Parallel Load (11) — לפי טבלת הפעולה.",
+            "ממומש מ-4 D-FF ו-4 MUX 4:1."
+          ],
+          "formulas": [
+            {
+              "label": "74194",
+              "eq": "S1,S0 בוחרים מצב",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S1,S0 בוחרים מצב</mtext></mrow></math>",
+              "note": "Hold/ShiftR/ShiftL/Load"
+            }
+          ]
+        },
+        {
+          "heading": "10.5 מונים סינכרוניים",
+          "paragraphs": [
+            "מונה בינארי סינכרוני מפליפ-פלופי T: T_k = Q0·Q1···Q_{k-1}; כל ה-FF מקבלים CLK משותף.",
+            "מונה mod-N: איפוס בערך N. חלוקת תדר: f_out = f_in/N. Ring: N מצבים; Johnson: 2N."
+          ],
+          "formulas": [
+            {
+              "label": "mod-16",
+              "eq": "f_out = f_in/16",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_out = f_in/16</mtext></mrow></math>",
+              "note": "מונה 4 סיביות"
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab1",
+      "group": "labs",
+      "shortTitle": "ניסוי 1: הכרת כלי הפיתוח (Quartus) ותרגול בסיסי",
+      "title": "ניסוי 1 — הכרת כלי הפיתוח (Quartus) ותרגול בסיסי — מדריך הכנה ופתרון תיאורטי",
+      "lead": "יצירת פרויקט חדש ב-Quartus, שרטוט מערכת צירופית פשוטה (MUX 2:1) והקצאת הדקים למתגים ונורות LED. קומפילציה, עיון ב-Report File ובתזמונים, סימולציית Gate-Level וצריבה ללוח התרגול.",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 1 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 3",
+          "url": "lesson.html?id=ch3",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "יצירת פרויקט Quartus, שרטוט סכמה של MUX 2:1 (Y = S̄D0 + SD1), הקצאת מתגים ל-D0/D1/S ונורה ל-Y, קומפילציה ובדיקת Report File.",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "כניסה",
+              "ערך",
+              "יציאה צפויה Y"
+            ],
+            "rows": [
+              [
+                "S=0,D0=0,D1=0",
+                "00",
+                "0"
+              ],
+              [
+                "S=0,D0=1,D1=0",
+                "10",
+                "1"
+              ],
+              [
+                "S=1,D0=0,D1=1",
+                "01",
+                "1"
+              ],
+              [
+                "S=1,D0=1,D1=0",
+                "10",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab2",
+      "group": "labs",
+      "shortTitle": "ניסוי 2: תרגול עם רכיבים צירופיים בסיסיים",
+      "title": "ניסוי 2 — תרגול עם רכיבים צירופיים בסיסיים — מדריך הכנה ופתרון תיאורטי",
+      "lead": "תכן מפלג DMUX 1:2, מערכת רוב (Majority) והפעלת מנורה מ-3 חדרים (XOR). מימוש משווה שוויון (Comparator) ל-3–4 סיביות (eq = '1' רק בשוויון).",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 2 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 3–5",
+          "url": "lesson.html?id=ch3",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "בניית DMUX 1:2 (Y0=D·S̄, Y1=D·S), מערכת רוב Majority(A,B,C) = Σm(3,5,6,7), הפעלת נורה מ-3 חדרים (XOR) ומשווה שוויון 4 סיביות: eq = ∏(A_i XNOR B_i).",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "פונקציה",
+              "משוואה",
+              "בדיקה"
+            ],
+            "rows": [
+              [
+                "DMUX 1:2",
+                "Y0=D·S̄, Y1=D·S",
+                "S=0→Y0=D"
+              ],
+              [
+                "Majority",
+                "AB+BC+AC",
+                "111→1"
+              ],
+              [
+                "3 חדרים",
+                "A⊕B⊕C",
+                "אחד=1"
+              ],
+              [
+                "משווה",
+                "∏(A_i≡B_i)",
+                "שוויון→1"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab3",
+      "group": "labs",
+      "shortTitle": "ניסוי 3: יצירת היררכיה (HA → FA → 4-Bit Adder)",
+      "title": "ניסוי 3 — יצירת היררכיה (HA → FA → 4-Bit Adder) — מדריך הכנה ופתרון תיאורטי",
+      "lead": "בניית Half-Adder משני שערים, המרתו לסמל גרפי ובניית Full-Adder משני HA ושער OR. שרשור 4 רכיבי Full-Adder ליצירת 4-Bit Adder, בדיקת משאבי חומרה וזמן השהיה t_pd.",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 3 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 6",
+          "url": "lesson.html?id=ch6",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "HA: S=A⊕B, C=A·B; FA: S=A⊕B⊕Cin, Cout=AB+Cin(A⊕B); שרשור 4 FA למחבר 4-סיביות ובדיקת t_pd ומשאבי חומרה.",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "רכיב",
+              "משוואה",
+              "השהיה"
+            ],
+            "rows": [
+              [
+                "Half Adder",
+                "S=A⊕B, C=AB",
+                "2 שערים"
+              ],
+              [
+                "Full Adder",
+                "S=A⊕B⊕Cin",
+                "2 HA + OR"
+              ],
+              [
+                "4-bit Adder",
+                "שרשור 4 FA",
+                "4·t_FA"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab4",
+      "group": "labs",
+      "shortTitle": "ניסוי 4: שימוש ברכיבי ספרייה קשוחים וגמישים (LPM)",
+      "title": "ניסוי 4 — שימוש ברכיבי ספרייה קשוחים וגמישים (LPM) — מדריך הכנה ופתרון תיאורטי",
+      "lead": "מימוש מחבר 4 סיביות באמצעות רכיב קשוח (7483/74283) והשוואתו לרכיב גמיש LPM_ADD_SUB. שימוש ב-MegaWizard, סימולציה והורדה ללוח התרגול (9 מתגים ו-5 נורות LED).",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 4 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 6",
+          "url": "lesson.html?id=ch6",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "השוואת מחבר קשוח 7483/74283 (Carry Look-Ahead) מול LPM_ADD_SUB גמיש ב-MegaWizard; סימולציה והורדה ללוח (9 מתגים, 5 נורות).",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "רכיב",
+              "מאפיין",
+              "הערה"
+            ],
+            "rows": [
+              [
+                "7483",
+                "4-bit CLA",
+                "קשיח, מהיר"
+              ],
+              [
+                "LPM_ADD_SUB",
+                "גמיש",
+                "add/sub/ci"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab5",
+      "group": "labs",
+      "shortTitle": "ניסוי 5: תרגול עם רכיבי ניתוב, קידוד והזזה",
+      "title": "ניסוי 5 — תרגול עם רכיבי ניתוב, קידוד והזזה — מדריך הכנה ופתרון תיאורטי",
+      "lead": "תרגול LPM_MUX, BUSMUX, LPM_COMPARE (פעולות Swap/Sort) ויצירת ALU בסיסי. תרגול LPM_DECODE (מפענחים ומפלגים) ורכיב הזזה/סיבוב LPM_CLSHIFT (כפל וחילוק ב-2).",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 5 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 7",
+          "url": "lesson.html?id=ch7",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "תרגול LPM_MUX, BUSMUX, LPM_COMPARE (Swap/Sort), ALU בסיסי, LPM_DECODE ו-LPM_CLSHIFT (כפל/חילוק ב-2).",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "רכיב",
+              "שימוש",
+              "בדיקה"
+            ],
+            "rows": [
+              [
+                "LPM_MUX/BUSMUX",
+                "בחירת נתיב",
+                "Swap/Sort"
+              ],
+              [
+                "LPM_COMPARE",
+                "A>B, A=B",
+                "ALU"
+              ],
+              [
+                "LPM_DECODE",
+                "מפענח",
+                "one-hot"
+              ],
+              [
+                "LPM_CLSHIFT",
+                "הזזה/סיבוב",
+                "×2, ÷2"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab6",
+      "group": "labs",
+      "shortTitle": "ניסוי 6: חישובים והפעלת תצוגת Seven-Segment (2C → BCD)",
+      "title": "ניסוי 6 — חישובים והפעלת תצוגת Seven-Segment (2C → BCD) — מדריך הכנה ופתרון תיאורטי",
+      "lead": "הפעלת תצוגת 7-Segment, מימוש ממיר בינארי ל-BCD באמצעות LPM_DIVIDE וממיר 2C ל-SM. שילוב שלוש המערכות להצגת מספר מכוון (2C) עם סימן על תצוגות Seven-Segment.",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 6 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 2, 6",
+          "url": "lesson.html?id=ch2",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "תצוגת Seven-Segment; ממיר בינארי→BCD ב-LPM_DIVIDE; ממיר 2C→SM (סימן, גודל) והצגת מספר מכוון על תצוגות 7-Segment.",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "מערכת",
+              "יחס",
+              "דוגמה"
+            ],
+            "rows": [
+              [
+                "7-Seg",
+                "קידוד 4 ביט→a..g",
+                "0..9"
+              ],
+              [
+                "Bin→BCD",
+                "÷10",
+                "13→0011 0001"
+              ],
+              [
+                "2C→SM",
+                "סימן+גודל",
+                "−5=1101→10101"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "lab7",
+      "group": "labs",
+      "shortTitle": "ניסוי 7: פליפ-פלופים, רגיסטרים ומונים מוכנים",
+      "title": "ניסוי 7 — פליפ-פלופים, רגיסטרים ומונים מוכנים — מדריך הכנה ופתרון תיאורטי",
+      "lead": "מימוש אוגר הזזה 4 סיביות (DFF/DFFE) ושלושה גוזרים סינכרוניים (עלייה, ירידה ודו-כיווני) עם לחצן Debounce. מימוש מונה 1 Hz מ-25 MHz באמצעות LPM_COUNTER + TFF (Scaled-Down Simulation + בדיקה בחומרה).",
+      "backHash": "#labs",
+      "badges": [
+        {
+          "label": "מעבדה 11.9014"
+        },
+        {
+          "label": "ניסוי 7 · 8 שעות",
+          "accent": true
+        }
+      ],
+      "links": [
+        {
+          "label": "סילבוס מעבדה 11.9014 (PDF)",
+          "url": "../../materials/mitug/docs/lab-mitug.pdf",
+          "kind": "lesson"
+        },
+        {
+          "label": "חזרה לתיאוריה — פרק 8–10",
+          "url": "lesson.html?id=ch8",
+          "kind": "practice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. מטרות הניסוי, רכיבים וציוד",
+          "paragraphs": [
+            "אוגר הזזה 4 סיביות (DFF/DFFE); שלושה מונים סינכרוניים (עולה, יורד, דו-כיווני) עם Debounce; מונה 1Hz מ-25MHz ב-LPM_COUNTER+TFF ובדיקה בחומרה.",
+            "ציוד: מחשב עם Quartus II/Prime, לוח תרגול FPGA/CPLD, מתגים, LED ומחבר JTAG/USB-Blaster."
+          ]
+        },
+        {
+          "heading": "2. תיאוריה ואלמנטים למימוש",
+          "paragraphs": [
+            "יש להכין סכמה לוגית, טבלת אמת או טבלת מצבים לפני הקומפילציה, ולהגדיר קשרי הדקים (Pin Assignment) לפי הלוח."
+          ],
+          "table": {
+            "headers": [
+              "רכיב",
+              "משוואה/מצב",
+              "בדיקה"
+            ],
+            "rows": [
+              [
+                "Shift Register",
+                "D0=D_in, Dk=Q(k-1)",
+                "4 שעונים"
+              ],
+              [
+                "Counter T",
+                "Tk=ΠQi",
+                "mod-16"
+              ],
+              [
+                "divider",
+                "f_out=f_in/N",
+                "25MHz→1Hz"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "3. נוהל בדיקה ודוח מעבדה",
+          "paragraphs": [
+            "1. שרטוט Scheme/Block Diagram והקצאת פינים. 2. קומפילציה ובדיקת Report (משאבי LE, f_max, t_pd). 3. סימולציית Waveform/Functional. 4. בדיקה על הלוח ומילוי טבלת מדידות. 5. מסקנות והשוואה בין תיאוריה למדידה."
+          ]
+        }
+      ],
+      "questions": []
+    }
+  ]
+}

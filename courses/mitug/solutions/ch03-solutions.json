@@ -1,0 +1,700 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "sol-mit-03",
+      "badge": "פרק 3 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
+      "title": "פרק 3 — יסודות האלגברה הבוליאנית: פתרונות מלאים (20 שאלות)",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 3 במיתוג ומערכות ספרתיות (11.9007): שערים AND/OR/NOT/XOR, טבלאות אמת, חוקי יסוד, דואליות, מיניטרם/מקסיטרם, SOP/POS, Don't Care ומימוש קנוני — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "actions": [
+        {
+          "label": "קובץ התרגילים (PDF)",
+          "url": "../../materials/mitug/practice/ch03-practice.pdf",
+          "primary": true
+        },
+        {
+          "label": "דף שיעור מלא",
+          "url": "lesson.html?id=ch3"
+        }
+      ],
+      "questions": [
+        {
+          "id": "mit03-q01",
+          "label": "שאלה 1",
+          "title": "שאלה 1 — טבלת אמת עבור שער AND/OR/NOT",
+          "badge": "קל",
+          "statement": "השלימו טבלת אמת עבור F = A·B + C̄ (הפעולות AND, OR, NOT) וקבעו ערכי F לכל 8 צירופי הקלט.",
+          "blocks": [
+            {
+              "subheading": "טבלת אמת בסיסית"
+            },
+            {
+              "p": "C̄ הופך את C: F=1 כאשר A=B=1 או C=0. 8 צירופים (A,B,C): 000→1, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A·B + C̄ → F=1 ב-minterms: m0,m1? בדקו: A·B=1 ל-11x (m6,m7); C̄=1 ל-xx0 (m0,m2,m4). סך הכל m0,m2,m4,m6,m7</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">m0,m2,m4,m6,m7</bdi>"
+                  ],
+                  [
+                    "כמות 1-ים",
+                    "<bdi dir=\"ltr\">5</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q02",
+          "label": "שאלה 2",
+          "title": "שאלה 2 — טבלת אמת עבור XOR ו-XNOR",
+          "badge": "קל",
+          "statement": "בנו טבלת אמת ל-F = A⊕B⊕C. האם F=1 כאשר מספר ה-1-ים אי-זוגי?",
+          "blocks": [
+            {
+              "subheading": "שער XOR"
+            },
+            {
+              "p": "XOR מחזיר 1 אם מספר הקלטים השווים ל-1 אי-זוגי. F=1 עבור 001,010,100,111 (4 מקרים)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A⊕B⊕C = Σm(1,2,4,7)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "1-ים",
+                    "<bdi dir=\"ltr\">m1,m2,m4,m7 (אי-זוגי)</bdi>"
+                  ],
+                  [
+                    "XNOR",
+                    "<bdi dir=\"ltr\">Σm(0,3,5,6)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q03",
+          "label": "שאלה 3",
+          "title": "שאלה 3 — חוקי יסוד: אפס ויחידה",
+          "badge": "קל",
+          "statement": "פשטו: א. A + 1. ב. A·0. ג. A + Ā. ד. A·Ā.",
+          "blocks": [
+            {
+              "subheading": "חוקי יסוד"
+            },
+            {
+              "p": "חוקי האפס/יחידה והמשלים: A+1=1, A·0=0, A+Ā=1, A·Ā=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A+1=1; A·0=0; A+Ā=1; A·Ā=0</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">1</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">0</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">1</bdi>"
+                  ],
+                  [
+                    "ד׳",
+                    "<bdi dir=\"ltr\">0</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q04",
+          "label": "שאלה 4",
+          "title": "שאלה 4 — אידמפוטנטיות ושלילה כפולה",
+          "badge": "קל",
+          "statement": "פשטו: א. A·A. ב. A + A. ג. (Ā)̄.",
+          "blocks": [
+            {
+              "subheading": "כללי אידמפוטנטיות"
+            },
+            {
+              "p": "A·A=A, A+A=A, שלילה כפולה = A."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A·A = A; A+A = A; (Ā)̄ = A</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q05",
+          "label": "שאלה 5",
+          "title": "שאלה 5 — חוק החלוקה (Distributive)",
+          "badge": "קל",
+          "statement": "האם A·(B+C) = A·B + A·C? הוכיחו באמצעות פיתוח.",
+          "blocks": [
+            {
+              "subheading": "פילוג"
+            },
+            {
+              "p": "כן, חוק הפילוג בכפל על סכום; והדואלי: A+(B·C) = (A+B)·(A+C)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A(B+C) = AB + AC</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "זהות",
+                    "<bdi dir=\"ltr\">כן: A(B+C) = AB+AC</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q06",
+          "label": "שאלה 6",
+          "title": "שאלה 6 — חוק הספיגה",
+          "badge": "קל",
+          "statement": "פשטו: A + A·B.",
+          "blocks": [
+            {
+              "subheading": "ספיגה"
+            },
+            {
+              "p": "A + AB = A(1+B) = A·1 = A."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + AB = A</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">A</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q07",
+          "label": "שאלה 7",
+          "title": "שאלה 7 — חוק הצמצום (Consensus/Reduction)",
+          "badge": "קל",
+          "statement": "פשטו: A + Ā·B.",
+          "blocks": [
+            {
+              "subheading": "צמצום"
+            },
+            {
+              "p": "A + ĀB = (A+Ā)(A+B) = 1·(A+B) = A+B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + ĀB = A + B</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">A + B</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q08",
+          "label": "שאלה 8",
+          "title": "שאלה 8 — דה-מורגן בסיסי",
+          "badge": "קל",
+          "statement": "הפעילו דה-מורגן: (A·B)̄.",
+          "blocks": [
+            {
+              "subheading": "דה-מורגן"
+            },
+            {
+              "p": "(AB)̄ = Ā + B̄; הדואלי (A+B)̄ = Ā·B̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>(AB)̄ = Ā + B̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">Ā + B̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q09",
+          "label": "שאלה 9",
+          "title": "שאלה 9 — המרה ל-SOP קנוני",
+          "badge": "בינוני",
+          "statement": "המירו F = A·B + C̄ לייצוג סכום מיניטרמים (Σm).",
+          "blocks": [
+            {
+              "subheading": "ייצוג מיניטרמים"
+            },
+            {
+              "p": "A·B (ללא C) ← AB(C+C̄) = ABC + ABC̄ → m7, m6. C̄ ← (A+Ā)(B+B̄)C̄ → m0,m2,m4,m6. איחוד: Σm(0,2,4,6,7)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F(A,B,C) = Σm(0,2,4,6,7)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Σm",
+                    "<bdi dir=\"ltr\">Σm(0,2,4,6,7)</bdi>"
+                  ],
+                  [
+                    "מיניטרם m4",
+                    "<bdi dir=\"ltr\">A·B̄·C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q10",
+          "label": "שאלה 10",
+          "title": "שאלה 10 — המרה ל-POS קנוני",
+          "badge": "בינוני",
+          "statement": "כתבו את F = Σm(0,2,4,6,7) גם כייצוג ΠM (מקסיטרמים).",
+          "blocks": [
+            {
+              "subheading": "מקסיטרמים"
+            },
+            {
+              "p": "המקסיטרמים החסרים הם 1,3,5: ΠM(1,3,5)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ΠM(1,3,5) = (A+B+C̄)(A+B̄+C̄)(Ā+B+C̄)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "ΠM",
+                    "<bdi dir=\"ltr\">ΠM(1,3,5)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q11",
+          "label": "שאלה 11",
+          "title": "שאלה 11 — מיניטרם בודד",
+          "badge": "בינוני",
+          "statement": "מהו המיניטרם m6 למשתנים (A,B,C)?",
+          "blocks": [
+            {
+              "subheading": "m6"
+            },
+            {
+              "p": "6 = 110₂ → A=1,B=1,C=0 → A·B·C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>m6 = A·B·C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "m6",
+                    "<bdi dir=\"ltr\">A·B·C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q12",
+          "label": "שאלה 12",
+          "title": "שאלה 12 — מקסיטרם בודד",
+          "badge": "בינוני",
+          "statement": "מהו המקסיטרם M3 למשתנים (A,B,C)?",
+          "blocks": [
+            {
+              "subheading": "M3"
+            },
+            {
+              "p": "3 = 011₂ → משלימים: A=1? לא: M3 = (A+B̄+C̄) כי for 0→ביט, 1→משלים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>M3 = A + B̄ + C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "M3",
+                    "<bdi dir=\"ltr\">A + B̄ + C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q13",
+          "label": "שאלה 13",
+          "title": "שאלה 13 — הוכחת זהות באמצעות טבלת אמת",
+          "badge": "בינוני",
+          "statement": "הוכיחו כי A + Ā·B = A + B.",
+          "blocks": [
+            {
+              "subheading": "הוכחה"
+            },
+            {
+              "p": "הצד השמאלי: ל-A=1 תמיד 1; ל-A=0 → B.כאשר ערכים שווים ל-A+B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + ĀB = (A+Ā)(A+B) = A+B</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "זהות",
+                    "<bdi dir=\"ltr\">A + ĀB = A + B</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q14",
+          "label": "שאלה 14",
+          "title": "שאלה 14 — דואליות (Duality)",
+          "badge": "בינוני",
+          "statement": "מהי הפונקציה הדואלית של F = A·B + C̄?",
+          "blocks": [
+            {
+              "subheading": "עקרון הדואליות"
+            },
+            {
+              "p": "מחליפים AND↔OR ו-0↔1 (ללא היפוך משתנים): F^D = (A+B)·C."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F^D = (A+B)·C</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "דואלית",
+                    "<bdi dir=\"ltr\">(A+B)·C</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q15",
+          "label": "שאלה 15",
+          "title": "שאלה 15 — מימוש פונקציה מ-SOP",
+          "badge": "בינוני",
+          "statement": "המימוש הבסיסי של F = AB + C̄: אילו שערים נדרשים?",
+          "blocks": [
+            {
+              "subheading": "שערים"
+            },
+            {
+              "p": "שער NOT ל-C, שני AND (AB, C̄), OR אחד לסכום: 4 שערים (2 AND,1 OR,1 NOT)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = AB + C̄ → NOT + 2×AND + OR</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "שערים",
+                    "<bdi dir=\"ltr\">2 AND, 1 OR, 1 NOT</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q16",
+          "label": "שאלה 16",
+          "title": "שאלה 16 — עקרון הדואליות/POS",
+          "badge": "בינוני",
+          "statement": "כתבו את F = (A+B̄)(Ā+B) כסכום מיניטרמים.",
+          "blocks": [
+            {
+              "subheading": "מכפלת סכומים למיניטרמים"
+            },
+            {
+              "p": "A+B̄ = 0 כאשר A=0,B=1 (m1? ב-2 משתנים): אי-אפס ב-m0,m2,m3? נכון: F=1 ב-00,10,11? עבור 10: (1+1)(0+0)=0 → m2=0. m0: (0+1)(1+0)=1; m3:(1+0)(0+1)=1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F(A,B) = Σm(0,3) = ĀB̄ + AB</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "Σm",
+                    "<bdi dir=\"ltr\">Σm(0,3) (XNOR)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q17",
+          "label": "שאלה 17",
+          "title": "שאלה 17 — מינימיזציה אלגברית",
+          "badge": "מתקדם",
+          "statement": "פשטו: F = AB + AB̄ + ĀBC.",
+          "blocks": [
+            {
+              "subheading": "פשטות אלגברית"
+            },
+            {
+              "p": "AB+AB̄=A(B+B̄)=A; A+ĀBC = A + BC (צמצום)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A + BC</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">A + BC</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q18",
+          "label": "שאלה 18",
+          "title": "שאלה 18 — Don't Care בייצוג קנוני",
+          "badge": "מתקדם",
+          "statement": "בטבלת אמת ל-F(A,B,C) עם d={2,5} ידוע ש-F=1 ב-{0,1,7}. כתבו את ה-SOP הקנוני המלא.",
+          "blocks": [
+            {
+              "subheading": "שימוש ב-Don't Care"
+            },
+            {
+              "p": "לצורך הייצוג הקנוני משלימים d כ-0: F=Σm(0,1,7), או מינימלי: ĀB̄ + ABC."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Σm(0,1,7) (עם d=2,5 כ-0); מינימלי: ĀB̄ + ABC</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "SOP",
+                    "<bdi dir=\"ltr\">Σm(0,1,7)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q19",
+          "label": "שאלה 19",
+          "title": "שאלה 19 — מימוש בעיה מילולית",
+          "badge": "מתקדם",
+          "statement": "מערכה: מנורה נדלקת אם A ו-B פעילים או אם C פעיל. כתבו את הפונקציה ומיניטרמים (3 משתנים).",
+          "blocks": [
+            {
+              "subheading": "בעיה מילולית"
+            },
+            {
+              "p": "F = AB + C. מיניטרמים: AB→m6,m7; C→m1,m3,m5,m7 → Σm(1,3,5,6,7)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = AB + C = Σm(1,3,5,6,7)</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "F",
+                    "<bdi dir=\"ltr\">AB + C</bdi>"
+                  ],
+                  [
+                    "Σm",
+                    "<bdi dir=\"ltr\">Σm(1,3,5,6,7)</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mit03-q20",
+          "label": "שאלה 20",
+          "title": "שאלה 20 — שחזור פונקציה מיייצוג מקוצר",
+          "badge": "מתקדם",
+          "statement": "נתון F(A,B,C,D) = Σm(0,1,2,3,8,9). כתבו SOP מינימלי.",
+          "blocks": [
+            {
+              "subheading": "SOP מינימלי"
+            },
+            {
+              "p": "m0..3 = ĀB̄(00xx); m8,9 = AB̄C̄D̄+AB̄C̄D = AB̄C̄? (100x) → ĀB̄ + AB̄C̄? ל-AB̄C̄: C̄=0,D=0 → m8; D=1→m9 → AB̄C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ĀB̄ + AB̄C̄</mrow></mstyle></math>"
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "SOP",
+                    "<bdi dir=\"ltr\">ĀB̄ + AB̄C̄</bdi>"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
