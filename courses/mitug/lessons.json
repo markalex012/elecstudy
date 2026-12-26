@@ -809,6 +809,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-01-quartus-mux.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
           "kind": "lesson"
@@ -888,6 +893,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-02-combinational.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
@@ -969,6 +979,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-03-hierarchy-adder.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
           "kind": "lesson"
@@ -1044,6 +1059,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-04-lpm-adder.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
           "kind": "lesson"
@@ -1113,6 +1133,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-05-routing-alu.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
@@ -1194,6 +1219,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-06-seven-segment.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",
           "kind": "lesson"
@@ -1268,6 +1298,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/mitug/labs/lab-07-sequential-counters.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9014 (PDF)",
           "url": "../../materials/mitug/docs/lab-mitug.pdf",

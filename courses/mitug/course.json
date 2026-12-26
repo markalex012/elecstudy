@@ -497,6 +497,11 @@
       "chapterRef": "פרק 3",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-01-quartus-mux.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
           "url": "lesson.html?id=lab1"
@@ -511,6 +516,11 @@
       "title": "ניסוי 2 — תרגול עם רכיבים צירופיים בסיסיים",
       "chapterRef": "פרק 3–5",
       "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-02-combinational.pdf"
+        },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
@@ -527,6 +537,11 @@
       "chapterRef": "פרק 6",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-03-hierarchy-adder.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
           "url": "lesson.html?id=lab3"
@@ -541,6 +556,11 @@
       "title": "ניסוי 4 — שימוש ברכיבי ספרייה קשוחים וגמישים (LPM)",
       "chapterRef": "פרק 6",
       "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-04-lpm-adder.pdf"
+        },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
@@ -557,6 +577,11 @@
       "chapterRef": "פרק 7",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-05-routing-alu.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
           "url": "lesson.html?id=lab5"
@@ -572,6 +597,11 @@
       "chapterRef": "פרק 2, 6",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-06-seven-segment.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",
           "url": "lesson.html?id=lab6"
@@ -586,6 +616,11 @@
       "title": "ניסוי 7 — פליפ-פלופים, רגיסטרים ומונים מוכנים",
       "chapterRef": "פרק 8–10",
       "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/mitug/labs/lab-07-sequential-counters.pdf"
+        },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
           "kind": "practice",

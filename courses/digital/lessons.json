@@ -1034,6 +1034,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-01-lp-hp.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1126,6 +1131,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-02-clipper.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
@@ -1234,6 +1244,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-03-comparator.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1329,6 +1344,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-04-schmitt.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1419,6 +1439,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-05-astable-schmitt.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1504,6 +1529,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-06-555-astable.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
@@ -1600,6 +1630,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-07-555-monostable.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1694,6 +1729,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-08-dac-r2r.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
@@ -1808,6 +1848,11 @@
       ],
       "links": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-09-adc0804.pdf",
+          "kind": "lab"
+        },
+        {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",
           "kind": "lesson"
@@ -1902,6 +1947,11 @@
         }
       ],
       "links": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "url": "../../materials/digital/labs/lab-10-bjt-switch.pdf",
+          "kind": "lab"
+        },
         {
           "label": "סילבוס מעבדה 11.9012 (PDF)",
           "url": "../../materials/digital/docs/Lab_11.9012.pdf",

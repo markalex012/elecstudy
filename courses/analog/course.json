@@ -518,6 +518,11 @@
       "chapterRef": "פרק 5 (מגברי שרת)",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-04-opamp-single-supply.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון",
           "kind": "practice",
           "url": "lesson.html?id=lab4"
@@ -593,6 +598,11 @@
       "chapterRef": "פרק 3",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-06-mosfet-cs.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון",
           "kind": "practice",
           "url": "lesson.html?id=lab3"
@@ -607,6 +617,11 @@
       "title": "ניסוי 7 — מיישר חד-דרכי ומסנן קיבולי",
       "chapterRef": "פרק 6 (ספקי כוח)",
       "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-07-half-wave-rectifier.pdf"
+        },
         {
           "label": "מדריך הכנה ופתרון",
           "kind": "practice",
@@ -623,6 +638,11 @@
       "chapterRef": "פרק 6 (ספקי כוח)",
       "items": [
         {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-08-bridge-rectifier.pdf"
+        },
+        {
           "label": "מדריך הכנה ופתרון",
           "kind": "practice",
           "url": "lesson.html?id=lab7"
@@ -637,6 +657,11 @@
       "title": "ניסוי 9 — מייצב מתח טורי (זנר + מגבר שרת + טרנזיסטור הספק)",
       "chapterRef": "פרק 6 (ספקי כוח)",
       "items": [
+        {
+          "label": "דף מעבדה להדפסה (PDF)",
+          "kind": "lab",
+          "url": "../../materials/analog/labs/lab-09-series-regulator.pdf"
+        },
         {
           "label": "מדריך הכנה ופתרון",
           "kind": "practice",
