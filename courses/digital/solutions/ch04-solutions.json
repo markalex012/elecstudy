@@ -3,8 +3,8 @@
     {
       "id": "sol-dig-04",
       "badge": "פרק 4 · פתרון תרגילים (אלקטרוניקה ספרתית 11.9003)",
-      "title": "פתרון 20 תרגילים — פרק 4: ממירי DAC ו-ADC",
-      "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 4 באלקטרוניקה ספרתית (11.9003): רזולוציה ו-LSB, ממיר נגדים משוקללים, סולם R-2R וניתוח תבנין, רכיב DAC08 חד-קוטבי ודו-קוטבי, ממיר Flash, ממיר מונה (Ramp), ממיר SAR, רכיב ADC0804, מעגל דגימה והחזקה (S/H), שגיאות DNL/INL/מפתח ושרשרת מדידה מלאה — כולל נוסחאות MathML, שרטוטים וקטוריים ממוספרים, דיאגרמות תזמון, בדיקות אימות וטבלאות סיכום.",
+      "title": "פתרון 30 תרגילים — פרק 4: ממירי DAC ו-ADC",
+      "lead": "פתרונות מלאים ומדורגים (9 קל · 12 בינוני · 9 מתקדם) לכל 30 התרגילים של פרק 4 באלקטרוניקה ספרתית (11.9003): רזולוציה ו-LSB, ממיר נגדים משוקללים, סולם R-2R רגיל והפוך (ממותג זרם) וניתוח תבנין, רכיב DAC08 חד-קוטבי, דו-קוטבי והפרשי, מחולל מדרגות וניתוח תקלות, ממיר Flash (כולל הסטת חצי-מדרגה וצמצום לוגי), ממיר מונה (Ramp), ממיר עוקב (Tracking), ממיר SAR, רכיב ADC0804, מעגל דגימה והחזקה (S/H), שגיאות DNL/INL/מפתח ושרשרת מדידה מלאה — כולל נוסחאות MathML, שרטוטים וקטוריים ממוספרים, דיאגרמות תזמון, בדיקות אימות וטבלאות סיכום.",
       "actions": [
         {
           "label": "קובץ התרגילים (PDF)",
@@ -481,8 +481,291 @@
         },
         {
           "id": "dig04-q07",
-          "label": "שאלה 7 (בינוני)",
-          "title": "שאלה 7 — תכנון ממיר DAC נגדים משוקללים ואופיין מדרגות",
+          "label": "שאלה 7 (קל)",
+          "title": "שאלה 7 — ממיר DAC נגדים משוקללים עם מתח ייחוס שלילי (V_ref = −5 V) ותכנון נגד המשוב R_f",
+          "badge": "קל",
+          "statement": "במעגל ממיר D/A בן 4 סיביות מסוג נגדים משוקללים מחובר מתח ייחוס שלילי V_ref = −5 V ונגדי הכניסה הם R₁ = 10 kΩ (כניסה A), R₂ = 20 kΩ (כניסה B), R₃ = 40 kΩ (כניסה C) ו-R₄ = 80 kΩ (כניסה D). הממיר מחובר למגבר שרת אידיאלי מהפך בעל נגד משוב R_f. א. ציין איזה מבין המבואות A, B, C, D הוא ה-LSB ואיזה הוא ה-MSB, ונמק. ב. חשב את ערך נגד המשוב R_f הדרוש לקבלת כושר הבחנה (רזולוציה) של ΔV = 0.5 V. ג. חשב את מתח המוצא V_o עבור הצירוף ABCD = 1100₂ ואת מתח המוצא המרבי V_o,max.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 420 198\" style=\"width:100%;max-width:415px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"26\" cy=\"26\" r=\"3.4\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"58\" y=\"22\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#c62828\">V_ref = −5 V</text><line x1=\"26\" y1=\"26\" x2=\"26\" y2=\"166\" stroke=\"#c62828\" stroke-width=\"1.8\"/><circle cx=\"26\" cy=\"58\" r=\"2.6\" fill=\"#c62828\"/><line x1=\"26\" y1=\"58\" x2=\"54\" y2=\"58\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"56\" cy=\"58\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><line x1=\"58\" y1=\"52\" x2=\"80\" y2=\"58\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"82\" cy=\"58\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"68\" y=\"47\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">A</text><line x1=\"84\" y1=\"58\" x2=\"122.0\" y2=\"58\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"160.0\" y1=\"58\" x2=\"198\" y2=\"58\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"122.0\" y=\"52.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"141.0\" y=\"49\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">10kΩ</text><line x1=\"198\" y1=\"58\" x2=\"225\" y2=\"58\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"58\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"26\" cy=\"94\" r=\"2.6\" fill=\"#c62828\"/><line x1=\"26\" y1=\"94\" x2=\"54\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"56\" cy=\"94\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><line x1=\"58\" y1=\"88\" x2=\"80\" y2=\"94\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"82\" cy=\"94\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"68\" y=\"83\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">B</text><line x1=\"84\" y1=\"94\" x2=\"122.0\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"160.0\" y1=\"94\" x2=\"198\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"122.0\" y=\"88.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"141.0\" y=\"85\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">20kΩ</text><line x1=\"198\" y1=\"94\" x2=\"225\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"94\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"26\" cy=\"130\" r=\"2.6\" fill=\"#c62828\"/><line x1=\"26\" y1=\"130\" x2=\"54\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"56\" cy=\"130\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><line x1=\"58\" y1=\"124\" x2=\"80\" y2=\"130\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"82\" cy=\"130\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"68\" y=\"119\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">C</text><line x1=\"84\" y1=\"130\" x2=\"122.0\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"160.0\" y1=\"130\" x2=\"198\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"122.0\" y=\"124.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"141.0\" y=\"121\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">40kΩ</text><line x1=\"198\" y1=\"130\" x2=\"225\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"130\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"26\" cy=\"166\" r=\"2.6\" fill=\"#c62828\"/><line x1=\"26\" y1=\"166\" x2=\"54\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"56\" cy=\"166\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><line x1=\"58\" y1=\"160\" x2=\"80\" y2=\"166\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"82\" cy=\"166\" r=\"2.6\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"68\" y=\"155\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">D</text><line x1=\"84\" y1=\"166\" x2=\"122.0\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"160.0\" y1=\"166\" x2=\"198\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"122.0\" y=\"160.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"141.0\" y=\"157\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">80kΩ</text><line x1=\"198\" y1=\"166\" x2=\"225\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"166\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"225\" y1=\"58\" x2=\"225\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"225\" y1=\"105.0\" x2=\"265\" y2=\"105.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"105.0\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"245\" y1=\"105.0\" x2=\"245\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"245\" cy=\"105.0\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"245\" y1=\"48\" x2=\"275.0\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"315.0\" y1=\"48\" x2=\"345\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"275.0\" y=\"42.0\" width=\"40\" height=\"12\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"295.0\" y=\"38\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R_f = ?</text><line x1=\"345\" y1=\"48\" x2=\"345\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"345\" cy=\"118\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"245\" y1=\"131.0\" x2=\"265\" y2=\"131.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"245\" y1=\"131.0\" x2=\"245\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"245\" y1=\"162\" x2=\"245\" y2=\"172\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"236\" y1=\"172\" x2=\"254\" y2=\"172\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"239\" y1=\"176\" x2=\"251\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"242\" y1=\"180\" x2=\"248\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><polygon points=\"265,92.0 265,144.0 317,118\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"274\" y=\"109.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"274\" y=\"135.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"317\" y1=\"118\" x2=\"386\" y2=\"118\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><circle cx=\"390\" cy=\"118\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"390\" y=\"106\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">V_o (+)</text></svg>",
+              "caption": "איור 1 — ממיר DAC בן 4 סיביות עם נגדים משוקללים ומתח ייחוס שלילי V_ref = −5 V (מגבר מהפך מפיק מוצא חיובי)."
+            },
+            {
+              "subheading": "סעיף א׳ — זיהוי סיבית ה-LSB וסיבית ה-MSB"
+            },
+            {
+              "p": "בממיר נגדים משוקללים כל ענף מזרים לצומת הסיכום של מגבר השרת זרם ביחס הפוך לערך הנגד שלו (I_i = V_ref / R_i). לכן הנגד הגדול ביותר מזרים את הזרם הקטן ביותר ומייצג את ה-LSB, והנגד הקטן ביותר מייצג את ה-MSB:"
+            },
+            {
+              "p": "• מבוא D (נגד R₄ = 80 kΩ — הגדול ביותר) הוא סיבית ה-LSB (משקל 2⁰ = 1). • מבוא A (נגד R₁ = 10 kΩ — הקטן ביותר) הוא סיבית ה-MSB (משקל 2³ = 8)."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב נגד המשוב R_f עבור רזולוציה ΔV = 0.5 V"
+            },
+            {
+              "p": "גודל המדרגה ΔV (1 LSB) מתקבל כאשר רק מתג ה-LSB (מבוא D, נגד R₄ = 80 kΩ) סגור. מאחר שמתח הייחוס שלילי והמגבר מהפך, מתח המוצא חיובי:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔV</mi><mo>=</mo><mo>−</mo><msub><mi>V</mi><mi>ref</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mi>f</mi></msub></mrow><mrow><msub><mi>R</mi><mi>4</mi></msub></mrow></mfrac><mo>=</mo><mo>−</mo><mo>(</mo><mo>−</mo><mn>5</mn><mo>)</mo><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mi>f</mi></msub></mrow><mrow><mn>80</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>f</mi></msub><mo>=</mo><mfrac><mrow><mn>0.5</mn><mo>×</mo><mn>80</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מתח המוצא עבור ABCD = 1100₂ ומתח הסקאלה המלאה"
+            },
+            {
+              "p": "עבור הצירוף ABCD = 1100₂ רק המתגים A (R₁ = 10 kΩ) ו-B (R₂ = 20 kΩ) סגורים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mo>−</mo><msub><mi>V</mi><mi>ref</mi></msub><mo>·</mo><msub><mi>R</mi><mi>f</mi></msub><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>20</mn></mrow></mfrac><mo>)</mo><mo>=</mo><mn>5</mn><mo>·</mo><mn>8</mn><mo>·</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>20</mn></mrow></mfrac><mo>=</mo><mo>+</mo><mn>6.0</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "מתח המוצא המרבי מתקבל עבור הקוד 1111₂ (ערך עשרוני 15):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o,max</mi></msub><mo>=</mo><mn>15</mn><mo>·</mo><mi>ΔV</mi><mo>=</mo><mn>15</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mo>+</mo><mn>7.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקה לפי ערך עשרוני",
+                "text": "הקוד הבינארי 1100₂ שווה ל-12 עשרוני. כפל בגודל המדרגה ΔV = 0.5 V מאמת את התוצאה:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>12</mn><mo>×</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mo>+</mo><mn>6.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (זיהוי סיביות)",
+                    "<bdi dir=\"ltr\">LSB = D (80 kΩ), MSB = A (10 kΩ)</bdi>"
+                  ],
+                  [
+                    "ב׳ (נגד משוב)",
+                    "<bdi dir=\"ltr\">R_f = 8 kΩ</bdi>"
+                  ],
+                  [
+                    "ג׳ (מתח מוצא 1100₂)",
+                    "<bdi dir=\"ltr\">V_o = +6.0 V</bdi>"
+                  ],
+                  [
+                    "ג׳ (מתח מרבי 1111₂)",
+                    "<bdi dir=\"ltr\">V_o,max = +7.5 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימוש ב-V_ref שלילי בכניסת מגבר מהפך הוא הטריק הנפוץ ביותר לקבלת מתח מוצא חיובי בממיר DAC ללא צורך בדרגת היפוך נוספת.",
+                  "ודאו תמיד שהנגדים מתקדמים ביחס של חזקות 2 (10, 20, 40, 80 kΩ) — אחרת הממיר אינו ליניארי."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q08",
+          "label": "שאלה 8 (קל)",
+          "title": "שאלה 8 — ממיר ADC דו-קוטבי בן 8 סיביות (±10 V) ואותות סנכרון SOC / EOC",
+          "badge": "קל",
+          "statement": "ממיר ADC דו-קוטבי בן 8 סיביות מחובר למתחי ייחוס V_ref+ = +10 V ו-V_ref− = −10 V, כך שמתח −10 V נותן במוצא 00₁₆ והמתח המרבי נותן FF₁₆. לממיר רגלי בקרה SOC (Start Of Conversion) ו-EOC (End Of Conversion). א. חשב את תחום המתח הכולל (Span) ואת כושר ההבחנה V_LSB של הממיר. ב. חשב את הקוד הדיגיטלי (בבינארי ובהקסדצימלי) המתקבל עבור מתחי הכניסה: −10 V, 0 V ו-+5 V. ג. הסבר את תפקידן של רגלי SOC ו-EOC, ומדוע במערכת מבוססת מיקרו-בקר רצוי לחבר את EOC לכניסת פסיקה (Interrupt).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 420 202\" style=\"width:100%;max-width:415px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"135\" y=\"32\" width=\"138\" height=\"108\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"204.0\" y=\"82.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">ADC 8-bit</text><text x=\"204.0\" y=\"97.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">Bipolar ±10 V</text><circle cx=\"34\" cy=\"62\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"34\" y=\"51\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1565c0\">V_in</text><line x1=\"38\" y1=\"62\" x2=\"133\" y2=\"62\" stroke=\"#1565c0\" stroke-width=\"1.9\" marker-end=\"url(#aB)\"/><line x1=\"175\" y1=\"10\" x2=\"175\" y2=\"30\" stroke=\"#c62828\" stroke-width=\"1.7\" marker-end=\"url(#aR)\"/><text x=\"175\" y=\"8\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#c62828\">V_ref+ = +10V</text><line x1=\"235\" y1=\"10\" x2=\"235\" y2=\"30\" stroke=\"#6b2ca0\" stroke-width=\"1.7\" marker-end=\"url(#aP)\"/><text x=\"248\" y=\"8\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#6b2ca0\">V_ref− = −10V</text><line x1=\"34\" y1=\"114\" x2=\"133\" y2=\"114\" stroke=\"#6b2ca0\" stroke-width=\"1.8\" marker-end=\"url(#aP)\"/><text x=\"34\" y=\"105\" text-anchor=\"start\" font-size=\"8.8\" font-weight=\"700\" fill=\"#6b2ca0\">SOC (Start)</text><line x1=\"273\" y1=\"48\" x2=\"340\" y2=\"48\" stroke=\"#14804a\" stroke-width=\"1.7\" marker-end=\"url(#aG)\"/><text x=\"346\" y=\"51.5\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"700\" fill=\"#14804a\">D₇ (MSB)</text><line x1=\"273\" y1=\"64\" x2=\"340\" y2=\"64\" stroke=\"#14804a\" stroke-width=\"1.7\" marker-end=\"url(#aG)\"/><text x=\"346\" y=\"67.5\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"700\" fill=\"#14804a\">D₆</text><line x1=\"273\" y1=\"80\" x2=\"340\" y2=\"80\" stroke=\"#14804a\" stroke-width=\"1.7\" marker-end=\"url(#aG)\"/><text x=\"346\" y=\"83.5\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"700\" fill=\"#14804a\">...</text><line x1=\"273\" y1=\"96\" x2=\"340\" y2=\"96\" stroke=\"#14804a\" stroke-width=\"1.7\" marker-end=\"url(#aG)\"/><text x=\"346\" y=\"99.5\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"700\" fill=\"#14804a\">D₀ (LSB)</text><line x1=\"273\" y1=\"124\" x2=\"340\" y2=\"124\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR)\"/><text x=\"346\" y=\"127.5\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"800\" fill=\"#c62828\">EOC → IRQ</text><text x=\"34\" y=\"162\" text-anchor=\"start\" font-size=\"8.5\" font-weight=\"700\" fill=\"#6b2ca0\">SOC</text><polyline points=\"68,164 95,164 95,150 112,150 112,164 380,164\" fill=\"none\" stroke=\"#6b2ca0\" stroke-width=\"1.8\"/><text x=\"34\" y=\"188\" text-anchor=\"start\" font-size=\"8.5\" font-weight=\"700\" fill=\"#c62828\">EOC</text><polyline points=\"68,190 255,190 255,176 268,176 268,190 380,190\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.8\"/><line x1=\"112\" y1=\"166\" x2=\"255\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><text x=\"183\" y=\"175\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"700\" fill=\"#1f1630\">t_conv (משתנה)</text></svg>",
+              "caption": "איור 1 — ממיר ADC דו-קוטבי בן 8 סיביות (±10 V) ודיאגרמת סנכרון של אותות SOC ו-EOC."
+            },
+            {
+              "subheading": "סעיף א׳ — תחום המתח וכושר ההבחנה (V_LSB)"
+            },
+            {
+              "p": "תחום המתח הכולל הוא ההפרש בין מתח הייחוס העליון לתחתון, ומחלקים ב-2⁸ = 256 מדרגות:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>LSB</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>ref+</mi></msub><mo>−</mo><msub><mi>V</mi><mi>ref−</mi></msub></mrow><mrow><msup><mn>2</mn><mn>8</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>10</mn><mo>)</mo></mrow><mrow><mn>256</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>20</mn></mrow><mrow><mn>256</mn></mrow></mfrac><mo>=</mo><mn>0.078125</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mn>78.125</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — קוד מוצא בינארי והקסדצימלי עבור −10 V, 0 V ו-+5 V"
+            },
+            {
+              "p": "הקוד העשרוני N מחושב ביחס לתחתית התחום V_ref− = −10 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>N</mi><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>in</mi></msub><mo>−</mo><msub><mi>V</mi><mi>ref−</mi></msub></mrow><mrow><msub><mi>V</mi><mi>LSB</mi></msub></mrow></mfrac></mrow></math>"
+            },
+            {
+              "p": "• עבור V_in = −10 V: N = (−10 − (−10)) / 0.078125 = 0₁₀ = 00000000₂ = 00₁₆."
+            },
+            {
+              "p": "• עבור V_in = 0 V (אמצע התחום): N = (0 − (−10)) / 0.078125 = 128₁₀ = 10000000₂ = 80₁₆."
+            },
+            {
+              "p": "• עבור V_in = +5 V (שלושת רבעי התחום): N = (5 − (−10)) / 0.078125 = 192₁₀ = 11000000₂ = C0₁₆."
+            },
+            {
+              "subheading": "סעיף ג׳ — תפקיד SOC / EOC וחיבור לפסיקת מיקרו-בקר"
+            },
+            {
+              "p": "• רגל SOC (Start Of Conversion) מקבלת דופק התחלה מהמיקרו-בקר כדי לדגום את מתח הכניסה ולהתחיל את תהליך ההמרה."
+            },
+            {
+              "p": "• רגל EOC (End Of Conversion) מוציאה דופק קצר (רמה לוגית \"1\") בסיום ההמרה כדי לסמן שהנתון הדיגיטלי יציב ומוכן לקריאה."
+            },
+            {
+              "p": "• מאחר שזמן ההמרה עלול להשתנות בהתאם למתח הכניסה ודופק ה-EOC קצר מאוד, חיבורו לפסיקה (Interrupt) מבטיח שהמיקרו-בקר לא יפספס את סיום ההמרה ולא יבזבז זמן בהמתנה פעילה (Polling)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת אמצע תחום (V_in = 0 V)",
+                "text": "שחזור המתח מקוד אמצע התחום N = 128 (80₁₆):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>in</mi></msub><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>128</mn><mo>×</mo><mn>0.078125</mn><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "מתח כניסה / פרמטר",
+                  "ערך מחושב"
+                ],
+                "rows": [
+                  [
+                    "תחום ורזולוציה (א׳)",
+                    "<bdi dir=\"ltr\">Span = 20 V, V_LSB = 78.125 mV</bdi>"
+                  ],
+                  [
+                    "V_in = −10 V (ב׳)",
+                    "<bdi dir=\"ltr\">0₁₀ = 00000000₂ = 00₁₆</bdi>"
+                  ],
+                  [
+                    "V_in = 0 V (ב׳)",
+                    "<bdi dir=\"ltr\">128₁₀ = 10000000₂ = 80₁₆</bdi>"
+                  ],
+                  [
+                    "V_in = +5 V (ב׳)",
+                    "<bdi dir=\"ltr\">192₁₀ = 11000000₂ = C0₁₆</bdi>"
+                  ],
+                  [
+                    "סנכרון (ג׳)",
+                    "SOC מתחיל המרה; EOC לפסיקת מיקרו-בקר"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בממיר דו-קוטבי בקוד Offset Binary, מתח האפס (0 V) תמיד נופל בדיוק על הקוד 10000000₂ (80₁₆ = 128).",
+                  "זכרו לחלק את תחום המתח הכולל (V_ref+ − V_ref−) ב-2ⁿ ולא רק את V_ref+."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q09",
+          "label": "שאלה 9 (קל)",
+          "title": "שאלה 9 — ממיר ADC מונה (Counting / Ramp) — זמן המרה, קוד מוצא ומתח כניסה מרבי",
+          "badge": "קל",
+          "statement": "בממיר A/D בן 8 סיביות מסוג מונה (Counting / Ramp), ממיר ה-D/A הפנימי מפיק מתח מדרגות שגודל כל מדרגה בו ΔU = 80 mV, ותדר אות השעון הוא f_CLK = 10 kHz. בכניסת הממיר מחובר מתח אנלוגי V_in = 4 V. א. חשב את זמן ההמרה עבור V_in = 4 V והסבר את דרך החישוב. ב. רשום את אות המוצא הספרתי הבינארי Q₇..Q₀. ג. חשב את המתח האנלוגי המרבי V_in,max שניתן להמיר במעגל ואת זמן ההמרה המרבי, וציין מהו החיסרון העיקרי של שיטת המרה זו.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 420 190\" style=\"width:100%;max-width:415px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"26\" cy=\"74.0\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"24\" y=\"64.0\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">V_in = 4 V</text><line x1=\"30\" y1=\"74.0\" x2=\"86\" y2=\"74.0\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><polygon points=\"86,38.0 86,86.0 134,62\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"95\" y=\"54.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"95\" y=\"78.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"134\" y1=\"62\" x2=\"168\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M168,52 L192,52 A16,16 0 0,1 192,84 L168,84 Z\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"185\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;amp;</text><rect x=\"112\" y=\"98\" width=\"56\" height=\"26\" rx=\"5\" fill=\"#fff9ef\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"140.0\" y=\"107.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">CLK</text><text x=\"140.0\" y=\"122.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">10 kHz</text><line x1=\"140\" y1=\"98\" x2=\"140\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"140\" y1=\"76\" x2=\"168\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"208\" y1=\"68\" x2=\"240\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.9\" marker-end=\"url(#aK)\"/><rect x=\"242\" y=\"44\" width=\"108\" height=\"48\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"296.0\" y=\"64.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">מונה 8 סיביות</text><text x=\"296.0\" y=\"79.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">Q₇ ... Q₀</text><line x1=\"296\" y1=\"20\" x2=\"296\" y2=\"42\" stroke=\"#c62828\" stroke-width=\"1.7\" marker-end=\"url(#aR)\"/><text x=\"296\" y=\"16\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#c62828\">Reset (Start)</text><line x1=\"350\" y1=\"68\" x2=\"398\" y2=\"68\" stroke=\"#14804a\" stroke-width=\"2.2\" marker-end=\"url(#aG)\"/><text x=\"376\" y=\"59\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">Q₇..Q₀</text><rect x=\"242\" y=\"134\" width=\"108\" height=\"42\" rx=\"5\" fill=\"#eef9f2\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"296.0\" y=\"151.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">ממיר D/A</text><text x=\"296.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">ΔU = 80 mV</text><line x1=\"296\" y1=\"92\" x2=\"296\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2.0\" marker-end=\"url(#aK)\"/><text x=\"312\" y=\"115\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">8 bit</text><line x1=\"242\" y1=\"155\" x2=\"58\" y2=\"155\" stroke=\"#6b2ca0\" stroke-width=\"1.9\"/><line x1=\"58\" y1=\"155\" x2=\"58\" y2=\"50.0\" stroke=\"#6b2ca0\" stroke-width=\"1.9\"/><line x1=\"58\" y1=\"50.0\" x2=\"84\" y2=\"50.0\" stroke=\"#6b2ca0\" stroke-width=\"1.9\" marker-end=\"url(#aP)\"/><text x=\"145\" y=\"148\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#6b2ca0\">V_F (מדרגות 80 mV)</text></svg>",
+              "caption": "איור 1 — תרשים מלבנים של ממיר ADC מונה בן 8 סיביות (V_F לכניסה המהפכת − העליונה של המשווה, V_in לכניסה + התחתונה)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב זמן ההמרה עבור V_in = 4 V"
+            },
+            {
+              "p": "המונה מתחיל מ-0 וסופר קדימה בקצב השעון עד שמתח המשוב V_F ממוצא ה-DAC מגיע ל-V_in = 4 V ואז מוצא המשווה יורד ל-\"0\" וחוסם את שער ה-AND. מספר דפקי השעון הנדרש:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>N</mi><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>in</mi></msub></mrow><mrow><mi>ΔU</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow><mrow><mn>80</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4000</mn></mrow><mrow><mn>80</mn></mrow></mfrac><mo>=</mo><mn>50</mn><mspace width=\"0.25em\"/><mi>pulses</mi></mrow></math>"
+            },
+            {
+              "p": "זמן המחזור של השעון הוא T_CLK = 1 / f_CLK = 1 / 10 kHz = 100 µs = 0.1 ms, ולכן זמן ההמרה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>conv</mi></msub><mo>=</mo><mi>N</mi><mo>·</mo><msub><mi>T</mi><mi>CLK</mi></msub><mo>=</mo><mn>50</mn><mo>×</mo><mn>0.1</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>=</mo><mn>5.0</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — קוד המוצא הבינארי Q₇..Q₀"
+            },
+            {
+              "p": "ממירים את מספר הדפקים N = 50₁₀ לייצוג בינארי בן 8 סיביות (50 = 32 + 16 + 2):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>Q</mi><mi>7..0</mi></msub><mo>=</mo><mn>50</mn><mo>=</mo><mn>00110010</mn><msub><mi></mi><mi>2</mi></msub></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מתח מרבי, זמן המרה מרבי והחיסרון העיקרי"
+            },
+            {
+              "p": "הקוד המרבי במוצא מונה בן 8 סיביות הוא 11111111₂ = 255₁₀, ולכן המתח האנלוגי המרבי וזמן ההמרה המרבי הם:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>in,max</mi></msub><mo>=</mo><mn>255</mn><mo>×</mo><mn>80</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>=</mo><mn>20.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>conv,max</mi></msub><mo>=</mo><mn>255</mn><mo>×</mo><mn>0.1</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>=</mo><mn>25.5</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "p": "החיסרון העיקרי: זמן ההמרה ארוך מאוד (גדל אקספוננציאלית כ-2ⁿ) ותלוי בגודל מתח הכניסה V_in — ככל שהמתח גבוה יותר ההמרה איטית יותר."
+            },
+            {
+              "verify": {
+                "title": "בדיקת ערך הקוד הבינארי",
+                "text": "שחזור המתח מהקוד 00110010₂:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>(</mo><mn>32</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>×</mo><mn>80</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>=</mo><mn>50</mn><mo>×</mo><mn>80</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>=</mo><mn>4.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (זמן המרה ל-4 V)",
+                    "<bdi dir=\"ltr\">N = 50, t_conv = 5.0 ms</bdi>"
+                  ],
+                  [
+                    "ב׳ (קוד מוצא Q₇..Q₀)",
+                    "<bdi dir=\"ltr\">00110010₂</bdi>"
+                  ],
+                  [
+                    "ג׳ (מתח מרבי)",
+                    "<bdi dir=\"ltr\">V_in,max = 20.4 V</bdi>"
+                  ],
+                  [
+                    "ג׳ (זמן המרה מרבי)",
+                    "<bdi dir=\"ltr\">t_conv,max = 25.5 ms</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בממיר מונה בן n סיביות, המספר המרבי במונה הוא 2ⁿ − 1 (כלומר 255 ל-8 סיביות), לא 256.",
+                  "זמן ההמרה בממיר מונה פרופורציוני ל-V_in, בניגוד ל-SAR שבו זמן ההמרה קבוע (n מחזורי שעון)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — תכנון ממיר DAC נגדים משוקללים ואופיין מדרגות",
           "badge": "בינוני",
           "statement": "נדרש לתכנן ממיר DAC בן 4 סיביות מסוג נגדים משוקללים עם V_ref = 5 V ונגד MSB של R₃ = 10 kΩ (כך ש-R₂ = 20 kΩ, R₁ = 40 kΩ, R₀ = 80 kΩ), כך שמתח הסקאלה המלאה יהיה V_o(1111₂) = −7.5 V. א. חשב את ערך נגד המשוב R_f ואת גודל המדרגה ΔV. ב. עבור הקוד 1010₂, חשב את הזרם בכל ענף (I₃, I₂, I₁, I₀), את זרם המשוב I_f ואת מתח המוצא V_o. ג. שרטט את אופיין המעבר |V_o| כפונקציה של הקוד הדיגיטלי D.",
           "blocks": [
@@ -558,9 +841,9 @@
           ]
         },
         {
-          "id": "dig04-q08",
-          "label": "שאלה 8 (בינוני)",
-          "title": "שאלה 8 — ניתוח תבנין של סולם R-2R עם דרגת מגבר מהפך",
+          "id": "dig04-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — ניתוח תבנין של סולם R-2R עם דרגת מגבר מהפך",
           "badge": "בינוני",
           "statement": "בסולם R-2R בן 4 סיביות נתון R = 10 kΩ, 2R = 20 kΩ ומתח ייחוס V_ref = 10 V. א. הראה כי התנגדות תבנין של הסולם ביציאתו היא R_th = R = 10 kΩ ללא תלות בקוד. ב. חשב את מתח תבנין הפתוח V_th עבור הקוד 0110₂. ג. כאשר מוצא הסולם מחובר ישירות לכניסה המהפכת של מגבר שרת בעל נגד משוב R_f = 15 kΩ, חשב את V_o עבור 0110₂ ואת V_FS עבור 1111₂.",
           "blocks": [
@@ -636,9 +919,9 @@
           ]
         },
         {
-          "id": "dig04-q09",
-          "label": "שאלה 9 (בינוני)",
-          "title": "שאלה 9 — ממיר DAC08 עם דרגת המרת זרם-למתח (I-to-V)",
+          "id": "dig04-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — ממיר DAC08 עם דרגת המרת זרם-למתח (I-to-V)",
           "badge": "בינוני",
           "statement": "רכיב DAC0808 בעל V_ref = 10 V ו-R_ref = 5 kΩ מחובר לממיר זרם-למתח (I-to-V) המבוסס על מגבר שרת עם נגד משוב R_f = 5 kΩ. א. הסבר מדוע מתח המוצא V_o חיובי, וחשב את V_FS ואת גודל המדרגה LSB. ב. חשב את זרם המוצא I_o ואת מתח המוצא V_o עבור הקודים 40₁₆ ו-C8₁₆. ג. מהו ערך R_f הדרוש לקבלת תחום מוצא נומינלי של 0–5 V (V_FS ≈ 4.98 V)?",
           "blocks": [
@@ -713,9 +996,9 @@
           ]
         },
         {
-          "id": "dig04-q10",
-          "label": "שאלה 10 (בינוני)",
-          "title": "שאלה 10 — ממיר ADC מונה (Counting / Ramp): זמן המרה וקוד מוצא",
+          "id": "dig04-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — ממיר ADC מונה (Counting / Ramp): זמן המרה וקוד מוצא",
           "badge": "בינוני",
           "statement": "בממיר ADC מונה (Counting ADC) בן 8 סיביות, תדר השעון הוא f_clk = 500 kHz ולממיר ה-DAC הפנימי מתח ייחוס V_ref = 5.12 V. א. חשב את גודל המדרגה ΔV, את זמן ההמרה המרבי t_conv,max (עבור 255 מדרגות) ואת זמן ההמרה הממוצע t_conv,avg. ב. עבור מתח כניסה V_in = 3.45 V, מצא את הקוד הדיגיטלי (עשרוני, בינארי והקסדצימלי) שבו נעצר המונה (כאשר V_DAC ≥ V_in) ואת זמן ההמרה המדויק. ג. מהו קצב הדגימה המרבי המובטח f_s לכל ערך כניסה?",
           "blocks": [
@@ -791,9 +1074,9 @@
           ]
         },
         {
-          "id": "dig04-q11",
-          "label": "שאלה 11 (בינוני)",
-          "title": "שאלה 11 — ממיר SAR ADC בן 6 סיביות: מעקב סיבית אחר סיבית",
+          "id": "dig04-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — ממיר SAR ADC בן 6 סיביות: מעקב סיבית אחר סיבית",
           "badge": "בינוני",
           "statement": "בממיר קירובים עוקבים (SAR ADC) בן 6 סיביות נתון V_ref = 6.4 V ותדר שעון f_clk = 1 MHz. לכניסה מוזן מתח אנלוגי V_in = 4.35 V. א. עקוב אחר תהליך ההמרה סיבית אחר סיבית (מ-MSB ועד LSB) ורשום בכל שלב את קוד הניסיון, מתח ה-DAC והחלטת האוגר. ב. מהו הקוד הבינארי הסופי, מתח ה-DAC הסופי ושגיאת הקוונטיזציה? ג. חשב את זמן ההמרה הקבוע של ה-SAR והשווה אותו לזמן ההמרה המרבי של ממיר מונה (Ramp) בעל אותם נתונים.",
           "blocks": [
@@ -913,9 +1196,9 @@
           ]
         },
         {
-          "id": "dig04-q12",
-          "label": "שאלה 12 (בינוני)",
-          "title": "שאלה 12 — ממיר Flash ADC בן 3 סיביות: מתחי סף ומקודד קדימויות",
+          "id": "dig04-q15",
+          "label": "שאלה 15 (בינוני)",
+          "title": "שאלה 15 — ממיר Flash ADC בן 3 סיביות: מתחי סף ומקודד קדימויות",
           "badge": "בינוני",
           "statement": "בממיר Flash ADC בן 3 סיביות מחוברים 8 נגדים שווים R = 1 kΩ בין V_ref = 8 V לאדמה, ו-7 משווים המזינים מקודד קדימויות (8-to-3 Priority Encoder). א. חשב את הזרם במחלק הנגדים ואת שבעת מתחי הייחוס V₁..V₇. ב. עבור מתח כניסה V_in = 5.4 V, קבע את מצב מוצאי המשווים C₇..C₁ (קוד תרמומטר) ואת הקוד הבינארי D₂D₁D₀ במוצא המקודד. ג. אם זמן ההשהיה של המשווים הוא t_comp = 15 ns ושל המקודד t_enc = 10 ns, מהו קצב הדגימה המרבי f_s,max?",
           "blocks": [
@@ -990,9 +1273,9 @@
           ]
         },
         {
-          "id": "dig04-q13",
-          "label": "שאלה 13 (בינוני)",
-          "title": "שאלה 13 — מעגל דגימה והחזקה (S/H): זמן רכישה וקצב דעיכה",
+          "id": "dig04-q16",
+          "label": "שאלה 16 (בינוני)",
+          "title": "שאלה 16 — מעגל דגימה והחזקה (S/H): זמן רכישה וקצב דעיכה",
           "badge": "בינוני",
           "statement": "במעגל דגימה והחזקה (Sample & Hold) נתונים מפסק MOSFET בעל התנגדות הולכה R_on = 100 Ω, קבל החזקה C_H = 10 nF, וחוצץ מוצא בעל זרם זליגה כולל (כולל זליגת המפסק) I_L = 60 nA. א. חשב את קבוע הזמן τ ואת זמן הרכישה (Acquisition Time) הן ל-5τ והן לדיוק של 0.1%. ב. חשב את קצב הדעיכה (Droop Rate) במצב החזקה. ג. המעגל מזין ADC בן 10 סיביות בעל V_ref = 5 V; מהו זמן ההחזקה המרבי t_hold,max כך שהדעיכה לא תעלה על ½ LSB?",
           "blocks": [
@@ -1064,9 +1347,9 @@
           ]
         },
         {
-          "id": "dig04-q14",
-          "label": "שאלה 14 (בינוני)",
-          "title": "שאלה 14 — ממיר ADC0804 עם הסטת V_ref/2 ושעון RC פנימי",
+          "id": "dig04-q17",
+          "label": "שאלה 17 (בינוני)",
+          "title": "שאלה 17 — ממיר ADC0804 עם הסטת V_ref/2 ושעון RC פנימי",
           "badge": "בינוני",
           "statement": "ממיר ADC0804 מחובר עם נגד R = 10 kΩ וקבל C = 150 pF ליצירת שעון פנימי (f_clk = 1/(1.1RC), כאשר המרה נמשכת 68 מחזורי שעון). בנוסף מחוברים V_in(−) = 1.0 V ו-V_ref/2 = 1.28 V. א. חשב את תדר השעון הפנימי f_clk ואת זמן ההמרה t_conv. ב. חשב את תחום מתח הכניסה [V_min, V_max] ואת גודל המדרגה LSB. ג. מצא את הקוד הדיגיטלי (עשרוני, בינארי והקסדצימלי) עבור V_in(+) = 2.75 V.",
           "blocks": [
@@ -1138,9 +1421,407 @@
           ]
         },
         {
-          "id": "dig04-q15",
-          "label": "שאלה 15 (מתקדם)",
-          "title": "שאלה 15 — ממיר DAC08 דו-קוטבי (±5 V, קוד Offset Binary)",
+          "id": "dig04-q18",
+          "label": "שאלה 18 (בינוני)",
+          "title": "שאלה 18 — ממיר DAC סולם R-2R הפוך (Current-Mode) בן 3 סיביות ומתח צומת X",
+          "badge": "בינוני",
+          "statement": "נתון ממיר D/A בן 3 סיביות מסוג סולם R-2R הפוך (ממותג זרם) עם V_ref = 3 V, R = 2 kΩ ונגד משוב R_F = 8 kΩ. המתגים S₁, S₂, S₃ (הנשלטים ע\"י D₁, D₂, D₃) ממתגים כל ענף 2R בין האדמה (\"0\") לבין הכניסה המהפכת של מגבר שרת אידיאלי (\"1\"). הנקודה X היא הצומת העליון של ענף D₃. א. ציין מהי סיבית ה-MSB והסבר את היתרון המרכזי של סולם R-2R הפוך על פני סולם R-2R רגיל. ב. חשב את המתח בצומת X. ג. חשב את כושר ההבחנה (ΔV) של הממיר. ד. חשב את מתח המוצא V_o עבור D₁=1, D₂=0, D₃=1, ומצא איזה צירוף סיביות מפיק V_o = −3 V.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 430 212\" style=\"width:100%;max-width:425px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"28\" cy=\"38\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"28\" y=\"25\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">V_ref = 3 V</text><line x1=\"32\" y1=\"38\" x2=\"72\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"72\" cy=\"38\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"72\" y1=\"38\" x2=\"94.0\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"128.0\" y1=\"38\" x2=\"150\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"94.0\" y=\"32.5\" width=\"34\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"111.0\" y=\"29\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R</text><circle cx=\"150\" cy=\"38\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"150\" y1=\"38\" x2=\"172.0\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"206.0\" y1=\"38\" x2=\"228\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"172.0\" y=\"32.5\" width=\"34\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"189.0\" y=\"29\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R</text><circle cx=\"228\" cy=\"38\" r=\"3.2\" fill=\"#c62828\"/><text x=\"228\" y=\"23\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c62828\">X</text><line x1=\"228\" y1=\"38\" x2=\"244.0\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"278.0\" y1=\"38\" x2=\"294\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"244.0\" y=\"32.5\" width=\"34\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"261.0\" y=\"29\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">2R</text><line x1=\"294\" y1=\"38\" x2=\"294\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"294\" y1=\"54\" x2=\"294\" y2=\"64\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"285\" y1=\"64\" x2=\"303\" y2=\"64\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"288\" y1=\"68\" x2=\"300\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"291\" y1=\"72\" x2=\"297\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"72\" y1=\"38\" x2=\"72\" y2=\"55.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"72\" y1=\"81.0\" x2=\"72\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"67.0\" y=\"55.0\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"64\" y=\"71.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">2R</text><circle cx=\"72\" cy=\"98\" r=\"2.5\" fill=\"#1f1630\"/><line x1=\"72\" y1=\"98\" x2=\"84\" y2=\"122\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"60\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"53\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#1f1630\">0</text><line x1=\"60\" y1=\"125\" x2=\"60\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"60\" y1=\"134\" x2=\"60\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"51\" y1=\"144\" x2=\"69\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"54\" y1=\"148\" x2=\"66\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"57\" y1=\"152\" x2=\"63\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"84\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"92\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#14804a\">1</text><line x1=\"84\" y1=\"125\" x2=\"84\" y2=\"148.0\" stroke=\"#14804a\" stroke-width=\"1.8\"/><circle cx=\"84\" cy=\"148.0\" r=\"2.6\" fill=\"#14804a\"/><text x=\"72\" y=\"114\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#1565c0\">D₁ (MSB)</text><line x1=\"150\" y1=\"38\" x2=\"150\" y2=\"55.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"150\" y1=\"81.0\" x2=\"150\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"145.0\" y=\"55.0\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"142\" y=\"71.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">2R</text><circle cx=\"150\" cy=\"98\" r=\"2.5\" fill=\"#1f1630\"/><line x1=\"150\" y1=\"98\" x2=\"162\" y2=\"122\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"138\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"131\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#1f1630\">0</text><line x1=\"138\" y1=\"125\" x2=\"138\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"138\" y1=\"134\" x2=\"138\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"129\" y1=\"144\" x2=\"147\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"132\" y1=\"148\" x2=\"144\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"152\" x2=\"141\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"162\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"170\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#14804a\">1</text><line x1=\"162\" y1=\"125\" x2=\"162\" y2=\"148.0\" stroke=\"#14804a\" stroke-width=\"1.8\"/><circle cx=\"162\" cy=\"148.0\" r=\"2.6\" fill=\"#14804a\"/><text x=\"150\" y=\"114\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#1565c0\">D₂</text><line x1=\"228\" y1=\"38\" x2=\"228\" y2=\"55.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"228\" y1=\"81.0\" x2=\"228\" y2=\"98\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"223.0\" y=\"55.0\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"220\" y=\"71.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">2R</text><circle cx=\"228\" cy=\"98\" r=\"2.5\" fill=\"#1f1630\"/><line x1=\"228\" y1=\"98\" x2=\"240\" y2=\"122\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"216\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"209\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#1f1630\">0</text><line x1=\"216\" y1=\"125\" x2=\"216\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"216\" y1=\"134\" x2=\"216\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"207\" y1=\"144\" x2=\"225\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"210\" y1=\"148\" x2=\"222\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"213\" y1=\"152\" x2=\"219\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"240\" cy=\"122\" r=\"2.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"248\" y=\"125\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#14804a\">1</text><line x1=\"240\" y1=\"125\" x2=\"240\" y2=\"148.0\" stroke=\"#14804a\" stroke-width=\"1.8\"/><circle cx=\"240\" cy=\"148.0\" r=\"2.6\" fill=\"#14804a\"/><text x=\"228\" y=\"114\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#1565c0\">D₃ (LSB)</text><line x1=\"84\" y1=\"148.0\" x2=\"305\" y2=\"148.0\" stroke=\"#14804a\" stroke-width=\"1.9\"/><line x1=\"282\" y1=\"148.0\" x2=\"282\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"282\" cy=\"148.0\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"282\" y1=\"102\" x2=\"310.0\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"348.0\" y1=\"102\" x2=\"376\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"310.0\" y=\"96.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"329.0\" y=\"93\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R_F = 8kΩ</text><line x1=\"376\" y1=\"102\" x2=\"376\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"376\" cy=\"160\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"284\" y1=\"172.0\" x2=\"305\" y2=\"172.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"284\" y1=\"172.0\" x2=\"284\" y2=\"186\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"284\" y1=\"186\" x2=\"284\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"275\" y1=\"196\" x2=\"293\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"278\" y1=\"200\" x2=\"290\" y2=\"200\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"281\" y1=\"204\" x2=\"287\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><polygon points=\"305,136.0 305,184.0 353,160\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"314\" y=\"152.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"314\" y=\"176.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"353\" y1=\"160\" x2=\"405\" y2=\"160\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><circle cx=\"409\" cy=\"160\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"406\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">V_o</text></svg>",
+              "caption": "איור 1 — ממיר DAC סולם R-2R הפוך בן 3 סיביות (כל ענף ממותג בין אדמה לאדמה וירטואלית בכניסת − העליונה של מגבר השרת)."
+            },
+            {
+              "subheading": "סעיף א׳ — זיהוי סיבית ה-MSB ויתרון הסולם ההפוך"
+            },
+            {
+              "p": "מאחר שכל מתג מחובר בין האדמה (0 V) לבין הכניסה המהפכת של המגבר (אדמה וירטואלית 0 V), הפוטנציאל בכל צומת בסולם קבוע ואינו תלוי במצב המתגים! המתח מתחלק בחצי בכל מעבר ימינה: הצומת של D₁ מחובר ישירות ל-V_ref ולכן מזרים את הזרם הגדול ביותר — כלומר D₁ היא סיבית ה-MSB (ו-D₃ היא ה-LSB)."
+            },
+            {
+              "p": "היתרון המרכזי: מאחר שמתחי הצמתים בסולם נשארים קבועים בזמן המיתוג, הקיבולים הפרזיטיים של הצמתים אינם נטענים ונפרקים — ולכן זמן ההתייצבות (Settling Time) מהיר בהרבה מסולם R-2R רגיל."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב המתח בצומת X"
+            },
+            {
+              "p": "נתחיל מצד ימין: הנגד הסופי 2R מקביל לענף 2R של D₃ ונותן R. נגד זה בטור עם R נותן 2R, וכך בכל צומת רואים ימינה התנגדות שקולה 2R. לפיכך בכל מקטע המתח מתחלק ב-2 (מחלק מתח R מול R):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>1</mi></msub><mo>=</mo><msub><mi>V</mi><mi>ref</mi></msub><mo>=</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>V</mi><mi>2</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>ref</mi></msub></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>V</mi><mi>X</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>ref</mi></msub></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>0.75</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — כושר ההבחנה (ΔV)"
+            },
+            {
+              "p": "זרם ה-LSB בענף D₃ (שמתח ראשו V_X = 0.75 V והתנגדותו 2R = 4 kΩ) הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LSB</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>X</mi></msub></mrow><mrow><mn>2</mn><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.75</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow><mrow><mn>4</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.1875</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "ולכן גודל המדרגה במוצא המגבר המהפך:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>|</mo><mi>ΔV</mi><mo>|</mo><mo>=</mo><msub><mi>I</mi><mi>LSB</mi></msub><mo>·</mo><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mn>0.1875</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>×</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>1.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — מתח מוצא עבור 101₂ וצירוף עבור V_o = −3 V"
+            },
+            {
+              "p": "עבור הצירוף D₁D₂D₃ = 101₂ (ערך עשרוני 5):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mo>−</mo><mn>5</mn><mo>·</mo><mn>1.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mo>−</mo><mn>7.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "לקבלת מתח מוצא V_o = −3 V נדרש ערך עשרוני:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mo>|</mo><msub><mi>V</mi><mi>o</mi></msub><mo>|</mo></mrow><mrow><mo>|</mo><mi>ΔV</mi><mo>|</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>1.5</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mo>⇒</mo><msub><mi>D</mi><mi>1</mi></msub><msub><mi>D</mi><mi>2</mi></msub><msub><mi>D</mi><mi>3</mi></msub><mo>=</mo><mn>010</mn><msub><mi></mi><mi>2</mi></msub></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקה באמצעות הנוסחה הישירה לסולם R-2R הפוך",
+                "text": "עבור סולם R-2R הפוך בן n = 3 סיביות: |ΔV| = V_ref · R_F / (2ⁿ · R):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>3</mn><mo>×</mo><mn>8</mn></mrow><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>24</mn></mrow><mrow><mn>16</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (MSB)",
+                    "<bdi dir=\"ltr\">D₁ (קרובה ביותר ל-V_ref)</bdi>"
+                  ],
+                  [
+                    "ב׳ (מתח צומת X)",
+                    "<bdi dir=\"ltr\">V_X = 0.75 V</bdi>"
+                  ],
+                  [
+                    "ג׳ (כושר הבחנה)",
+                    "<bdi dir=\"ltr\">|ΔV| = 1.5 V (ΔV = −1.5 V)</bdi>"
+                  ],
+                  [
+                    "ד׳.1 (קוד 101₂)",
+                    "<bdi dir=\"ltr\">V_o = −7.5 V</bdi>"
+                  ],
+                  [
+                    "ד׳.2 (למתח −3 V)",
+                    "<bdi dir=\"ltr\">D₁D₂D₃ = 010₂</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בסולם R-2R הפוך (ממותג זרם) ההתנגדות הנראית ממקור V_ref שווה תמיד ל-R ללא תלות במצב המתגים.",
+                  "זכרו: בסולם הפוך ה-MSB הוא הענף הקרוב ל-V_ref, ובסולם רגיל ה-MSB הוא הענף הקרוב למגבר השרת."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q19",
+          "label": "שאלה 19 (בינוני)",
+          "title": "שאלה 19 — ממיר DAC08 במוצא הפרשי (דו-קוטבי) — מציאת V_ref מתוך זרם מוצא מדוד",
+          "badge": "בינוני",
+          "statement": "במעגל ממיר DAC08 מחובר נגד ייחוס R_ref = 5 kΩ (ונגד קיזוז זהה 5 kΩ ב-V_ref−), ודרגת המוצא כוללת מגבר שרת אידיאלי במוצא הפרשי (I_o לכניסה המהפכת − עם נגד משוב R = 5 kΩ, ו-Ī_o לכניסה הלא-מהפכת + עם נגד R = 5 kΩ לאדמה). נתון כי עבור הקוד הבינארי 10010001₂ נמדד זרם מוצא I_o = 1.45 mA. א. חשב את רזולוציית הזרם (ΔI, 1 LSB) של I_o. ב. חשב את זרם הייחוס I_ref ואת מתח הייחוס V_ref. ג. חשב את מתח המוצא V_o עבור הקודים: 00000000₂, 10000000₂ ו-11111111₂.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 426 194\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"18\" cy=\"72\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"22\" y=\"60\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">V_ref = ?</text><line x1=\"22\" y1=\"72\" x2=\"41.0\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"73.0\" y1=\"72\" x2=\"92\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"41.0\" y=\"66.5\" width=\"32\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"57.0\" y=\"63\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">5kΩ</text><line x1=\"38\" y1=\"114\" x2=\"49.0\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"81.0\" y1=\"114\" x2=\"92\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"49.0\" y=\"108.5\" width=\"32\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"65.0\" y=\"131\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">5kΩ</text><line x1=\"38\" y1=\"114\" x2=\"38\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"38\" y1=\"130\" x2=\"38\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"29\" y1=\"140\" x2=\"47\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"32\" y1=\"144\" x2=\"44\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"35\" y1=\"148\" x2=\"41\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"92\" y=\"54\" width=\"114\" height=\"86\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"149.0\" y=\"93.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">DAC08</text><text x=\"149.0\" y=\"108.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">B1(MSB)..B8(LSB)</text><text x=\"108\" y=\"75\" text-anchor=\"start\" font-size=\"7.8\" font-weight=\"700\" fill=\"#4b3e62\">Vref+</text><text x=\"108\" y=\"117\" text-anchor=\"start\" font-size=\"7.8\" font-weight=\"700\" fill=\"#4b3e62\">Vref−</text><text x=\"198\" y=\"86.5\" text-anchor=\"end\" font-size=\"8.4\" font-weight=\"800\" fill=\"#c62828\">I_o</text><text x=\"198\" y=\"111.5\" text-anchor=\"end\" font-size=\"8.4\" font-weight=\"800\" fill=\"#1565c0\">Ī_o</text><line x1=\"206\" y1=\"83.5\" x2=\"305\" y2=\"83.5\" stroke=\"#c62828\" stroke-width=\"1.9\"/><line x1=\"206\" y1=\"108.5\" x2=\"305\" y2=\"108.5\" stroke=\"#1565c0\" stroke-width=\"1.9\"/><circle cx=\"268\" cy=\"108.5\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"268\" y1=\"108.5\" x2=\"268\" y2=\"124.25\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"268\" y1=\"150.25\" x2=\"268\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"263.0\" y=\"124.25\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"259\" y=\"140.75\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">5kΩ</text><line x1=\"268\" y1=\"166\" x2=\"268\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"259\" y1=\"176\" x2=\"277\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"262\" y1=\"180\" x2=\"274\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"184\" x2=\"271\" y2=\"184\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"268\" cy=\"83.5\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"268\" y1=\"83.5\" x2=\"268\" y2=\"36\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"268\" y1=\"36\" x2=\"302.5\" y2=\"36\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"340.5\" y1=\"36\" x2=\"375\" y2=\"36\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"302.5\" y=\"30.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"321.5\" y=\"27\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R = 5kΩ</text><line x1=\"375\" y1=\"36\" x2=\"375\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"375\" cy=\"96\" r=\"2.8\" fill=\"#1f1630\"/><polygon points=\"305,71.0 305,121.0 355,96\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"314\" y=\"87.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"314\" y=\"112.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"355\" y1=\"96\" x2=\"404\" y2=\"96\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><circle cx=\"408\" cy=\"96\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"406\" y=\"85\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"800\" fill=\"#14804a\">V_o</text></svg>",
+              "caption": "איור 1 — ממיר DAC08 בחיבור הפרשי דו-קוטבי עם מגבר שרת (I_o לכניסה − העליונה, Ī_o לכניסה + התחתונה)."
+            },
+            {
+              "subheading": "סעיף א׳ — רזולוציית זרם המוצא ΔI"
+            },
+            {
+              "p": "נמיר תחילה את הקוד הבינארי הנתון לערך עשרוני: 10010001₂ = 128 + 16 + 1 = 145₁₀. מאחר ש-I_o = D · ΔI, רזולוציית הזרם היא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔI</mi><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>o</mi></msub></mrow><mrow><mi>D</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1.45</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow><mrow><mn>145</mn></mrow></mfrac><mo>=</mo><mn>0.01</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>µA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב I_ref ומתח הייחוס V_ref"
+            },
+            {
+              "p": "ברכיב DAC08 רזולוציית הזרם היא ΔI = I_ref / 256, ולכן:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>ref</mi></msub><mo>=</mo><mn>256</mn><mo>·</mo><mi>ΔI</mi><mo>=</mo><mn>256</mn><mo>×</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>µA</mi><mo>=</mo><mn>2.56</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>ref</mi></msub><mo>=</mo><msub><mi>I</mi><mi>ref</mi></msub><mo>·</mo><msub><mi>R</mi><mi>ref</mi></msub><mo>=</mo><mn>2.56</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>×</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>12.8</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב מתח המוצא ההפרשי V_o"
+            },
+            {
+              "p": "בחיבור הפרשי שבו I_o ו-Ī_o מושכים זרם (Current Sink) מצמתי המגבר ונגדי המוצא שווים (R = 5 kΩ): V_+ = −Ī_o · R, ומתקיים V_− = V_+ ולכן (V_o − V_−)/R = I_o, כלומר:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mo>(</mo><msub><mi>I</mi><mi>o</mi></msub><mo>−</mo><msub><mi>Ī</mi><mi>o</mi></msub><mo>)</mo><mo>·</mo><mi>R</mi></mrow></math>"
+            },
+            {
+              "p": "נזכור כי I_o + Ī_o = I_FS = (255/256)·I_ref = 2.55 mA. נציב את שלושת הקודים:"
+            },
+            {
+              "p": "• עבור 00000000₂ (D = 0): I_o = 0, Ī_o = 2.55 mA ⇒ V_o = (0 − 2.55 mA) × 5 kΩ = −12.75 V."
+            },
+            {
+              "p": "• עבור 10000000₂ (D = 128): I_o = 1.28 mA, Ī_o = 1.27 mA ⇒ V_o = (1.28 − 1.27) mA × 5 kΩ = +0.05 V (+50 mV)."
+            },
+            {
+              "p": "• עבור 11111111₂ (D = 255): I_o = 2.55 mA, Ī_o = 0 ⇒ V_o = (2.55 − 0) mA × 5 kΩ = +12.75 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת סימטריית טווח המוצא",
+                "text": "גודל המדרגה בחיבור ההפרשי כפול (2·ΔI·R = 2 × 10 µA × 5 kΩ = 0.1 V), וסה\"כ 255 מדרגות נותנות תחום של 25.5 V:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>+</mo><mn>12.75</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>12.75</mn><mo>)</mo><mo>=</mo><mn>25.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><mn>255</mn><mo>×</mo><mn>0.1</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / קוד",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (רזולוציית זרם)",
+                    "<bdi dir=\"ltr\">ΔI = 10 µA (0.01 mA)</bdi>"
+                  ],
+                  [
+                    "ב׳ (I_ref ו-V_ref)",
+                    "<bdi dir=\"ltr\">I_ref = 2.56 mA, V_ref = 12.8 V</bdi>"
+                  ],
+                  [
+                    "ג׳.1 (00000000₂)",
+                    "<bdi dir=\"ltr\">V_o = −12.75 V</bdi>"
+                  ],
+                  [
+                    "ג׳.2 (10000000₂)",
+                    "<bdi dir=\"ltr\">V_o = +0.05 V (+50 mV)</bdi>"
+                  ],
+                  [
+                    "ג׳.3 (11111111₂)",
+                    "<bdi dir=\"ltr\">V_o = +12.75 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימו לב ל-I_FS = (255/256)·I_ref: לכן עבור הקוד 10000000₂ (128) מתקבל I_o = 128·ΔI ו-Ī_o = 127·ΔI, כך ש-V_o שווה לחצי מדרגה (+50 mV) ולא בדיוק 0 V.",
+                  "חיבור הפרשי מנצל גם את I_o וגם את Ī_o ומכפיל את טווח המתח פי 2 (±12.75 V) ללא מקור היסט נוסף."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q20",
+          "label": "שאלה 20 (בינוני)",
+          "title": "שאלה 20 — ממיר Flash ADC בן 2 סיביות עם הסטת חצי-מדרגה (1.5R, R, R, R/2) וצמצום לוגי",
+          "badge": "בינוני",
+          "statement": "בממיר A/D מסוג Flash בן 2 סיביות (V_ref = 4 V), מחלק המתח בנוי מהנגדים (מלמעלה למטה): 1.5R, R, R ו-R/2. צמתי המחלק מחוברים לכניסות המהפכות (−) של שלושה משווים C (עליון), B (אמצעי) ו-A (תחתון), ואות הכניסה V_in מחובר לכניסות הלא-מהפכות (+). א. חשב את מתחי הסף של המשווים A, B, C ואת כושר ההבחנה (ΔV) של הממיר, והסבר מדוע הנגד התחתון הוא R/2. ב. רשום את טבלת האמת בין (C, B, A) למוצאים (D₁, D₀) ומצא פונקציות לוגיות מצומצמות ל-D₁ ו-D₀. ג. מה יהיו מוצאי המשווים (C, B, A) והקוד (D₁, D₀) עבור V_in = 2.2 V?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 448 222\" style=\"width:100%;max-width:435px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"66\" cy=\"16\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"66\" y=\"9\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"800\" fill=\"#1565c0\">V_ref = 4 V</text><line x1=\"66\" y1=\"19\" x2=\"66\" y2=\"25.5\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"66\" y1=\"47.5\" x2=\"66\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"61.0\" y=\"25.5\" width=\"10\" height=\"22\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"57\" y=\"40.0\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">1.5R</text><line x1=\"66\" y1=\"54\" x2=\"66\" y2=\"66.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"66\" y1=\"90.0\" x2=\"66\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"61.0\" y=\"66.0\" width=\"10\" height=\"24\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"57\" y=\"81.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R</text><line x1=\"66\" y1=\"102\" x2=\"66\" y2=\"114.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"66\" y1=\"138.0\" x2=\"66\" y2=\"150\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"61.0\" y=\"114.0\" width=\"10\" height=\"24\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"57\" y=\"129.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R</text><line x1=\"66\" y1=\"150\" x2=\"66\" y2=\"160.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"66\" y1=\"182.0\" x2=\"66\" y2=\"192\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"61.0\" y=\"160.0\" width=\"10\" height=\"22\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"57\" y=\"174.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R/2</text><line x1=\"66\" y1=\"192\" x2=\"66\" y2=\"202\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"57\" y1=\"202\" x2=\"75\" y2=\"202\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"60\" y1=\"206\" x2=\"72\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"63\" y1=\"210\" x2=\"69\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"206\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"114\" y=\"210\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#14804a\">V_in</text><line x1=\"124\" y1=\"202\" x2=\"124\" y2=\"70\" stroke=\"#14804a\" stroke-width=\"1.8\"/><circle cx=\"66\" cy=\"54\" r=\"2.8\" fill=\"#1f1630\"/><text x=\"73\" y=\"50\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"700\" fill=\"#6b2ca0\">2.5V</text><line x1=\"66\" y1=\"54\" x2=\"154\" y2=\"53.5\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"124\" cy=\"70.5\" r=\"2.6\" fill=\"#14804a\"/><line x1=\"124\" y1=\"70.5\" x2=\"154\" y2=\"70.5\" stroke=\"#14804a\" stroke-width=\"1.7\"/><polygon points=\"154,45.0 154,79.0 194,62\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"163\" y=\"57.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"163\" y=\"74.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"194\" y1=\"62\" x2=\"250\" y2=\"62\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"220\" y=\"57\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#1565c0\">C</text><circle cx=\"66\" cy=\"102\" r=\"2.8\" fill=\"#1f1630\"/><text x=\"73\" y=\"98\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"700\" fill=\"#6b2ca0\">1.5V</text><line x1=\"66\" y1=\"102\" x2=\"154\" y2=\"101.5\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"124\" cy=\"118.5\" r=\"2.6\" fill=\"#14804a\"/><line x1=\"124\" y1=\"118.5\" x2=\"154\" y2=\"118.5\" stroke=\"#14804a\" stroke-width=\"1.7\"/><polygon points=\"154,93.0 154,127.0 194,110\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"163\" y=\"105.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"163\" y=\"122.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"194\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"220\" y=\"105\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#1565c0\">B</text><circle cx=\"66\" cy=\"150\" r=\"2.8\" fill=\"#1f1630\"/><text x=\"73\" y=\"146\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"700\" fill=\"#6b2ca0\">0.5V</text><line x1=\"66\" y1=\"150\" x2=\"154\" y2=\"149.5\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"124\" cy=\"166.5\" r=\"2.6\" fill=\"#14804a\"/><line x1=\"124\" y1=\"166.5\" x2=\"154\" y2=\"166.5\" stroke=\"#14804a\" stroke-width=\"1.7\"/><polygon points=\"154,141.0 154,175.0 194,158\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"163\" y=\"153.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"163\" y=\"170.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"194\" y1=\"158\" x2=\"250\" y2=\"158\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"220\" y=\"153\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#1565c0\">A</text><rect x=\"252\" y=\"46\" width=\"102\" height=\"128\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"303.0\" y=\"106.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">מקודד לוגי</text><text x=\"303.0\" y=\"121.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">C, B, A → D₁, D₀</text><line x1=\"354\" y1=\"88\" x2=\"396\" y2=\"88\" stroke=\"#14804a\" stroke-width=\"1.9\" marker-end=\"url(#aG)\"/><text x=\"402\" y=\"91.5\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">D₁ (MSB)</text><line x1=\"354\" y1=\"132\" x2=\"396\" y2=\"132\" stroke=\"#14804a\" stroke-width=\"1.9\" marker-end=\"url(#aG)\"/><text x=\"402\" y=\"135.5\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">D₀ (LSB)</text></svg>",
+              "caption": "איור 1 — ממיר Flash ADC בן 2 סיביות עם הסטת חצי-מדרגה (כניסות − העליונות למחלק הייחוס, כניסות + התחתונות ל-V_in)."
+            },
+            {
+              "subheading": "סעיף א׳ — מתחי הסף וכושר ההבחנה (הסטת ½ LSB)"
+            },
+            {
+              "p": "סכום הנגדים במחלק המתח הוא R_tot = 1.5R + R + R + 0.5R = 4R. המרווח בין ספים סמוכים הוא R / (4R) · 4 V = 1.0 V (ולכן ΔV = 1.0 V), והסף התחתון מוסט בחצי מדרגה (0.5 V) כדי למרכז את שגיאת הקוונטיזציה לתחום ±½ LSB (±0.5 V):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mfrac><mrow><mn>0.5</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>×</mo><mn>4</mn><mo>=</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>V</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>1.5</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>×</mo><mn>4</mn><mo>=</mo><mn>1.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>,</mo><mspace width=\"0.4em\"/><msub><mi>V</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><mn>2.5</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>×</mo><mn>4</mn><mo>=</mo><mn>2.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — טבלת אמת (קוד מדחום) וצמצום לוגי"
+            },
+            {
+              "p": "מאחר ש-V_C > V_B > V_A, רק 4 צירופי מדחום תקינים ייתכנו (שאר 4 הצירופים הם מצבי \"לא אכפת\" — Don't Care, X, המשמשים לצמצום):"
+            },
+            {
+              "p": "• V_in < 0.5 V ⇒ (C,B,A) = 000 ⇒ (D₁,D₀) = 00  |  • 0.5 ≤ V_in < 1.5 V ⇒ (C,B,A) = 001 ⇒ (D₁,D₀) = 01"
+            },
+            {
+              "p": "• 1.5 ≤ V_in < 2.5 V ⇒ (C,B,A) = 011 ⇒ (D₁,D₀) = 10  |  • V_in ≥ 2.5 V ⇒ (C,B,A) = 111 ⇒ (D₁,D₀) = 11"
+            },
+            {
+              "p": "באמצעות מפת קרנו עם 4 מצבי ה-Don't Care (010, 100, 101, 110) מתקבלות הפונקציות המצומצמות למינימום:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>D</mi><mi>1</mi></msub><mo>=</mo><mi>B</mi><mo>,</mo><mspace width=\"0.6em\"/><msub><mi>D</mi><mi>0</mi></msub><mo>=</mo><mi>C</mi><mo>+</mo><mi>A</mi><mo>·</mo><mover><mi>B</mi><mo>¯</mo></mover></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — קוד מוצא עבור V_in = 2.2 V"
+            },
+            {
+              "p": "נשווה V_in = 2.2 V לכל שלושת הספים: 2.2 V > V_A (0.5 V) ⇒ A = 1; 2.2 V > V_B (1.5 V) ⇒ B = 1; 2.2 V < V_C (2.5 V) ⇒ C = 0."
+            },
+            {
+              "p": "לכן (C, B, A) = (0, 1, 1). הצבה בפונקציות המצומצמות:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>D</mi><mi>1</mi></msub><mo>=</mo><mi>B</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width=\"0.5em\"/><msub><mi>D</mi><mi>0</mi></msub><mo>=</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>0</mn><mo>=</mo><mn>0</mn><mo>⇒</mo><mo>(</mo><msub><mi>D</mi><mi>1</mi></msub><mo>,</mo><msub><mi>D</mi><mi>0</mi></msub><mo>)</mo><mo>=</mo><mn>10</mn><msub><mi></mi><mi>2</mi></msub></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת שגיאת הקוונטיזציה",
+                "text": "הקוד 10₂ = 2 מייצג מתח נומינלי 2 × 1.0 V = 2.0 V, ולכן שגיאת הקוונטיזציה היא 2.0 − 2.2 = −0.2 V — בתוך תחום ±½ LSB:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>|</mo><mo>−</mo><mn>0.2</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>|</mo><mo>≤</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (מתחי סף ורזולוציה)",
+                    "<bdi dir=\"ltr\">V_A=0.5V, V_B=1.5V, V_C=2.5V; ΔV=1.0V</bdi>"
+                  ],
+                  [
+                    "ב׳ (פונקציות מצומצמות)",
+                    "<bdi dir=\"ltr\">D₁ = B, D₀ = C + A·B̄</bdi>"
+                  ],
+                  [
+                    "ג׳ (עבור V_in = 2.2 V)",
+                    "<bdi dir=\"ltr\">(C,B,A) = (0,1,1) ⇒ (D₁,D₀) = 10₂</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימוש בנגד R/2 בתחתית ו-1.5R בראש המחלק מקטין את שגיאת הקוונטיזציה המרבית מ-1 LSB ל-±½ LSB.",
+                  "במפות קרנו של מקודד מדחום-לבינארי, הצירופים הבלתי-אפשריים (כגון C=1, B=0) הם Don't Care שמצמצמים את הלוגיקה דרמטית."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q21",
+          "label": "שאלה 21 (בינוני)",
+          "title": "שאלה 21 — ממיר SAR ADC בן 8 סיביות — זיהוי V_ref ממדידת DAC פנימי ושיפור רזולוציה פי 4",
+          "badge": "בינוני",
+          "statement": "נתון ממיר A/D בן 8 סיביות הפועל בשיטת הקירוב המדורג (SAR) בתדר שעון f_CLK = 100 kHz. בבדיקת ממיר ה-D/A הפנימי נמצא כי עבור הצירוף 00100000₂ מתקבל במוצאו מתח V_DAC = 625 mV. א. חשב את כושר ההבחנה (ΔV) של הממיר. ב. חשב את מתח הייחוס V_ref ואת מתח הכניסה המרבי V_i,max הניתן להמרה. ג. חשב את זמן ההמרה של הממיר ואת הקוד הבינארי המתקבל עבור V_in = 2.0 V. ד. הצע שתי דרכים הנדסיות לשיפור כושר ההבחנה של הממיר פי 4.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 428 184\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"198\" y=\"22\" width=\"128\" height=\"48\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"262.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">אוגר SAR</text><text x=\"262.0\" y=\"57.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">8-bit · f_CLK = 100 kHz</text><line x1=\"160\" y1=\"36\" x2=\"196\" y2=\"36\" stroke=\"#c62828\" stroke-width=\"1.7\" marker-end=\"url(#aR)\"/><text x=\"156\" y=\"39\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"700\" fill=\"#c62828\">CLK</text><line x1=\"262\" y1=\"6\" x2=\"262\" y2=\"20\" stroke=\"#6b2ca0\" stroke-width=\"1.7\" marker-end=\"url(#aP)\"/><text x=\"268\" y=\"14\" text-anchor=\"start\" font-size=\"8.4\" font-weight=\"700\" fill=\"#6b2ca0\">START</text><rect x=\"352\" y=\"22\" width=\"62\" height=\"48\" rx=\"5\" fill=\"#eef9f2\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"383.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">Latch</text><text x=\"383.0\" y=\"57.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">D₇..D₀</text><line x1=\"326\" y1=\"46\" x2=\"350\" y2=\"46\" stroke=\"#14804a\" stroke-width=\"1.9\" marker-end=\"url(#aG)\"/><rect x=\"198\" y=\"124\" width=\"128\" height=\"46\" rx=\"5\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"262.0\" y=\"143.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">ממיר D/A פנימי</text><text x=\"262.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">8-bit · V_ref = ?</text><line x1=\"262\" y1=\"70\" x2=\"262\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"2.0\" marker-end=\"url(#aK)\"/><text x=\"270\" y=\"100\" text-anchor=\"start\" font-size=\"8.6\" font-weight=\"700\" fill=\"#1f1630\">b₇..b₀</text><line x1=\"198\" y1=\"126.0\" x2=\"152\" y2=\"126.0\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"152\" y1=\"126.0\" x2=\"152\" y2=\"102\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"152\" y1=\"102\" x2=\"58\" y2=\"102\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"102\" x2=\"58\" y2=\"126.0\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"126.0\" x2=\"84\" y2=\"126.0\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"106\" y=\"95\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1565c0\">V_DAC</text><circle cx=\"26\" cy=\"150.0\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"22\" y=\"141.0\" text-anchor=\"start\" font-size=\"9.4\" font-weight=\"800\" fill=\"#14804a\">V_in</text><line x1=\"30\" y1=\"150.0\" x2=\"86\" y2=\"150.0\" stroke=\"#14804a\" stroke-width=\"1.9\"/><polygon points=\"86,114.0 86,162.0 134,138\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"95\" y=\"130.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"95\" y=\"154.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"134\" y1=\"138\" x2=\"166\" y2=\"138\" stroke=\"#6b2ca0\" stroke-width=\"1.8\"/><line x1=\"166\" y1=\"138\" x2=\"166\" y2=\"56\" stroke=\"#6b2ca0\" stroke-width=\"1.8\"/><line x1=\"166\" y1=\"56\" x2=\"196\" y2=\"56\" stroke=\"#6b2ca0\" stroke-width=\"1.8\" marker-end=\"url(#aP)\"/></svg>",
+              "caption": "איור 1 — תרשים מלבנים של ממיר SAR ADC בן 8 סיביות (V_DAC לכניסה − העליונה של המשווה, V_in לכניסה + התחתונה)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב כושר ההבחנה ΔV"
+            },
+            {
+              "p": "הצירוף הבינארי 00100000₂ שווה ל-2⁵ = 32₁₀. מאחר ש-V_DAC = D · ΔV:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔV</mi><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>DAC</mi></msub></mrow><mrow><mi>D</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>625</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow><mrow><mn>32</mn></mrow></mfrac><mo>=</mo><mn>19.53125</mn><mspace width=\"0.25em\"/><mi>mV</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב V_ref ומתח הכניסה המרבי V_i,max"
+            },
+            {
+              "p": "בממיר בן 8 סיביות מתקיים V_ref = 2⁸ · ΔV, והמתח המרבי מתקבל עבור 11111111₂ (255):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>ref</mi></msub><mo>=</mo><mn>256</mn><mo>×</mo><mn>19.53125</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>=</mo><mn>5.0</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>i,max</mi></msub><mo>=</mo><mn>255</mn><mo>×</mo><mn>19.53125</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>=</mo><mn>4.9805</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — זמן ההמרה והקוד הבינארי עבור V_in = 2.0 V"
+            },
+            {
+              "p": "ממיר SAR בן 8 סיביות משלים המרה בזמן קבוע של 8 מחזורי שעון (ללא תלות ב-V_in):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>conv</mi></msub><mo>=</mo><mi>n</mi><mo>·</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>f</mi><mi>CLK</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>100</mn><mspace width=\"0.25em\"/><mi>kHz</mi></mrow></mfrac><mo>=</mo><mn>80</mn><mspace width=\"0.25em\"/><mi>µs</mi></mrow></math>"
+            },
+            {
+              "p": "עבור V_in = 2.0 V נמצא את הערך העשרוני (עיגול כלפי מטה — SAR אינו משאיר סיבית שמעלה את V_DAC מעל V_in):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>D</mi><mo>=</mo><mo>⌊</mo><mfrac><mrow><mn>2.0</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow><mrow><mn>0.01953125</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></mfrac><mo>⌋</mo><mo>=</mo><mo>⌊</mo><mn>102.4</mn><mo>⌋</mo><mo>=</mo><mn>102</mn><msub><mi></mi><mi>10</mi></msub><mo>=</mo><mn>01100110</mn><msub><mi></mi><mi>2</mi></msub></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — שתי דרכים לשיפור כושר ההבחנה פי 4"
+            },
+            {
+              "p": "1. הגדלת מספר הסיביות ב-2 (מ-8 סיביות ל-10 סיביות): ΔV קטן פי 2² = 4 (ל-4.883 mV) תוך שמירה על תחום 0–5 V, במחיר עלייה קלה בזמן ההמרה (100 µs במקום 80 µs)."
+            },
+            {
+              "p": "2. הקטנת מתח הייחוס V_ref פי 4 (מ-5 V ל-1.25 V): ΔV קטן פי 4 (ל-4.883 mV) עם אותה חומרה, אך תחום המדידה מצטמצם ל-0–1.25 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת V_DAC עבור הקוד 01100110₂",
+                "text": "102 × 19.53125 mV = 1.9922 V ≤ 2.0 V, ואילו הקוד הבא (103) נותן 2.0117 V > 2.0 V:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.9922</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≤</mo><mn>2.0</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>2.0117</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (רזולוציה)",
+                    "<bdi dir=\"ltr\">ΔV = 19.53125 mV</bdi>"
+                  ],
+                  [
+                    "ב׳ (V_ref ו-V_i,max)",
+                    "<bdi dir=\"ltr\">V_ref = 5.0 V, V_i,max = 4.9805 V</bdi>"
+                  ],
+                  [
+                    "ג׳ (זמן המרה וקוד)",
+                    "<bdi dir=\"ltr\">t_conv = 80 µs; D(2V) = 01100110₂ (102)</bdi>"
+                  ],
+                  [
+                    "ד׳ (שיפור ×4)",
+                    "הגדלה ל-10 סיביות או הקטנת V_ref ל-1.25 V"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שימו לב: הוספת 2 סיביות תמיד משפרת את הרזולוציה פי 2² = 4, בעוד שכל סיבית נוספת משפרת פי 2.",
+                  "הקוד 00100000₂ הוא בדיוק 1/8 מהסקאלה (32/256), ולכן V_ref = 8 × 0.625 V = 5 V — בדיקת ראש מהירה!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q22",
+          "label": "שאלה 22 (מתקדם)",
+          "title": "שאלה 22 — ממיר DAC08 דו-קוטבי (±5 V, קוד Offset Binary)",
           "badge": "מתקדם",
           "statement": "רכיב DAC0808 בעל I_ref = 2 mA מחובר למגבר שרת בתצורה דו-קוטבית: לצומת האדמה המדומה (כניסה '−') מחוברים מוצא הזרם I_o של ה-DAC, נגד היסט R_B = 10 kΩ המחובר למתח +10 V, ונגד משוב R_f = 5 kΩ. א. פתח את הנוסחה למתח המוצא V_o כפונקציה של הקוד העשרוני D. ב. חשב את V_o עבור הקודים ההקסדצימליים 00₁₆, 20₁₆, 80₁₆, C0₁₆ ו-FF₁₆. ג. חשב את גודל המדרגה LSB ואת הקוד ההקסדצימלי הדרוש לקבלת V_o = −2.5 V.",
           "blocks": [
@@ -1248,9 +1929,9 @@
           ]
         },
         {
-          "id": "dig04-q16",
-          "label": "שאלה 16 (מתקדם)",
-          "title": "שאלה 16 — סובלנות נגדים, שגיאות DNL/INL ותנאי מונוטוניות ב-DAC",
+          "id": "dig04-q23",
+          "label": "שאלה 23 (מתקדם)",
+          "title": "שאלה 23 — סובלנות נגדים, שגיאות DNL/INL ותנאי מונוטוניות ב-DAC",
           "badge": "מתקדם",
           "statement": "בממיר DAC משוקלל בן 4 סיביות (V_ref = 8 V, R_f = 5 kΩ, נגדים נומינליים 10, 20, 40, 80 kΩ, כך ש-ΔV אידיאלי = 0.5 V), לנגד ה-MSB יש סובלנות של +10% (R₃ = 11 kΩ) בעוד שאר הנגדים מדויקים. א. חשב את |V_o(0111₂)|, את |V_o(1000₂)|, ואת שגיאות ה-DNL וה-INL (ב-LSB) במעבר 0111₂ → 1000₂. האם הממיר מונוטוני? ב. מהי הסטייה החיובית המרבית המותרת ב-R₃ בלבד לשמירה על מונוטוניות? ג. במצב הגרוע ביותר (Worst-Case) שבו כל נגד עלול לסטות ב-±ε, מצא את התנאי ל-ε עבור ממיר בן n סיביות וחשב עבור n = 4 ו-n = 8.",
           "blocks": [
@@ -1331,9 +2012,9 @@
           ]
         },
         {
-          "id": "dig04-q17",
-          "label": "שאלה 17 (מתקדם)",
-          "title": "שאלה 17 — דיאגרמת תזמון וגלים מלאה של SAR ADC בן 8 סיביות",
+          "id": "dig04-q24",
+          "label": "שאלה 24 (מתקדם)",
+          "title": "שאלה 24 — דיאגרמת תזמון וגלים מלאה של SAR ADC בן 8 סיביות",
           "badge": "מתקדם",
           "statement": "בממיר SAR ADC בן 8 סיביות נתונים V_ref = 5.12 V (מדרגה 20 mV) ותדר שעון f_clk = 400 kHz. מתח הכניסה הדגום הוא V_in = 3.15 V. א. חשב את סדרת מתחי הניסיון V_DAC בכל 8 מחזורי השעון ומצא את הקוד הסופי (בינארי והקסדצימלי). ב. שרטט את דיאגרמת התזמון של CLK, V_DAC(t) מול V_in ואות סיום ההמרה EOC. ג. חשב את זמן ההמרה הכולל ואת שגיאת הקוונטיזציה (ב-mV וב-LSB).",
           "blocks": [
@@ -1468,9 +2149,9 @@
           ]
         },
         {
-          "id": "dig04-q18",
-          "label": "שאלה 18 (מתקדם)",
-          "title": "שאלה 18 — השוואת ארכיטקטורות ADC (Counting, SAR, Flash) ותנאי נייקוויסט",
+          "id": "dig04-q25",
+          "label": "שאלה 25 (מתקדם)",
+          "title": "שאלה 25 — השוואת ארכיטקטורות ADC (Counting, SAR, Flash) ותנאי נייקוויסט",
           "badge": "מתקדם",
           "statement": "נדרש לדגום אות שמע בעל רוחב פס מרבי f_max = 20 kHz ברזולוציה של 10 סיביות, כאשר שעון המערכת הזמין הוא f_clk = 1 MHz. א. לפי משפט הדגימה של נייקוויסט-שאנון, חשב את תדר הדגימה המזערי f_s,min ואת זמן ההמרה המרבי המותר t_conv,allow. ב. בדוק האם ממיר Counting ADC בן 10 סיביות וממיר SAR ADC בן 10 סיביות עומדים בדרישה. ג. כמה משווים יידרשו עבור Flash ADC בן 10 סיביות, ומהו תדר השעון המזערי שהיה נדרש מ-Counting ADC כדי לעמוד בתנאי נייקוויסט?",
           "blocks": [
@@ -1542,9 +2223,9 @@
           ]
         },
         {
-          "id": "dig04-q19",
-          "label": "שאלה 19 (מתקדם)",
-          "title": "שאלה 19 — שגיאת מפתח (Aperture Error) ותדר סינוס מרבי ב-S/H",
+          "id": "dig04-q26",
+          "label": "שאלה 26 (מתקדם)",
+          "title": "שאלה 26 — שגיאת מפתח (Aperture Error) ותדר סינוס מרבי ב-S/H",
           "badge": "מתקדם",
           "statement": "אות סינוסי מלא-סקאלה (V_pp = V_ref = 5 V, כלומר A = 2.5 V) נדגם על-ידי ממיר SAR ADC בן 10 סיביות שזמן ההמרה שלו t_conv = 10 μs. א. ללא מעגל S/H, מהו תדר הסינוס המרבי f_max שניתן להמיר כך שהשינוי במתח במהלך ההמרה לא יעלה על ½ LSB? ב. מוסיפים מעגל S/H בעל זמן מפתח (Aperture Time) של t_a = 20 ns; חשב את f_max החדש ופי כמה הוא גדל. ג. עבור מערכת שמע של 12 סיביות ותדר f_max = 20 kHz, מהו זמן ה-Aperture Jitter המרבי המותר t_a,max?",
           "blocks": [
@@ -1619,9 +2300,9 @@
           ]
         },
         {
-          "id": "dig04-q20",
-          "label": "שאלה 20 (מתקדם)",
-          "title": "שאלה 20 — שרשרת מדידה מלאה: חיישן LM35 → מגבר → ADC0804 → DAC08",
+          "id": "dig04-q27",
+          "label": "שאלה 27 (מתקדם)",
+          "title": "שאלה 27 — שרשרת מדידה מלאה: חיישן LM35 → מגבר → ADC0804 → DAC08",
           "badge": "מתקדם",
           "statement": "במערכת מדידת טמפרטורה (0°C עד 100°C) מחוברים בטור: חיישן LM35 (רגישות 10 mV/°C), מגבר לא-מהפך בעל R₁ = 10 kΩ ו-R_f = 40 kΩ, ממיר ADC0804 (תחום 0–5 V), וממיר DAC08 (I_ref = 2 mA) עם דרגת I-to-V בעלת R_f,DAC = 5 kΩ (סקאלת מוצא 100 mV/°C). א. חשב את הגבר המגבר A_v, את הרגישות בכניסת ה-ADC ואת רזולוציית הטמפרטורה ΔT (°C/LSB). ב. עבור טמפרטורה T = 62.5°C, חשב את V_s, V_a, הקוד הדיגיטלי (בינארי והקסדצימלי), זרם ה-DAC (I_o) ומתח המוצא המשוחזר V_out. ג. עבור T = 37.0°C, חשב את הקוד הקרוב ביותר, את V_out ואת שגיאת הטמפרטורה הנובעת מקוונטיזציה.",
           "blocks": [
@@ -1693,6 +2374,320 @@
                 "title": "טיפים לסטודנט (הנדסאים)",
                 "items": [
                   "הגברת אות החיישן כך שימלא את מלוא תחום הכניסה של ה-ADC (0–5 V) מנצלת את כל 256 הרמות ומצמצמת פי 5 את שגיאת הקוונטיזציה בטמפרטורה."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q28",
+          "label": "שאלה 28 (מתקדם)",
+          "title": "שאלה 28 — מחולל מדרגות מבוסס מונה + DAC08 + מקור זרם היסט וניתוח תקלת LSB תקוע",
+          "badge": "מתקדם",
+          "statement": "נתון מחולל מדרגות המורכב ממונה בינארי בן 4 סיביות (f_CLK = 1.024 MHz) שמוצאיו Q₃..Q₀ מחוברים ל-4 הסיביות המשמעותיות D₇..D₄ של DAC08 (והסיביות D₃..D₀ מקורקעות ל-\"0\"). לממיר V_ref = 10 V ו-R_ref = 10 kΩ. לצומת הכניסה המהפכת (−) של מגבר השרת (נגד משוב R₁ = 5 kΩ) מוזרק זרם קבוע של 1 mA ממקור זרם עליון, בעוד מוצא ה-DAC08 (I_out1) מושך זרם מאותו צומת. א. הסבר את פעולת המעגל וחשב את מתח המוצא המזערי V_out,min. ב. חשב את גודל המדרגה ΔV, מספר הרמות ומתח המוצא המרבי. ג. חשב את תדר גל המדרגות במוצא (f_out). ד. כתוצאה מתקלה, רגל Q₀ של המונה תקועה קבוע ב-\"0\" — כיצד ישתנו גודל המדרגה, מספר הרמות, המתח המרבי ותדר המוצא?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 430 178\" style=\"width:100%;max-width:425px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><rect x=\"112\" y=\"14\" width=\"96\" height=\"42\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"160.0\" y=\"31.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">מונה 4 סיביות</text><text x=\"160.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">Q₃..Q₀</text><line x1=\"38\" y1=\"35\" x2=\"110\" y2=\"35\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR)\"/><text x=\"34\" y=\"38\" text-anchor=\"end\" font-size=\"8.2\" font-weight=\"700\" fill=\"#c62828\">1.024 MHz</text><rect x=\"112\" y=\"86\" width=\"96\" height=\"56\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"160.0\" y=\"110.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">DAC08</text><text x=\"160.0\" y=\"125.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">D₇..D₄←Q₃..Q₀</text><line x1=\"130\" y1=\"56\" x2=\"130\" y2=\"84\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#aB)\"/><line x1=\"150\" y1=\"56\" x2=\"150\" y2=\"84\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#aB)\"/><line x1=\"170\" y1=\"56\" x2=\"170\" y2=\"84\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#aB)\"/><line x1=\"190\" y1=\"56\" x2=\"190\" y2=\"84\" stroke=\"#1565c0\" stroke-width=\"1.5\" marker-end=\"url(#aB)\"/><text x=\"160\" y=\"154\" text-anchor=\"middle\" font-size=\"8.0\" font-weight=\"700\" fill=\"#4b3e62\">D₃..D₀ = 0</text><circle cx=\"18\" cy=\"108\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"18\" y=\"96\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1565c0\">10V</text><line x1=\"22\" y1=\"108\" x2=\"50.0\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"84.0\" y1=\"108\" x2=\"112\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"50.0\" y=\"102.5\" width=\"34\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"67.0\" y=\"99\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">10kΩ</text><line x1=\"208\" y1=\"106.0\" x2=\"296\" y2=\"106.0\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"232\" y=\"100.0\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"700\" fill=\"#c62828\">I_out1</text><circle cx=\"260\" cy=\"106.0\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"260\" y1=\"106.0\" x2=\"260\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"260\" cy=\"48\" r=\"13\" fill=\"#fff9ef\" stroke=\"#c62828\" stroke-width=\"1.8\"/><line x1=\"260\" y1=\"39\" x2=\"260\" y2=\"56\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR)\"/><line x1=\"260\" y1=\"35\" x2=\"260\" y2=\"18\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"260\" cy=\"16\" r=\"2.8\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"278\" y=\"20\" text-anchor=\"start\" font-size=\"8.6\" font-weight=\"800\" fill=\"#c62828\">+V</text><text x=\"278\" y=\"51\" text-anchor=\"start\" font-size=\"8.8\" font-weight=\"800\" fill=\"#c62828\">1 mA</text><circle cx=\"276\" cy=\"106.0\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"276\" y1=\"106.0\" x2=\"276\" y2=\"70\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"276\" y1=\"70\" x2=\"304.0\" y2=\"70\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"340.0\" y1=\"70\" x2=\"368\" y2=\"70\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"304.0\" y=\"64.5\" width=\"36\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"322.0\" y=\"62\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R₁ = 5kΩ</text><line x1=\"368\" y1=\"70\" x2=\"368\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"368\" cy=\"118\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"276\" y1=\"130.0\" x2=\"296\" y2=\"130.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"276\" y1=\"130.0\" x2=\"276\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"276\" y1=\"152\" x2=\"276\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"267\" y1=\"162\" x2=\"285\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"166\" x2=\"282\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"273\" y1=\"170\" x2=\"279\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><polygon points=\"296,94.0 296,142.0 344,118\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"305\" y=\"110.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"305\" y=\"134.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"344\" y1=\"118\" x2=\"404\" y2=\"118\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><circle cx=\"408\" cy=\"118\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"406\" y=\"107\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#14804a\">V_out</text></svg>",
+              "caption": "איור 1 — מחולל מדרגות: מונה 4 סיביות + DAC08 + מקור זרם היסט 1 mA + מגבר שרת (כניסה − עליונה, + תחתונה)."
+            },
+            {
+              "subheading": "סעיף א׳ — עקרון הפעולה ומתח המוצא המזערי V_out,min"
+            },
+            {
+              "p": "זרם הייחוס של ה-DAC08 הוא I_ref = V_ref / R_ref = 10 V / 10 kΩ = 1 mA. בצומת הכניסה המהפכת (−, אדמה וירטואלית) פועל חוק הזרמים של קירכהוף (KCL): מקור הזרם מזרים 1 mA פנימה, ה-DAC מושך I_out1 החוצה, ולכן הזרם דרך נגד המשוב R₁ (משמאל לימין) הוא I_f = 1 mA − I_out1:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out</mi></msub><mo>=</mo><mo>−</mo><msub><mi>R</mi><mi>1</mi></msub><mo>·</mo><mo>(</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>−</mo><msub><mi>I</mi><mi>out1</mi></msub><mo>)</mo><mo>=</mo><mo>−</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>+</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><msub><mi>I</mi><mi>out1</mi></msub></mrow></math>"
+            },
+            {
+              "p": "כאשר המונה ב-0000₂, I_out1 = 0, ולכן המתח המזערי הוא V_out,min = −5.0 V."
+            },
+            {
+              "subheading": "סעיף ב׳ — גודל המדרגה ΔV, מספר הרמות ומתח המוצא המרבי"
+            },
+            {
+              "p": "למונה בן 4 סיביות יש 2⁴ = 16 מצבים (0 עד 15). עלייה של 1 ב-Q₀ (שהוא D₄, משקל 16 ב-DAC08) מוסיפה זרם:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔI</mi><mo>=</mo><mfrac><mrow><mn>16</mn></mrow><mrow><mn>256</mn></mrow></mfrac><mo>·</mo><msub><mi>I</mi><mi>ref</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>16</mn></mrow></mfrac><mo>×</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>0.0625</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>ΔV</mi><mo>=</mo><mi>ΔI</mi><mo>·</mo><msub><mi>R</mi><mi>1</mi></msub><mo>=</mo><mn>0.0625</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>×</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mn>0.3125</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "מתח המוצא המרבי (עבור מצב 15 = 1111₂): V_out,max = −5.0 + 15 × 0.3125 = −0.3125 V."
+            },
+            {
+              "subheading": "סעיף ג׳ — תדר גל המדרגות במוצא"
+            },
+            {
+              "p": "מחזור מדרגות שלם נמשך 16 מחזורי שעון, ולכן תדר המוצא הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>f</mi><mi>out</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>f</mi><mi>CLK</mi></msub></mrow><mrow><mn>16</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1.024</mn><mspace width=\"0.25em\"/><mi>MHz</mi></mrow><mrow><mn>16</mn></mrow></mfrac><mo>=</mo><mn>64</mn><mspace width=\"0.25em\"/><mi>kHz</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — ניתוח תקלה: רגל Q₀ תקועה ב-\"0\""
+            },
+            {
+              "p": "כאשר Q₀ = 0 קבוע, ה-DAC מקבל רק את המצבים הזוגיים (0, 2, 4, ..., 14), כאשר כל רמה מוחזקת למשך 2 מחזורי שעון (כי שינוי Q₀ מ-0 ל-1 אינו משנה את המוצא):"
+            },
+            {
+              "p": "• גודל כל מדרגה מוכפל: ΔV_fault = 2 · ΔV = 0.625 V.  • מספר הרמות השונות קטן בחצי: 8 רמות במקום 16."
+            },
+            {
+              "p": "• המתח המרבי יורד ב-ΔV אחד: V_out,max,fault = −5.0 + 14 × 0.3125 = −0.625 V.  • תדר היסוד של גל המדרגות נשאר זהה (64 kHz), כי שאר המונה (Q₃, Q₂, Q₁) ממשיך להשלים מחזור כל 16 דפקי שעון!"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 430 156\" style=\"width:100%;max-width:425px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"24\" x2=\"412\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"27\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">0 V</text><text x=\"38\" y=\"124\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1f1630\">−5 V</text><text x=\"414\" y=\"27\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"800\" fill=\"#1f1630\">t</text><polyline points=\"46,124.0 64,124.0 64,118.0 82,118.0 82,112.0 100,112.0 100,106.0 118,106.0 118,100.0 136,100.0 136,94.0 154,94.0 154,88.0 172,88.0 172,82.0 190,82.0 190,76.0 208,76.0 208,70.0 226,70.0 226,64.0 244,64.0 244,58.0 262,58.0 262,52.0 280,52.0 280,46.0 298,46.0 298,40.0 316,40.0 316,34.0 334,34.0 334,124\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.0\"/><polyline points=\"46,124.0 64,124.0 64,124.0 82,124.0 82,112.0 100,112.0 100,112.0 118,112.0 118,100.0 136,100.0 136,100.0 154,100.0 154,88.0 172,88.0 172,88.0 190,88.0 190,76.0 208,76.0 208,76.0 226,76.0 226,64.0 244,64.0 244,64.0 262,64.0 262,52.0 280,52.0 280,52.0 298,52.0 298,40.0 316,40.0 316,40.0 334,40.0 334,124\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.9\" stroke-dasharray=\"5,3\"/><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1f1630\">כחול רציף: תקין (16 רמות, ΔV=0.3125V)  |  אדום מקווקו: תקלת Q₀=0 (8 רמות, 2ΔV=0.625V)</text></svg>",
+              "caption": "איור 2 — צורת גל המדרגות V_out(t) במצב תקין (כחול, 16 מדרגות) לעומת תקלת Q₀ תקוע ב-\"0\" (אדום מקווקו, 8 מדרגות כפולות)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת משך מחזור בתקלה",
+                "text": "8 רמות שונות × 2 מחזורי שעון לכל רמה = 16 מחזורי שעון למחזור שלם:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>8</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>16</mn><mo>⇒</mo><msub><mi>f</mi><mi>out</mi></msub><mo>=</mo><mn>64</mn><mspace width=\"0.25em\"/><mi>kHz</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (מתח מזערי)",
+                    "<bdi dir=\"ltr\">V_out,min = −5.0 V</bdi>"
+                  ],
+                  [
+                    "ב׳ (מדרגה וטווח)",
+                    "<bdi dir=\"ltr\">ΔV = 0.3125 V, 16 רמות, V_max = −0.3125 V</bdi>"
+                  ],
+                  [
+                    "ג׳ (תדר מוצא)",
+                    "<bdi dir=\"ltr\">f_out = 64 kHz</bdi>"
+                  ],
+                  [
+                    "ד׳ (תקלת Q₀=0)",
+                    "<bdi dir=\"ltr\">2ΔV = 0.625 V, 8 רמות, V_max = −0.625 V, f = 64 kHz</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בניתוח תקלות מונה+DAC: סיבית LSB תקועה ב-\"0\" מכפילה את גובה המדרגה ואת משך כל מדרגה פי 2, אך אינה משנה את תדר המחזור הכולל!",
+                  "כדי לוודא סימן ב-KCL על מגבר מהפך, ציירו תמיד חיצים של זרמי המקורות ביחס לצומת האדמה הווירטואלית."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q29",
+          "label": "שאלה 29 (מתקדם)",
+          "title": "שאלה 29 — ממיר ADC עוקב (Tracking / Up-Down) מול SAR — השוואת 8/10 סיביות ומגבלת קצב שינוי (Slew Rate)",
+          "badge": "מתקדם",
+          "statement": "נתונים שני ממירי ADC בעלי מתח ייחוס V_ref = 5 V: ממיר עוקב (Tracking ADC המשתמש במונה Up/Down) וממיר קירוב מדורג (SAR ADC). א. הסבר את עקרון פעולת הממיר העוקב ומדוע סיבית ה-LSB שלו מתנדנדת ברציפות (±1 LSB) גם עבור מתח DC קבוע. ב. עבור קפיצת כניסה מ-0 V ל-V_in = 4.25 V בממירים בני 8 סיביות, חשב את זמן ההמרה של הממיר העוקב בתדר f_CLK = 1 MHz ובתדר כפול 2 MHz, והשווה לממיר SAR בתדר 1 MHz. ג. שדרגו את שני הממירים ל-10 סיביות (f_CLK = 1 MHz) — חשב מחדש את זמני ההמרה והשווה את יחס המהירויות. ד. חשב את קצב השינוי המרבי (Slew Rate) שהממיר העוקב בן 8 הסיביות (1 MHz) מסוגל לעקוב אחריו, ואת תדר הסינוס המרבי (באמפליטודה מלאה 0–5 V) הניתן לעקיבה ללא עיוות.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 426 184\" style=\"width:100%;max-width:420px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"24\" cy=\"74.0\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"22\" y=\"64.0\" text-anchor=\"start\" font-size=\"9.6\" font-weight=\"800\" fill=\"#14804a\">V_in</text><line x1=\"28\" y1=\"74.0\" x2=\"84\" y2=\"74.0\" stroke=\"#14804a\" stroke-width=\"1.9\"/><polygon points=\"84,38.0 84,86.0 132,62\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"93\" y=\"54.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"93\" y=\"78.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"132\" y1=\"62\" x2=\"210\" y2=\"62\" stroke=\"#6b2ca0\" stroke-width=\"1.9\" marker-end=\"url(#aP)\"/><text x=\"172\" y=\"54\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#6b2ca0\">\"1\": Up / \"0\": Down</text><rect x=\"212\" y=\"34\" width=\"124\" height=\"54\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"274.0\" y=\"57.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">מונה Up / Down</text><text x=\"274.0\" y=\"72.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">8 / 10 bit · CLK</text><line x1=\"274\" y1=\"14\" x2=\"274\" y2=\"32\" stroke=\"#c62828\" stroke-width=\"1.7\" marker-end=\"url(#aR)\"/><text x=\"280\" y=\"22\" text-anchor=\"start\" font-size=\"8.6\" font-weight=\"700\" fill=\"#c62828\">f_CLK</text><line x1=\"336\" y1=\"61\" x2=\"396\" y2=\"61\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><text x=\"372\" y=\"52\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">מוצא ספרתי</text><rect x=\"212\" y=\"126\" width=\"124\" height=\"44\" rx=\"5\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"274.0\" y=\"144.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">ממיר D/A</text><text x=\"274.0\" y=\"159.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">V_ref = 5 V</text><line x1=\"274\" y1=\"88\" x2=\"274\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"1.9\" marker-end=\"url(#aK)\"/><line x1=\"212\" y1=\"148\" x2=\"56\" y2=\"148\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"148\" x2=\"56\" y2=\"50.0\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"50.0\" x2=\"82\" y2=\"50.0\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#aB)\"/><text x=\"135\" y=\"141\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"700\" fill=\"#1565c0\">V_DAC (עוקב אחרי V_in ±1 LSB)</text></svg>",
+              "caption": "איור 1 — ממיר ADC עוקב (Tracking) עם מונה Up/Down (V_DAC לכניסה − העליונה, V_in לכניסה + התחתונה)."
+            },
+            {
+              "subheading": "סעיף א׳ — עקרון העקיבה ותופעת ה-Hunting (±1 LSB)"
+            },
+            {
+              "p": "בממיר עוקב, כל עוד V_in > V_DAC מוצא המשווה הוא \"1\" והמונה סופר למעלה (Up); ברגע ש-V_DAC עובר את V_in מוצא המשווה יורד ל-\"0\" והמונה סופר למטה (Down). לפיכך הממיר עוקב ברציפות ללא צורך בדופק Start/Reset, אך גם עבור מתח DC קבוע ה-LSB מתנדנד בין שני קודים סמוכים (\"Hunting\" בשיעור ±1 LSB) — תנודה זו מייצגת את שגיאת הקוונטיזציה הטבעית."
+            },
+            {
+              "subheading": "סעיף ב׳ — זמני המרה ל-V_in = 4.25 V בממירים בני 8 סיביות"
+            },
+            {
+              "p": "גודל המדרגה ל-8 סיביות הוא ΔV₈ = 5 / 256 = 19.53125 mV. מספר המדרגות הנדרש לחציית 4.25 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>8</mi></msub><mo>=</mo><mo>⌈</mo><mfrac><mrow><mn>4.25</mn></mrow><mrow><mn>0.01953125</mn></mrow></mfrac><mo>⌉</mo><mo>=</mo><mo>⌈</mo><mn>217.6</mn><mo>⌉</mo><mo>=</mo><mn>218</mn><mspace width=\"0.25em\"/><mi>steps</mi></mrow></math>"
+            },
+            {
+              "p": "• ממיר עוקב ב-1 MHz (T = 1 µs): t_track = 218 × 1 µs = 218 µs.  • ב-2 MHz (T = 0.5 µs): t_track = 218 × 0.5 µs = 109 µs."
+            },
+            {
+              "p": "• ממיר SAR ב-1 MHz: זמן ההמרה קבוע ושווה t_SAR = 8 × 1 µs = 8 µs — מהיר פי 27.25 מהממיר העוקב!"
+            },
+            {
+              "subheading": "סעיף ג׳ — שדרוג ל-10 סיביות (f_CLK = 1 MHz)"
+            },
+            {
+              "p": "ל-10 סיביות: ΔV₁₀ = 5 / 1024 = 4.8828 mV. מספר המדרגות ל-4.25 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>10</mi></msub><mo>=</mo><mo>⌈</mo><mfrac><mrow><mn>4.25</mn></mrow><mrow><mn>0.0048828</mn></mrow></mfrac><mo>⌉</mo><mo>=</mo><mo>⌈</mo><mn>870.4</mn><mo>⌉</mo><mo>=</mo><mn>871</mn><mspace width=\"0.25em\"/><mi>steps</mi></mrow></math>"
+            },
+            {
+              "p": "• ממיר עוקב (1 MHz): t_track = 871 µs (גדל פי 4!).  • ממיר SAR (1 MHz): t_SAR = 10 µs (גדל רק ב-25%!). כעת ה-SAR מהיר פי 87.1!"
+            },
+            {
+              "subheading": "סעיף ד׳ — קצב שינוי מרבי (Slew Rate) ותדר סינוס מרבי"
+            },
+            {
+              "p": "בכל מחזור שעון הממיר העוקב מסוגל לשנות את V_DAC במדרגה אחת ΔV₈ בלבד, ולכן קצב השינוי המרבי:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>SR</mi><mi>max</mi></msub><mo>=</mo><mfrac><mrow><mi>ΔV₈</mi></mrow><mrow><msub><mi>T</mi><mi>CLK</mi></msub></mrow></mfrac><mo>=</mo><mn>19.53125</mn><mspace width=\"0.25em\"/><mi>mV</mi><mo>×</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>MHz</mi><mo>=</mo><mn>19,531.25</mn><mspace width=\"0.25em\"/><mi>V/s</mi><mo>≈</mo><mn>19.53</mn><mspace width=\"0.25em\"/><mi>V/ms</mi></mrow></math>"
+            },
+            {
+              "p": "עבור אות סינוס בתחום מלא 0–5 V המשרעת היא V_p = 2.5 V, והשיפוע המרבי שלו הוא 2π·f·V_p. דרישת העקיבה 2π·f_max·V_p = SR_max נותנת:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>f</mi><mi>max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>SR</mi><mi>max</mi></msub></mrow><mrow><mn>2</mn><mi>π</mi><msub><mi>V</mi><mi>p</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>19,531.25</mn></mrow><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>2.5</mn></mrow></mfrac><mo>≈</mo><mn>1,243.4</mn><mspace width=\"0.25em\"/><mi>Hz</mi><mo>≈</mo><mn>1.243</mn><mspace width=\"0.25em\"/><mi>kHz</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת זמן העקיבה על חצי מחזור סינוס",
+                "text": "עבור סינוס ב-1.243 kHz, המהירות המקסימלית במעבר האפס היא 2π × 1243.4 × 2.5 = 19,531 V/s = 1 LSB/µs:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>1243.4</mn><mo>×</mo><mn>2.5</mn><mo>=</mo><mn>19,531</mn><mspace width=\"0.25em\"/><mi>V/s</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "ב׳ (8 סיביות, 4.25 V)",
+                    "<bdi dir=\"ltr\">Tracking: 218 µs (1MHz) / 109 µs (2MHz); SAR: 8 µs</bdi>"
+                  ],
+                  [
+                    "ג׳ (10 סיביות, 4.25 V)",
+                    "<bdi dir=\"ltr\">Tracking: 871 µs; SAR: 10 µs (פי 87.1 מהיר)</bdi>"
+                  ],
+                  [
+                    "ד׳ (Slew Rate מרבי)",
+                    "<bdi dir=\"ltr\">SR_max = 19.53 V/ms (19,531 V/s)</bdi>"
+                  ],
+                  [
+                    "ד׳ (תדר סינוס מרבי)",
+                    "<bdi dir=\"ltr\">f_max = 1.243 kHz (למשרעת V_p = 2.5 V)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "הממיר העוקב מצטיין בעקיבה אחר אותות המשתנים לאט (כי אז נדרשים רק 1–2 דפקי שעון לעדכון), אך איטי מאוד בקפיצות מדרגה גדולות.",
+                  "זכרו: עבור סינוס 0–5 V המשרעת V_p היא 2.5 V (חצי משיא-לשיא 5 V), לא 5 V!"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig04-q30",
+          "label": "שאלה 30 (מתקדם)",
+          "title": "שאלה 30 — ממיר DAC08 עם רשת היסט (R₃, R₂, R₁) — ניתוח צומת V_x וכיול למוצא דו-קוטבי סימטרי",
+          "badge": "מתקדם",
+          "statement": "במעגל המבוסס על DAC08 (V_ref = 10 V, R_ref = 5 kΩ), מוצא הזרם I_o(1) מחובר לצומת V_x (ו-I_o(0) מקורקע). לצומת V_x מחובר נגד משיכה R₃ = 5 kΩ אל V_ref = +10 V ונגד R₂ = 5 kΩ אל הכניסה המהפכת (−) של מגבר שרת אידיאלי שנגד המשוב שלו R₁ = 10 kΩ. א. פתח ביטוי מפורש למתח המוצא V_o כתלות ב-I_o(1) וחשב את V_o עבור הכניסות: 00000000₂, 10000000₂ ו-11111111₂. ב. משנים את ערך הנגד R₃ מ-5 kΩ ל-10 kΩ — חשב מחדש את V_o עבור 10000000₂ ואת תחום המתח החדש (00000000₂ עד 11111111₂), והסבר מה הושג בשינוי זה.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 434 178\" style=\"width:100%;max-width:425px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><circle cx=\"14\" cy=\"78\" r=\"3.4\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"14\" y=\"66\" text-anchor=\"start\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1565c0\">10V</text><line x1=\"18\" y1=\"78\" x2=\"37.0\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"67.0\" y1=\"78\" x2=\"86\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"37.0\" y=\"72.5\" width=\"30\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"52.0\" y=\"69\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">5kΩ</text><line x1=\"34\" y1=\"120\" x2=\"45.0\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"75.0\" y1=\"120\" x2=\"86\" y2=\"120\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"45.0\" y=\"114.5\" width=\"30\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"60.0\" y=\"137\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">5kΩ</text><line x1=\"34\" y1=\"120\" x2=\"34\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"34\" y1=\"134\" x2=\"34\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"25\" y1=\"144\" x2=\"43\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"28\" y1=\"148\" x2=\"40\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"31\" y1=\"152\" x2=\"37\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><rect x=\"86\" y=\"62\" width=\"92\" height=\"74\" rx=\"5\" fill=\"#f3ecfb\" stroke=\"#6b2ca0\" stroke-width=\"2\"/><text x=\"132.0\" y=\"95.0\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"800\" fill=\"#1f1630\">DAC08</text><text x=\"132.0\" y=\"110.0\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"600\" fill=\"#4b3e62\">b₁..b₈</text><line x1=\"178\" y1=\"124\" x2=\"198\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"198\" y1=\"124\" x2=\"198\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"198\" y1=\"134\" x2=\"198\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"189\" y1=\"144\" x2=\"207\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"192\" y1=\"148\" x2=\"204\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"195\" y1=\"152\" x2=\"201\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"192\" y=\"118\" text-anchor=\"middle\" font-size=\"7.8\" font-weight=\"700\" fill=\"#1f1630\">I_o(0)</text><line x1=\"178\" y1=\"102.0\" x2=\"224\" y2=\"102.0\" stroke=\"#c62828\" stroke-width=\"1.9\"/><circle cx=\"224\" cy=\"102.0\" r=\"3.2\" fill=\"#6b2ca0\"/><text x=\"218\" y=\"116.0\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"800\" fill=\"#6b2ca0\">V_x</text><circle cx=\"224\" cy=\"18\" r=\"3.4\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"2\"/><text x=\"234\" y=\"21\" text-anchor=\"start\" font-size=\"8.6\" font-weight=\"800\" fill=\"#c62828\">V_ref = 10V</text><line x1=\"224\" y1=\"22\" x2=\"224\" y2=\"49.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"224\" y1=\"75.0\" x2=\"224\" y2=\"102.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"219.0\" y=\"49.0\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"215\" y=\"65.5\" text-anchor=\"end\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R₃</text><line x1=\"224\" y1=\"102.0\" x2=\"252.0\" y2=\"102.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"288.0\" y1=\"102.0\" x2=\"316\" y2=\"102.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"252.0\" y=\"96.5\" width=\"36\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"270.0\" y=\"93.0\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R₂ = 5kΩ</text><circle cx=\"296\" cy=\"102.0\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"296\" y1=\"102.0\" x2=\"296\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"296\" y1=\"52\" x2=\"321.0\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"359.0\" y1=\"52\" x2=\"384\" y2=\"52\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"321.0\" y=\"46.5\" width=\"38\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><text x=\"340.0\" y=\"43\" text-anchor=\"middle\" font-size=\"9.4\" font-weight=\"700\" fill=\"#1f1630\">R₁ = 10kΩ</text><line x1=\"384\" y1=\"52\" x2=\"384\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"384\" cy=\"114\" r=\"2.8\" fill=\"#1f1630\"/><line x1=\"296\" y1=\"126.0\" x2=\"316\" y2=\"126.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"296\" y1=\"126.0\" x2=\"296\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"296\" y1=\"152\" x2=\"296\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"287\" y1=\"162\" x2=\"305\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"290\" y1=\"166\" x2=\"302\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"293\" y1=\"170\" x2=\"299\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><polygon points=\"316,90.0 316,138.0 364,114\" fill=\"#fff9ef\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"325\" y=\"106.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#c62828\">−</text><text x=\"325\" y=\"130.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14804a\">+</text><line x1=\"364\" y1=\"114\" x2=\"412\" y2=\"114\" stroke=\"#14804a\" stroke-width=\"2.0\" marker-end=\"url(#aG)\"/><circle cx=\"416\" cy=\"114\" r=\"3.4\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"412\" y=\"103\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#14804a\">V_o</text></svg>",
+              "caption": "איור 1 — ממיר DAC08 עם רשת היסט R₃, R₂, R₁ (כניסת מגבר שרת − עליונה, + תחתונה לאדמה)."
+            },
+            {
+              "subheading": "סעיף א׳ — פיתוח משוואת V_o וחישוב עבור R₃ = 5 kΩ"
+            },
+            {
+              "p": "זרם הייחוס של ה-DAC08 הוא I_ref = 10 V / 5 kΩ = 2.0 mA. נרשום משוואת KCL בצומת V_x (תוך ניצול האדמה הווירטואלית V_− = 0 V בצדו הימני של R₂):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><msub><mi>V</mi><mi>ref</mi></msub><mo>−</mo><msub><mi>V</mi><mi>x</mi></msub></mrow><mrow><msub><mi>R</mi><mi>3</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>x</mi></msub></mrow><mrow><msub><mi>R</mi><mi>2</mi></msub></mrow></mfrac><mo>+</mo><msub><mi>I</mi><mi>o</mi></msub><mo>⇒</mo><msub><mi>V</mi><mi>x</mi></msub><mo>=</mo><mo>(</mo><mfrac><mrow><msub><mi>V</mi><mi>ref</mi></msub></mrow><mrow><msub><mi>R</mi><mi>3</mi></msub></mrow></mfrac><mo>−</mo><msub><mi>I</mi><mi>o</mi></msub><mo>)</mo><mo>·</mo><mo>(</mo><msub><mi>R</mi><mi>3</mi></msub><mo>∥</mo><msub><mi>R</mi><mi>2</mi></msub><mo>)</mo></mrow></math>"
+            },
+            {
+              "p": "מאחר שמגבר השרת מהפך בהגבר −R₁/R₂ = −10/5 = −2 ביחס ל-V_x, ועבור R₃ = R₂ = 5 kΩ מתקיים R₃∥R₂ = 2.5 kΩ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><msub><mi>R</mi><mi>1</mi></msub></mrow><mrow><msub><mi>R</mi><mi>2</mi></msub></mrow></mfrac><mo>·</mo><msub><mi>V</mi><mi>x</mi></msub><mo>=</mo><mo>−</mo><mn>2</mn><mo>·</mo><mo>(</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>−</mo><msub><mi>I</mi><mi>o</mi></msub><mo>)</mo><mo>·</mo><mn>2.5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mo>−</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>+</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><msub><mi>I</mi><mi>o</mi></msub></mrow></math>"
+            },
+            {
+              "p": "נציב את שלושת הקודים (עם I_o = (D/256) × 2 mA):"
+            },
+            {
+              "p": "• 00000000₂ (D = 0, I_o = 0 mA) ⇒ V_o = −10.000 V."
+            },
+            {
+              "p": "• 10000000₂ (D = 128, I_o = 1.000 mA) ⇒ V_o = −10 + 5 × 1 = −5.000 V."
+            },
+            {
+              "p": "• 11111111₂ (D = 255, I_o = 1.9922 mA) ⇒ V_o = −10 + 5 × 1.9922 = −0.0391 V."
+            },
+            {
+              "subheading": "סעיף ב׳ — שינוי R₃ = 10 kΩ (כיול למוצא דו-קוטבי סימטרי)"
+            },
+            {
+              "p": "עבור R₃ = 10 kΩ ו-R₂ = 5 kΩ מתקיים R₃∥R₂ = (10×5)/(10+5) = 10/3 kΩ ≈ 3.333 kΩ, וזרם ההיסט מ-V_ref הוא 10 V / 10 kΩ = 1.0 mA:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mo>−</mo><mn>2</mn><mo>·</mo><mo>(</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>−</mo><msub><mi>I</mi><mi>o</mi></msub><mo>)</mo><mo>·</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>20</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mspace width=\"0.25em\"/><mi>V</mi><mo>+</mo><mfrac><mrow><mn>20</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><msub><mi>I</mi><mi>o</mi></msub></mrow></math>"
+            },
+            {
+              "p": "• עבור 10000000₂ (I_o = 1.000 mA): V_o = −6.667 V + 6.667 V = 0.000 V בדיוק!"
+            },
+            {
+              "p": "• עבור 00000000₂ (I_o = 0): V_o = −6.667 V.  • עבור 11111111₂ (I_o = 1.9922 mA): V_o = +6.615 V."
+            },
+            {
+              "p": "משמעות הנדסית: הגדלת R₃ ל-10 kΩ השוותה את זרם ההיסט (1 mA) בדיוק לחצי מ-I_ref, ובכך הפכה את הממיר מחד-קוטבי שלילי (−10 V עד 0 V) לדו-קוטבי סימטרי (±6.67 V) שבו אמצע הסקאלה 10000000₂ נותן 0 V מדויק."
+            },
+            {
+              "verify": {
+                "title": "בדיקת זרם צומת V_x בנקודת האפס (R₃ = 10 kΩ, D = 128)",
+                "text": "כאשר V_x = 0 V, כל זרם R₃ (10 V / 10 kΩ = 1 mA) נבלע ב-I_o = 1 mA ואפס זרם זורם ל-R₂ ולמגבר:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R2</mi></msub><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>−</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>0</mn><mo>⇒</mo><msub><mi>V</mi><mi>o</mi></msub><mo>=</mo><mn>0</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / מצב",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ (R₃=5k, 00000000₂)",
+                    "<bdi dir=\"ltr\">V_o = −10.000 V</bdi>"
+                  ],
+                  [
+                    "א׳ (R₃=5k, 10000000₂)",
+                    "<bdi dir=\"ltr\">V_o = −5.000 V</bdi>"
+                  ],
+                  [
+                    "א׳ (R₃=5k, 11111111₂)",
+                    "<bdi dir=\"ltr\">V_o = −0.0391 V</bdi>"
+                  ],
+                  [
+                    "ב׳ (R₃=10k, 10000000₂)",
+                    "<bdi dir=\"ltr\">V_o = 0.000 V (דו-קוטבי סימטרי)</bdi>"
+                  ],
+                  [
+                    "ב׳ (R₃=10k, תחום)",
+                    "<bdi dir=\"ltr\">−6.667 V עד +6.615 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בניתוח מעגלי DAC08 עם נגדים בין המוצא למגבר השרת, אל תניחו ש-V_x = 0 V! האדמה הווירטואלית נמצאת רק בצומת הכניסה המהפכת (אחרי R₂).",
+                  "כדי לקבל 0 V בדיוק באמצע הסקאלה (10000000₂), יש לבחור R₃ כך ש-V_ref / R₃ = I_ref / 2 (כלומר R₃ = 2·R_ref)."
                 ]
               }
             }

@@ -3,8 +3,8 @@
     {
       "id": "sol-dig-05",
       "badge": "פרק 5 · פתרון תרגילים (אלקטרוניקה ספרתית 11.9003)",
-      "title": "פתרון 20 תרגילים — פרק 5: מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET)",
-      "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 5 באלקטרוניקה ספרתית (11.9003): בדיקת מצבי עבודה ותכנון מתגי BJT (NPN ו-PNP), הפעלת LED, נגד Pull-Down ותבנין, פיזור הספק, מיתוג ממסרים ודיודות Flyback/Zener, זמני מיתוג וקבל האצה, דרלינגטון, מתגי N-MOSFET ומהפכי CMOS, וממשק מיקרו-בקר מלא עם בדיקה תרמית — כולל שרטוטים ממוספרים, צורות גל, נוסחאות MathML ובדיקות אימות.",
+      "title": "פתרון 30 תרגילים — פרק 5: מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET)",
+      "lead": "פתרונות מלאים ומדורגים (9 קל · 12 בינוני · 9 מתקדם) לכל 30 התרגילים של פרק 5 באלקטרוניקה ספרתית (11.9003): בדיקת מצבי עבודה ותכנון מתגי BJT (NPN ו-PNP), הפעלת LED, מחלק מתח ונגד Pull-Down ותבנין, פיזור הספק, מיתוג ממסרים ודיודות Flyback/Zener ונגדי שיכוך, קפיצות מתח אינדוקטיביות, זמני מיתוג וקבל האצה, מיתוג עומסי RC, שער DTL NOR, דרלינגטון, מתגי N-MOSFET ומהפכי CMOS, וממשק מיקרו-בקר מלא עם בדיקה תרמית — כולל שרטוטים ממוספרים, צורות גל, נוסחאות MathML ובדיקות אימות.",
       "actions": [
         {
           "label": "קובץ התרגילים (PDF)",
@@ -535,8 +535,266 @@
         },
         {
           "id": "dig05-q07",
-          "label": "שאלה 7 (בינוני)",
-          "title": "שאלה 7 — מתג BJT עם נגד Pull-Down בבסיס (ניתוח תבנין)",
+          "label": "שאלה 7 (קל)",
+          "title": "שאלה 7 — הוכחת רוויה במתג BJT להפעלת דיודת LED (שאלת מה\"ט)",
+          "badge": "קל",
+          "statement": "במעגל מתג טרנזיסטור NPN להפעלת דיודת LED נתונים: V_CC = 10 V, R_C = 1 kΩ, R_B = 20 kΩ, V_LED = 1.8 V, β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V. א. חשב את זרם הבסיס I_B עבור מתח מבוא V_i = 5 V. ב. הוכח שהטרנזיסטור T נמצא במצב רוויה כאשר V_i = 5 V, וחשב את מקדם הרוויה (Overdrive Factor) ואת זרם ה-LED בפועל.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 215\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"220\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"20\" x2=\"230\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"230\" y=\"15\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+10V</text><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"41.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"230\" y1=\"57.0\" x2=\"230\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"222,41.0 238,41.0 230,57.0\" fill=\"#fee2e2\" stroke=\"#b91c1c\" stroke-width=\"1.9\"/><line x1=\"221\" y1=\"57.0\" x2=\"239\" y2=\"57.0\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><line x1=\"239\" y1=\"46.0\" x2=\"248\" y2=\"40.0\" stroke=\"#b91c1c\" stroke-width=\"1.5\" marker-end=\"url(#aR)\"/><line x1=\"241\" y1=\"52.0\" x2=\"250\" y2=\"46.0\" stroke=\"#b91c1c\" stroke-width=\"1.5\" marker-end=\"url(#aR)\"/><text x=\"254\" y=\"53.0\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#b91c1c\">LED (1.8V)</text><line x1=\"230\" y1=\"68\" x2=\"230\" y2=\"75.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"230\" y1=\"111.0\" x2=\"230\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"224.0\" y=\"75.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"242\" y=\"96.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_C = 1kΩ</text><line x1=\"230\" y1=\"118\" x2=\"230\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"218\" cy=\"152\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"196\" y1=\"152\" x2=\"212\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"212\" y1=\"140\" x2=\"212\" y2=\"164\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"212\" y1=\"147\" x2=\"230\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"230\" y1=\"134\" x2=\"230\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"212\" y1=\"157\" x2=\"228\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"245\" y=\"156\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">T (β=100)</text><line x1=\"230\" y1=\"176\" x2=\"230\" y2=\"186\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"230\" y1=\"186\" x2=\"230\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"219\" y1=\"194\" x2=\"241\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"223\" y1=\"199\" x2=\"237\" y2=\"199\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"227\" y1=\"204\" x2=\"233\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"152\" x2=\"119.0\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"157.0\" y1=\"152\" x2=\"196\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"119.0\" y=\"146.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"138.0\" y=\"141\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B = 20kΩ</text><circle cx=\"80\" cy=\"152\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"72\" y=\"156\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">V_i = 5V</text><line x1=\"94\" y1=\"142\" x2=\"120\" y2=\"142\" stroke=\"#1565c0\" stroke-width=\"1.6\" marker-end=\"url(#aB)\"/><text x=\"107\" y=\"136\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#1565c0\">I_B</text><text x=\"310\" y=\"192\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#6b2ca0\">V_BE = 0.7V, V_CE(sat) = 0.2V</text></svg>",
+              "caption": "איור 1 — מתג BJT להפעלת דיודת LED ממקור V_CC = 10 V."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב זרם הבסיס I_B"
+            },
+            {
+              "p": "עבור מתח מבוא V_i = 5 V > V_BE = 0.7 V, צומת בסיס-פולט מוליך. נרשום KVL בחוג הבסיס ונחשב את I_B:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>i</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>R</mi><mi>B</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>20</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.3</mn></mrow><mrow><mn>20</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.215</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הוכחת מצב רוויה וחישוב מקדם הרוויה"
+            },
+            {
+              "p": "כדי להוכיח רוויה, נחשב את זרם הקולט המקסימלי במצב רוויה I_C(sat) מחוג הקולט (כולל מפל המתח על ה-LED) ואת זרם הבסיס המינימלי הנדרש לרוויה I_B(min):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C(sat)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><msub><mi>R</mi><mi>C</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>1.8</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>1</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>C(sat)</mi></msub></mrow><mrow><mi>β</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>0.08</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "נשווה בין זרם הבסיס בפועל לבין זרם הבסיס המינימלי, ונחשב את מקדם הרוויה (ODF):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>0.215</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&gt;</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mn>0.08</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.5em\"/><mi>S</mi><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>B</mi></msub></mrow><mrow><msub><mi>I</mi><mi>B(min)</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.215</mn></mrow><mrow><mn>0.08</mn></mrow></mfrac><mo>≈</mo><mn>2.69</mn></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-I_B > I_B(min) (במקדם רוויה של 2.69), הוכח כי הטרנזיסטור נמצא ברוויה מלאה, וזרם ה-LED בפועל הוא I_LED = I_C(sat) = 8 mA."
+            },
+            {
+              "verify": {
+                "title": "בדיקת חלופה (β·I_B מול I_C(sat))",
+                "text": "אם הטרנזיסטור היה בתחום הפעיל, הזרם היה β·I_B = 21.5 mA — גדול בהרבה מהזרם המקסימלי שהמעגל מאפשר (8 mA). לכן הטרנזיסטור רווי בוודאות.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>β</mi><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>0.215</mn><mo>=</mo><mn>21.5</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&gt;</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זרם בסיס",
+                    "<bdi dir=\"ltr\">I_B = 0.215 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם קולט ברוויה וזרם בסיס מזערי",
+                    "<bdi dir=\"ltr\">I_C(sat) = 8 mA, I_B(min) = 0.08 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — הוכחת רוויה ומקדם רוויה",
+                    "<bdi dir=\"ltr\">I_B &gt; I_B(min) ⇒ Saturation (S = 2.69)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "אל תשכח להחסיר את V_LED בחישוב I_C(sat): הזרם בחוג הקולט נקבע לפי (V_CC − V_LED − V_CE(sat)) / R_C.",
+                  "שתי הדרכים להוכחת רוויה שקולות: I_B > I_C(sat)/β או β·I_B > I_C(sat)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q08",
+          "label": "שאלה 8 (קל)",
+          "title": "שאלה 8 — מתג BJT להפעלת LED: זרם הדיודה, צורת גל V_o(t) ונגד בסיס מרבי",
+          "badge": "קל",
+          "statement": "במעגל מתג טרנזיסטור NPN להפעלת LED נתונים: V_CC = 5 V, R = 0.2 kΩ (200 Ω), V_LED = 1.5 V, β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V. למבוא המעגל מספקים דופק מלבני V_i בגובה 5 V למשך 15 שניות (מ-t = 0 עד t = 15 s). א. חשב את הזרם העובר בדיודת ה-LED כאשר הטרנזיסטור T ברוויה. ב. שרטט בהתאמה לאות המבוא V_i(t) את צורת גל מתח המוצא V_o(t) כפונקציה של הזמן. ג. חשב את הערך המרבי (המקסימלי) של נגד הבסיס R_B שעבורו הטרנזיסטור עדיין יישאר במצב רוויה.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 390 215\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"215\" y1=\"20\" x2=\"235\" y2=\"20\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"225\" y1=\"20\" x2=\"225\" y2=\"30\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"225\" y=\"15\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+5V</text><line x1=\"225\" y1=\"30\" x2=\"225\" y2=\"41.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"225\" y1=\"57.0\" x2=\"225\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"217,41.0 233,41.0 225,57.0\" fill=\"#fee2e2\" stroke=\"#b91c1c\" stroke-width=\"1.9\"/><line x1=\"216\" y1=\"57.0\" x2=\"234\" y2=\"57.0\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><line x1=\"234\" y1=\"46.0\" x2=\"243\" y2=\"40.0\" stroke=\"#b91c1c\" stroke-width=\"1.5\" marker-end=\"url(#aR)\"/><line x1=\"236\" y1=\"52.0\" x2=\"245\" y2=\"46.0\" stroke=\"#b91c1c\" stroke-width=\"1.5\" marker-end=\"url(#aR)\"/><text x=\"249\" y=\"53.0\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#b91c1c\">LED (1.5V)</text><line x1=\"225\" y1=\"68\" x2=\"225\" y2=\"75.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"225\" y1=\"111.0\" x2=\"225\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"219.0\" y=\"75.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"237\" y=\"96.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 0.2kΩ</text><line x1=\"225\" y1=\"118\" x2=\"225\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"225\" cy=\"124\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"225\" y1=\"124\" x2=\"305\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"305\" cy=\"124\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"313\" y=\"128\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">V_o</text><circle cx=\"213\" cy=\"154\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"191\" y1=\"154\" x2=\"207\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"207\" y1=\"142\" x2=\"207\" y2=\"166\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"207\" y1=\"149\" x2=\"225\" y2=\"136\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"225\" y1=\"136\" x2=\"225\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"207\" y1=\"159\" x2=\"223\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"225\" y1=\"172\" x2=\"225\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"240\" y=\"158\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">T</text><line x1=\"225\" y1=\"178\" x2=\"225\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"225\" y1=\"188\" x2=\"225\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"214\" y1=\"196\" x2=\"236\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"218\" y1=\"201\" x2=\"232\" y2=\"201\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"222\" y1=\"206\" x2=\"228\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"78\" y1=\"154\" x2=\"115.5\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"153.5\" y1=\"154\" x2=\"191\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"115.5\" y=\"148.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"134.5\" y=\"143\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B</text><circle cx=\"78\" cy=\"154\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"70\" y=\"158\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_i</text><text x=\"315\" y=\"192\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=100, V_BE=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — מתג BJT להפעלת LED ממתח +5 V עם מדידת מוצא V_o."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב זרם ה-LED במצב רוויה"
+            },
+            {
+              "p": "כאשר T ברוויה, המתח בין קולט לפולט הוא V_CE(sat) = 0.2 V והדיודה מוליכה עם V_LED = 1.5 V. לכן הזרם בחוג הקולט הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED</mi></msub><mo>=</mo><msub><mi>I</mi><mi>C(sat)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.5</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>200</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3.3</mn></mrow><mrow><mn>200</mn></mrow></mfrac><mo>=</mo><mn>16.5</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — צורת גל מתח המוצא V_o(t)"
+            },
+            {
+              "p": "המעגל מתפקד כמהפך (NOT): כאשר V_i = 0 V (לפני t = 0 ואחרי t = 15 s), הטרנזיסטור בקיטעון, הזרם אפס (I_C = 0) ואין מפל מתח על הנגד או ה-LED, ולכן V_o = V_CC = 5 V (וה-LED כבויה). במהלך הדופק (0 ≤ t ≤ 15 s), V_i = 5 V מכניס את T לרוויה, ה-LED דולקת ומתח המוצא יורד ל-V_o = V_CE(sat) = 0.2 V:"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 400 175\" style=\"width:100%;max-width:400px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"72\" x2=\"370\" y2=\"72\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"78\" x2=\"70\" y2=\"16\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"22\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">V_i [V]</text><text x=\"376\" y=\"75\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">t [s]</text><polyline points=\"55,72 70,72 70,32 230,32 230,72 355,72\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"63\" y=\"35\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">5</text><text x=\"63\" y=\"75\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"700\" fill=\"#1f1630\">0</text><text x=\"230\" y=\"84\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1f1630\">15</text><line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"155\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"55\" y1=\"155\" x2=\"370\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"161\" x2=\"70\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"102\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">V_o [V]</text><text x=\"376\" y=\"158\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1f1630\">t [s]</text><polyline points=\"55,112 70,112 70,151 230,151 230,112 355,112\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\"/><text x=\"63\" y=\"115\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">5</text><text x=\"63\" y=\"152\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">0.2</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"800\" fill=\"#14804a\">רוויה (LED דולקת)</text><text x=\"295\" y=\"106\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"800\" fill=\"#6b2ca0\">קיטעון (LED כבויה)</text><text x=\"230\" y=\"167\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1f1630\">15</text></svg>",
+              "caption": "איור 2 — צורות הגל V_i(t) ו-V_o(t) לאורך דופק בן 15 שניות (פעולת היפוך)."
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב נגד הבסיס המרבי R_B,max"
+            },
+            {
+              "p": "נחשב את זרם הבסיס המזערי הנדרש לרוויה וממנו את R_B,max:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>C(sat)</mi></msub></mrow><mrow><mi>β</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>16.5</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>0.165</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>B,max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>i</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>I</mi><mi>B(min)</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>0.165</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>≈</mo><mn>26.06</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת גבול רוויה",
+                "text": "עבור R_B = 26.06 kΩ מתקבל I_B = 4.3 / 26.06k = 0.165 mA, ו-β·I_B = 16.5 mA = I_C(sat). כל נגד קטן מ-26.06 kΩ (למשל 10 kΩ) יבטיח רוויה בטוחה.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>β</mi><mo>·</mo><mfrac><mrow><mn>4.3</mn></mrow><mrow><mn>26.06</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>16.5</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><msub><mi>I</mi><mi>LED</mi></msub><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זרם ה-LED ברוויה",
+                    "<bdi dir=\"ltr\">I_LED = 16.5 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — רמות מתח המוצא V_o(t)",
+                    "<bdi dir=\"ltr\">V_o = 0.2 V (0 ≤ t ≤ 15 s), V_o = 5 V (else)</bdi>"
+                  ],
+                  [
+                    "ג׳ — נגד בסיס מרבי לרוויה",
+                    "<bdi dir=\"ltr\">R_B,max = 26.06 kΩ</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שים לב ליחידות הנגד: 0.2 kΩ הם 200 Ω — טעות נפוצה בבחינות היא הצבת 0.2 במקום 200.",
+                  "במעגל פולט משותף (Common Emitter), יציאת הקולט V_o תמיד הפוכה לפאזת המבוא V_i (כאשר V_i גבוה, V_o נמוך)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q09",
+          "label": "שאלה 9 (קל)",
+          "title": "שאלה 9 — קביעת מצב עבודה של מתג BJT עם מחלק מתח ומפסק S",
+          "badge": "קל",
+          "statement": "במעגל הנתון מחובר לבסיס טרנזיסטור NPN מחלק מתח R_1 = 30 kΩ ו-R_2 = 10 kΩ ממקור V_CC = 12 V, ונגד נוסף R_3 = 3 kΩ המחובר במקביל ל-R_2 דרך מפסק S. נגד הקולט הוא R_C = 1 kΩ, ונתוני הטרנזיסטור: β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V. א. בדוק באיזה מצב עבודה (רוויה, קיטעון או פעיל) נמצא הטרנזיסטור כאשר המפסק S פתוח, וחשב את I_B, I_C ו-V_CE. ב. בדוק באיזה מצב עבודה נמצא הטרנזיסטור כאשר המפסק S סגור, וחשב את I_B, I_C ו-V_CE.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 395 225\" style=\"width:100%;max-width:395px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"245\" y1=\"18\" x2=\"265\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"255\" y1=\"18\" x2=\"255\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"255\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+12V</text><line x1=\"255\" y1=\"28\" x2=\"165\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"255\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"255\" y1=\"28\" x2=\"255\" y2=\"50.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"255\" y1=\"86.0\" x2=\"255\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"249.0\" y=\"50.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"267\" y=\"71.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_C = 1kΩ</text><line x1=\"255\" y1=\"108\" x2=\"255\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"243\" cy=\"142\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"221\" y1=\"142\" x2=\"237\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"237\" y1=\"130\" x2=\"237\" y2=\"154\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"237\" y1=\"137\" x2=\"255\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"255\" y1=\"124\" x2=\"255\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"237\" y1=\"147\" x2=\"253\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"255\" y1=\"160\" x2=\"255\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"270\" y=\"146\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">Q (NPN)</text><line x1=\"255\" y1=\"166\" x2=\"255\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"255\" y1=\"198\" x2=\"255\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"244\" y1=\"206\" x2=\"266\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"248\" y1=\"211\" x2=\"262\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"252\" y1=\"216\" x2=\"258\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"55.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"165\" y1=\"91.0\" x2=\"165\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"159.0\" y=\"55.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"175\" y=\"76.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_1 = 30kΩ</text><line x1=\"165\" y1=\"118\" x2=\"165\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"165\" cy=\"142\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"165\" y1=\"142\" x2=\"221\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"165\" y1=\"142\" x2=\"165\" y2=\"152.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"165\" y1=\"188.0\" x2=\"165\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"159.0\" y=\"152.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"175\" y=\"173.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_2 = 10kΩ</text><line x1=\"165\" y1=\"198\" x2=\"255\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"165\" cy=\"198\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"80\" y1=\"142\" x2=\"111.5\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"133.5\" y1=\"142\" x2=\"165\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"111.5\" cy=\"142\" r=\"2.8\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"133.5\" cy=\"142\" r=\"2.8\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"113.5\" y1=\"140\" x2=\"132.5\" y2=\"132\" stroke=\"#1565c0\" stroke-width=\"2.1\"/><text x=\"122.5\" y=\"129\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#1565c0\">S</text><line x1=\"80\" y1=\"142\" x2=\"80\" y2=\"152.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"80\" y1=\"188.0\" x2=\"80\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"74.0\" y=\"152.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"70\" y=\"173.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_3 = 3kΩ</text><line x1=\"80\" y1=\"198\" x2=\"165\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"315\" y=\"212\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=100, V_BE=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — מתג BJT מוזן ממחלק מתח R_1, R_2 עם ענף R_3 ממותג ע\"י מפסק S."
+            },
+            {
+              "subheading": "חישוב תנאי סף הרוויה (משותף לשני הסעיפים)"
+            },
+            {
+              "p": "נחשב תחילה את זרם הקולט ברוויה I_C(sat) ואת זרם הבסיס המינימלי הנדרש לרוויה I_B(min):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C(sat)</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><msub><mi>R</mi><mi>C</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>1</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>11.8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><mn>11.8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>0.118</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף א׳ — מצב העבודה כאשר המפסק S פתוח"
+            },
+            {
+              "p": "כאשר S פתוח, הנגד R_3 מנותק. נמיר את מחלק המתח (R_1, R_2) לשקול תבנין בבסיס הטרנזיסטור:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>th</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>12</mn><mo>·</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>30</mn><mo>+</mo><mn>10</mn></mrow></mfrac><mo>=</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>30</mn><mo>×</mo><mn>10</mn></mrow><mrow><mn>40</mn></mrow></mfrac><mo>=</mo><mn>7.5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>th</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>R</mi><mi>th</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>7.5</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.307</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&gt;</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mn>0.118</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-I_B > I_B(min), הטרנזיסטור נמצא ברוויה (Saturation): I_C = 11.8 mA ו-V_CE = 0.2 V."
+            },
+            {
+              "subheading": "סעיף ב׳ — מצב העבודה כאשר המפסק S סגור"
+            },
+            {
+              "p": "כאשר S סגור, R_3 = 3 kΩ מחובר במקביל ל-R_2 = 10 kΩ. נחשב את ההתנגדות השקולה R_23 ואת שקול תבנין החדש:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mn>23</mn></msub><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>3</mn></msub><mo>=</mo><mfrac><mrow><mn>10</mn><mo>×</mo><mn>3</mn></mrow><mrow><mn>10</mn><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>30</mn></mrow><mrow><mn>13</mn></mrow></mfrac><mo>≈</mo><mn>2.308</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>th</mi></msub><mo>=</mo><mn>12</mn><mo>·</mo><mfrac><mrow><mn>2.308</mn></mrow><mrow><mn>30</mn><mo>+</mo><mn>2.308</mn></mrow></mfrac><mo>≈</mo><mn>0.857</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><mn>30</mn><mo>∥</mo><mn>2.308</mn><mo>≈</mo><mn>2.143</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "p": "שים לב כי V_th = 0.857 V > V_BE = 0.7 V, ולכן הטרנזיסטור אינו בקיטעון! נחשב את I_B:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>0.8571</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>2.1429</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.0733</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&lt;</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mn>0.118</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-0 < I_B < I_B(min), הטרנזיסטור עובר לתחום הפעיל (Active Region), שבו I_C = β·I_B:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>0.0733</mn><mo>=</mo><mn>7.33</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>V</mi><mi>CE</mi></msub><mo>=</mo><mn>12</mn><mo>−</mo><mn>7.33</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>4.67</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת KCL בצומת הבסיס (במצב S סגור)",
+                "text": "כאשר V_B = 0.7 V: הזרם דרך R_1 הוא (12−0.7)/30k = 0.3767 mA; הזרם דרך R_23 הוא 0.7/2.3077k = 0.3033 mA; ההפרש הוא I_B = 0.3767 − 0.3033 = 0.0733 mA — התאמה מושלמת.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>0.3767</mn><mo>−</mo><mn>0.3033</mn><mo>=</mo><mn>0.0733</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "מצב המפסק S",
+                  "מצב עבודה ותוצאות"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מפסק S פתוח",
+                    "<bdi dir=\"ltr\">Saturation: I_B = 0.307 mA, I_C = 11.8 mA, V_CE = 0.2 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — מפסק S סגור",
+                    "<bdi dir=\"ltr\">Active: I_B = 0.0733 mA, I_C = 7.33 mA, V_CE = 4.67 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "אל תניח אוטומטית שסגירת מפסק שמוריד את מתח הבסיס מכניסה לקיטעון — תמיד בדוק האם V_th < 0.7 V! כאן V_th = 0.857 V > 0.7 V ולכן הטרנזיסטור נשאר בתחום הפעיל.",
+                  "שיטת KCL הישירה (I_B = (V_CC−0.7)/R_1 − 0.7/R_23) מהירה אף יותר משקול תבנין ומהווה בדיקת אימות מצוינת."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — מתג BJT עם נגד Pull-Down בבסיס (ניתוח תבנין)",
           "badge": "בינוני",
           "statement": "במתג NPN (β_min = 50, V_BE(sat) = 0.7 V, V_CE(sat) = 0.2 V) מחובר עומס R_C = 300 Ω ל-V_CC = 12 V. הבסיס מוזן מ-V_in = 5 V דרך R_B1 = 2.2 kΩ, ובין הבסיס לאדמה מחובר נגד Pull-Down בערך R_B2 = 10 kΩ. א. הסבר מה תפקיד נגד ה-Pull-Down R_B2 במעגל מיתוג. ב. מצא את מעגל תבנין השקול בכניסת הבסיס (V_th, R_th) עבור V_in = 5 V וחשב את זרם הבסיס I_B. ג. חשב את I_C(sat) ו-I_B(min), בדוק האם הטרנזיסטור ברוויה, ומצא את מקדם הביטחון בפועל K.",
           "blocks": [
@@ -615,9 +873,9 @@
           ]
         },
         {
-          "id": "dig05-q08",
-          "label": "שאלה 8 (בינוני)",
-          "title": "שאלה 8 — פיזור הספק במתג BJT בשלושת מצבי העבודה",
+          "id": "dig05-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — פיזור הספק במתג BJT בשלושת מצבי העבודה",
           "badge": "בינוני",
           "statement": "טרנזיסטור NPN (β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V, הספק מרבי מותר P_D(max) = 0.5 W) ממתג עומס R_C = 120 Ω המחובר ל-V_CC = 24 V. א. חשב את פיזור ההספק בטרנזיסטור P_Q במצב קיטעון (I_B = 0) ובמצב רוויה (עבור I_B = 4 mA). ב. חשב את פיזור ההספק המרבי האפשרי בתחום הפעיל (במרכז קו העומס V_CE = V_CC / 2) ואת זרם הבסיס I_B המתאים לו. ג. האם הטרנזיסטור בטוח לעבודה כמתג (קיטעון/רוויה), והאם ניתן להפעילו באופן מתמיד בתחום הפעיל?",
           "blocks": [
@@ -696,9 +954,9 @@
           ]
         },
         {
-          "id": "dig05-q09",
-          "label": "שאלה 9 (בינוני)",
-          "title": "שאלה 9 — מיתוג ממסר אלקטרומגנטי עם BJT ודיודת הגנה (Flyback Diode)",
+          "id": "dig05-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — מיתוג ממסר אלקטרומגנטי עם BJT ודיודת הגנה (Flyback Diode)",
           "badge": "בינוני",
           "statement": "טרנזיסטור NPN (β_min = 60, V_BE(sat) = 0.7 V, V_CE(sat) = 0.3 V) ממתג סליל ממסר 12 V בעל R_coil = 150 Ω ו-L_coil = 120 mH, ונשלט ע\"י V_in = 5 V. במקביל לסליל מחוברת דיודת הגנה (Flyback) D_f בעלת V_F = 0.7 V. א. חשב את זרם הסליל ברוויה I_coil ואת נגד הבסיס R_B עבור מקדם ביטחון K = 2.5 (כולל בחירת ערך E12). ב. ברגע כיבוי הטרנזיסטור, מהו זרם השיא ההתחלתי דרך הדיודה D_f ומהו מתח הקולט-אמיטר המרבי V_CE(max) על הטרנזיסטור? ג. קבע את דרישות המינימום של הדיודה D_f (I_F(max), V_RRM) וחשב את האנרגיה האגורה בסליל E_L המשתחררת בכל כיבוי.",
           "blocks": [
@@ -780,9 +1038,9 @@
           ]
         },
         {
-          "id": "dig05-q10",
-          "label": "שאלה 10 (בינוני)",
-          "title": "שאלה 10 — זמני הפעלה (Pull-In) ושחרור (Drop-Out) של ממסר",
+          "id": "dig05-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — זמני הפעלה (Pull-In) ושחרור (Drop-Out) של ממסר",
           "badge": "בינוני",
           "statement": "סליל ממסר 24 V בעל התנגדות R_coil = 240 Ω והשראות L_coil = 180 mH מתאפיין בזרם הפעלה (Pull-in) של I_pull = 60 mA וזרם שחרור (Drop-out) של I_drop = 20 mA. הסליל ממותג ע\"י מתג אידיאלי (V_CE(sat) ≈ 0 V) עם דיודת Flyback בעלת V_F = 0.7 V. א. חשב את קבוע הזמן τ ואת זרם המצב המתמיד I_∞. ב. חשב את זמן ההפעלה t_on מרגע סגירת המתג עד הגעת הזרם ל-I_pull. ג. חשב את זמן השחרור t_off מרגע פתיחת המתג עד דעיכת הזרם מ-I_∞ ל-I_drop (תוך התחשבות במפל המתח V_F = 0.7 V על הדיודה).",
           "blocks": [
@@ -855,9 +1113,9 @@
           ]
         },
         {
-          "id": "dig05-q11",
-          "label": "שאלה 11 (בינוני)",
-          "title": "שאלה 11 — זמני מיתוג של טרנזיסטור BJT ותדר מיתוג מרבי",
+          "id": "dig05-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — זמני מיתוג של טרנזיסטור BJT ותדר מיתוג מרבי",
           "badge": "בינוני",
           "statement": "למתג BJT נתונים זמני המיתוג הבאים מדף הנתונים: זמן השהיה t_d = 25 ns, זמן עלייה t_r = 45 ns, זמן אחסון t_s = 180 ns וזמן ירידה t_f = 50 ns. המתג מופעל ע\"י אות מלבני ברוחב דופק t_p = 2 µs וזמן מחזור T = 5 µs. א. חשב את זמן ההדלקה t_on, זמן הכיבוי t_off וסך זמני המעבר t_total. ב. חשב את רוחב הדופק האפקטיבי של זרם הקולט t_p(out) ואת אחוז ההתארכות שלו ביחס לכניסה. ג. אם נדרש שסך זמני המיתוג (t_on + t_off) לא יעלה על 10% מזמן המחזור T, מהו תדר המיתוג המרבי f_max?",
           "blocks": [
@@ -939,9 +1197,9 @@
           ]
         },
         {
-          "id": "dig05-q12",
-          "label": "שאלה 12 (בינוני)",
-          "title": "שאלה 12 — חישוב מדויק של V_DS(on) ב-MOSFET בתחום האומי (משוואה ריבועית)",
+          "id": "dig05-q15",
+          "label": "שאלה 15 (בינוני)",
+          "title": "שאלה 15 — חישוב מדויק של V_DS(on) ב-MOSFET בתחום האומי (משוואה ריבועית)",
           "badge": "בינוני",
           "statement": "במתג N-MOSFET נתונים V_DD = 10 V, R_D = 100 Ω, V_T = 2.0 V, קבוע הולכה k = 0.1 A/V² (כאשר בתחום האומי I_D = k[(V_GS − V_T)·V_DS − 0.5·V_DS²]) ומתח כניסה V_GS = 5 V. א. רשום את משוואת קו העומס והצב במשוואת ה-MOSFET לקבלת משוואה ריבועית עבור V_DS. ב. פתור את המשוואה, בחר את השורש הפיזיקלי (המקיים V_DS < V_GS − V_T) וחשב את I_D. ג. חשב את ההתנגדות האומית השקולה בנקודת העבודה R_DS(on) ואת ההספק המתפזר ב-MOSFET.",
           "blocks": [
@@ -1029,9 +1287,9 @@
           ]
         },
         {
-          "id": "dig05-q13",
-          "label": "שאלה 13 (בינוני)",
-          "title": "שאלה 13 — מהפך N-MOSFET עם עומס נגדי: V_OL, הספק ושולי רעש",
+          "id": "dig05-q16",
+          "label": "שאלה 16 (בינוני)",
+          "title": "שאלה 16 — מהפך N-MOSFET עם עומס נגדי: V_OL, הספק ושולי רעש",
           "badge": "בינוני",
           "statement": "מהפך ספרתי בנוי מ-N-MOSFET (V_T = 1.5 V, k = 4 mA/V²) ונגד עומס R_D = 1 kΩ המוזן מ-V_DD = 5 V. א. עבור V_in = 0 V, מצא את מתח המוצא V_OH ואת ההספק הסטטי P_H. ב. עבור V_in = 5 V, חשב את מתח המוצא הנמוך V_OL (מתוך משוואת התחום האומי), את הזרם I_D(on) ואת ההספקים P_MOS ו-P_RD. ג. אם השער הבא בשרשרת דורש V_IL(max) = 1.2 V, חשב את שולי הרעש הנמוך NM_L.",
           "blocks": [
@@ -1113,9 +1371,9 @@
           ]
         },
         {
-          "id": "dig05-q14",
-          "label": "שאלה 14 (בינוני)",
-          "title": "שאלה 14 — דרגת מיתוג דו-שלבית (קסקדה של שני מהפכי BJT)",
+          "id": "dig05-q17",
+          "label": "שאלה 17 (בינוני)",
+          "title": "שאלה 17 — דרגת מיתוג דו-שלבית (קסקדה של שני מהפכי BJT)",
           "badge": "בינוני",
           "statement": "במעגל דו-שלבי (קסקדה) שני טרנזיסטורי NPN זהים (β_min = 80, V_BE(sat) = 0.7 V, V_CE(sat) = 0.2 V) מוזנים מ-V_CC = 12 V. דרגה ראשונה: R_B1 = 10 kΩ, R_C1 = 2.2 kΩ. קולט Q₁ מחובר דרך R_B2 = 4.7 kΩ לבסיס Q₂, ובענף הקולט של Q₂ מחובר R_C2 = 470 Ω. א. עבור V_in = 5 V, בדוק את מצב Q₁ ו-Q₂ וחשב את V_out. ב. עבור V_in = 0 V, חשב את זרם הבסיס I_B2, בדוק ש-Q₂ ברוויה, ומצא את I_C2 ו-V_out. ג. מהי הפונקציה הלוגית הכוללת של המעגל, ומדוע Q₂ נכנס לקיטעון מלא כאשר Q₁ ברוויה?",
           "blocks": [
@@ -1194,9 +1452,414 @@
           ]
         },
         {
-          "id": "dig05-q15",
-          "label": "שאלה 15 (מתקדם)",
-          "title": "שאלה 15 — האצת שחרור ממסר בעזרת דיודת זנר בטור לדיודת Flyback",
+          "id": "dig05-q18",
+          "label": "שאלה 18 (בינוני)",
+          "title": "שאלה 18 — מיתוג ממסר עם BJT ודיודת Flyback אידיאלית: צורות גל, זמני תפיסה/התרה ו-R_B,max",
+          "badge": "בינוני",
+          "statement": "נתון מעגל למיתוג ממסר שבו V_CC = 12 V, סליל הממסר בעל השראות L = 100 mH והתנגדות r = 100 Ω, דיודת הגנה אידיאלית D_1 (V_D = 0 V), נגד בסיס R_1 = 2 kΩ ומקור כניסה 5 V דרך מפסק S_1. נתוני הטרנזיסטור: β = 150, V_BE = 0.7 V, V_CE(sat) = 0 V. נתוני הממסר: זרם תפיסה I_pull = 60 mA וזרם התרה (שחרור) I_rel = 40 mA. המפסק S_1 נסגר בזמן t = 0 למשך 1 שנייה ואז נפתח. א. בדוק רוויה, ושרטט וחשב את צורות הגל I_L(t) ו-V_CE(t) לאורך כל התהליך. ב. חשב את זמן התפיסה מרגע סגירת המפסק ואת זמן השחרור מרגע פתיחת המפסק. ג. חשב את ערכו המרבי של נגד הבסיס R_B,max שיבטיח רוויית הטרנזיסטור.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 400 225\" style=\"width:100%;max-width:400px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"260\" y1=\"18\" x2=\"280\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"270\" y1=\"18\" x2=\"270\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"270\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+12V</text><line x1=\"270\" y1=\"28\" x2=\"200\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"28\" x2=\"270\" y2=\"34.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"70.0\" x2=\"270\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"264.0\" y=\"34.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"281\" y=\"55.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">r = 100Ω</text><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"83.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"119.0\" x2=\"270\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M270 83.0 C281 83.0 281 92.0 270 92.0 C281 92.0 281 101.0 270 101.0 C281 101.0 281 110.0 270 110.0 C281 110.0 281 119.0 270 119.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"283\" y=\"104.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">L = 100mH</text><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"69.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"85.0\" x2=\"200\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"192,85.0 208,85.0 200,69.0\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"191\" y1=\"69.0\" x2=\"209\" y2=\"69.0\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"188\" y=\"80.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#3c1461\">D_1 (אידיאלית)</text><line x1=\"200\" y1=\"126\" x2=\"270\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"126\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"126\" x2=\"270\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"258\" cy=\"162\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"162\" x2=\"252\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"150\" x2=\"252\" y2=\"174\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"252\" y1=\"157\" x2=\"270\" y2=\"144\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"270\" y1=\"144\" x2=\"270\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"167\" x2=\"268\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"270\" y1=\"180\" x2=\"270\" y2=\"186\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"285\" y=\"166\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">Q_1</text><line x1=\"270\" y1=\"186\" x2=\"270\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"196\" x2=\"270\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"259\" y1=\"204\" x2=\"281\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"263\" y1=\"209\" x2=\"277\" y2=\"209\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"267\" y1=\"214\" x2=\"273\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"148\" y1=\"162\" x2=\"173.0\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"211.0\" y1=\"162\" x2=\"236\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"173.0\" y=\"156.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"192.0\" y=\"151\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_1 = 2kΩ</text><line x1=\"82\" y1=\"162\" x2=\"104.0\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"126.0\" y1=\"162\" x2=\"148\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"104.0\" cy=\"162\" r=\"2.8\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><circle cx=\"126.0\" cy=\"162\" r=\"2.8\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"106.0\" y1=\"160\" x2=\"125.0\" y2=\"152\" stroke=\"#1565c0\" stroke-width=\"2.1\"/><text x=\"115.0\" y=\"149\" text-anchor=\"middle\" font-size=\"10.0\" font-weight=\"800\" fill=\"#1565c0\">S_1</text><line x1=\"82\" y1=\"162\" x2=\"62\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"62\" y1=\"162\" x2=\"62\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"50\" y1=\"174\" x2=\"74\" y2=\"174\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><line x1=\"56\" y1=\"180\" x2=\"68\" y2=\"180\" stroke=\"#1565c0\" stroke-width=\"1.8\"/><text x=\"42\" y=\"180\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1565c0\">+5V</text><line x1=\"62\" y1=\"180\" x2=\"62\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"62\" y1=\"196\" x2=\"62\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"51\" y1=\"204\" x2=\"73\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"209\" x2=\"69\" y2=\"209\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"59\" y1=\"214\" x2=\"65\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"315\" y=\"212\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=150, V_BE=0.7V, V_CE(sat)=0V</text></svg>",
+              "caption": "איור 1 — מעגל מיתוג ממסר (100 mH, 100 Ω) עם דיודת Flyback אידיאלית D_1."
+            },
+            {
+              "subheading": "סעיף א׳ — בדיקת רוויה וצורות הגל I_L(t) ו-V_CE(t)"
+            },
+            {
+              "p": "נחשב תחילה את הזרם המתמיד בסליל ברוויה I_∞, את קבוע הזמן τ ונבדוק שהטרנזיסטור אכן ברוויה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mo>∞</mo></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><mi>r</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>0</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>120</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><mi>τ</mi><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><mi>r</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn><mspace width=\"0.2em\"/><mi>mH</mi></mrow><mrow><mn>100</mn><mspace width=\"0.2em\"/><mi>Ω</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>2</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>2.15</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>&gt;</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>150</mn></mrow></mfrac><mo>=</mo><mn>0.8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><mtext>רוויה</mtext></mrow></math>"
+            },
+            {
+              "p": "מכיוון שזמן הסגירה (1 s = 1000τ) גדול בהרבה מ-5τ = 5 ms, הזרם עולה מעריכית מ-0 ל-120 mA (ומגיע למצב מתמיד כבר אחרי 5 ms), ובמקביל V_CE = 0 V. ברגע t = 1 s המפסק נפתח, Q_1 נכנס לקיטעון והדיודה האידיאלית D_1 מוליכה (V_D = 0 V). לכן מתח הקולט מקובע ל-V_CE = V_CC + V_D = 12 V, וזרם הסליל דועך מ-120 mA ל-0 עם אותו קבוע זמן τ = L/r = 1 ms:"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 410 190\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"82\" x2=\"385\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"88\" x2=\"70\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"20\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">I_L [mA]</text><line x1=\"70\" y1=\"26\" x2=\"375\" y2=\"26\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"30\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1565c0\">120</text><line x1=\"70\" y1=\"54\" x2=\"190\" y2=\"54\" stroke=\"#14804a\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"57\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">60</text><line x1=\"210\" y1=\"63\" x2=\"330\" y2=\"63\" stroke=\"#b91c1c\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"67\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#b91c1c\">40</text><path d=\"M 70 82 Q 86 38 150 26 L 220 26 Q 238 68 335 82\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"185\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#6b2ca0\">//</text><line x1=\"220\" y1=\"18\" x2=\"220\" y2=\"174\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"220\" y=\"94\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1f1630\">t = 1 s</text><text x=\"112\" y=\"46\" text-anchor=\"start\" font-size=\"8.4\" font-weight=\"800\" fill=\"#14804a\">t_pull=0.69ms</text><text x=\"258\" y=\"56\" text-anchor=\"start\" font-size=\"8.4\" font-weight=\"800\" fill=\"#b91c1c\">t_rel=1.10ms</text><line x1=\"55\" y1=\"168\" x2=\"385\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"174\" x2=\"70\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"116\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">V_CE [V]</text><polyline points=\"55,126 70,126 70,168 220,168 220,126 375,126\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\"/><text x=\"64\" y=\"130\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#14804a\">12</text><text x=\"64\" y=\"171\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1f1630\">0</text><text x=\"145\" y=\"160\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">רוויה: V_CE = 0 V</text><text x=\"298\" y=\"120\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#b91c1c\">קיטעון + D_1: V_CE = 12 V</text></svg>",
+              "caption": "איור 2 — צורות הגל I_L(t) ו-V_CE(t) בזמן ההפעלה (τ = 1 ms) ובזמן השחרור דרך D_1."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב זמן התפיסה וזמן השחרור"
+            },
+            {
+              "p": "בעלייה: I_L(t) = 120·(1 − e^(−t/τ)). נציב I_L(t_pull) = 60 mA:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>pull</mi></msub><mo>=</mo><mo>−</mo><mi>τ</mi><mo>·</mo><mi>ln</mi><mfenced><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>60</mn></mrow><mrow><mn>120</mn></mrow></mfrac></mrow></mfenced><mo>=</mo><mo>−</mo><mn>1</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.5</mn><mo>)</mo><mo>≈</mo><mn>0.693</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "p": "בדעיכה מרגע t = 1 s (נסמן Δt מרגע הפתיחה): I_L(Δt) = 120·e^(−Δt/τ). נציב I_L(t_rel) = 40 mA:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>rel</mi></msub><mo>=</mo><mo>−</mo><mi>τ</mi><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>40</mn></mrow><mrow><mn>120</mn></mrow></mfrac></mrow></mfenced><mo>=</mo><mo>−</mo><mn>1</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>1.099</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב נגד הבסיס המרבי R_B,max"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>B,max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>in</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>I</mi><mi>B(min)</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>0.8</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>5.375</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת ערכים בצורות הגל",
+                "text": "הצבת t_pull = 0.693 ms נותנת 120(1 − e^(−0.693)) = 60.0 mA; הצבת t_rel = 1.099 ms נותנת 120·e^(−1.099) = 40.0 mA.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>120</mn><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>1.0986</mn></mrow></msup><mo>=</mo><mn>40.0</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זרם מתמיד, קבוע זמן ו-V_CE",
+                    "<bdi dir=\"ltr\">I_∞ = 120 mA, τ = 1 ms, V_CE = 0 V (ON) / 12 V (OFF)</bdi>"
+                  ],
+                  [
+                    "ב׳ — זמן תפיסה וזמן שחרור",
+                    "<bdi dir=\"ltr\">t_pull = 0.693 ms, t_rel = 1.099 ms</bdi>"
+                  ],
+                  [
+                    "ג׳ — נגד בסיס מרבי לרוויה",
+                    "<bdi dir=\"ltr\">R_B,max = 5.375 kΩ</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "כאשר הדיודה אידיאלית (V_D = 0 V) ואין נגד נוסף בענף הדיודה, קבוע הזמן בדעיכה זהה לקבוע הזמן בעלייה (τ_off = τ_on = L/r) ו-V_CE אינו עולה מעל V_CC.",
+                  "זמן שחרור נמדד תמיד מרגע פתיחת המפסק (t = 1 s), אלא אם השאלה מבקשת במפורש 'מרגע t = 0'."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q19",
+          "label": "שאלה 19 (בינוני)",
+          "title": "שאלה 19 — מיתוג ממסר עם נגד שיכוך R = 150 Ω בטור לדיודת Flyback (שאלת מה\"ט)",
+          "badge": "בינוני",
+          "statement": "במעגל למיתוג ממסר מחוברים במקביל לסליל (L = 10 mH, R_L = 50 Ω) דיודה אידיאלית D ונגד שיכוך טורי R = 150 Ω. מקור המתח V_CC = 10 V, נגד הבסיס R_B = 2 kΩ, נתוני הטרנזיסטור: β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V. נתוני הממסר: זרם תפיסה 40 mA וזרם התרה 20 mA. למבוא מסופק דופק V_i = 10 V למשך 500 μs (מ-t = 0 עד t = 500 μs). א. חשב את מתח המבוא הישר המזערי V_i,min המבטיח רוויה של T. ב. חשב כעבור כמה זמן מתחילת הדופק הממסר ייתפס. ג. חשב את זרם הסליל בסיום הדופק (t = 500 μs) וכעבור כמה זמן מסיום הדופק הממסר ישתחרר. ד. חשב את שיא המתח V_CE(peak) ברגע סיום הדופק ושרטט את צורות הגל I_L(t) ו-V_CE(t).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 405 228\" style=\"width:100%;max-width:405px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"260\" y1=\"18\" x2=\"280\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"270\" y1=\"18\" x2=\"270\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"270\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+10V</text><line x1=\"270\" y1=\"28\" x2=\"188\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"28\" x2=\"270\" y2=\"35.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"71.0\" x2=\"270\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M270 35.0 C281 35.0 281 44.0 270 44.0 C281 44.0 281 53.0 270 53.0 C281 53.0 281 62.0 270 62.0 C281 62.0 281 71.0 270 71.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"283\" y=\"56.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">L = 10mH</text><line x1=\"270\" y1=\"78\" x2=\"270\" y2=\"85.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"121.0\" x2=\"270\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"264.0\" y=\"85.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"281\" y=\"106.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_L = 50Ω</text><line x1=\"188\" y1=\"28\" x2=\"188\" y2=\"45.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"188\" y1=\"61.0\" x2=\"188\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"180,61.0 196,61.0 188,45.0\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"179\" y1=\"45.0\" x2=\"197\" y2=\"45.0\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"176\" y=\"56.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#3c1461\">D (אידיאלית)</text><line x1=\"188\" y1=\"78\" x2=\"188\" y2=\"85.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"188\" y1=\"121.0\" x2=\"188\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"182.0\" y=\"85.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"177\" y=\"106.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 150Ω</text><line x1=\"188\" y1=\"128\" x2=\"270\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"128\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"128\" x2=\"270\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"258\" cy=\"164\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"164\" x2=\"252\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"152\" x2=\"252\" y2=\"176\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"252\" y1=\"159\" x2=\"270\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"270\" y1=\"146\" x2=\"270\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"169\" x2=\"268\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"270\" y1=\"182\" x2=\"270\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"285\" y=\"168\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">T</text><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"198\" x2=\"270\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"259\" y1=\"206\" x2=\"281\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"263\" y1=\"211\" x2=\"277\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"267\" y1=\"216\" x2=\"273\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"112\" y1=\"164\" x2=\"155.0\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"193.0\" y1=\"164\" x2=\"236\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"155.0\" y=\"158.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"174.0\" y=\"153\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B = 2kΩ</text><circle cx=\"112\" cy=\"164\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"104\" y=\"168\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_i</text><text x=\"318\" y=\"214\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=100, V_BE=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — מעגל מיתוג ממסר עם נגד האצת שחרור R = 150 Ω בטור לדיודה D."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב מתח המבוא המזערי לרוויה V_i,min"
+            },
+            {
+              "p": "במצב רוויה הדיודה D בממתח אחורי (נתק), ולכן הזרם המתמיד בסליל הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mo>∞</mo></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>50</mn></mrow></mfrac><mo>=</mo><mn>196</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><mn>196</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>1.96</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>V</mi><mi>i,min</mi></msub><mo>=</mo><msub><mi>V</mi><mi>BE</mi></msub><mo>+</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>·</mo><msub><mi>R</mi><mi>B</mi></msub><mo>=</mo><mn>0.7</mn><mo>+</mo><mn>1.96</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4.62</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר שגובה הדופק הוא 10 V > 4.62 V, הטרנזיסטור נכנס לרוויה עמוקה."
+            },
+            {
+              "subheading": "סעיף ב׳ — זמן תפיסת הממסר"
+            },
+            {
+              "p": "קבוע הזמן בעלייה נקבע ע\"י R_L בלבד (D מנותקת):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>τ</mi><mi>on</mi></msub><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mspace width=\"0.2em\"/><mi>mH</mi></mrow><mrow><mn>50</mn><mspace width=\"0.2em\"/><mi>Ω</mi></mrow></mfrac><mo>=</mo><mn>200</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>pull</mi></msub><mo>=</mo><mo>−</mo><msub><mi>τ</mi><mi>on</mi></msub><mo>·</mo><mi>ln</mi><mfenced><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>40</mn></mrow><mrow><mn>196</mn></mrow></mfrac></mrow></mfenced><mo>=</mo><mo>−</mo><mn>200</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.7959</mn><mo>)</mo><mo>≈</mo><mn>45.65</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — זרם בסיום הדופק וזמן השחרור"
+            },
+            {
+              "p": "משך הדופק 500 μs הוא 2.5·τ_on (קטן מ-5τ_on!), ולכן הזרם בסיום הדופק אינו מגיע ל-196 mA אלא לערך:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>500</mn><mspace width=\"0.2em\"/><mi>μs</mi><mo>)</mo><mo>=</mo><mn>196</mn><mo>·</mo><mfenced><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>500</mn><mo>/</mo><mn>200</mn></mrow></msup></mrow></mfenced><mo>=</mo><mn>196</mn><mo>·</mo><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2.5</mn></mrow></msup><mo>)</mo><mo>≈</mo><mn>179.91</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "ברגע סיום הדופק T נקטע והזרם דועך דרך חוג הסליל, הדיודה D ונגד השיכוך R = 150 Ω. קבוע הזמן בדעיכה קטן פי 4!"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>τ</mi><mi>off</mi></msub><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>+</mo><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mspace width=\"0.2em\"/><mi>mH</mi></mrow><mrow><mn>50</mn><mo>+</mo><mn>150</mn></mrow></mfrac><mo>=</mo><mn>50</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>rel</mi></msub><mo>=</mo><mo>−</mo><msub><mi>τ</mi><mi>off</mi></msub><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>20</mn></mrow><mrow><mn>179.91</mn></mrow></mfrac></mrow></mfenced><mo>=</mo><mo>−</mo><mn>50</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.1112</mn><mo>)</mo><mo>≈</mo><mn>109.84</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — שיא מתח הקולט V_CE(peak) וצורות הגל"
+            },
+            {
+              "p": "ברגע t = 500 μs⁺ זרם הסליל (179.91 mA) זורם כלפי מעלה דרך הנגד R = 150 Ω והדיודה האידיאלית אל V_CC = 10 V, ויוצר מפל מתח נוסף על R:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE(peak)</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>+</mo><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>500</mn><mspace width=\"0.2em\"/><mi>μs</mi><mo>)</mo><mo>·</mo><mi>R</mi><mo>=</mo><mn>10</mn><mo>+</mo><mn>0.17991</mn><mo>×</mo><mn>150</mn><mo>≈</mo><mn>36.99</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 410 195\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"82\" x2=\"385\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"88\" x2=\"70\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"20\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#1565c0\">I_L [mA]</text><line x1=\"70\" y1=\"24\" x2=\"240\" y2=\"24\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"28\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#9e8fb5\">196</text><text x=\"64\" y=\"37\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">180</text><path d=\"M 70 82 Q 115 36 230 30 Q 252 72 325 82\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"18\" x2=\"230\" y2=\"178\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"230\" y=\"94\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1f1630\">500 μs</text><text x=\"118\" y=\"56\" text-anchor=\"start\" font-size=\"8.4\" font-weight=\"800\" fill=\"#1565c0\">τ_on = 200 μs</text><text x=\"262\" y=\"56\" text-anchor=\"start\" font-size=\"8.4\" font-weight=\"800\" fill=\"#b91c1c\">τ_off = 50 μs</text><line x1=\"55\" y1=\"172\" x2=\"385\" y2=\"172\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"178\" x2=\"70\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"114\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#14804a\">V_CE [V]</text><line x1=\"70\" y1=\"152\" x2=\"375\" y2=\"152\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"155\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">10</text><text x=\"64\" y=\"174\" text-anchor=\"end\" font-size=\"8.4\" font-weight=\"800\" fill=\"#14804a\">0.2</text><path d=\"M 55 152 L 70 152 L 70 170 L 230 170 L 230 116 Q 252 146 325 152 L 375 152\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\"/><text x=\"234\" y=\"114\" text-anchor=\"start\" font-size=\"9.0\" font-weight=\"800\" fill=\"#b91c1c\">37.0 V</text></svg>",
+              "caption": "איור 2 — צורות הגל I_L(t) ו-V_CE(t): דעיכה מהירה (τ_off = 50 μs) במחיר קפיצת מתח מבוקרת ל-37.0 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת פשרה בין מהירות שחרור למתח שיא",
+                "text": "הוספת R = 150 Ω קיצרה את זמן השחרור פי 4 (מ-439 μs ל-110 μs), אך העלתה את שיא המתח על הטרנזיסטור מ-10 V ל-37 V — יש לוודא ש-V_CEO של הטרנזיסטור גדול מ-37 V.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>τ</mi><mi>on</mi></msub><mo>/</mo><msub><mi>τ</mi><mi>off</mi></msub><mo>=</mo><mfrac><mrow><mn>200</mn></mrow><mrow><mn>50</mn></mrow></mfrac><mo>=</mo><mn>4</mn><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מתח מבוא מזערי לרוויה",
+                    "<bdi dir=\"ltr\">V_i,min = 4.62 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — זמן תפיסה (מ-t = 0)",
+                    "<bdi dir=\"ltr\">t_pull = 45.65 μs (τ_on = 200 μs)</bdi>"
+                  ],
+                  [
+                    "ג׳ — זרם בסיום הדופק וזמן שחרור",
+                    "<bdi dir=\"ltr\">I_L(500 μs) = 179.91 mA, t_rel = 109.84 μs (τ_off = 50 μs)</bdi>"
+                  ],
+                  [
+                    "ד׳ — מתח שיא V_CE בסיום הדופק",
+                    "<bdi dir=\"ltr\">V_CE(peak) = 36.99 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בדוק תמיד האם משך הדופק t_p ≥ 5τ_on! כאן 500 μs = 2.5τ_on בלבד, ולכן חייבים לחשב את I_L(500 μs) המדויק לפני חישוב זמן השחרור ושיא המתח.",
+                  "נגד בטור לדיודת Flyback הוא שיטה קלאסית (וזולה מדיודת זנר) להאצת שחרור ממסר — קבוע הזמן בדעיכה הוא L/(R_L + R)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q20",
+          "label": "שאלה 20 (בינוני)",
+          "title": "שאלה 20 — מיתוג ממסר עם מתח קיטעון שלילי בבסיס (−9.3 V) ודופק קצר (שאלת מה\"ט)",
+          "badge": "בינוני",
+          "statement": "במעגל למיתוג ממסר (L = 20 mH, R_L = 100 Ω, דיודה D אידיאלית, V_CC = 10 V) מחובר לבסיס נגד משיכה R = 10 kΩ למקור שלילי E = −9.3 V ונגד טורי R_B למתח המבוא V_i. נתוני הטרנזיסטור: β = 100, V_BE = 0.7 V, V_CE(sat) = 0.2 V. נתוני הממסר: זרם תפיסה 30 mA וזרם התרה 20 mA. למבוא מסופק דופק V_i = 5 V מ-t = 0 עד t = 500 μs. א. חשב את הערך המרבי של R_B שיבטיח שהטרנזיסטור יהיה ברוויה עבור V_i = 5 V. ב. כעבור כמה זמן מרגע t = 0 הממסר ייתפס? ג. כעבור כמה זמן מרגע t = 0 הממסר ישתחרר? ד. שרטט בהתאמה את צורות הגל V_i(t) ו-I_L(t).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 405 240\" style=\"width:100%;max-width:405px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"260\" y1=\"18\" x2=\"280\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"270\" y1=\"18\" x2=\"270\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"270\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+10V</text><line x1=\"270\" y1=\"28\" x2=\"200\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"28\" x2=\"270\" y2=\"34.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"70.0\" x2=\"270\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M270 34.0 C281 34.0 281 43.0 270 43.0 C281 43.0 281 52.0 270 52.0 C281 52.0 281 61.0 270 61.0 C281 61.0 281 70.0 270 70.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"283\" y=\"55.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">L = 20mH</text><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"82.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"118.0\" x2=\"270\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"264.0\" y=\"82.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"281\" y=\"103.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_L = 100Ω</text><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"68.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"200\" y1=\"84.0\" x2=\"200\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"192,84.0 208,84.0 200,68.0\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"191\" y1=\"68.0\" x2=\"209\" y2=\"68.0\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"188\" y=\"79.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#3c1461\">D (אידיאלית)</text><line x1=\"200\" y1=\"124\" x2=\"270\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"270\" cy=\"124\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"270\" y1=\"124\" x2=\"270\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"258\" cy=\"158\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"236\" y1=\"158\" x2=\"252\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"146\" x2=\"252\" y2=\"170\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"252\" y1=\"153\" x2=\"270\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"270\" y1=\"140\" x2=\"270\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"252\" y1=\"163\" x2=\"268\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"270\" y1=\"176\" x2=\"270\" y2=\"182\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"285\" y=\"162\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">T</text><line x1=\"270\" y1=\"182\" x2=\"270\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"270\" y1=\"198\" x2=\"270\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"259\" y1=\"206\" x2=\"281\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"263\" y1=\"211\" x2=\"277\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"267\" y1=\"216\" x2=\"273\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"158\" x2=\"108.5\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"146.5\" y1=\"158\" x2=\"175\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"108.5\" y=\"152.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"127.5\" y=\"147\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B</text><line x1=\"175\" y1=\"158\" x2=\"236\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"185\" cy=\"158\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"185\" y1=\"158\" x2=\"185\" y2=\"167.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"185\" y1=\"203.0\" x2=\"185\" y2=\"212\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"179.0\" y=\"167.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"175\" y=\"188.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 10kΩ</text><line x1=\"185\" y1=\"212\" x2=\"185\" y2=\"222\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"175\" y1=\"222\" x2=\"195\" y2=\"222\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"185\" y=\"235\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">-9.3V</text><circle cx=\"80\" cy=\"158\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"72\" y=\"162\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_i</text><text x=\"322\" y=\"228\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=100, V_BE=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — מתג ממסר עם נגד משיכה R = 10 kΩ למקור −9.3 V להבטחת קיטעון מהיר."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב R_B,max בעזרת KCL בצומת הבסיס"
+            },
+            {
+              "p": "ראשית נחשב את זרם הסליל המתמיד ברוויה ואת זרם הבסיס המינימלי הנדרש:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mo>∞</mo></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>98</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><mn>98</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>0.98</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "כאשר T ברוויה, מתח הבסיס הוא V_B = 0.7 V, ולכן דרך נגד המשיכה R = 10 kΩ זורם זרם קבוע אל המקור −9.3 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>R</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>B</mi></msub><mo>−</mo><mi>E</mi></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.7</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>9.3</mn><mo>)</mo></mrow><mrow><mn>10</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>10</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.00</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "לפי KCL בצומת הבסיס, הזרם הנכנס דרך R_B חייב לספק הן את I_B(min) והן את I_R:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>RB(min)</mi></msub><mo>=</mo><msub><mi>I</mi><mi>B(min)</mi></msub><mo>+</mo><msub><mi>I</mi><mi>R</mi></msub><mo>=</mo><mn>0.98</mn><mo>+</mo><mn>1.00</mn><mo>=</mo><mn>1.98</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>B,max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>i</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>I</mi><mi>RB(min)</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>1.98</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>≈</mo><mn>2.172</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — זמן תפיסת הממסר מרגע t = 0"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>20</mn><mspace width=\"0.2em\"/><mi>mH</mi></mrow><mrow><mn>100</mn><mspace width=\"0.2em\"/><mi>Ω</mi></mrow></mfrac><mo>=</mo><mn>200</mn><mspace width=\"0.25em\"/><mi>μs</mi><mspace width=\"0.8em\"/><msub><mi>t</mi><mi>pull</mi></msub><mo>=</mo><mo>−</mo><mn>200</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>30</mn></mrow><mrow><mn>98</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>73.09</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — זמן שחרור הממסר מרגע t = 0"
+            },
+            {
+              "p": "בסיום הדופק (t = 500 μs = 2.5τ) זרם הסליל מגיע ל-I_L(500 μs) ומתחיל לדעוך דרך הדיודה האידיאלית עם אותו קבוע זמן τ = 200 μs:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>500</mn><mspace width=\"0.2em\"/><mi>μs</mi><mo>)</mo><mo>=</mo><mn>98</mn><mo>·</mo><mfenced><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2.5</mn></mrow></msup></mrow></mfenced><mo>≈</mo><mn>89.96</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>t</mi><mi>rel</mi></msub><mo>=</mo><mo>−</mo><mn>200</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>20</mn></mrow><mrow><mn>89.96</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>300.72</mn><mspace width=\"0.25em\"/><mi>μs</mi><mspace width=\"0.8em\"/><msub><mi>t</mi><mi>rel(total)</mi></msub><mo>=</mo><mn>500</mn><mo>+</mo><mn>300.72</mn><mo>=</mo><mn>800.72</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — צורות הגל V_i(t) ו-I_L(t)"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 410 175\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"68\" x2=\"380\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"74\" x2=\"70\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"20\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">V_i [V]</text><polyline points=\"55,68 70,68 70,30 215,30 215,68 370,68\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.3\"/><text x=\"63\" y=\"34\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#1565c0\">5</text><line x1=\"215\" y1=\"26\" x2=\"215\" y2=\"160\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"215\" y=\"80\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1f1630\">500 μs</text><line x1=\"55\" y1=\"156\" x2=\"380\" y2=\"156\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"162\" x2=\"70\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"100\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#14804a\">I_L [mA]</text><line x1=\"70\" y1=\"102\" x2=\"225\" y2=\"102\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"106\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#9e8fb5\">98</text><text x=\"64\" y=\"115\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">90</text><path d=\"M 70 156 Q 112 114 215 107 Q 262 142 365 156\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\"/><circle cx=\"94\" cy=\"139\" r=\"3.0\" fill=\"#1565c0\"/><text x=\"96\" y=\"134\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"800\" fill=\"#1565c0\">73.1 μs (30mA)</text><circle cx=\"296\" cy=\"144\" r=\"3.0\" fill=\"#b91c1c\"/><text x=\"296\" y=\"136\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#b91c1c\">800.7 μs (20mA)</text></svg>",
+              "caption": "איור 2 — צורות הגל V_i(t) ו-I_L(t) תוך סימון זמני התפיסה (73.1 μs) והשחרור (800.7 μs מ-t = 0)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת קיטעון כאשר V_i = 0 V",
+                "text": "כאשר V_i = 0 V, מחלק המתח בין 0 V ל-−9.3 V נותן מתח בסיס שלילי V_B < 0, המבטיח קיטעון מוחלט ופינוי מטען מהיר מהבסיס.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>B</mi></msub><mo>(</mo><msub><mi>V</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>9.3</mn><mo>·</mo><mfrac><mrow><mn>2.172</mn></mrow><mrow><mn>12.172</mn></mrow></mfrac><mo>≈</mo><mo>−</mo><mn>1.66</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>0</mn><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — נגד בסיס מרבי לרוויה",
+                    "<bdi dir=\"ltr\">R_B,max = 2.172 kΩ (I_R = 1 mA, I_B,min = 0.98 mA)</bdi>"
+                  ],
+                  [
+                    "ב׳ — זמן תפיסה מ-t = 0",
+                    "<bdi dir=\"ltr\">t_pull = 73.09 μs</bdi>"
+                  ],
+                  [
+                    "ג׳ — זמן שחרור מ-t = 0",
+                    "<bdi dir=\"ltr\">t_rel(total) = 800.72 μs (Δt = 300.72 μs after pulse)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שים לב היטב לנוסח השאלה: 'כעבור כמה זמן מרגע t = 0 הממסר ישתחרר?' — חייבים להוסיף את משך הדופק (500 μs) לזמן הדעיכה (300.72 μs)!",
+                  "המקור השלילי −9.3 V נבחר בכוונה כדי ש-0.7 − (−9.3) = 10 V עגולים, ויתקבל I_R = 1 mA מדויק."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q21",
+          "label": "שאלה 21 (בינוני)",
+          "title": "שאלה 21 — מיתוג ממסר בדופק קצר (t_p = τ = 1 ms) וחישוב משך ההחזקה הכולל",
+          "badge": "בינוני",
+          "statement": "במעגל למיתוג ממסר (V_CC = 12 V, L = 100 mH, R = 100 Ω, דיודה D אידיאלית עם V_D = 0 V) נתוני הטרנזיסטור: β = 50, V_BE = 0.7 V, V_CE(sat) = 0.2 V. נתוני הממסר: זרם תפיסה 50 mA וזרם התרה 20 mA. למבוא מסופק דופק V_i = 5 V למשך 1 ms (מ-t = 0 עד t = 1 ms). א. חשב את הערך המרבי של R_B הנדרש להבטחת רוויית הטרנזיסטור. ב. בהנחה ש-R_B = 1 kΩ, חשב את זרם הסליל I_L בזמן t = 1 ms. ג. חשב כעבור כמה זמן מרגע t = 0 הממסר ישתחרר. ד. חשב את משך הזמן הכולל שבו הממסר נשאר תפוס (מופעל) עבור אות המבוא הנתון, ושרטט את I_L(t).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 395 220\" style=\"width:100%;max-width:395px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"250\" y1=\"18\" x2=\"270\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"260\" y1=\"18\" x2=\"260\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"260\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+12V</text><line x1=\"260\" y1=\"28\" x2=\"190\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"260\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"260\" y1=\"28\" x2=\"260\" y2=\"34.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"260\" y1=\"70.0\" x2=\"260\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M260 34.0 C271 34.0 271 43.0 260 43.0 C271 43.0 271 52.0 260 52.0 C271 52.0 271 61.0 260 61.0 C271 61.0 271 70.0 260 70.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"273\" y=\"55.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">L = 100mH</text><line x1=\"260\" y1=\"76\" x2=\"260\" y2=\"82.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"260\" y1=\"118.0\" x2=\"260\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"254.0\" y=\"82.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"271\" y=\"103.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 100Ω</text><line x1=\"190\" y1=\"28\" x2=\"190\" y2=\"68.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"190\" y1=\"84.0\" x2=\"190\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"182,84.0 198,84.0 190,68.0\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"181\" y1=\"68.0\" x2=\"199\" y2=\"68.0\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"178\" y=\"79.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#3c1461\">D (V_D=0)</text><line x1=\"190\" y1=\"124\" x2=\"260\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"260\" cy=\"124\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"260\" y1=\"124\" x2=\"260\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"248\" cy=\"158\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"226\" y1=\"158\" x2=\"242\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"242\" y1=\"146\" x2=\"242\" y2=\"170\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"242\" y1=\"153\" x2=\"260\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"260\" y1=\"140\" x2=\"260\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"242\" y1=\"163\" x2=\"258\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"260\" y1=\"176\" x2=\"260\" y2=\"182\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"275\" y=\"162\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">T</text><line x1=\"260\" y1=\"182\" x2=\"260\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"260\" y1=\"194\" x2=\"260\" y2=\"202\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"249\" y1=\"202\" x2=\"271\" y2=\"202\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"253\" y1=\"207\" x2=\"267\" y2=\"207\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"257\" y1=\"212\" x2=\"263\" y2=\"212\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"158\" x2=\"146.5\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"184.5\" y1=\"158\" x2=\"226\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"146.5\" y=\"152.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"165.5\" y=\"147\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B = 1kΩ</text><circle cx=\"105\" cy=\"158\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"97\" y=\"162\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"800\" fill=\"#1565c0\">V_i (5V)</text><text x=\"310\" y=\"210\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=50, V_BE=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — מעגל מיתוג ממסר המופעל ע\"י דופק קצר בן 1 ms (שווה בדיוק ל-τ)."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב R_B,max לרוויה"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mo>∞</mo></msub><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>118</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>B(min)</mi></msub><mo>=</mo><mfrac><mrow><mn>118</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>50</mn></mrow></mfrac><mo>=</mo><mn>2.36</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>B,max</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>2.36</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>≈</mo><mn>1.822</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר שבסעיפים ב׳–ד׳ נתון R_B = 1 kΩ < 1.822 kΩ, הטרנזיסטור ברוויה מלאה (I_B = 4.3 mA)."
+            },
+            {
+              "subheading": "סעיף ב׳ — זרם הסליל בזמן t = 1 ms"
+            },
+            {
+              "p": "קבוע הזמן הוא τ = L/R = 100 mH / 100 Ω = 1 ms. לכן בסיום הדופק (t = τ) הזרם מגיע ל-63.2% מערכו המתמיד:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.2em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>118</mn><mo>·</mo><mfenced><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mfenced><mo>=</mo><mn>118</mn><mo>×</mo><mn>0.6321</mn><mo>≈</mo><mn>74.59</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — זמן שחרור הממסר מרגע t = 0"
+            },
+            {
+              "p": "מרגע t = 1 ms הזרם דועך מ-74.59 mA דרך הדיודה האידיאלית עם τ = 1 ms עד 20 mA:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>t</mi><mi>rel</mi></msub><mo>=</mo><mo>−</mo><mn>1</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>20</mn></mrow><mrow><mn>74.59</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>1.316</mn><mspace width=\"0.25em\"/><mi>ms</mi><mspace width=\"0.8em\"/><msub><mi>t</mi><mi>rel(total)</mi></msub><mo>=</mo><mn>1.000</mn><mo>+</mo><mn>1.316</mn><mo>=</mo><mn>2.316</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — משך ההחזקה הכולל של הממסר"
+            },
+            {
+              "p": "נחשב תחילה את רגע התפיסה t_pull (הגעה ל-50 mA), ונחסיר אותו מרגע השחרור t_rel(total):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>pull</mi></msub><mo>=</mo><mo>−</mo><mn>1</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>50</mn></mrow><mrow><mn>118</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>0.551</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>hold</mi></msub><mo>=</mo><msub><mi>t</mi><mi>rel(total)</mi></msub><mo>−</mo><msub><mi>t</mi><mi>pull</mi></msub><mo>=</mo><mn>2.316</mn><mo>−</mo><mn>0.551</mn><mo>=</mo><mn>1.765</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 410 175\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"146\" x2=\"385\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"152\" x2=\"70\" y2=\"18\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"24\" text-anchor=\"end\" font-size=\"9.2\" font-weight=\"800\" fill=\"#1565c0\">I_L [mA]</text><line x1=\"70\" y1=\"30\" x2=\"200\" y2=\"30\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"64\" y=\"34\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#9e8fb5\">118</text><text x=\"64\" y=\"72\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">74.6</text><rect x=\"125\" y=\"96\" width=\"177\" height=\"50\" fill=\"#dcfce7\" opacity=\"0.55\"/><path d=\"M 70 146 Q 115 92 170 72 Q 230 120 355 146\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><line x1=\"170\" y1=\"24\" x2=\"170\" y2=\"152\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"163\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1f1630\">1.0 ms</text><line x1=\"125\" y1=\"96\" x2=\"125\" y2=\"152\" stroke=\"#14804a\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><text x=\"125\" y=\"163\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"800\" fill=\"#14804a\">0.55 ms</text><line x1=\"302\" y1=\"126\" x2=\"302\" y2=\"152\" stroke=\"#b91c1c\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><text x=\"302\" y=\"163\" text-anchor=\"middle\" font-size=\"8.4\" font-weight=\"800\" fill=\"#b91c1c\">2.32 ms</text><text x=\"214\" y=\"114\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">משך החזקה t_hold = 1.765 ms</text></svg>",
+              "caption": "איור 2 — זרם הסליל I_L(t) והתחום המוצלל שבו הממסר תפוס (t_hold = 1.765 ms, ארוך מהדופק עצמו!)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת תוצאה פיזיקלית",
+                "text": "הממסר מוחזק במשך 1.765 ms — ארוך יותר מדופק הפקודה (1 ms) — מפני שזרם ההתרה (20 mA) נמוך משמעותית מזרם התפיסה (50 mA) והאנרגיה האגורה בסליל מחזיקה את הממסר דרך הדיודה.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>hold</mi></msub><mo>=</mo><mn>1.765</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>&gt;</mo><msub><mi>t</mi><mi>p</mi></msub><mo>=</mo><mn>1.0</mn><mspace width=\"0.25em\"/><mi>ms</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — נגד בסיס מרבי לרוויה",
+                    "<bdi dir=\"ltr\">R_B,max = 1.822 kΩ</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם הסליל ב-t = 1 ms",
+                    "<bdi dir=\"ltr\">I_L(1 ms) = 74.59 mA</bdi>"
+                  ],
+                  [
+                    "ג׳ — רגע שחרור הממסר מ-t = 0",
+                    "<bdi dir=\"ltr\">t_rel(total) = 2.316 ms</bdi>"
+                  ],
+                  [
+                    "ד׳ — משך ההחזקה הכולל",
+                    "<bdi dir=\"ltr\">t_hold = 1.765 ms (t_pull = 0.551 ms)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "זכור את הערך השימושי 1 − e^(−1) ≈ 0.6321 — כאשר t_p = τ, הזרם מגיע ל-63.2% מהערך המתמיד.",
+                  "משך הזמן שהממסר תפוס הוא תמיד ההפרש t_rel(total) − t_pull, ולא רק Δt_rel."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q22",
+          "label": "שאלה 22 (מתקדם)",
+          "title": "שאלה 22 — האצת שחרור ממסר בעזרת דיודת זנר בטור לדיודת Flyback",
           "badge": "מתקדם",
           "statement": "סליל ממסר 12 V בעל R_coil = 120 Ω, L_coil = 150 mH וזרם שחרור I_drop = 25 mA ממותג ע\"י טרנזיסטור NPN אידיאלי (V_CE(sat) ≈ 0 V). משווים בין הגנה באמצעות דיודת Flyback רגילה בלבד (D_f, V_F = 0.7 V) לבין חיבור דיודת זנר D_Z (V_Z = 12 V) בטור הפוך ל-D_f. א. חשב את I_∞, τ וזמן השחרור t_off1 עם D_f בלבד. ב. חשב את זמן השחרור t_off2 לאחר הוספת דיודת הזנר (V_clamp = V_Z + V_F = 12.7 V) ואת יחס ההאצה t_off1 / t_off2. ג. חשב את המתח המרבי V_CE(max) על הטרנזיסטור בשני המקרים ואת הספק השיא הרגעי בדיודת הזנר ברגע הכיבוי.",
           "blocks": [
@@ -1281,9 +1944,9 @@
           ]
         },
         {
-          "id": "dig05-q16",
-          "label": "שאלה 16 (מתקדם)",
-          "title": "שאלה 16 — מתג BJT עם קבל האצה (Speed-Up Capacitor C_B)",
+          "id": "dig05-q23",
+          "label": "שאלה 23 (מתקדם)",
+          "title": "שאלה 23 — מתג BJT עם קבל האצה (Speed-Up Capacitor C_B)",
           "badge": "מתקדם",
           "statement": "במתג NPN (β_min = 50, V_BE(sat) = 0.7 V, V_CE(sat) = 0.2 V, V_CC = 12 V, R_C = 1 kΩ, R_B = 10 kΩ) המוזן מאות מלבני 0 V / 5 V דרך מקור בעל התנגדות מוצא R_s = 200 Ω, מחובר קבל האצה C_B = 100 pF במקביל לנגד הבסיס R_B. א. הסבר כיצד C_B מקצר הן את זמן ההדלקה (t_d, t_r) והן את זמן האחסון בכיבוי (t_s). ב. ברגע עליית האות מ-0 V ל-5 V, חשב את זרם הבסיס הרגעי ההתחלתי I_B(0⁺) והשווה אותו לזרם הבסיס במצב המתמיד I_B(∞). ג. חשב את קבוע הזמן בחזית ההדלקה τ_on = (R_s ∥ R_B)·C_B, את קבוע הזמן τ_B = R_B·C_B, ואת התדר המרבי f_max שבו הקבל משלים 5 קבועי זמן τ_B בכל מחצית מחזור (T/2 ≥ 5·τ_B).",
           "blocks": [
@@ -1362,9 +2025,9 @@
           ]
         },
         {
-          "id": "dig05-q17",
-          "label": "שאלה 17 (מתקדם)",
-          "title": "שאלה 17 — מתג דרלינגטון (Darlington) להפעלת סולנואיד בזרם גבוה",
+          "id": "dig05-q24",
+          "label": "שאלה 24 (מתקדם)",
+          "title": "שאלה 24 — מתג דרלינגטון (Darlington) להפעלת סולנואיד בזרם גבוה",
           "badge": "מתקדם",
           "statement": "זוג דרלינגטון (Q₁ בעל β₁ = 50, Q₂ בעל β₂ = 40; מתח בסיס-פולט שקול V_BE(D) = 1.4 V, מתח רוויה V_CE(sat) = 1.0 V) מפעיל סולנואיד 24 V בעל התנגדות R_sol = 16 Ω (עם דיודת Flyback), ונשלט ממוצא לוגי 5 V המסוגל לספק עד 5 mA. א. חשב את ההגבר השקול β_D, את זרם הסולנואיד ברוויה I_C(sat) ואת זרם הבסיס המינימלי I_B(min). ב. תכנן את נגד הבסיס R_B עבור מקדם ביטחון K = 2.5 (כולל ערך תקני E12) וודא שהמוצא הלוגי עומד במגבלת 5 mA. ג. חשב את פיזור ההספק בדרלינגטון ברוויה P_D והסבר מה החיסרון העיקרי של דרלינגטון לעומת MOSFET.",
           "blocks": [
@@ -1443,9 +2106,9 @@
           ]
         },
         {
-          "id": "dig05-q18",
-          "label": "שאלה 18 (מתקדם)",
-          "title": "שאלה 18 — מיתוג MOSFET בתדר גבוה: הפסדי הולכה, מיתוג ובדיקה תרמית",
+          "id": "dig05-q25",
+          "label": "שאלה 25 (מתקדם)",
+          "title": "שאלה 25 — מיתוג MOSFET בתדר גבוה: הפסדי הולכה, מיתוג ובדיקה תרמית",
           "badge": "מתקדם",
           "statement": "טרנזיסטור N-MOSFET (R_DS(on) = 0.08 Ω, מטען שער כולל Q_g = 40 nC, התנגדות תרמית R_θJA = 40 °C/W) ממתג עומס השראי (מוגן בדיודת Flyback) במתח V_DD = 48 V ובזרם I_load = 5 A בתדר f_sw = 50 kHz ובמחזור פעולה D = 0.6. הדרייבר מזין V_drive = 10 V דרך R_G = 22 Ω, ומתקבלים זמני מעבר t_r = 60 ns ו-t_f = 80 ns. א. חשב את הפסד ההולכה הממוצע P_cond. ב. חשב את הפסד המיתוג הממוצע P_sw ואת הספק דחיפת השער P_gate. ג. חשב את סך ההספק המתפזר ב-MOSFET (P_total = P_cond + P_sw) ואת טמפרטורת הצומת T_J בטמפרטורת סביבה T_A = 25 °C.",
           "blocks": [
@@ -1524,9 +2187,9 @@
           ]
         },
         {
-          "id": "dig05-q19",
-          "label": "שאלה 19 (מתקדם)",
-          "title": "שאלה 19 — מהפך CMOS: פיזור הספק סטטי ודינמי",
+          "id": "dig05-q26",
+          "label": "שאלה 26 (מתקדם)",
+          "title": "שאלה 26 — מהפך CMOS: פיזור הספק סטטי ודינמי",
           "badge": "מתקדם",
           "statement": "מהפך CMOS המוזן מ-V_DD = 5 V דוחף עומס קיבולי C_L = 50 pF בתדר מיתוג f = 10 MHz. זרם הזליגה הסטטי הוא I_leak = 1 µA (הזנח הספק קצר רגעי). א. חשב את ההספק הסטטי P_stat, את האנרגיה בכל מחזור מיתוג E_cycle ואת ההספק הדינמי P_dyn1. ב. אם מורידים את מתח ההזנה ל-V_DD = 3.3 V ומכפילים את התדר ל-f = 20 MHz, חשב את ההספק הדינמי החדש P_dyn2 ואת אחוז השינוי לעומת P_dyn1. ג. שבב ספרתי מכיל 10,000 שערים זהים (C_L = 0.5 pF לכל שער, מקדם פעילות α = 0.2) ב-V_DD = 3.3 V ובתדר f = 50 MHz. חשב את ההספק הדינמי הכולל של השבב.",
           "blocks": [
@@ -1605,9 +2268,9 @@
           ]
         },
         {
-          "id": "dig05-q20",
-          "label": "שאלה 20 (מתקדם)",
-          "title": "שאלה 20 — תכנון ממשק מלא ממיקרו-בקר לממסר ו-LED (מקרה גרוע ובדיקה תרמית)",
+          "id": "dig05-q27",
+          "label": "שאלה 27 (מתקדם)",
+          "title": "שאלה 27 — תכנון ממשק מלא ממיקרו-בקר לממסר ו-LED (מקרה גרוע ובדיקה תרמית)",
           "badge": "מתקדם",
           "statement": "מוצא מיקרו-בקר 3.3 V (מתח מוצא גבוה מינימלי V_OH(min) = 3.0 V, זרם מרבי I_OH(max) = 8 mA) מפעיל במקביל ממסר 12 V (R_coil = 100 Ω, עם דיודת Flyback) ונורת LED לחיווי (V_LED = 2.1 V, I_LED = 15 mA בטור לנגד R_LED) דרך טרנזיסטור NPN יחיד (β_min = 60, V_BE(sat) = 0.8 V, V_CE(sat) = 0.3 V, P_D(max) = 625 mW, R_θJA = 200 °C/W). א. חשב את נגד ה-LED (R_LED), את זרם הממסר I_coil ואת סך זרם הקולט ברוויה I_C(sat). ב. תכנן את נגד הבסיס R_B לתנאי המקרה הגרוע עם מקדם ביטחון K = 2.5 (כולל בחירת E12), ובדוק שזרם המיקרו-בקר אינו חורג מ-8 mA. ג. חשב את פיזור ההספק הכולל בטרנזיסטור P_Q ואת טמפרטורת הצומת T_J בסביבה חמה T_A = 50 °C, וקבע האם נדרש גוף קירור.",
           "blocks": [
@@ -1683,6 +2346,286 @@
                 "items": [
                   "תכנון הנדסי מקצועי בודק תמיד שני קצוות: ב-V_OH(min) + β_min לוודא רוויה מלאה, וב-V_OH(max) לוודא שלא חורגים ממגבלת הזרם I_OH(max) של פין הבקר.",
                   "חיבור ה-LED במקביל לסליל הממסר (דרך נגד R_LED משלו) נותן חיווי ויזואלי אמין על הפעלת הממסר ומוסיף רק 15 mA לזרם הקולט."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q28",
+          "label": "שאלה 28 (מתקדם)",
+          "title": "שאלה 28 — קפיצת מתח אינדוקטיבית (248 V) במיתוג סליל ממסר עם נגד מקבילי R_2 = 2 kΩ",
+          "badge": "מתקדם",
+          "statement": "במעגל טרנזיסטורי הממתג סליל ממסר (L = 1 H, r = 100 Ω) מחובר נגד מקבילי R_2 = 2 kΩ ללא דיודת הגנה. מקור המתח V_CC = 12 V ומתח הרוויה V_CE(sat) = 0.2 V. לפני t = 0 הטרנזיסטור נמצא ברוויה זמן רב (V_in = V_1). בזמן t = 0 עובר המבוא ל-V_2 המכניס את הטרנזיסטור לקיטעון למשך 1 ms, ובזמן t = 1 ms חוזר ל-V_1 (רוויה). א. חשב ושרטט את זרם הסליל I_L(t) ואת מתח המוצא V_out(t) לאורך התהליך, כולל שיא המתח ב-t = 0⁺ והערכים ב-t = 1 ms⁻. ב. מהו ערכו של זרם הסליל בזמן t = 2 ms? ג. הסבר כיצד לחבר דיודת הגנה (Flyback) במעגל ומה תהיה השפעתה על V_out(0⁺).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 410 228\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"195\" y1=\"18\" x2=\"215\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"205\" y1=\"18\" x2=\"205\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"205\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+12V</text><line x1=\"205\" y1=\"28\" x2=\"285\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"205\" cy=\"28\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"205\" y1=\"28\" x2=\"205\" y2=\"35.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"205\" y1=\"71.0\" x2=\"205\" y2=\"78\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><path d=\"M205 35.0 C216 35.0 216 44.0 205 44.0 C216 44.0 216 53.0 205 53.0 C216 53.0 216 62.0 205 62.0 C216 62.0 216 71.0 205 71.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"192\" y=\"56.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">L = 1 H</text><line x1=\"205\" y1=\"78\" x2=\"205\" y2=\"85.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"205\" y1=\"121.0\" x2=\"205\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"199.0\" y=\"85.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"194\" y=\"106.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">r = 100Ω</text><line x1=\"285\" y1=\"28\" x2=\"285\" y2=\"60.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"285\" y1=\"96.0\" x2=\"285\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"279.0\" y=\"60.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"296\" y=\"81.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_2 = 2kΩ</text><line x1=\"205\" y1=\"128\" x2=\"345\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"205\" cy=\"128\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"285\" cy=\"128\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"345\" cy=\"128\" r=\"3.5\" fill=\"#fff\" stroke=\"#b91c1c\" stroke-width=\"2\"/><text x=\"353\" y=\"132\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">V_out</text><line x1=\"205\" y1=\"128\" x2=\"205\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"193\" cy=\"164\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"171\" y1=\"164\" x2=\"187\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"187\" y1=\"152\" x2=\"187\" y2=\"176\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"187\" y1=\"159\" x2=\"205\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"205\" y1=\"146\" x2=\"205\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"187\" y1=\"169\" x2=\"203\" y2=\"180\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"205\" y1=\"182\" x2=\"205\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"220\" y=\"168\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">Q</text><line x1=\"205\" y1=\"188\" x2=\"205\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"205\" y1=\"198\" x2=\"205\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"194\" y1=\"206\" x2=\"216\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"198\" y1=\"211\" x2=\"212\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"202\" y1=\"216\" x2=\"208\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"164\" x2=\"107.5\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"145.5\" y1=\"164\" x2=\"171\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"107.5\" y=\"158.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"126.5\" y=\"153\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_1</text><circle cx=\"82\" cy=\"164\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"74\" y=\"168\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_in</text><text x=\"298\" y=\"214\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#b91c1c\">V_CE(sat) = 0.2V | ללא דיודת הגנה</text></svg>",
+              "caption": "איור 1 — מיתוג סליל 1 H עם נגד מקבילי R_2 = 2 kΩ בלבד (ללא דיודת Flyback)."
+            },
+            {
+              "subheading": "סעיף א׳ — ניתוח המעגל בקיטעון (0 ≤ t < 1 ms) וקפיצת המתח ל-248 V"
+            },
+            {
+              "p": "במצב המתמיד לפני t = 0 הטרנזיסטור ברוויה (V_out = 0.2 V), ולכן הזרם ההתחלתי בסליל הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><msup><mn>0</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><mi>r</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>118</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "בזמן t = 0⁺ הטרנזיסטור נקטע בפתאומיות, אך זרם הסליל אינו יכול להשתנות בקפיצה (I_L(0⁺) = 118 mA). הזרם נאלץ להיסגר כלפי מעלה דרך R_2 = 2 kΩ אל V_CC, וגורם לקפיצת מתח אדירה על הקולט:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>+</mo><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mn>12</mn><mo>+</mo><mn>0.118</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>248</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "קבוע הזמן בדעיכה (דרך חוג L, r ו-R_2) והערכים ברגע t = 1 ms⁻:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>τ</mi><mi>off</mi></msub><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><mi>r</mi><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>100</mn><mo>+</mo><mn>2000</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2100</mn></mrow></mfrac><mo>≈</mo><mn>0.4762</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.2em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>118</mn><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn><mo>/</mo><mn>0.4762</mn></mrow></msup><mo>=</mo><mn>118</mn><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2.1</mn></mrow></msup><mo>≈</mo><mn>14.45</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out</mi></msub><mo>(</mo><mn>1</mn><mspace width=\"0.2em\"/><msup><mi>ms</mi><mo>−</mo></msup><mo>)</mo><mo>=</mo><mn>12</mn><mo>+</mo><mn>0.01445</mn><mo>×</mo><mn>2000</mn><mo>≈</mo><mn>40.90</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 415 195\" style=\"width:100%;max-width:415px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"82\" x2=\"390\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"85\" y1=\"88\" x2=\"85\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"20\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#1565c0\">I_L [mA]</text><text x=\"79\" y=\"28\" text-anchor=\"end\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1565c0\">118</text><path d=\"M 55 24 L 85 24 Q 112 68 185 75 Q 235 66 375 30\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><line x1=\"185\" y1=\"18\" x2=\"185\" y2=\"178\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"285\" y1=\"18\" x2=\"285\" y2=\"178\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"185\" y=\"94\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1f1630\">1 ms</text><text x=\"285\" y=\"94\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1f1630\">2 ms</text><circle cx=\"185\" cy=\"75\" r=\"3.0\" fill=\"#b91c1c\"/><text x=\"189\" y=\"71\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"800\" fill=\"#b91c1c\">14.45 mA</text><circle cx=\"285\" cy=\"53\" r=\"3.0\" fill=\"#14804a\"/><text x=\"289\" y=\"50\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"800\" fill=\"#14804a\">24.30 mA</text><line x1=\"55\" y1=\"172\" x2=\"390\" y2=\"172\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"85\" y1=\"178\" x2=\"85\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"114\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#b91c1c\">V_out [V]</text><path d=\"M 55 170 L 85 170 L 85 112 Q 112 154 185 162 L 185 170 L 380 170\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><text x=\"89\" y=\"116\" text-anchor=\"start\" font-size=\"9.2\" font-weight=\"800\" fill=\"#b91c1c\">248 V (!)</text><text x=\"180\" y=\"156\" text-anchor=\"end\" font-size=\"8.4\" font-weight=\"800\" fill=\"#b91c1c\">40.9 V</text><text x=\"79\" y=\"173\" text-anchor=\"end\" font-size=\"8.4\" font-weight=\"800\" fill=\"#1f1630\">0.2</text></svg>",
+              "caption": "איור 2 — צורות הגל I_L(t) ו-V_out(t): קפיצת מתח הרסנית ל-248 V ברגע הקיטעון ודעיכה מהירה."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב זרם הסליל בזמן t = 2 ms"
+            },
+            {
+              "p": "ברגע t = 1 ms הטרנזיסטור חוזר לרוויה (V_out = 0.2 V). זרם הסליל מתחיל לעלות מ-I_init = 14.45 mA לעבר I_∞ = 118 mA עם קבוע זמן τ_on = L/r = 1 H / 100 Ω = 10 ms:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>(</mo><mn>2</mn><mspace width=\"0.2em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>118</mn><mo>+</mo><mo>(</mo><mn>14.45</mn><mo>−</mo><mn>118</mn><mo>)</mo><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>1</mn><mo>/</mo><mn>10</mn></mrow></msup><mo>=</mo><mn>118</mn><mo>−</mo><mn>103.55</mn><mo>×</mo><mn>0.90484</mn><mo>≈</mo><mn>24.30</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חיבור דיודת הגנה (Flyback)"
+            },
+            {
+              "p": "מחברים דיודה במקביל לסליל (במקום או במקביל ל-R_2) כך שהקתודה מחוברת ל-V_CC = +12 V והאנודה מחוברת לקולט (V_out). ברוויה הדיודה בממתח אחורי ואינה מפריעה; בקיטעון היא מוליכה את זרם הסליל ומגבילה את שיא המתח מ-248 V ל-V_CC + V_D ≈ 12.7 V בלבד, וכך מגינה על הטרנזיסטור מפני פריצה."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שימור אנרגיה ופריצת טרנזיסטור",
+                "text": "האנרגיה האגורה בסליל ½L·I² = 0.5·1·(0.118)² = 6.96 mJ משתחררת על R_2 (2000 Ω) ומייצרת שיא של 248 V — מעל מתח הפריצה של רוב הטרנזיסטורים הסטנדרטיים (V_CEO ≈ 40–60 V).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>248</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≫</mo><mn>12.7</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — שיא מתח ב-t = 0⁺",
+                    "<bdi dir=\"ltr\">V_out(0⁺) = 248 V (I_L = 118 mA)</bdi>"
+                  ],
+                  [
+                    "א׳ — ערכים ב-t = 1 ms⁻",
+                    "<bdi dir=\"ltr\">I_L(1 ms) = 14.45 mA, V_out(1 ms⁻) = 40.90 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם הסליל ב-t = 2 ms",
+                    "<bdi dir=\"ltr\">I_L(2 ms) = 24.30 mA (τ_on = 10 ms)</bdi>"
+                  ],
+                  [
+                    "ג׳ — חיבור דיודת Flyback",
+                    "<bdi dir=\"ltr\">Cathode to +12V, Anode to V_out ⇒ V_out ≤ 12.7 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בתרגיל זה טמונה ההוכחה הכמותית מדוע חובה לחבר דיודת Flyback בכל עומס השראותי: אפילו מספק של 12 V מתקבלת קפיצה של 248 V!",
+                  "במעבר מ-t = 1 ms ל-t = 2 ms אל תשכח שהזרם ההתחלתי אינו 0 אלא 14.45 mA — השתמש בנוסחה הכללית I(t) = I_∞ + (I_init − I_∞)·e^(−Δt/τ)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q29",
+          "label": "שאלה 29 (מתקדם)",
+          "title": "שאלה 29 — שער NOR בטכנולוגיית DTL (דיודות ומתג BJT) וחישוב R_C,min לרוויה",
+          "badge": "מתקדם",
+          "statement": "במעגל הלוגי הנתון מחוברות שתי כניסות A ו-B (המקבלות רמות לוגיות 0 V = '0' ו-5 V = '1') דרך דיודות D_A ו-D_B אל צומת משותף. מהצומת מחובר נגד R = 30 kΩ למקור −5 V ונגד R = 30 kΩ לבסיס טרנזיסטור NPN שבקולט שלו נגד R_C אל V_CC = 5 V. נתוני הרכיבים: V_BE = 0.7 V, V_CE(sat) = 0.2 V, V_D = 0.7 V, β = 25. א. מצא והסבר מהי הפעולה הלוגית שמבצע המעגל (בנה טבלת אמת). ב. חשב את ערכו המזערי (המינימלי) של הנגד R_C להבטחת מצב רוויה של הטרנזיסטור.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 410 235\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"280\" y1=\"18\" x2=\"300\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"290\" y1=\"18\" x2=\"290\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"290\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+5V</text><line x1=\"290\" y1=\"28\" x2=\"290\" y2=\"50.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"290\" y1=\"86.0\" x2=\"290\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"284.0\" y=\"50.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"301\" y=\"71.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_C</text><line x1=\"290\" y1=\"108\" x2=\"290\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"290\" cy=\"116\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"290\" y1=\"116\" x2=\"355\" y2=\"116\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"355\" cy=\"116\" r=\"3.5\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"2\"/><text x=\"363\" y=\"120\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14804a\">V_out</text><circle cx=\"278\" cy=\"148\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"256\" y1=\"148\" x2=\"272\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"272\" y1=\"136\" x2=\"272\" y2=\"160\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"272\" y1=\"143\" x2=\"290\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"290\" y1=\"130\" x2=\"290\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"272\" y1=\"153\" x2=\"288\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"290\" y1=\"166\" x2=\"290\" y2=\"172\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"305\" y=\"152\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">Q</text><line x1=\"290\" y1=\"172\" x2=\"290\" y2=\"198\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"290\" y1=\"198\" x2=\"290\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"279\" y1=\"206\" x2=\"301\" y2=\"206\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"283\" y1=\"211\" x2=\"297\" y2=\"211\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"287\" y1=\"216\" x2=\"293\" y2=\"216\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"118\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">A</text><line x1=\"58\" y1=\"118\" x2=\"90.0\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"106.0\" y1=\"118\" x2=\"138\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"90.0,111 90.0,125 106.0,118\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"106.0\" y1=\"110\" x2=\"106.0\" y2=\"126\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"98.0\" y=\"107\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#3c1461\">D_A</text><circle cx=\"58\" cy=\"158\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"50\" y=\"162\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">B</text><line x1=\"58\" y1=\"158\" x2=\"90.0\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"106.0\" y1=\"158\" x2=\"138\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><polygon points=\"90.0,151 90.0,165 106.0,158\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.9\"/><line x1=\"106.0\" y1=\"150\" x2=\"106.0\" y2=\"166\" stroke=\"#3c1461\" stroke-width=\"2.3\"/><text x=\"98.0\" y=\"147\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"800\" fill=\"#3c1461\">D_B</text><line x1=\"138\" y1=\"118\" x2=\"138\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"138\" cy=\"148\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"138\" y1=\"148\" x2=\"178.0\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"216.0\" y1=\"148\" x2=\"256\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"178.0\" y=\"142.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"197.0\" y=\"137\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 30kΩ</text><line x1=\"138\" y1=\"158\" x2=\"138\" y2=\"164\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"138\" y1=\"164\" x2=\"138\" y2=\"169.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"138\" y1=\"205.0\" x2=\"138\" y2=\"210\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"132.0\" y=\"169.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"128\" y=\"190.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 30kΩ</text><line x1=\"138\" y1=\"210\" x2=\"138\" y2=\"220\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"128\" y1=\"220\" x2=\"148\" y2=\"220\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"138\" y=\"233\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">-5V</text><text x=\"315\" y=\"226\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#6b2ca0\">β=25, V_BE=V_D=0.7V, V_CE(sat)=0.2V</text></svg>",
+              "caption": "איור 1 — שער DTL NOR המורכב משער OR דיודות וממתג מהפך BJT."
+            },
+            {
+              "subheading": "סעיף א׳ — זיהוי הפעולה הלוגית (שער NOR)"
+            },
+            {
+              "p": "נבדוק את ארבעת צירופי הכניסה האפשריים (0 V או 5 V):"
+            },
+            {
+              "p": "1. כאשר A = B = 0 V: שתי הדיודות מוליכות אל המקור השלילי −5 V, ומתח צומת הקתודות הוא V_X = 0 − 0.7 = −0.7 V < V_BE. לכן הטרנזיסטור בקיטעון ומתח המוצא גבוה: V_out = V_CC = 5 V ('1')."
+            },
+            {
+              "p": "2. כאשר לפחות אחת הכניסות גבוהה (5 V) והשנייה נמוכה (0 V) או שתי הכניסות גבוהות (5 V): הדיודה של הכניסה הגבוהה מוליכה ומעלה את מתח הצומת ל-V_X = 5 − 0.7 = 4.3 V (אם הכניסה השנייה היא 0 V, הדיודה שלה בממתח אחורי ומתנתקת!). מתח חיובי זה מזרים זרם בסיס דרך הנגד 30 kΩ, הטרנזיסטור נכנס לרוויה, והמוצא יורד ל-V_out = V_CE(sat) = 0.2 V ('0')."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>out</mi></msub><mo>=</mo><mover><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><mo>¯</mo></mover><mspace width=\"0.8em\"/><mtext>(שער NOR)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הערך המינימלי של R_C להבטחת רוויה"
+            },
+            {
+              "p": "כאשר אחת הכניסות (או שתיהן) במתח 5 V, מתח צומת הקתודות מקובע ל-V_X = 5 − V_D = 4.3 V (ללא תלות בזרם דרך הנגד אל −5 V, המסופק ישירות ממקור המבוא!). לכן זרם הבסיס הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>X</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><mi>R</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.3</mn><mo>−</mo><mn>0.7</mn></mrow><mrow><mn>30</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3.6</mn></mrow><mrow><mn>30</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.12</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "כדי שהטרנזיסטור יהיה ברוויה, נדרש I_C(sat) ≤ β·I_B. נחשב את הזרם המרבי המותר בקולט וממנו את R_C,min:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>C(max)</mi></msub><mo>=</mo><mi>β</mi><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>25</mn><mo>×</mo><mn>0.12</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>3.0</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>C,min</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CE(sat)</mi></msub></mrow><mrow><msub><mi>I</mi><mi>C(max)</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.2</mn></mrow><mrow><mn>3.0</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>=</mo><mn>1.6</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת ממתח אחורי על הדיודה השנייה",
+                "text": "כאשר A = 5 V ו-B = 0 V, מתח הקתודה של D_B הוא 4.3 V ומתח האנודה שלה 0 V, כלומר V_DB = −4.3 V < 0 (נתק מוחלט — אינה מושכת זרם מ-V_X).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>DB</mi></msub><mo>=</mo><mn>0</mn><mo>−</mo><mn>4.3</mn><mo>=</mo><mo>−</mo><mn>4.3</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>&lt;</mo><mn>0</mn><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — פונקציה לוגית",
+                    "<bdi dir=\"ltr\">NOR: V_out = NOT(A + B)</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם בסיס וזרם קולט מרבי",
+                    "<bdi dir=\"ltr\">V_X = 4.3 V, I_B = 0.12 mA, β·I_B = 3.0 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — נגד קולט מינימלי לרוויה",
+                    "<bdi dir=\"ltr\">R_C,min = 1.6 kΩ</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שים לב היכן מחובר הנגד אל −5 V: הוא מחובר לצומת הקתודות V_X ולא לבסיס Q! מכיוון ש-V_X מקובע ל-4.3 V ע\"י הדיודה המוליכה, הנגד אל −5 V אינו מוריד את I_B.",
+                  "נגד קולט גדול מ-1.6 kΩ מקטין את I_C(sat) ולכן מעמיק את הרוויה; נגד קטן מ-1.6 kΩ יוציא את הטרנזיסטור לתחום הפעיל."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig05-q30",
+          "label": "שאלה 30 (מתקדם)",
+          "title": "שאלה 30 — מיתוג עומס RC מקבילי באמצעות טרנזיסטור BJT (ניתוח מעבר פעיל ← רוויה ← קיטעון)",
+          "badge": "מתקדם",
+          "statement": "במעגל מיתוג BJT מחוברים במוצא הקולט במקביל קבל C = 2 μF ונגד עומס R = 10 kΩ. נתונים: V_CC = 12 V, R_C = 2 kΩ, R_B = 10 kΩ, β = 50, V_BE = 0.8 V, V_CE(sat) = 0 V. לפני t = 0 מתח המבוא V_in = 0 V זמן רב. בזמן t = 0 מסופק דופק מלבני V_in = 5 V למשך 10 ms (מ-t = 0 עד t = 10 ms), ולאחר מכן V_in חוזר ל-0 V. א. חשב את מתח הקבל ההתחלתי V_CE(0⁻). ב. הסבר מדוע ברגע t = 0⁺ הטרנזיסטור נכנס תחילה לתחום הפעיל (ולא מיד לרוויה!), וחשב את זרם הקולט בתחום הפעיל ואת הזמן t_sat עד כניסת הטרנזיסטור לרוויה. ג. חשב ושרטט את צורות הגל V_CE(t) ו-I_C(t) לאורך כל התהליך.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 410 225\" style=\"width:100%;max-width:410px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"195\" y1=\"18\" x2=\"215\" y2=\"18\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><line x1=\"205\" y1=\"18\" x2=\"205\" y2=\"28\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><text x=\"205\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">+12V</text><line x1=\"205\" y1=\"28\" x2=\"205\" y2=\"50.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"205\" y1=\"86.0\" x2=\"205\" y2=\"108\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"199.0\" y=\"50.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"194\" y=\"71.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_C = 2kΩ</text><line x1=\"205\" y1=\"108\" x2=\"205\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"205\" cy=\"118\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"205\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"280\" cy=\"118\" r=\"3.0\" fill=\"#1f1630\"/><line x1=\"280\" y1=\"118\" x2=\"280\" y2=\"153.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"280\" y1=\"161.0\" x2=\"280\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"269\" y1=\"153.0\" x2=\"291\" y2=\"153.0\" stroke=\"#1f1630\" stroke-width=\"2.4\"/><line x1=\"269\" y1=\"161.0\" x2=\"291\" y2=\"161.0\" stroke=\"#1f1630\" stroke-width=\"2.4\"/><text x=\"267\" y=\"160.5\" text-anchor=\"end\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">C = 2μF</text><line x1=\"345\" y1=\"118\" x2=\"345\" y2=\"139.0\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"345\" y1=\"175.0\" x2=\"345\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"339.0\" y=\"139.0\" width=\"12\" height=\"36\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"356\" y=\"160.5\" text-anchor=\"start\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R = 10kΩ</text><line x1=\"205\" y1=\"196\" x2=\"345\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><circle cx=\"205\" cy=\"196\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"280\" cy=\"196\" r=\"3.0\" fill=\"#1f1630\"/><circle cx=\"193\" cy=\"152\" r=\"21\" fill=\"#f7f2fc\" stroke=\"#3c1461\" stroke-width=\"1.8\"/><line x1=\"171\" y1=\"152\" x2=\"187\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"187\" y1=\"140\" x2=\"187\" y2=\"164\" stroke=\"#3c1461\" stroke-width=\"3.2\"/><line x1=\"187\" y1=\"147\" x2=\"205\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"205\" y1=\"134\" x2=\"205\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2\"/><line x1=\"187\" y1=\"157\" x2=\"203\" y2=\"168\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#aK)\"/><line x1=\"205\" y1=\"170\" x2=\"205\" y2=\"176\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"220\" y=\"156\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"800\" fill=\"#3c1461\">Q</text><line x1=\"205\" y1=\"176\" x2=\"205\" y2=\"196\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"205\" y1=\"196\" x2=\"205\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"194\" y1=\"204\" x2=\"216\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"2.2\"/><line x1=\"198\" y1=\"209\" x2=\"212\" y2=\"209\" stroke=\"#1f1630\" stroke-width=\"1.9\"/><line x1=\"202\" y1=\"214\" x2=\"208\" y2=\"214\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"152\" x2=\"104.5\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><line x1=\"142.5\" y1=\"152\" x2=\"171\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"2.0\"/><rect x=\"104.5\" y=\"146.0\" width=\"38\" height=\"12\" rx=\"2.2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"2\"/><text x=\"123.5\" y=\"141\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"800\" fill=\"#1f1630\">R_B = 10kΩ</text><circle cx=\"76\" cy=\"152\" r=\"3.5\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/><text x=\"68\" y=\"156\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1565c0\">V_in</text><text x=\"315\" y=\"214\" text-anchor=\"middle\" font-size=\"9.0\" font-weight=\"700\" fill=\"#6b2ca0\">β=50, V_BE=0.8V, V_CE(sat)=0V</text></svg>",
+              "caption": "איור 1 — מתג BJT הממתג עומס RC מקבילי (C = 2 μF, R = 10 kΩ)."
+            },
+            {
+              "subheading": "סעיף א׳ — מצב מתמיד לפני t = 0"
+            },
+            {
+              "p": "לפני t = 0 הטרנזיסטור בקיטעון (I_C = 0) והקבל טעון במלואו (נתק ב-DC) למחלק המתח בין R_C ל-R:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE</mi></msub><mo>(</mo><msup><mn>0</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><msub><mi>V</mi><mi>C</mi></msub><mo>(</mo><msup><mn>0</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>·</mo><mfrac><mrow><mi>R</mi></mrow><mrow><msub><mi>R</mi><mi>C</mi></msub><mo>+</mo><mi>R</mi></mrow></mfrac><mo>=</mo><mn>12</mn><mo>·</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>10</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — פריקת הקבל בתחום הפעיל וחישוב t_sat"
+            },
+            {
+              "p": "בזמן t = 0⁺ עולה V_in ל-5 V וזורם זרם בסיס קבוע I_B. אך מכיוון שמתח הקבל אינו יכול להשתנות בקפיצה (V_CE(0⁺) = 10 V > 0), הטרנזיסטור אינו יכול להיות ברוויה ברגע הראשון — הוא נכנס לתחום הפעיל ומתפקד כמקור זרם קבוע I_C(active) = β·I_B הפורק את הקבל:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.8</mn></mrow><mrow><mn>10</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>0.42</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><msub><mi>I</mi><mi>C(active)</mi></msub><mo>=</mo><mi>β</mi><mo>·</mo><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><mn>50</mn><mo>×</mo><mn>0.42</mn><mo>=</mo><mn>21</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "נחליף את הרשת (V_CC, R_C, R) בשקול תבנין שמול הקבל: V_th = 10 V, R_th = R_C ∥ R = 2k ∥ 10k = 1.667 kΩ, וקבוע הזמן τ = R_th·C:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mo>×</mo><mn>10</mn></mrow><mrow><mn>12</mn></mrow></mfrac><mo>=</mo><mn>1.667</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mspace width=\"0.8em\"/><mi>τ</mi><mo>=</mo><msub><mi>R</mi><mi>th</mi></msub><mo>·</mo><mi>C</mi><mo>=</mo><mn>1.667</mn><mspace width=\"0.2em\"/><mi>kΩ</mi><mo>×</mo><mn>2</mn><mspace width=\"0.2em\"/><mi>μF</mi><mo>=</mo><mn>3.333</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "p": "עם מקור הזרם הקבוע 21 mA, המתח האסימפטוטי התיאורטי שאליו הקבל שואף הוא V_∞ = V_th − I_C(active)·R_th = 10 − 21×1.667 = −25 V. ברגע שבו V_CE(t) מגיע ל-0 V, הטרנזיסטור נכנס לרוויה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>CE</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>25</mn><mo>+</mo><mo>(</mo><mn>10</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>25</mn><mo>)</mo><mo>)</mo><mo>·</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><mn>3.333</mn></mrow></msup><mo>=</mo><mn>0</mn><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><msub><mi>t</mi><mi>sat</mi></msub><mo>=</mo><mo>−</mo><mn>3.333</mn><mo>·</mo><mi>ln</mi><mfenced><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>35</mn></mrow></mfrac></mrow></mfenced><mo>≈</mo><mn>1.122</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — רוויה (1.122 ms ≤ t ≤ 10 ms), קיטעון וצורות הגל"
+            },
+            {
+              "p": "ברגע t_sat = 1.122 ms < 10 ms הקבל מתרוקן לגמרי (V_CE = 0 V), הטרנזיסטור נכנס לרוויה וזרם הקולט צונח מ-21 mA לזרם הרוויה המתמיד I_C(sat) = V_CC/R_C = 12/2k = 6 mA. ברגע t = 10 ms הטרנזיסטור נקטע (I_C = 0), והקבל נטען מחדש מ-0 V לעבר 10 V עם אותו קבוע זמן τ = 3.333 ms:"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 415 200\" style=\"width:100%;max-width:415px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#b91c1c\"/></marker><marker id=\"aP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#6b2ca0\"/></marker></defs><line x1=\"55\" y1=\"84\" x2=\"390\" y2=\"84\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"90\" x2=\"80\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"20\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#14804a\">V_CE [V]</text><line x1=\"80\" y1=\"28\" x2=\"385\" y2=\"28\" stroke=\"#9e8fb5\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"74\" y=\"32\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">10</text><text x=\"74\" y=\"87\" text-anchor=\"end\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1f1630\">0</text><path d=\"M 55 28 L 80 28 Q 92 64 112 84 L 240 84 Q 268 38 380 29\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\"/><line x1=\"112\" y1=\"18\" x2=\"112\" y2=\"184\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"3,3\"/><line x1=\"240\" y1=\"18\" x2=\"240\" y2=\"184\" stroke=\"#9e8fb5\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"116\" y=\"96\" text-anchor=\"start\" font-size=\"8.3\" font-weight=\"800\" fill=\"#6b2ca0\">1.12 ms</text><text x=\"240\" y=\"96\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1f1630\">10 ms</text><text x=\"315\" y=\"58\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">τ = 3.33 ms</text><line x1=\"55\" y1=\"178\" x2=\"390\" y2=\"178\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"184\" x2=\"80\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"52\" y=\"118\" text-anchor=\"end\" font-size=\"9.0\" font-weight=\"800\" fill=\"#1565c0\">I_C [mA]</text><polyline points=\"55,178 80,178 80,120 112,120 112,161 240,161 240,178 385,178\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.4\"/><text x=\"74\" y=\"124\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#b91c1c\">21</text><text x=\"74\" y=\"164\" text-anchor=\"end\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1565c0\">6</text><text x=\"96\" y=\"115\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#b91c1c\">פעיל</text><text x=\"176\" y=\"154\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"800\" fill=\"#1565c0\">רוויה: I_C = 6 mA</text></svg>",
+              "caption": "איור 2 — צורות הגל V_CE(t) ו-I_C(t): שיא זרם פריקה 21 mA בתחום הפעיל עד t_sat = 1.122 ms, ואז רוויה ב-6 mA."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שפוע פריקה התחלתי",
+                "text": "ב-t = 0⁺ הזרם הפורק את הקבל הוא I_C − (12−10)/2k + 10/10k = 21 mA (הזרם מ-R_C ו-R מתאזנים בדיוק!). קצב הירידה ההתחלתי dV/dt = −21 mA / 2 μF = −10.5 V/ms, ולכן זמן הפריקה הצפוי מעט מעל 10/10.5 = 0.95 ms (בפועל 1.122 ms).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mfenced open=\"\" close=\"|\"><mfrac><mrow><mi>d</mi><msub><mi>V</mi><mi>C</mi></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mfenced><msup><mn>0</mn><mo>+</mo></msup></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mn>21</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>2</mn><mspace width=\"0.2em\"/><mi>μF</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>10.5</mn><mspace width=\"0.25em\"/><mi>V/ms</mi><mspace width=\"0.4em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "תחום זמן / פרמטר",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מתח התחלתי (t < 0)",
+                    "<bdi dir=\"ltr\">V_CE(0⁻) = 10 V, I_C = 0 mA (Cutoff)</bdi>"
+                  ],
+                  [
+                    "ב׳ — פריקה בתחום הפעיל",
+                    "<bdi dir=\"ltr\">I_C = 21 mA, τ = 3.333 ms, t_sat = 1.122 ms</bdi>"
+                  ],
+                  [
+                    "ג׳ — רוויה (1.122 ≤ t ≤ 10 ms)",
+                    "<bdi dir=\"ltr\">V_CE = 0 V, I_C(sat) = 6 mA</bdi>"
+                  ],
+                  [
+                    "ג׳ — טעינה בקיטעון (t > 10 ms)",
+                    "<bdi dir=\"ltr\">I_C = 0, V_CE(t) = 10(1 − e^(−(t−10)/3.333)) V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "קבל במקביל לקולט-פולט מונע נפילה מיידית של V_CE ל-0 V: בזמן הפריקה הטרנזיסטור מוגבל לזרם β·I_B (תחום פעיל) ולא יכול לספק זרם אינסופי.",
+                  "שיטת תבנין עם מקור זרם קבוע (V_∞ = V_th − I_C·R_th) פותרת תוך שורה אחת כל תרגיל של פריקת קבל דרך טרנזיסטור בתחום הפעיל!"
                 ]
               }
             }

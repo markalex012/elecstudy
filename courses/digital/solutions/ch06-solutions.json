@@ -3,8 +3,8 @@
     {
       "id": "sol-dig-06",
       "badge": "פרק 6 · פתרון תרגילים (אלקטרוניקה ספרתית 11.9003)",
-      "title": "פתרון 20 תרגילים — פרק 6: משפחות לוגיות (TTL ו-CMOS)",
-      "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 6 באלקטרוניקה ספרתית (11.9003): שולי רעש (NM_H, NM_L) ב-TTL וב-CMOS, מקדם עומס (Fan-Out) אחיד ומעורב, זמן השהיה ומכפלת הספק-השהיה (PDP), דחיפת LED ב-Sink וב-Source, יציאות Open-Collector וחיבור Wired-AND עם תכנון Pull-Up (DC ו-AC), פסים תלת-מצביים (Tri-State) והתנגשות, תיאום רמות מתח (74LS/74HC/74HCT/3.3V), הספק דינמי ו-7447 ל-7 מקטעים — כולל נוסחאות MathML, שרטוטי IEC וקטוריים, בדיקות אימות וטבלאות סיכום.",
+      "title": "פתרון 30 תרגילים — פרק 6: משפחות לוגיות (TTL ו-CMOS)",
+      "lead": "פתרונות מלאים ומדורגים (9 קל · 12 בינוני · 9 מתקדם) לכל 30 התרגילים של פרק 6 באלקטרוניקה ספרתית (11.9003): אופייני מעבר (VTC) ושולי רעש (NM_H, NM_L) ב-TTL וב-CMOS, מקדם עומס (Fan-Out) אחיד ומעורב כולל כניסות מקוצרות, הספק סטטי ודינמי, זמן השהיה ומכפלת הספק-השהיה (PDP), דרגת מוצא Totem-Pole, דחיפת LED ב-Sink וב-Source (כולל מעגלים מרובי LED), יציאות Open-Collector וחיבור Wired-AND עם תכנון Pull-Up (DC ו-AC), פסים תלת-מצביים (Tri-State), זליגת Hi-Z והתנגשות, תיאום רמות מתח (74LS/74HC/74HCT/3.3V) ו-7447 ל-7 מקטעים — כולל נוסחאות MathML, שרטוטי IEC וקטוריים, בדיקות אימות וטבלאות סיכום.",
       "actions": [
         {
           "label": "קובץ התרגילים (PDF)",
@@ -469,8 +469,264 @@
         },
         {
           "id": "dig06-q07",
-          "label": "שאלה 7 (בינוני)",
-          "title": "שאלה 7 — מקדם עומס (Fan-Out) בין משפחות שונות: 74LS המזין 74xx ו-74HCT",
+          "label": "שאלה 7 (קל)",
+          "title": "שאלה 7 — אופיין מעבר אידיאלי V_o = f(V_i) של שער מהפך CMOS במתח 10V ולוגיקת שלושת המצבים",
+          "badge": "קל",
+          "statement": "נתון אופיין מעבר אידיאלי V_o = f(V_i) של שער מהפך (NOT) ממשפחת CMOS הפועל במתח אספקה V_DD = 10 V, שבו מעבר המוצא מ-10 V ל-0 V מתרחש בדיוק ב-V_i = 5 V. א. רשמו את תחומי המתחים V_IL ו-V_IH של השער המהפך. ב. חשבו את החסינות לרעש (Noise Immunity / NM_H, NM_L) של השער. ג. הסבירו מהי לוגיקת שלושת המצבים (Tri-State Logic) ומה יתרונה בחיבור לפס נתונים משותף.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_e1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_e1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_e1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_e1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"173\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Left: Ideal VTC graph -->\n      <text x=\"108\" y=\"24\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e293b\">אופיין מעבר אידיאלי V_o = f(V_i)</text>\n      <!-- Axes -->\n      <line x1=\"36\" y1=\"150\" x2=\"185\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#aK_e1)\"/>\n      <line x1=\"36\" y1=\"150\" x2=\"36\" y2=\"36\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#aK_e1)\"/>\n      <text x=\"188\" y=\"154\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">V_i [V]</text>\n      <text x=\"36\" y=\"31\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">V_o [V]</text>\n      <!-- Shaded regions -->\n      <rect x=\"37\" y=\"54\" width=\"60\" height=\"95\" fill=\"#dcfce7\" opacity=\"0.55\"/>\n      <rect x=\"97\" y=\"54\" width=\"60\" height=\"95\" fill=\"#dbeafe\" opacity=\"0.55\"/>\n      <!-- Step curve: 10V from 0 to 5V, then 0V from 5 to 10V -->\n      <polyline points=\"36,54 97,54 97,150 157,150\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.6\"/>\n      <!-- Ticks & labels -->\n      <line x1=\"32\" y1=\"54\" x2=\"40\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"29\" y=\"57\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">10</text>\n      <line x1=\"32\" y1=\"102\" x2=\"40\" y2=\"102\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"29\" y=\"105\" text-anchor=\"end\" font-size=\"9\" fill=\"#475569\">5</text>\n      <line x1=\"97\" y1=\"146\" x2=\"97\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"97\" y=\"165\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">5</text>\n      <line x1=\"157\" y1=\"146\" x2=\"157\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n      <text x=\"157\" y=\"165\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">10</text>\n      <text x=\"67\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">V_IL</text>\n      <text x=\"67\" y=\"108\" text-anchor=\"middle\" font-size=\"8\" fill=\"#14804a\">0..5V</text>\n      <text x=\"127\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1565c0\">V_IH</text>\n      <text x=\"127\" y=\"108\" text-anchor=\"middle\" font-size=\"8\" fill=\"#1565c0\">5..10V</text>\n      <!-- Divider -->\n      <line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"168\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/>\n      <!-- Right top: CMOS Inverter (IEC) -->\n      <text x=\"292\" y=\"24\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\">שער מהפך CMOS (V_DD=10V)</text>\n      <line x1=\"230\" y1=\"68\" x2=\"262\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <rect x=\"262\" y=\"48\" width=\"42\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"283\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\">1</text>\n      <circle cx=\"309\" cy=\"68\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <line x1=\"313.5\" y1=\"68\" x2=\"345\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <line x1=\"283\" y1=\"48\" x2=\"283\" y2=\"34\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <text x=\"296\" y=\"39\" font-size=\"8.5\" font-weight=\"700\" fill=\"#c62828\">+10V</text>\n      <text x=\"226\" y=\"71\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">V_i</text>\n      <text x=\"349\" y=\"71\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">V_o</text>\n      <!-- Right bottom: Tri-State Buffer (IEC) -->\n      <text x=\"292\" y=\"109\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#6d28d9\">חוצץ תלת-מצבי (Tri-State)</text>\n      <line x1=\"230\" y1=\"142\" x2=\"262\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <rect x=\"262\" y=\"122\" width=\"44\" height=\"40\" fill=\"#f5f3ff\" stroke=\"#6d28d9\" stroke-width=\"1.8\"/>\n      <text x=\"284\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#6d28d9\">1</text>\n      <polygon points=\"284,146 277,157 291,157\" fill=\"none\" stroke=\"#6d28d9\" stroke-width=\"1.3\"/>\n      <line x1=\"306\" y1=\"142\" x2=\"345\" y2=\"142\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <line x1=\"284\" y1=\"162\" x2=\"284\" y2=\"174\" stroke=\"#6d28d9\" stroke-width=\"1.6\"/>\n      <text x=\"226\" y=\"145\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\">In</text>\n      <text x=\"348\" y=\"145\" font-size=\"8.5\" font-weight=\"700\" fill=\"#6d28d9\">0/1/Hi-Z</text>\n      <text x=\"290\" y=\"174\" font-size=\"8.5\" font-weight=\"700\" fill=\"#6d28d9\">EN</text>\n    </svg>",
+              "caption": "איור 1 — אופיין מעבר אידיאלי של שער מהפך CMOS ב-10V (שמאל), סמל מהפך CMOS וחוצץ תלת-מצבי (ימין)."
+            },
+            {
+              "subheading": "סעיף א׳ — קביעת תחומי המתחים V_IL ו-V_IH מתוך אופיין המעבר"
+            },
+            {
+              "p": "באופיין מעבר אידיאלי של שער מהפך CMOS, המיתוג מתרחש בדיוק במחצית מתח האספקה (V_th = V_DD / 2 = 5 V), ללא תחום אסור:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>≤</mo><msub><mi>V</mi><mi>IL</mi></msub><mo>&lt;</mo><mn>5</mn><mspace width=\"0.2em\"/><mi>V</mi><mspace width=\"0.8em\"/><mtext>(כלומר </mtext><msub><mi>V</mi><mi>ILmax</mi></msub><mo>=</mo><mn>5</mn><mspace width=\"0.2em\"/><mi>V</mi><mtext>)</mtext></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>5</mn><mspace width=\"0.2em\"/><mi>V</mi><mo>&lt;</mo><msub><mi>V</mi><mi>IH</mi></msub><mo>≤</mo><mn>10</mn><mspace width=\"0.2em\"/><mi>V</mi><mspace width=\"0.8em\"/><mtext>(כלומר </mtext><msub><mi>V</mi><mi>IHmin</mi></msub><mo>=</mo><mn>5</mn><mspace width=\"0.2em\"/><mi>V</mi><mtext>)</mtext></mrow></math>"
+            },
+            {
+              "p": "במוצא השער האידיאלי מתקיימים V_OH = V_DD = 10 V (כאשר V_i < 5 V) ו-V_OL = 0 V (כאשר V_i > 5 V)."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב החסינות לרעש (Noise Margin)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>IHmin</mi></msub><mo>=</mo><mn>10</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><msub><mi>V</mi><mi>ILmax</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>0</mn><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — עקרון לוגיקת שלושת המצבים (Tri-State Logic)"
+            },
+            {
+              "p": "ברכיב תלת-מצבי קיים הדק בקרה (Enable / OE) בנוסף לכניסת הנתונים. כאשר ההדק פעיל, המוצא מתנהג כשער רגיל (מוציא '0' או '1' בהתנגדות נמוכה). כאשר ההדק אינו פעיל, המוצא עובר למצב השלישי — עכבה גבוהה (Hi-Z / נתק חשמלי)."
+            },
+            {
+              "p": "היתרון המרכזי: ניתן לחבר מספר יציאות לפס נתונים משותף (Bus) ללא קצר וללא התנגשות (Bus Contention), בתנאי שרק רכיב אחד מאופשר בכל רגע ושאר הרכיבים נמצאים ב-Hi-Z."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שולי רעש תיאורטיים מרביים",
+                "text": "בשער אידיאלי סכום שולי הרעש שווה לכל מתח האספקה V_DD (כלומר 50% מ-V_DD לכל צד):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>+</mo><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><mn>5</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>=</mo><msub><mi>V</mi><mi>DD</mi></msub><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — תחומי V_IL ו-V_IH",
+                    "<bdi dir=\"ltr\">V_IL: 0..5 V | V_IH: 5..10 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — חסינות לרעש (אידיאלית)",
+                    "<bdi dir=\"ltr\">NM_H = 5 V , NM_L = 5 V (50% of V_DD)</bdi>"
+                  ],
+                  [
+                    "ג׳ — מצבי Tri-State",
+                    "<bdi dir=\"ltr\">LOW ('0') | HIGH ('1') | Hi-Z (נתק חשמלי לשיתוף פס)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בשער CMOS מעשי (לא אידיאלי), V_ILmax ≈ 0.3·V_DD ו-V_IHmin ≈ 0.7·V_DD, ולכן שול הרעש המעשי הוא כ-30% מ-V_DD (ולא 50%).",
+                  "מצב Hi-Z אינו '0' ואינו '1' — אסור לבלבל בין מתח 0 V לבין נתק חשמלי."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q08",
+          "label": "שאלה 8 (קל)",
+          "title": "שאלה 8 — הפעלת LED דרך שער מהפך (Sink) ומגבלת הזרם המרבי (I_OL לעומת I_LEDmax)",
+          "badge": "קל",
+          "statement": "נתון שער מהפך (NOT) המפעיל דיודת LED בחיבור Sink (+5 V -> LED -> R -> מוצא השער). נתוני הרכיב הלוגי: V_OH = 4 V, V_OL = 0.4 V, I_OH = 0.4 mA, I_OL = 16 mA. נתוני ה-LED: V_LED = 1.2 V, I_LEDmax = 20 mA. א. מהי הרמה הלוגית שיש לספק במבוא V_i כדי להדליק את ה-LED? נמקו. ב. חשבו את ערך הנגד R הנדרש להדלקת ה-LED בזרם 4 mA. ג. מהו הערך המזערי R_min שעבורו הדיודה והרכיב הלוגי לא יינזקו? ד. ענו על סעיף ג׳ עבור רכיב לוגי חזק יותר שבו I_OL = 40 mA (שאר הנתונים זהים).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 350 165\" style=\"width:100%;max-width:350px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_e2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_e2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_e2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_e2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"338\" height=\"153\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Inverter -->\n      <line x1=\"28\" y1=\"112\" x2=\"66\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"24\" y=\"116\" text-anchor=\"end\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\">V_i</text>\n      <text x=\"45\" y=\"104\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1565c0\">'1' (HIGH)</text>\n      <rect x=\"66\" y=\"92\" width=\"44\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"88\" y=\"117\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\">1</text>\n      <circle cx=\"115\" cy=\"112\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <!-- Supply & GND on gate -->\n      <line x1=\"88\" y1=\"92\" x2=\"88\" y2=\"74\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <text x=\"88\" y=\"70\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <line x1=\"88\" y1=\"132\" x2=\"88\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"78\" y1=\"144\" x2=\"98\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"82\" y1=\"148\" x2=\"94\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <!-- Output wire to branch -->\n      <line x1=\"119.5\" y1=\"112\" x2=\"188\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"154\" y=\"126\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#14804a\">V_OL = 0.4V</text>\n      <!-- Vertical Sink branch: +5V -> LED -> R -> output -->\n      <line x1=\"188\" y1=\"24\" x2=\"188\" y2=\"38\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <text x=\"188\" y=\"20\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <!-- LED pointing down -->\n      <polygon points=\"178,38 198,38 188,54\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"178\" y1=\"54\" x2=\"198\" y2=\"54\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <!-- LED light arrows -->\n      <line x1=\"201\" y1=\"42\" x2=\"212\" y2=\"36\" stroke=\"#b45309\" stroke-width=\"1.3\" marker-end=\"url(#aR_e2)\"/>\n      <line x1=\"201\" y1=\"49\" x2=\"212\" y2=\"43\" stroke=\"#b45309\" stroke-width=\"1.3\" marker-end=\"url(#aR_e2)\"/>\n      <text x=\"171\" y=\"49\" text-anchor=\"end\" font-size=\"9\" font-weight=\"700\" fill=\"#b45309\">LED</text>\n      <!-- Wire LED to R -->\n      <line x1=\"188\" y1=\"54\" x2=\"188\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <!-- Resistor R (IEC box) -->\n      <rect x=\"181\" y=\"68\" width=\"14\" height=\"28\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <text x=\"202\" y=\"86\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e293b\">R</text>\n      <line x1=\"188\" y1=\"96\" x2=\"188\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <!-- Sink current arrow -->\n      <line x1=\"172\" y1=\"106\" x2=\"136\" y2=\"106\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR_e2)\"/>\n      <text x=\"154\" y=\"101\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">I_LED (Sink)</text>\n      <!-- Spec box on right -->\n      <rect x=\"228\" y=\"24\" width=\"108\" height=\"122\" rx=\"6\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"282\" y=\"40\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">נתוני המעגל</text>\n      <text x=\"235\" y=\"56\" font-size=\"8.5\" fill=\"#1e293b\">V_OH = 4 V</text>\n      <text x=\"235\" y=\"70\" font-size=\"8.5\" fill=\"#1e293b\">V_OL = 0.4 V</text>\n      <text x=\"235\" y=\"84\" font-size=\"8.5\" fill=\"#1e293b\">I_OL = 16 mA</text>\n      <text x=\"235\" y=\"98\" font-size=\"8.5\" fill=\"#1e293b\">V_LED = 1.2 V</text>\n      <text x=\"235\" y=\"112\" font-size=\"8.5\" fill=\"#1e293b\">I_LEDmax = 20 mA</text>\n      <text x=\"235\" y=\"132\" font-size=\"8.3\" font-weight=\"700\" fill=\"#c62828\">ד׳: I_OL = 40 mA</text>\n    </svg>",
+              "caption": "איור 1 — הפעלת LED דרך שער מהפך בחיבור Sink (+5V -> LED -> R -> מוצא השער)."
+            },
+            {
+              "subheading": "סעיף א׳ — הרמה הלוגית הנדרשת במבוא V_i"
+            },
+            {
+              "p": "אנודת ה-LED מחוברת ל-+5 V והקתודה דרך הנגד R למוצא השער. כדי שהדיודה תוליך בממתח קדמי, מוצא השער חייב להיות ברמה נמוכה ('0', כלומר V_OL = 0.4 V). מאחר שמדובר בשער מהפך (NOT), נדרשת במבוא V_i רמה לוגית גבוהה ('1')."
+            },
+            {
+              "p": "בדיקה למצב כבוי: כאשר V_i = '0', המוצא הוא V_OH = 4 V, ולכן מפל המתח על ענף ה-LED הוא 5 − 4 = 1.0 V < V_LED = 1.2 V — ה-LED כבויה בוודאות."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב הנגד R עבור I_LED = 4 mA"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub></mrow><msub><mi>I</mi><mi>LED</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.2</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>4</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mn>3.4</mn><mn>0.004</mn></mfrac><mo>=</mo><mn>850</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — ערך הנגד המזערי R_min כאשר I_OL = 16 mA"
+            },
+            {
+              "p": "כדי שאף רכיב לא יינזק, הזרם חייב לקיים בו-זמנית I ≤ I_OL ו-I ≤ I_LEDmax. לכן הזרם המרבי המותר הוא המינימום בין שניהם:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>max,1</mi></msub><mo>=</mo><mi>min</mi><mo>(</mo><msub><mi>I</mi><mi>OL</mi></msub><mo>,</mo><msub><mi>I</mi><mi>LEDmax</mi></msub><mo>)</mo><mo>=</mo><mi>min</mi><mo>(</mo><mn>16</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>,</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>)</mo><mo>=</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>min,1</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.2</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>16</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mn>3.4</mn><mn>0.016</mn></mfrac><mo>=</mo><mn>212.5</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ד׳ — ערך הנגד המזערי R_min כאשר I_OL = 40 mA"
+            },
+            {
+              "p": "כעת השער חזק יותר מה-LED, ולכן המגבלה עוברת אל ה-LED (I_LEDmax = 20 mA):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>max,2</mi></msub><mo>=</mo><mi>min</mi><mo>(</mo><mn>40</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>,</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>min,2</mi></msub><mo>=</mo><mfrac><mn>3.4</mn><mrow><mn>20</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>170</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מפל המתח וההספק על הנגד",
+                "text": "בזרם המרבי של סעיף ד׳ (20 mA) מפל המתח והזרם תואמים בדיוק את חוק אוהם:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>⋅</mo><msub><mi>R</mi><mi>min,2</mi></msub><mo>+</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>+</mo><msub><mi>V</mi><mi>OL</mi></msub><mo>=</mo><mn>0.02</mn><mo>×</mo><mn>170</mn><mo>+</mo><mn>1.2</mn><mo>+</mo><mn>0.4</mn><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — רמה לוגית ב-V_i",
+                    "<bdi dir=\"ltr\">V_i = '1' (HIGH) → V_out = '0' (0.4 V, Sink)</bdi>"
+                  ],
+                  [
+                    "ב׳ — נגד R עבור 4 mA",
+                    "<bdi dir=\"ltr\">R = 850 Ω (E12: 820 Ω / 1 kΩ)</bdi>"
+                  ],
+                  [
+                    "ג׳ — R_min (I_OL = 16 mA)",
+                    "<bdi dir=\"ltr\">I_max = 16 mA (gate) → R_min = 212.5 Ω (E12: 220 Ω)</bdi>"
+                  ],
+                  [
+                    "ד׳ — R_min (I_OL = 40 mA)",
+                    "<bdi dir=\"ltr\">I_max = 20 mA (LED) → R_min = 170 Ω (E12: 180 Ω)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בחישוב R_min בודקים תמיד את שני הגורמים המגבילים: זרם השער (I_OL) וזרם הדיודה (I_LEDmax), ולוקחים את הקטן מביניהם.",
+                  "נגד מעשי בוחרים תמיד בערך תקני גבוה מ-R_min (מעגלים כלפי מעלה) כדי לשמור על מרווח ביטחון."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q09",
+          "label": "שאלה 9 (קל)",
+          "title": "שאלה 9 — חישוב הספק סטטי ממוצע (P_avg) של רכיב TTL (7400 מול 74LS00) בעל 4 שערים במארז",
+          "badge": "קל",
+          "statement": "רכיב 7400 מכיל 4 שערי NAND בעלי 2 כניסות במארז יחיד, ומוזן ממתח V_CC = 5 V. מדף הנתונים: I_CCH = 4 mA (כל המוצאים ב-HIGH) ו-I_CCL = 12 mA (כל המוצאים ב-LOW). מניחים מחזור פעולה של 50% (חצי מהזמן HIGH וחצי מהזמן LOW). א. חשבו את הזרם הממוצע I_CC,avg ואת ההספק הממוצע הכולל של הרכיב P_IC. ב. חשבו את ההספק הממוצע לשער בודד P_gate. ג. חזרו על החישוב עבור רכיב 74LS00 שבו I_CCH = 0.8 mA ו-I_CCL = 2.4 mA, וקבעו פי כמה ההספק נמוך יותר.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 375 160\" style=\"width:100%;max-width:375px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_e3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_e3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_e3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_e3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"363\" height=\"148\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Left: Quad NAND IC package -->\n      <rect x=\"22\" y=\"26\" width=\"142\" height=\"114\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"93\" y=\"42\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e293b\">7400 / 74LS00 (4×NAND)</text>\n      <line x1=\"93\" y1=\"26\" x2=\"93\" y2=\"14\" stroke=\"#c62828\" stroke-width=\"1.6\"/>\n      <text x=\"102\" y=\"20\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">V_CC=5V, I_CC</text>\n      <!-- 4 small IEC NAND gates -->\n      <rect x=\"36\" y=\"52\" width=\"28\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <text x=\"50\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;</text>\n      <circle cx=\"67\" cy=\"64\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <rect x=\"102\" y=\"52\" width=\"28\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <text x=\"116\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;</text>\n      <circle cx=\"133\" cy=\"64\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <rect x=\"36\" y=\"96\" width=\"28\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <text x=\"50\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;</text>\n      <circle cx=\"67\" cy=\"108\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <rect x=\"102\" y=\"96\" width=\"28\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <text x=\"116\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;</text>\n      <circle cx=\"133\" cy=\"108\" r=\"2.8\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <!-- Right: Bar chart comparing power -->\n      <text x=\"272\" y=\"28\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\">השוואת הספק ממוצע (50% Duty)</text>\n      <line x1=\"196\" y1=\"128\" x2=\"352\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"196\" y1=\"128\" x2=\"196\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <!-- 7400 bar (40 mW -> height 80) -->\n      <rect x=\"218\" y=\"48\" width=\"46\" height=\"80\" rx=\"3\" fill=\"#fca5a5\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <text x=\"241\" y=\"44\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">40 mW</text>\n      <text x=\"241\" y=\"92\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#7f1d1d\">10 mW/gate</text>\n      <text x=\"241\" y=\"142\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\">7400</text>\n      <!-- 74LS00 bar (8 mW -> height 16) -->\n      <rect x=\"290\" y=\"112\" width=\"46\" height=\"16\" rx=\"3\" fill=\"#86efac\" stroke=\"#14804a\" stroke-width=\"1.5\"/>\n      <text x=\"313\" y=\"106\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">8 mW</text>\n      <text x=\"313\" y=\"93\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#14804a\">2 mW/gate</text>\n      <text x=\"313\" y=\"142\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\">74LS00</text>\n      <text x=\"313\" y=\"68\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1565c0\">חיסכון פי 5!</text>\n    </svg>",
+              "caption": "איור 1 — מארז 4 שערי NAND והשוואת ההספק הממוצע בין 7400 (תקני) ל-74LS00 (Low-Power Schottky)."
+            },
+            {
+              "subheading": "סעיף א׳ — זרם ממוצע והספק כולל של רכיב 7400"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>CC,avg</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>CCH</mi></msub><mo>+</mo><msub><mi>I</mi><mi>CCL</mi></msub></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mo>+</mo><mn>12</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>IC(7400)</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>⋅</mo><msub><mi>I</mi><mi>CC,avg</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>8</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>40</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — הספק ממוצע לשער בודד"
+            },
+            {
+              "p": "מאחר שבמארז קיימים 4 שערים זהים, ההספק לשער בודד הוא רבע מההספק הכולל:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>gate(7400)</mi></msub><mo>=</mo><mfrac><msub><mi>P</mi><mi>IC(7400)</mi></msub><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>40</mn><mn>4</mn></mfrac><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>mW/gate</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — השוואה לרכיב 74LS00 ויחס ההספקים"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>CC,avg(LS)</mi></msub><mo>=</mo><mfrac><mrow><mn>0.8</mn><mo>+</mo><mn>2.4</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>1.6</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><msub><mi>P</mi><mi>IC(LS)</mi></msub><mo>=</mo><mn>5</mn><mo>×</mo><mn>1.6</mn><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>gate(LS)</mi></msub><mo>=</mo><mfrac><mn>8</mn><mn>4</mn></mfrac><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>mW/gate</mi><mspace width=\"0.8em\"/><mo>⇒</mo><mspace width=\"0.8em\"/><mfrac><msub><mi>P</mi><mi>IC(7400)</mi></msub><msub><mi>P</mi><mi>IC(LS)</mi></msub></mfrac><mo>=</mo><mfrac><mn>40</mn><mn>8</mn></mfrac><mo>=</mo><mn>5</mn></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת הספק ממוצע לפי ממוצע ההספקים",
+                "text": "ממוצע ההספק במצב HIGH (20 mW) ובמצב LOW (60 mW) נותן אותה תוצאה בדיוק:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mn>5</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>12</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>20</mn><mo>+</mo><mn>60</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>40</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — 7400: זרם והספק מארז",
+                    "<bdi dir=\"ltr\">I_CC,avg = 8 mA , P_IC = 40 mW</bdi>"
+                  ],
+                  [
+                    "ב׳ — 7400: הספק לשער בודד",
+                    "<bdi dir=\"ltr\">P_gate = 10 mW/gate</bdi>"
+                  ],
+                  [
+                    "ג׳ — 74LS00 והשוואה",
+                    "<bdi dir=\"ltr\">P_IC = 8 mW (2 mW/gate) — 5× lower power</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בדפי נתונים של TTL הזרמים I_CCH ו-I_CCL ניתנים תמיד עבור המארז כולו (כל 4 או 6 השערים יחד) — אל תשכחו לחלק במספר השערים כשמבקשים הספק לשער בודד.",
+                  "ב-TTL הזרם I_CCL תמיד גדול מ-I_CCH כי במצב LOW טרנזיסטור המוצא התחתון נמצא ברוויה וצורך זרם בסיס משמעותי."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — מקדם עומס (Fan-Out) בין משפחות שונות: 74LS המזין 74xx ו-74HCT",
           "badge": "בינוני",
           "statement": "שער דוחף ממשפחת 74LS (I_OHmax = −400 μA, I_OLmax = 8 mA) מזין מבואות של שערי TTL תקניים מסדרת 74xx (I_IHmax = 40 μA, I_ILmax = −1.6 mA). א. חשב את N_H ו-N_L במעגל זה. ב. קבע את מקדם העומס המרבי N וציין איזה מצב (HIGH או LOW) מהווה את צוואר הבקבוק. ג. כעת החלף את העומסים בשערי 74HCT CMOS (I_IHmax = |I_ILmax| = 1 μA, C_in = 5 pF): חשב את ה-Fan-Out התיאורטי ב-DC והסבר מה מגביל את מספר המבואות בפועל בתדר גבוה.",
           "blocks": [
@@ -539,9 +795,9 @@
           ]
         },
         {
-          "id": "dig06-q08",
-          "label": "שאלה 8 (בינוני)",
-          "title": "שאלה 8 — שערים עם קולקטור פתוח (Open-Collector 7405) וחיבור Wired-AND",
+          "id": "dig06-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — שערים עם קולקטור פתוח (Open-Collector 7405) וחיבור Wired-AND",
           "badge": "בינוני",
           "statement": "שלושה מהפכים בעלי קולקטור פתוח (7405) שמוצאיהם מחוברים יחד לצומת משותף Y דרך נגד משיכה למעלה R_p ל-+5 V, מקבלים את הכניסות A, B, C בהתאמה. א. רשום את הביטוי הבוליאני של המוצא Y ופשט אותו בעזרת משפט דה-מורגן — איזה שער לוגי מתקבל? ב. בנה את טבלת האמת של Y עבור כל 8 צירופי (A,B,C) וציין באילו מצבים לפחות טרנזיסטור מוצא אחד ברוויה (ON). ג. הסבר מדוע אסור לחבר ישירות יחד מוצאים של שערים רגילים בעלי דרגת Totem-Pole.",
           "blocks": [
@@ -613,9 +869,9 @@
           ]
         },
         {
-          "id": "dig06-q09",
-          "label": "שאלה 9 (בינוני)",
-          "title": "שאלה 9 — חישוב תחום נגד משיכה למעלה (R_p,min ו-R_p,max) ביציאת Open-Collector",
+          "id": "dig06-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — חישוב תחום נגד משיכה למעלה (R_p,min ו-R_p,max) ביציאת Open-Collector",
           "badge": "בינוני",
           "statement": "שער Open-Collector בודד מסוג 7405 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 16 mA, זרם זליגה במצב גבוה I_OH = 250 μA) מזין 2 מבואות TTL תקניים (V_IHmin = 2.0 V, I_IH = 40 μA, I_IL = −1.6 mA לכל מבוא). א. חשב את הערך המזערי המותר לנגד המשיכה R_p,min (ממגבלת מצב LOW). ב. חשב את הערך המרבי המותר R_p,max (ממגבלת מצב HIGH). ג. בחר ערך תקני מומלץ בתחום (R_p = 2.2 kΩ) וחשב את ההספק המתפזר בו במצב LOW.",
           "blocks": [
@@ -691,9 +947,9 @@
           ]
         },
         {
-          "id": "dig06-q10",
-          "label": "שאלה 10 (בינוני)",
-          "title": "שאלה 10 — פס נתונים תלת-מצבי (Tri-State Bus) ומניעת התנגשות",
+          "id": "dig06-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — פס נתונים תלת-מצבי (Tri-State Bus) ומניעת התנגשות",
           "badge": "בינוני",
           "statement": "שלושה חוצצים תלת-מצביים (Tri-State Buffers: U1, U2, U3) בעלי כניסות אפשור פעילות-גבוה (EN1, EN2, EN3) מחוברים לפס נתונים משותף BUS. כניסות הנתונים שלהם הן D1, D2, D3. א. רשום את טבלת האמת של חוצץ תלת-מצבי בודד (EN, D -> OUT). ב. מהם צירופי הבקרה התקינים של (EN1, EN2, EN3), ומה יהיה מצב הפס BUS כאשר EN1=0, EN2=1, EN3=0 ו-D1=1, D2=0, D3=1? ג. מה יקרה אם בטעות EN1=1 (עם D1=1) וגם EN2=1 (עם D2=0), וכיצד מפענח 2-ל-4 מונע תקלה זו?",
           "blocks": [
@@ -769,9 +1025,9 @@
           ]
         },
         {
-          "id": "dig06-q11",
-          "label": "שאלה 11 (בינוני)",
-          "title": "שאלה 11 — בדיקת תאימות מתחים: 74LS המזין 74HC לעומת 74HCT",
+          "id": "dig06-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — בדיקת תאימות מתחים: 74LS המזין 74HC לעומת 74HCT",
           "badge": "בינוני",
           "statement": "במערכת משולבת (V_CC = 5 V) מעוניינים לחבר מוצא שער 74LS (V_OHmin = 2.7 V, V_OLmax = 0.5 V) למבוא של שער CMOS. נתונים ספי המבוא של שתי משפחות: 74HC: V_IHmin = 3.5 V, V_ILmax = 1.5 V; 74HCT: V_IHmin = 2.0 V, V_ILmax = 0.8 V. א. בדוק תאימות מתחים בחיבור ישיר 74LS -> 74HC באמצעות חישוב NM_H ו-NM_L. ב. בדוק תאימות מתחים בחיבור ישיר 74LS -> 74HCT. ג. כיצד ניתן בכל זאת לחבר 74LS ל-74HC באמצעות רכיב פסיבי יחיד?",
           "blocks": [
@@ -849,9 +1105,9 @@
           ]
         },
         {
-          "id": "dig06-q12",
-          "label": "שאלה 12 (בינוני)",
-          "title": "שאלה 12 — הספק דינמי לעומת הספק סטטי במעגלי CMOS",
+          "id": "dig06-q15",
+          "label": "שאלה 15 (בינוני)",
+          "title": "שאלה 15 — הספק דינמי לעומת הספק סטטי במעגלי CMOS",
           "badge": "בינוני",
           "statement": "לשער 74HC00 הפועל במתח V_CC = 5 V נתונים: זרם סטטי I_CC = 2 μA, קיבול הספק פנימי C_pd = 22 pF, וקיבול עומס חיצוני C_L = 50 pF. א. חשב את ההספק הסטטי P_static. ב. חשב את ההספק הדינמי P_dyn = (C_pd + C_L)·V_CC²·f בתדר f = 1 MHz ובתדר f = 20 MHz. ג. מצא את התדר f_eq שבו ההספק הדינמי שווה להספק הסטטי, וחשב בכמה אחוזים ירד P_dyn ב-20 MHz אם נוריד את V_CC מ-5 V ל-3.3 V.",
           "blocks": [
@@ -930,9 +1186,9 @@
           ]
         },
         {
-          "id": "dig06-q13",
-          "label": "שאלה 13 (בינוני)",
-          "title": "שאלה 13 — שרשרת שערים לוגיים: זמן השהיה מצטבר ותדר שעון מרבי (f_max)",
+          "id": "dig06-q16",
+          "label": "שאלה 16 (בינוני)",
+          "title": "שאלה 16 — שרשרת שערים לוגיים: זמן השהיה מצטבר ותדר שעון מרבי (f_max)",
           "badge": "בינוני",
           "statement": "מסלול צירופי בין שני דלגלגים (t_cq = 12 ns, t_su = 15 ns) מורכב מ-4 שערים בטור: G1 מהפך 74LS04 (t_pLH=9 ns, t_pHL=10 ns), G2 שער AND 74LS08 (t_pLH=8 ns, t_pHL=10 ns), G3 שער OR 74LS32 (t_pLH=14 ns, t_pHL=14 ns), G4 שער NAND 74LS00 (t_pLH=9 ns, t_pHL=10 ns). הכניסות האחרות של G2, G3, G4 קבועות במצב מאפשר (1, 0, 1 בהתאמה). א. חשב את זמן ההשהיה הכולל עבור מעבר עולה (↑) בכניסת G1 ועבור מעבר יורד (↓) בכניסת G1. ב. קבע את ההשהיה הקריטית המרבית t_comb,max. ג. חשב את זמן המחזור המזערי T_min ואת תדר השעון המרבי f_max של המערכת.",
           "blocks": [
@@ -1011,9 +1267,9 @@
           ]
         },
         {
-          "id": "dig06-q14",
-          "label": "שאלה 14 (בינוני)",
-          "title": "שאלה 14 — השוואת דחיפת LED בשיטת Sink לעומת Source בשער TTL",
+          "id": "dig06-q17",
+          "label": "שאלה 17 (בינוני)",
+          "title": "שאלה 17 — השוואת דחיפת LED בשיטת Sink לעומת Source בשער TTL",
           "badge": "בינוני",
           "statement": "סטודנט מעוניין להדליק נורת LED צהובה (V_F = 2.0 V, זרם רצוי I_F = 5 mA) באמצעות שער 74LS04 (V_CC = 5 V, V_OHmin = 2.7 V, I_OHmax = −0.4 mA, V_OLmax = 0.4 V, I_OLmax = 8 mA). א. בדוק תכנון בחיבור Source (פעיל-גבוה): חשב את R_source והראה פי כמה הזרם חורג מ-I_OHmax. ב. תכנן את המעגל בחיבור Sink (פעיל-נמוך), בחר נגד תקני מסדרת E12 (560 Ω) וחשב את הזרם בפועל. ג. הסבר מבנית (דרגת Totem-Pole) מדוע שער TTL מסוגל לבלוע זרם גדול בהרבה משהוא מסוגל לדחוף.",
           "blocks": [
@@ -1088,9 +1344,357 @@
           ]
         },
         {
-          "id": "dig06-q15",
-          "label": "שאלה 15 (מתקדם)",
-          "title": "שאלה 15 — תכנון נגד Pull-Up תחת מגבלות DC וזמן עלייה (RC Rise Time)",
+          "id": "dig06-q18",
+          "label": "שאלה 18 (בינוני)",
+          "title": "שאלה 18 — אופיין מעבר V_o = f(V_i) של שער מהפך TTL, מניפת מוצא (Fan-Out) וחסינות לרעש",
+          "badge": "בינוני",
+          "statement": "נתון שער מהפך (NOT) מסוג TTL תקני (V_CC = 5 V) בעל הנתונים: V_ILmax = 0.8 V, V_IHmin = 2.0 V, V_OLmax = 0.4 V, V_OHmin = 2.4 V, I_OLmax = 16 mA, I_ILmax = −1.6 mA, I_OHmax = −0.4 mA, I_IHmax = 40 µA. א. שרטטו את אופיין המעבר V_o = f(V_i) וציינו עליו את שלושת התחומים ואת ערכי הגבול במבוא ובמוצא. ב. חשבו את מניפת המוצא (Fan-Out) כאשר מחוברים למוצא שערים זהים לשער הנתון. ג. חשבו את החסינות לרעש (NM_H, NM_L) והסבירו את משמעות הגרף עבור יציבות האות.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 190\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_m1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_m1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_m1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_m1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"178\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <text x=\"190\" y=\"23\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e293b\">אופיין מעבר V_o = f(V_i) של שער מהפך TTL (V_CC = 5V)</text>\n      <!-- Axes -->\n      <line x1=\"48\" y1=\"154\" x2=\"346\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.7\" marker-end=\"url(#aK_m1)\"/>\n      <line x1=\"48\" y1=\"154\" x2=\"48\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.7\" marker-end=\"url(#aK_m1)\"/>\n      <text x=\"352\" y=\"158\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e293b\">V_i [V]</text>\n      <text x=\"48\" y=\"29\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e293b\">V_o [V]</text>\n      <!-- Shaded input regions: x scale 55px per V starting at 48 (0V=48, 0.8V=92, 2.0V=158, 5.0V=323) -->\n      <!-- y scale 22px per V starting at 154 (0V=154, 0.4V=145.2, 2.4V=101.2, 3.6V=74.8, 5V=44) -->\n      <rect x=\"49\" y=\"44\" width=\"43\" height=\"109\" fill=\"#dcfce7\" opacity=\"0.55\"/>\n      <rect x=\"92\" y=\"44\" width=\"66\" height=\"109\" fill=\"#fef3c7\" opacity=\"0.7\"/>\n      <rect x=\"158\" y=\"44\" width=\"165\" height=\"109\" fill=\"#dbeafe\" opacity=\"0.45\"/>\n      <!-- Dashed reference lines -->\n      <line x1=\"48\" y1=\"101.2\" x2=\"158\" y2=\"101.2\" stroke=\"#14804a\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/>\n      <line x1=\"48\" y1=\"145.2\" x2=\"323\" y2=\"145.2\" stroke=\"#1565c0\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/>\n      <line x1=\"92\" y1=\"44\" x2=\"92\" y2=\"154\" stroke=\"#b45309\" stroke-width=\"1.1\" stroke-dasharray=\"3,3\"/>\n      <line x1=\"158\" y1=\"44\" x2=\"158\" y2=\"154\" stroke=\"#b45309\" stroke-width=\"1.1\" stroke-dasharray=\"3,3\"/>\n      <!-- Worst-case guaranteed VTC envelope + typical curve -->\n      <polyline points=\"48,74.8 82,74.8 118,101.2 142,145.2 323,149.6\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.5\"/>\n      <!-- Key points -->\n      <circle cx=\"92\" cy=\"101.2\" r=\"3.2\" fill=\"#14804a\"/>\n      <circle cx=\"158\" cy=\"145.2\" r=\"3.2\" fill=\"#1565c0\"/>\n      <!-- Y labels -->\n      <text x=\"43\" y=\"48\" text-anchor=\"end\" font-size=\"8.5\" fill=\"#475569\">5.0</text>\n      <text x=\"43\" y=\"78\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#c62828\">3.6</text>\n      <text x=\"43\" y=\"104\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">V_OH=2.4</text>\n      <text x=\"43\" y=\"147\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">V_OL=0.4</text>\n      <!-- X labels -->\n      <text x=\"48\" y=\"166\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">0</text>\n      <text x=\"92\" y=\"166\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">V_IL=0.8</text>\n      <text x=\"158\" y=\"166\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">V_IH=2.0</text>\n      <text x=\"323\" y=\"166\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">5.0</text>\n      <!-- Region labels -->\n      <text x=\"70\" y=\"60\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"800\" fill=\"#14804a\">LOW in</text>\n      <text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"800\" fill=\"#b45309\">אסור</text>\n      <text x=\"240\" y=\"60\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">HIGH in → LOW out (≤0.4V)</text>\n      <text x=\"240\" y=\"90\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">Fan-Out = 10 | NM = 0.4V</text>\n    </svg>",
+              "caption": "איור 1 — אופיין מעבר V_o = f(V_i) של שער מהפך TTL הכולל תחומי V_IL, תחום אסור, V_IH וגבולות V_OH/V_OL."
+            },
+            {
+              "subheading": "סעיף א׳ — ניתוח שלושת התחומים באופיין המעבר V_o = f(V_i)"
+            },
+            {
+              "p": "1. תחום כניסה נמוכה (0 ≤ V_i ≤ 0.8 V): השער מזהה בוודאות '0' לוגי, ולכן מוצאו מובטח ברמה גבוהה V_o ≥ V_OHmin = 2.4 V (באופן טיפוסי ~3.6 V)."
+            },
+            {
+              "p": "2. תחום המעבר / התחום האסור (0.8 V < V_i < 2.0 V): השער נמצא באזור ההגברה הליניארי והמוצא יורד בתלילות מ-HIGH ל-LOW — אין לעבוד בתחום זה במצב יציב."
+            },
+            {
+              "p": "3. תחום כניסה גבוהה (2.0 V ≤ V_i ≤ 5.0 V): השער מזהה בוודאות '1' לוגי, ולכן מוצאו מובטח ברמה נמוכה V_o ≤ V_OLmax = 0.4 V."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב מניפת המוצא (Fan-Out)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>L</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><msub><mi>I</mi><mi>OLmax</mi></msub><mrow><mo>|</mo><msub><mi>I</mi><mi>ILmax</mi></msub><mo>|</mo></mrow></mfrac><mo>⌋</mo></mrow><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mn>16</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>1.6</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>9</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>H</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mo>|</mo><msub><mi>I</mi><mi>OHmax</mi></msub><mo>|</mo></mrow><msub><mi>I</mi><mi>IHmax</mi></msub></mfrac><mo>⌋</mo></mrow><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mn>400</mn><mspace width=\"0.2em\"/><mi>µA</mi></mrow><mrow><mn>40</mn><mspace width=\"0.2em\"/><mi>µA</mi></mrow></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>10</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Fan-Out</mtext><mo>=</mo><mi>min</mi><mo>(</mo><msub><mi>N</mi><mi>L</mi></msub><mo>,</mo><msub><mi>N</mi><mi>H</mi></msub><mo>)</mo><mo>=</mo><mi>min</mi><mo>(</mo><mn>9</mn><mo>,</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>9</mn></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חסינות לרעש (Noise Immunity)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H</mi></msub><mo>=</mo><msub><mi>V</mi><mi>OHmin</mi></msub><mo>−</mo><msub><mi>V</mi><mi>IHmin</mi></msub><mo>=</mo><mn>2.4</mn><mo>−</mo><mn>2.0</mn><mo>=</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>L</mi></msub><mo>=</mo><msub><mi>V</mi><mi>ILmax</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OLmax</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.4</mn><mo>=</mo><mn>0.4</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "משמעות הגרף: ככל שהירידה באזור המעבר תלולה יותר, התחום האסור צר יותר ושולי הרעש גדולים יותר. בשער TTL זה השול המינימלי הוא 0.4 V בשני המצבים."
+            },
+            {
+              "verify": {
+                "title": "בדיקת עקביות זרמים בעומס מלא (10 שערים)",
+                "text": "כאשר מחוברים 10 שערים זהים, הזרם הנשאב במצב LOW והזרם הנדחף במצב HIGH מגיעים בדיוק לגבול המותר:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>10</mn><mo>×</mo><mn>1.6</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>16</mn><mspace width=\"0.2em\"/><mi>mA</mi><mspace width=\"0.6em\"/><mtext>,</mtext><mspace width=\"0.6em\"/><mn>10</mn><mo>×</mo><mn>40</mn><mspace width=\"0.2em\"/><mi>µA</mi><mo>=</mo><mn>400</mn><mspace width=\"0.2em\"/><mi>µA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — תחומי V_o = f(V_i)",
+                    "<bdi dir=\"ltr\">LOW: 0..0.8V (V_o≥2.4V) | Forb: 0.8..2.0V | HIGH: 2.0..5V (V_o≤0.4V)</bdi>"
+                  ],
+                  [
+                    "ב׳ — מניפת מוצא (Fan-Out)",
+                    "<bdi dir=\"ltr\">N_L = 10 , N_H = 10 → Fan-Out = 10</bdi>"
+                  ],
+                  [
+                    "ג׳ — חסינות לרעש",
+                    "<bdi dir=\"ltr\">NM_H = 0.4 V , NM_L = 0.4 V (NM = 0.4 V)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בשאלות אופיין מעבר, הקפידו לסמן על הצירים את ארבעת מתחי הגבול (V_IL, V_IH על ציר X; V_OL, V_OH על ציר Y) ולא רק את המתח הטיפוסי.",
+                  "שימו לב לסימן המינוס בזרמי TTL (I_IL = −1.6 mA): הוא מציין זרם שיוצא מהכניסה ונכנס אל מוצא השער הדוחף (Sink)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q19",
+          "label": "שאלה 19 (בינוני)",
+          "title": "שאלה 19 — עקרון פעולת מוצא Totem-Pole בשער TTL וניתוח איסור חיבור מוצאים במקביל",
+          "badge": "בינוני",
+          "statement": "בדרגת מוצא Totem-Pole של שער TTL תקני (V_CC = 5 V) קיימים נגד קולקטור R_C3 = 130 Ω, טרנזיסטור עליון Q3, דיודת הגנה D (V_D = 0.7 V) וטרנזיסטור תחתון Q4 (V_BE = 0.7 V, V_CEsat = 0.2 V, I_OLmax = 16 mA). א. הסבירו את מצבי ההולכה של Q3 ו-Q4 במצב מוצא HIGH ('1') ובמצב LOW ('0'), חשבו את V_OH הטיפוסי ללא עומס, והסבירו את תפקיד הדיודה D. ב. אם מקצרים בטעות שני מוצאי Totem-Pole כך ששער A מוציא '1' ושער B מוציא '0', חשבו את זרם הקצר I_SC דרך R_C3 ואת ההספק המתפתח בנגד R_C3 וב-Q4. ג. אילו שני מבני מוצא פותרים בעיה זו ומאפשרים חיבור לפס משותף?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_m2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_m2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_m2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_m2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"173\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <text x=\"190\" y=\"22\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\">דרגת מוצא Totem-Pole בשער TTL ואיסור קיצור שני מוצאים</text>\n      <!-- Gate A (HIGH: Q3 ON) -->\n      <rect x=\"18\" y=\"32\" width=\"136\" height=\"138\" rx=\"6\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"1.4\"/>\n      <text x=\"86\" y=\"46\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">שער A (מוצא '1')</text>\n      <!-- +5V rail -->\n      <text x=\"86\" y=\"59\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <line x1=\"86\" y1=\"62\" x2=\"86\" y2=\"70\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <!-- R_C3 = 130 ohm -->\n      <rect x=\"79\" y=\"70\" width=\"14\" height=\"22\" fill=\"#fef2f2\" stroke=\"#c62828\" stroke-width=\"1.4\"/>\n      <text x=\"98\" y=\"84\" font-size=\"8\" font-weight=\"700\" fill=\"#c62828\">R_C3=130Ω</text>\n      <!-- Q3 (ON) -->\n      <line x1=\"86\" y1=\"92\" x2=\"86\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <rect x=\"68\" y=\"100\" width=\"36\" height=\"18\" rx=\"3\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"1.4\"/>\n      <text x=\"86\" y=\"112\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#14804a\">Q3 ON</text>\n      <!-- Diode D -->\n      <line x1=\"86\" y1=\"118\" x2=\"86\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <polygon points=\"79,124 93,124 86,134\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n      <line x1=\"79\" y1=\"134\" x2=\"93\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"100\" y=\"132\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\">D (0.7V)</text>\n      <!-- Q4 OFF -->\n      <line x1=\"86\" y1=\"134\" x2=\"86\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <rect x=\"68\" y=\"146\" width=\"36\" height=\"16\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n      <text x=\"86\" y=\"157\" text-anchor=\"middle\" font-size=\"7.8\" fill=\"#64748b\">Q4 OFF</text>\n\n      <!-- Shorted bus wire with I_SC -->\n      <line x1=\"86\" y1=\"140\" x2=\"294\" y2=\"140\" stroke=\"#c62828\" stroke-width=\"2.2\"/>\n      <line x1=\"162\" y1=\"132\" x2=\"218\" y2=\"132\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#aR_m2)\"/>\n      <text x=\"190\" y=\"126\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#c62828\">I_SC = 30 mA!</text>\n      <text x=\"190\" y=\"154\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"700\" fill=\"#c62828\">קצר בין מוצאים!</text>\n\n      <!-- Gate B (LOW: Q4 ON) -->\n      <rect x=\"226\" y=\"32\" width=\"136\" height=\"138\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.4\"/>\n      <text x=\"294\" y=\"46\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">שער B (מוצא '0')</text>\n      <text x=\"294\" y=\"59\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <line x1=\"294\" y1=\"62\" x2=\"294\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n      <rect x=\"287\" y=\"70\" width=\"14\" height=\"22\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n      <line x1=\"294\" y1=\"92\" x2=\"294\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n      <rect x=\"276\" y=\"100\" width=\"36\" height=\"18\" rx=\"3\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/>\n      <text x=\"294\" y=\"112\" text-anchor=\"middle\" font-size=\"7.8\" fill=\"#64748b\">Q3 OFF</text>\n      <line x1=\"294\" y1=\"118\" x2=\"294\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n      <!-- Q4 ON (Saturation) -->\n      <rect x=\"276\" y=\"144\" width=\"36\" height=\"18\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.4\"/>\n      <text x=\"294\" y=\"156\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#1565c0\">Q4 ON</text>\n      <line x1=\"294\" y1=\"162\" x2=\"294\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n    </svg>",
+              "caption": "איור 1 — מסלול זרם הקצר I_SC בין שער TTL במצב '1' (Q3 מוליך) לשער TTL במצב '0' (Q4 ברוויה)."
+            },
+            {
+              "subheading": "סעיף א׳ — פעולת Totem-Pole ותפקיד הדיודה D"
+            },
+            {
+              "p": "במצב מוצא HIGH ('1'): טרנזיסטור Q3 מוליך ו-Q4 בקיטעון. מתח המוצא הטיפוסי בעומס קל מתקבל לאחר שני מפלי צומת (V_BE3 ו-V_D):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>OH,typ</mi></msub><mo>≈</mo><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE3</mi></msub><mo>−</mo><msub><mi>V</mi><mi>D</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>0.7</mn><mo>−</mo><mn>0.7</mn><mo>=</mo><mn>3.6</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב מוצא LOW ('0'): טרנזיסטור Q4 נמצא ברוויה (V_OL ≈ V_CEsat4 = 0.2 V) ו-Q3 נמצא בקיטעון. תפקיד הדיודה D הוא להעלות את מתח הסף להדלקת Q3 (נדרשים V_BE3 + V_D ≈ 1.4 V), וכך להבטיח ש-Q3 יישאר בקיטעון מלא כאשר Q4 מוליך ולמנוע הולכה בו-זמנית."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב זרם הקצר I_SC וההספקים בחיבור אסור"
+            },
+            {
+              "p": "כאשר מוצא A ('1') מקוצר למוצא B ('0'), נוצר מסלול קצר מ-+5 V דרך R_C3, Q3 (ברוויה), הדיודה D ו-Q4 של שער B (ברוויה) לאדמה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>SC</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CEsat3</mi></msub><mo>−</mo><msub><mi>V</mi><mi>D</mi></msub><mo>−</mo><msub><mi>V</mi><mi>CEsat4</mi></msub></mrow><msub><mi>R</mi><mi>C3</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.2</mn><mo>−</mo><mn>0.7</mn><mo>−</mo><mn>0.2</mn></mrow><mn>130</mn></mfrac><mo>=</mo><mfrac><mn>3.9</mn><mn>130</mn></mfrac><mo>=</mo><mn>30</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "זרם זה (30 mA) כמעט כפול מהזרם המרבי המותר ל-Q4 (I_OLmax = 16 mA), ועלול לגרום להתחממות יתר ולנזק תמידי. ההספקים המתפתחים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>P</mi><mi>RC3</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>SC</mi><mn>2</mn></msubsup><mo>⋅</mo><msub><mi>R</mi><mi>C3</mi></msub><mo>=</mo><msup><mrow><mo>(</mo><mn>0.03</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>×</mo><mn>130</mn><mo>=</mo><mn>117</mn><mspace width=\"0.25em\"/><mi>mW</mi><mspace width=\"0.8em\"/><msub><mi>P</mi><mi>Q4</mi></msub><mo>=</mo><msub><mi>V</mi><mi>CEsat4</mi></msub><mo>⋅</mo><msub><mi>I</mi><mi>SC</mi></msub><mo>=</mo><mn>0.2</mn><mo>×</mo><mn>30</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>6</mn><mspace width=\"0.25em\"/><mi>mW</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — הפתרונות התקינים לחיבור מוצאים לפס משותף"
+            },
+            {
+              "p": "1. יציאות Open-Collector (קולקטור פתוח) עם נגד Pull-Up משותף (מימוש Wired-AND) — אין טרנזיסטור Q3 שדוחף ל-+5 V, ולכן לא ייתכן קצר בין שני שערים."
+            },
+            {
+              "p": "2. לוגיקה תלת-מצבית (Tri-State Logic) — כל השערים מלבד אחד מנותקים חשמלית (Hi-Z) בכל רגע נתון."
+            },
+            {
+              "verify": {
+                "title": "בדיקת חריגת זרם ומאזן מתחים בחוג הקצר",
+                "text": "סכום מפלי המתח בחוג הקצר שווה בדיוק ל-V_CC:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.03</mn><mo>×</mo><mn>130</mn><mo>+</mo><mn>0.2</mn><mo>+</mo><mn>0.7</mn><mo>+</mo><mn>0.2</mn><mo>=</mo><mn>3.9</mn><mo>+</mo><mn>1.1</mn><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — V_OH טיפוסי ותפקיד D",
+                    "<bdi dir=\"ltr\">V_OH,typ ≈ 3.6 V | Diode D keeps Q3 OFF during LOW</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם קצר והספקים",
+                    "<bdi dir=\"ltr\">I_SC = 30 mA (&gt; 16 mA!) | P_RC3 = 117 mW , P_Q4 = 6 mW</bdi>"
+                  ],
+                  [
+                    "ג׳ — פתרונות לחיבור פס",
+                    "<bdi dir=\"ltr\">Open-Collector (Wired-AND) | Tri-State Logic (Hi-Z)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "כלל ברזל במעבדה ובמבחני מה\"ט: לעולם אין לחבר ישירות שני מוצאי Totem-Pole (או CMOS Push-Pull) יחד.",
+                  "הנגד R_C3 = 130 Ω בשער TTL קיים דווקא כדי להגביל את זרם הקצר הרגעי בזמן מיתוג (כאשר Q3 ו-Q4 חופפים לשבריר ננו-שנייה)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q20",
+          "label": "שאלה 20 (בינוני)",
+          "title": "שאלה 20 — חישוב עומס (Fan-Out) בעומס מעורב עם כניסות מקוצרות בשער 74ALS",
+          "badge": "בינוני",
+          "statement": "שער 74ALS00 (בעל I_OHmax = −400 µA ו-I_OLmax = 8 mA) מזין בו-זמנית עומס מעורב: 4 כניסות 74LS (I_IH = 20 µA, I_IL = −0.4 mA), 2 כניסות 74xx תקני (I_IH = 40 µA, I_IL = −1.6 mA), 6 כניסות 74HCT (I_IH = 1 µA, I_IL = −1 µA), ובנוסף שער 74LS00 אחד ששתי כניסותיו מקוצרות יחד (כמהפך). א. חשבו את סך זרם העומס במצב HIGH ובדקו תקינות. ב. חשבו את סך זרם העומס במצב LOW ובדקו תקינות. ג. כמה כניסות 74LS נוספות ניתן עוד לחבר למוצא ה-74ALS00 מבלי לחרוג ממגבלות הזרם?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 175\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_m3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_m3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_m3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_m3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"163\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Driver 74ALS00 -->\n      <rect x=\"18\" y=\"62\" width=\"66\" height=\"50\" rx=\"4\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <text x=\"51\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1565c0\">&amp;</text>\n      <text x=\"51\" y=\"99\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#1e293b\">74ALS00</text>\n      <circle cx=\"88.5\" cy=\"87\" r=\"4\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <text x=\"51\" y=\"126\" text-anchor=\"middle\" font-size=\"7.8\" fill=\"#475569\">I_OH=−400µA</text>\n      <text x=\"51\" y=\"137\" text-anchor=\"middle\" font-size=\"7.8\" fill=\"#475569\">I_OL=8mA</text>\n      <!-- Bus distribution -->\n      <line x1=\"92.5\" y1=\"87\" x2=\"146\" y2=\"87\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <!-- Branch 1: 4x 74LS -->\n      <line x1=\"146\" y1=\"28\" x2=\"184\" y2=\"28\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <rect x=\"184\" y=\"15\" width=\"176\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"1.4\"/>\n      <text x=\"272\" y=\"31\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#14804a\">4× 74LS (80 µA / 1.6 mA)</text>\n      <!-- Branch 2: 2x 74xx -->\n      <line x1=\"146\" y1=\"68\" x2=\"184\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <rect x=\"184\" y=\"55\" width=\"176\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.4\"/>\n      <text x=\"272\" y=\"71\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#c62828\">2× 74xx (80 µA / 3.2 mA)</text>\n      <!-- Branch 3: 6x 74HCT -->\n      <line x1=\"146\" y1=\"108\" x2=\"184\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <rect x=\"184\" y=\"95\" width=\"176\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#6d28d9\" stroke-width=\"1.4\"/>\n      <text x=\"272\" y=\"111\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#6d28d9\">6× 74HCT (6 µA / 0.006 mA)</text>\n      <!-- Branch 4: 74LS00 with 2 tied inputs -->\n      <line x1=\"146\" y1=\"148\" x2=\"170\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"170\" y1=\"141\" x2=\"170\" y2=\"155\" stroke=\"#b45309\" stroke-width=\"1.6\"/>\n      <line x1=\"170\" y1=\"141\" x2=\"184\" y2=\"141\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n      <line x1=\"170\" y1=\"155\" x2=\"184\" y2=\"155\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n      <rect x=\"184\" y=\"135\" width=\"176\" height=\"26\" rx=\"4\" fill=\"#fffbeb\" stroke=\"#b45309\" stroke-width=\"1.4\"/>\n      <text x=\"272\" y=\"151\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#b45309\">74LS00 מקוצר = 2 כניסות (40µA/0.8mA)</text>\n    </svg>",
+              "caption": "איור 1 — שער 74ALS00 המזין עומס מעורב הכולל שער 74LS00 עם שתי כניסות מקוצרות (נספר כ-2 עומסים)."
+            },
+            {
+              "subheading": "סעיף א׳ — סך זרם העומס במצב HIGH"
+            },
+            {
+              "p": "שער 74LS00 ששתי כניסותיו מקוצרות יחד מושך זרם של 2 כניסות 74LS (ולא כניסה אחת!). נסכם את זרמי ה-HIGH:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>H,tot</mi></msub><mo>=</mo><mn>4</mn><mo>(</mo><mn>20</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mn>40</mn><mo>)</mo><mo>+</mo><mn>6</mn><mo>(</mo><mn>1</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mn>20</mn><mo>)</mo><mo>=</mo><mn>80</mn><mo>+</mo><mn>80</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>206</mn><mspace width=\"0.25em\"/><mi>µA</mi><mo>≤</mo><mn>400</mn><mspace width=\"0.25em\"/><mi>µA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — סך זרם העומס במצב LOW"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L,tot</mi></msub><mo>=</mo><mn>4</mn><mo>(</mo><mn>0.4</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mn>1.6</mn><mo>)</mo><mo>+</mo><mn>6</mn><mo>(</mo><mn>0.001</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mn>0.4</mn><mo>)</mo><mo>=</mo><mn>1.6</mn><mo>+</mo><mn>3.2</mn><mo>+</mo><mn>0.006</mn><mo>+</mo><mn>0.8</mn><mo>=</mo><mn>5.606</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≤</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — מספר כניסות ה-74LS הנוספות שניתן לחבר"
+            },
+            {
+              "p": "נחשב את יתרת הזרם הפנויה בכל מצב ונחלק בזרם של כניסת 74LS יחידה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>N</mi><mi>H</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mn>400</mn><mo>−</mo><mn>206</mn></mrow><mn>20</mn></mfrac><mo>⌋</mo></mrow><mo>=</mo><mrow><mo>⌊</mo><mfrac><mn>194</mn><mn>20</mn></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>9</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>N</mi><mi>L</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mn>8</mn><mo>−</mo><mn>5.606</mn></mrow><mn>0.4</mn></mfrac><mo>⌋</mo></mrow><mo>=</mo><mrow><mo>⌊</mo><mfrac><mn>2.394</mn><mn>0.4</mn></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>5</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>N</mi><mi>max</mi></msub><mo>=</mo><mi>min</mi><mo>(</mo><mn>9</mn><mo>,</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mtext>כניסות 74LS נוספות</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת גבול הזרם עם 5 כניסות נוספות מול 6",
+                "text": "עם 5 כניסות נוספות הזרם הכולל ב-LOW הוא 7.606 mA ≤ 8 mA, ואילו כניסה שישית תגרום לחריגה (8.006 mA > 8 mA):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>5.606</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>0.4</mn><mo>=</mo><mn>7.606</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≤</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זרם HIGH כולל",
+                    "<bdi dir=\"ltr\">I_H,tot = 206 µA ≤ 400 µA (PASS)</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרם LOW כולל",
+                    "<bdi dir=\"ltr\">I_L,tot = 5.606 mA ≤ 8 mA (PASS)</bdi>"
+                  ],
+                  [
+                    "ג׳ — כניסות 74LS נוספות",
+                    "<bdi dir=\"ltr\">ΔN_H = 9 , ΔN_L = 5 → max 5 extra 74LS inputs</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "קיצור שתי כניסות של שער TTL (כגון NAND ההופך ל-NOT) מכפיל את זרם הכניסה I_IL ו-I_IH — לכן סופרים אותו כ-2 עומסים!",
+                  "כניסות CMOS (כגון 74HCT) צורכות זרם זליגה זניח (~1 µA), ולכן כמעט אינן תופסות מתקציב ה-Fan-Out ב-DC."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q21",
+          "label": "שאלה 21 (בינוני)",
+          "title": "שאלה 21 — מימוש פונקציה לוגית בחיבור Wired-AND עם שערי 7403 (Open-Collector NAND) ותכנון Pull-Up",
+          "badge": "בינוני",
+          "statement": "שלושה שערי 7403 (NAND עם קולקטור פתוח) בעלי כניסות (A,B), (C,D), (E,G) מחוברים במוצאם יחד בחיבור Wired-AND עם נגד משיכה למעלה R_p ל-+5 V, ומזינים 2 כניסות של 74LS (I_IH = 20 µA, I_IL = −0.4 mA). נתוני 7403: I_OLmax = 16 mA, V_OLmax = 0.4 V, I_OH(leak) = 250 µA. נדרש להבטיח V_OHmin ≥ 2.4 V. א. רשמו את הביטוי הלוגי F של המוצא והמירו אותו באמצעות דה-מורגן לצורת NOR-of-ANDs. ב. חשבו את תחום נגד ה-Pull-Up המותר (R_p,min ו-R_p,max). ג. בחרו נגד תקני R_p = 1 kΩ וודאו את מתח המוצא V_OH ואת הזרם I_OL בפועל.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 175\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_m4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_m4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_m4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_m4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"163\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Three 7403 OC NAND gates -->\n      <!-- Gate 1 -->\n      <line x1=\"18\" y1=\"30\" x2=\"40\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"18\" y1=\"44\" x2=\"40\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"15\" y=\"33\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">A</text>\n      <text x=\"15\" y=\"47\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">B</text>\n      <rect x=\"40\" y=\"22\" width=\"44\" height=\"30\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <text x=\"56\" y=\"41\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\">&amp;</text>\n      <polygon points=\"73,32 77,37 73,42 69,37\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <line x1=\"69\" y1=\"43\" x2=\"77\" y2=\"43\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <circle cx=\"88\" cy=\"37\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"91.8\" y1=\"37\" x2=\"152\" y2=\"37\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n      <!-- Gate 2 -->\n      <line x1=\"18\" y1=\"78\" x2=\"40\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"18\" y1=\"92\" x2=\"40\" y2=\"92\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"15\" y=\"81\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">C</text>\n      <text x=\"15\" y=\"95\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">D</text>\n      <rect x=\"40\" y=\"70\" width=\"44\" height=\"30\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <text x=\"56\" y=\"89\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\">&amp;</text>\n      <polygon points=\"73,80 77,85 73,90 69,85\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <line x1=\"69\" y1=\"91\" x2=\"77\" y2=\"91\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <circle cx=\"88\" cy=\"85\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"91.8\" y1=\"85\" x2=\"152\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n      <!-- Gate 3 -->\n      <line x1=\"18\" y1=\"126\" x2=\"40\" y2=\"126\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"18\" y1=\"140\" x2=\"40\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"15\" y=\"129\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">E</text>\n      <text x=\"15\" y=\"143\" text-anchor=\"end\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">G</text>\n      <rect x=\"40\" y=\"118\" width=\"44\" height=\"30\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <text x=\"56\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\">&amp;</text>\n      <polygon points=\"73,128 77,133 73,138 69,133\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <line x1=\"69\" y1=\"139\" x2=\"77\" y2=\"139\" stroke=\"#1565c0\" stroke-width=\"1.3\"/>\n      <circle cx=\"88\" cy=\"133\" r=\"3.8\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"91.8\" y1=\"133\" x2=\"152\" y2=\"133\" stroke=\"#1e293b\" stroke-width=\"1.7\"/>\n      <!-- Wired-AND common node -->\n      <line x1=\"152\" y1=\"37\" x2=\"152\" y2=\"133\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n      <circle cx=\"152\" cy=\"85\" r=\"3.5\" fill=\"#1565c0\"/>\n      <line x1=\"152\" y1=\"85\" x2=\"262\" y2=\"85\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n      <text x=\"118\" y=\"160\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">3× 7403 (OC NAND)</text>\n      <!-- Pull-up R_p -->\n      <line x1=\"210\" y1=\"22\" x2=\"210\" y2=\"34\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <text x=\"210\" y=\"18\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <rect x=\"203\" y=\"34\" width=\"14\" height=\"30\" fill=\"#fef2f2\" stroke=\"#c62828\" stroke-width=\"1.6\"/>\n      <text x=\"223\" y=\"52\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">R_p</text>\n      <line x1=\"210\" y1=\"64\" x2=\"210\" y2=\"85\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <circle cx=\"210\" cy=\"85\" r=\"3\" fill=\"#c62828\"/>\n      <!-- Output F and 2x 74LS loads -->\n      <text x=\"242\" y=\"78\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14804a\">F</text>\n      <rect x=\"262\" y=\"62\" width=\"100\" height=\"46\" rx=\"5\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"1.6\"/>\n      <text x=\"312\" y=\"81\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">2× 74LS עומסים</text>\n      <text x=\"312\" y=\"96\" text-anchor=\"middle\" font-size=\"8\" fill=\"#475569\">I_IH=20µA, I_IL=0.4mA</text>\n      <text x=\"278\" y=\"138\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1e293b\">F = (AB + CD + EG)&#39;</text>\n      <text x=\"278\" y=\"152\" text-anchor=\"middle\" font-size=\"8\" fill=\"#c62828\">303 Ω ≤ R_p ≤ 3.29 kΩ</text>\n    </svg>",
+              "caption": "איור 1 — חיבור Wired-AND של שלושה שערי 7403 (Open-Collector NAND) עם נגד R_p ו-2 עומסי 74LS."
+            },
+            {
+              "subheading": "סעיף א׳ — הפונקציה הלוגית והמרה לפי דה-מורגן"
+            },
+            {
+              "p": "כל שער 7403 מוציא NAND של שתי כניסותיו, והחיבור המשותף יוצר פעולת AND (Wired-AND) בין שלושת המוצאים:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>F</mi><mo>=</mo><mover><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow><mo>‾</mo></mover><mo>⋅</mo><mover><mrow><mi>C</mi><mo>⋅</mo><mi>D</mi></mrow><mo>‾</mo></mover><mo>⋅</mo><mover><mrow><mi>E</mi><mo>⋅</mo><mi>G</mi></mrow><mo>‾</mo></mover><mo>=</mo><mover><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo>⋅</mo><mi>D</mi><mo>+</mo><mi>E</mi><mo>⋅</mo><mi>G</mi></mrow><mo>‾</mo></mover></mrow></math>"
+            },
+            {
+              "p": "כלומר שלושת השערים מממשים יחד שער AOI (AND-OR-INVERT) ללא צורך בשער OR נוסף!"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב R_p,min ו-R_p,max"
+            },
+            {
+              "p": "1. גבול תחתון (R_p,min — מצב LOW): במקרה הגרוע שער 7403 אחד בלבד מוליך ושואב גם את זרם הנגד R_p וגם את זרמי הכניסה של 2 עומסי ה-74LS (2 × 0.4 mA = 0.8 mA):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>Rp,max</mi></msub><mo>=</mo><msub><mi>I</mi><mi>OLmax</mi></msub><mo>−</mo><mn>2</mn><mo>|</mo><msub><mi>I</mi><mi>IL</mi></msub><mo>|</mo><mo>=</mo><mn>16</mn><mo>−</mo><mn>0.8</mn><mo>=</mo><mn>15.2</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,min</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OLmax</mi></msub></mrow><msub><mi>I</mi><mi>Rp,max</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>15.2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>302.63</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "p": "2. גבול עליון (R_p,max — מצב HIGH): כל 3 השערים כבויים וזורם דרך R_p סכום זרמי הזליגה של 3 יציאות OC ועוד 2 כניסות 74LS:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>H,tot</mi></msub><mo>=</mo><mn>3</mn><mo>⋅</mo><msub><mi>I</mi><mi>OH(leak)</mi></msub><mo>+</mo><mn>2</mn><mo>⋅</mo><msub><mi>I</mi><mi>IH</mi></msub><mo>=</mo><mn>3</mn><mo>(</mo><mn>250</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mn>20</mn><mo>)</mo><mo>=</mo><mn>790</mn><mspace width=\"0.25em\"/><mi>µA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>p,max</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>CC</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OHmin</mi></msub></mrow><msub><mi>I</mi><mi>H,tot</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.4</mn></mrow><mrow><mn>790</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>3.29</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקת הנגד התקני R_p = 1 kΩ"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>=</mo><mn>5</mn><mo>−</mo><mn>0.79</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>×</mo><mn>1</mn><mspace width=\"0.2em\"/><mi>kΩ</mi><mo>=</mo><mn>4.21</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≥</mo><mn>2.4</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>OL</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>0.4</mn></mrow><mrow><mn>1</mn><mspace width=\"0.2em\"/><mi>kΩ</mi></mrow></mfrac><mo>+</mo><mn>0.8</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>4.6</mn><mo>+</mo><mn>0.8</mn><mo>=</mo><mn>5.4</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≤</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מרווח הביטחון של הנגד הנבחר",
+                "text": "הנגד 1 kΩ נמצא היטב בתוך התחום המותר ומעניק מרווח רעש משופר ב-HIGH (4.21 − 2.0 = 2.21 V):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>302.63</mn><mspace width=\"0.2em\"/><mi>Ω</mi><mo>&lt;</mo><mn>1000</mn><mspace width=\"0.2em\"/><mi>Ω</mi><mo>&lt;</mo><mn>3291</mn><mspace width=\"0.2em\"/><mi>Ω</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — ביטוי לוגי (Wired-AND)",
+                    "<bdi dir=\"ltr\">F = (AB)&#39;·(CD)&#39;·(EG)&#39; = (AB + CD + EG)&#39;</bdi>"
+                  ],
+                  [
+                    "ב׳ — תחום נגד R_p",
+                    "<bdi dir=\"ltr\">302.63 Ω ≤ R_p ≤ 3.29 kΩ</bdi>"
+                  ],
+                  [
+                    "ג׳ — אימות ל-R_p = 1 kΩ",
+                    "<bdi dir=\"ltr\">V_OH = 4.21 V (PASS) | I_OL = 5.4 mA (PASS)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "בחישוב R_p,min של Wired-AND תמיד מניחים שרק שער אחד מוליך (המקרה הגרוע ביותר), כי אם שניים מוליכים הזרם מתחלק ביניהם.",
+                  "שימו לב לזרם I_IL של עומסי TTL: הוא מתווסף לזרם דרך R_p ומקטין את תקציב הזרם שנותר ל-R_p."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q22",
+          "label": "שאלה 22 (מתקדם)",
+          "title": "שאלה 22 — תכנון נגד Pull-Up תחת מגבלות DC וזמן עלייה (RC Rise Time)",
           "badge": "מתקדם",
           "statement": "חוצץ Open-Collector מסוג 7406 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 30 mA, I_OH = 250 μA) מזין פס בעל קיבול טפילי C_L = 120 pF ו-3 מבואות 74LS (I_IH = 20 μA, I_IL = −0.4 mA, V_IHmin = 2.0 V). נדרש זמן עלייה (10% עד 90%) שלא יעלה על t_r,max = 100 ns. א. חשב את R_p,min ממגבלת הזרם במצב LOW. ב. חשב את R_p,max(DC) ממגבלת המתח במצב HIGH. ג. חשב את R_p,max(AC) ממגבלת זמן העלייה t_r = 2.2·R_p·C_L ≤ 100 ns. ד. קבע את התחום המשותף המותר, בחר נגד תקני מסדרת E12 (330 Ω) וחשב את t_r, I_OL ו-P_Rp בפועל.",
           "blocks": [
@@ -1173,9 +1777,9 @@
           ]
         },
         {
-          "id": "dig06-q16",
-          "label": "שאלה 16 (מתקדם)",
-          "title": "שאלה 16 — פס Wired-AND עם 4 יציאות Open-Collector המזין 3 עומסי TTL",
+          "id": "dig06-q23",
+          "label": "שאלה 23 (מתקדם)",
+          "title": "שאלה 23 — פס Wired-AND עם 4 יציאות Open-Collector המזין 3 עומסי TTL",
           "badge": "מתקדם",
           "statement": "ארבע יציאות Open-Collector של 7405 (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 16 mA, I_OH = 250 μA לכל יציאה) מחוברות לפס Wired-AND משותף עם נגד R_p ומזינות 3 מבואות 74xx תקניים (V_IHmin = 2.0 V, I_IH = 40 μA, I_IL = −1.6 mA). א. חשב את R_p,min במקרה הגרוע ביותר (כאשר רק יציאת OC אחת מושכת ל-LOW ובולעת את כל הזרם). ב. חשב את R_p,max במקרה הגרוע ביותר במצב HIGH (כל 4 היציאות כבויות וזולגות במקביל). ג. בחר נגד תקני R_p = 1.5 kΩ וחשב את מתח המוצא המובטח V_OH ואת שול הרעש NM_H.",
           "blocks": [
@@ -1254,9 +1858,9 @@
           ]
         },
         {
-          "id": "dig06-q17",
-          "label": "שאלה 17 (מתקדם)",
-          "title": "שאלה 17 — התנגשות בפס תלת-מצבי (Bus Contention): זרם קצר, מתח פס והספקים",
+          "id": "dig06-q24",
+          "label": "שאלה 24 (מתקדם)",
+          "title": "שאלה 24 — התנגשות בפס תלת-מצבי (Bus Contention): זרם קצר, מתח פס והספקים",
           "badge": "מתקדם",
           "statement": "שני משדרי-מקלטי פס (Tri-State Transceivers) ממשפחת CMOS (V_CC = 5 V) מחוברים לקו נתונים דו-כיווני משותף. לדרגת המוצא של כל רכיב התנגדות הולכה R_on,P = 45 Ω (טרנזיסטור PMOS עליון) ו-R_on,N = 35 Ω (טרנזיסטור NMOS תחתון). עקב באג בבקרה, U1 מוציא 1 (HIGH) ו-U2 מוציא 0 (LOW) בו-זמנית. א. תאר את המעגל השקול בזמן ההתנגשות. ב. חשב את זרם ההתנגשות I_cont ואת מתח הפס המתקבל V_bus. ג. חשב את ההספק המתפזר בכל רכיב (P_U1, P_U2) ואת ההספק הכולל, והסבר מדוע V_bus גורם לבעיה נוספת במקלטים המאזינים לפס.",
           "blocks": [
@@ -1328,9 +1932,9 @@
           ]
         },
         {
-          "id": "dig06-q18",
-          "label": "שאלה 18 (מתקדם)",
-          "title": "שאלה 18 — תיאום רמות מתח (Interfacing): 74HC ל-74LS ו-5V ל-3.3V",
+          "id": "dig06-q25",
+          "label": "שאלה 25 (מתקדם)",
+          "title": "שאלה 25 — תיאום רמות מתח (Interfacing): 74HC ל-74LS ו-5V ל-3.3V",
           "badge": "מתקדם",
           "statement": "חלק א׳: שער 74HC (V_CC = 5 V, V_OHmin = 4.9 V, V_OLmax = 0.1 V, I_OHmax = −4 mA, I_OLmax = 4 mA) מזין ישירות מבואות 74LS (V_IHmin = 2.0 V, V_ILmax = 0.8 V, I_IH = 20 μA, I_IL = −0.4 mA). חלק ב׳: מוצא 5 V של 74HC מזין כניסת 3.3 V LVCMOS שאינה סובלת 5 V (V_IHmin = 2.31 V, V_max = 3.6 V, C_in = 10 pF) באמצעות מחלק מתח R₁ = 1.8 kΩ ו-R₂ = 3.3 kΩ. א. בדוק תאימות מתחים וחשב את ה-Fan-Out המדויק עבור 74HC -> 74LS. ב. חשב את מתח המוצא של מחלק המתח V_out(HIGH) ובדוק שהוא בתחום התקין [2.31 V, 3.6 V]. ג. חשב את זמן העלייה t_r שמוסיף מחלק המתח עקב קיבול הכניסה C_in = 10 pF.",
           "blocks": [
@@ -1409,9 +2013,9 @@
           ]
         },
         {
-          "id": "dig06-q19",
-          "label": "שאלה 19 (מתקדם)",
-          "title": "שאלה 19 — ניתוח דף נתונים והשוואת משפחות: 74LS00 מול 74HC00 מול 74HCT00",
+          "id": "dig06-q26",
+          "label": "שאלה 26 (מתקדם)",
+          "title": "שאלה 26 — ניתוח דף נתונים והשוואת משפחות: 74LS00 מול 74HC00 מול 74HCT00",
           "badge": "מתקדם",
           "statement": "נתונים פרמטרים מדפי הנתונים של שלוש משפחות ב-V_CC = 5 V (ועומס קיבולי C_L = 15 pF): 74LS00: V_OHmin=2.7 V, V_OLmax=0.5 V, V_IHmin=2.0 V, V_ILmax=0.8 V, t_pd=9.5 ns, P_D≈2 mW (קבוע בקירוב). 74HC00: V_OHmin=4.9 V, V_OLmax=0.1 V, V_IHmin=3.5 V, V_ILmax=1.5 V, t_pd=8 ns, P_stat=0.01 mW, C_pd=22 pF. 74HCT00: V_OHmin=4.9 V, V_OLmax=0.1 V, V_IHmin=2.0 V, V_ILmax=0.8 V, t_pd=9 ns, P_stat=0.01 mW, C_pd=24 pF. א. חשב את NM_H, NM_L ו-NM לכל שלוש המשפחות. ב. חשב את ההספק הכולל לשער ב-1 MHz וב-10 MHz לכל משפחה, וחשב את ה-PDP בתדר 1 MHz. ג. על איזו משפחה תמליץ עבור: (1) מערכת ניידת על סוללה ב-100 kHz, (2) חיבור ישיר אחרי מוצאי 74LS?",
           "blocks": [
@@ -1501,9 +2105,9 @@
           ]
         },
         {
-          "id": "dig06-q20",
-          "label": "שאלה 20 (מתקדם)",
-          "title": "שאלה 20 — תכנון מפענח BCD ל-7 מקטעים (7447 Open-Collector) ומאזן הספקים מלא",
+          "id": "dig06-q27",
+          "label": "שאלה 27 (מתקדם)",
+          "title": "שאלה 27 — תכנון מפענח BCD ל-7 מקטעים (7447 Open-Collector) ומאזן הספקים מלא",
           "badge": "מתקדם",
           "statement": "מפענח BCD ל-7 מקטעים מסוג 7447 בעל 7 יציאות Open-Collector פעילות-נמוך (V_CC = 5 V, V_OLmax = 0.4 V, I_OLmax = 40 mA למקטע, זרם אספקה פנימי I_CC = 64 mA) מפעיל תצוגת 7 מקטעים משותפת-אנודה (Common Anode ל-+5 V, V_F = 1.9 V למקטע) באמצעות 7 נגדים מגבילי זרם R_seg לזרם I_seg = 15 mA בכל מקטע. א. חשב את הערך המדויק של הנגד R_seg לכל מקטע ובדוק עמידה ב-I_OLmax. ב. חשב את הזרם הכולל מהספק (I_total) במצב הגרוע ביותר — הצגת הספרה '8' (כל 7 המקטעים דולקים). ג. חשב את ההספק בנגד בודד, בכל 7 הנגדים, בכל 7 ה-LEDים, ואת ההספק הכולל המתפזר בתוך רכיב ה-7447 עצמו (P_IC). ד. הסבר מדוע אסור להחליף את 7 הנגדים בנגד יחיד משותף על קו האנודה המשותפת.",
           "blocks": [
@@ -1579,6 +2183,300 @@
                 "items": [
                   "מפענח 7447 מיועד תמיד לתצוגה משותפת-אנודה (Common Anode) כי יציאותיו הן Open-Collector Active-Low (Sink).",
                   "נגדי 1/4 W (250 mW) מספיקים ברווח גדול לכל מקטע (40.5 mW בלבד), וההספק בתוך ה-7447 (362 mW) נמצא היטב מתחת למגבלת המארז DIP."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q28",
+          "label": "שאלה 28 (מתקדם)",
+          "title": "שאלה 28 — ניתוח מעגל CMOS המפעיל שלוש דיודות LED במקביל (Source ו-Sink) וחישוב R_2,min",
+          "badge": "מתקדם",
+          "statement": "למוצאו של שער מהפך CMOS (V_OH = 5 V, V_OL = 0 V, I_OH = −32 mA, I_OL = 32 mA) מחוברות שלוש דיודות LED זהות (V_LED = 1.9 V, I_LEDmax = 25 mA) בשלושה ענפים: ענף 1 — ממוצא השער דרך LED1 (אנודה במוצא, קתודה למעלה) ונגד R_1 = 110 Ω אל מקור +2 V; ענף 2 — ממוצא השער דרך R_2 = 260 Ω ו-LED2 אל האדמה; ענף 3 — ממקור +5 V דרך LED3 ונגד R_3 = 200 Ω אל מוצא השער. א. אילו דיודות LED יידלקו כאשר: (1) V_in = 0 V ('0'), (2) V_in = 5 V ('1')? ב. חשבו את הזרם העובר דרך כל LED כאשר היא דולקת ובדקו שהשער אינו עמוס יתר על המידה. ג. משנים את ערכו של R_2 בלבד — מהו הערך המזערי R_2,min שעבורו הרכיב הלוגי והדיודה לא יינזקו?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 205\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_h1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_h1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_h1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_h1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"193\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- CMOS Inverter -->\n      <line x1=\"22\" y1=\"104\" x2=\"54\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <text x=\"19\" y=\"108\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e293b\">V_in</text>\n      <rect x=\"54\" y=\"84\" width=\"42\" height=\"40\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <text x=\"75\" y=\"109\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1565c0\">1</text>\n      <circle cx=\"100.5\" cy=\"104\" r=\"4.2\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <line x1=\"75\" y1=\"84\" x2=\"75\" y2=\"68\" stroke=\"#c62828\" stroke-width=\"1.4\"/>\n      <text x=\"75\" y=\"64\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <line x1=\"75\" y1=\"124\" x2=\"75\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <line x1=\"66\" y1=\"136\" x2=\"84\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"70\" y1=\"140\" x2=\"80\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n      <text x=\"75\" y=\"153\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"700\" fill=\"#1565c0\">CMOS</text>\n      <!-- Common Output Node -->\n      <line x1=\"104.7\" y1=\"104\" x2=\"264\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <circle cx=\"176\" cy=\"104\" r=\"3.5\" fill=\"#1e293b\"/>\n      <circle cx=\"264\" cy=\"104\" r=\"3.5\" fill=\"#1e293b\"/>\n\n      <!-- Branch 1 (Up from x=176): Output -> LED1 (pointing UP!) -> R1=110 -> +2V -->\n      <line x1=\"176\" y1=\"104\" x2=\"176\" y2=\"86\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n      <!-- LED1 pointing UP -->\n      <polygon points=\"167,86 185,86 176,71\" fill=\"#bbf7d0\" stroke=\"#14804a\" stroke-width=\"1.5\"/>\n      <line x1=\"167\" y1=\"71\" x2=\"185\" y2=\"71\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n      <text x=\"190\" y=\"83\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">LED1</text>\n      <line x1=\"176\" y1=\"71\" x2=\"176\" y2=\"56\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n      <rect x=\"169\" y=\"32\" width=\"14\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"190\" y=\"47\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1e293b\">R1=110Ω</text>\n      <line x1=\"176\" y1=\"32\" x2=\"176\" y2=\"21\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n      <text x=\"176\" y=\"17\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#b45309\">+2V</text>\n\n      <!-- Branch 2 (Down from x=176): Output -> R2=260 -> LED2 (pointing DOWN) -> GND -->\n      <line x1=\"176\" y1=\"104\" x2=\"176\" y2=\"118\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <rect x=\"169\" y=\"118\" width=\"14\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"190\" y=\"133\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1e293b\">R2=260Ω</text>\n      <line x1=\"176\" y1=\"142\" x2=\"176\" y2=\"154\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <polygon points=\"167,154 185,154 176,169\" fill=\"#bfdbfe\" stroke=\"#1565c0\" stroke-width=\"1.5\"/>\n      <line x1=\"167\" y1=\"169\" x2=\"185\" y2=\"169\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n      <text x=\"190\" y=\"165\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">LED2</text>\n      <line x1=\"176\" y1=\"169\" x2=\"176\" y2=\"181\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"166\" y1=\"181\" x2=\"186\" y2=\"181\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <line x1=\"170\" y1=\"185\" x2=\"182\" y2=\"185\" stroke=\"#1e293b\" stroke-width=\"1.3\"/>\n\n      <!-- Branch 3 (Up from x=264): +5V -> LED3 (pointing DOWN) -> R3=200 -> Output -->\n      <line x1=\"264\" y1=\"21\" x2=\"264\" y2=\"34\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <text x=\"264\" y=\"17\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#c62828\">+5V</text>\n      <polygon points=\"255,34 273,34 264,49\" fill=\"#fecaca\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <line x1=\"255\" y1=\"49\" x2=\"273\" y2=\"49\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <text x=\"278\" y=\"45\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">LED3</text>\n      <line x1=\"264\" y1=\"49\" x2=\"264\" y2=\"62\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n      <rect x=\"257\" y=\"62\" width=\"14\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"278\" y=\"77\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1e293b\">R3=200Ω</text>\n      <line x1=\"264\" y1=\"86\" x2=\"264\" y2=\"104\" stroke=\"#c62828\" stroke-width=\"1.8\"/>\n\n      <!-- Legend / Specs box bottom right -->\n      <rect x=\"242\" y=\"120\" width=\"124\" height=\"68\" rx=\"5\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"304\" y=\"134\" text-anchor=\"middle\" font-size=\"8.3\" font-weight=\"800\" fill=\"#1e293b\">CMOS: 0V / 5V, ±32mA</text>\n      <text x=\"304\" y=\"148\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#14804a\">V_in=0 → LED1, LED2 ON</text>\n      <text x=\"304\" y=\"162\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#c62828\">V_in=5V → LED3 ON</text>\n      <text x=\"304\" y=\"176\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1565c0\">V_LED=1.9V, I_max=25mA</text>\n    </svg>",
+              "caption": "איור 1 — שער מהפך CMOS המפעיל שלוש דיודות LED בשני מצבי המוצא (Source ל-LED1 ו-LED2, ו-Sink ל-LED3)."
+            },
+            {
+              "subheading": "סעיף א׳ — קביעת הדיודות הדולקות בכל מצב כניסה"
+            },
+            {
+              "p": "1. כאשר V_in = 0 V ('0'), מוצא המהפך הוא V_out = V_OH = 5 V (מצב Source):"
+            },
+            {
+              "p": "• ענף LED1: הפרש המתח 5 V − 2 V = 3 V > 1.9 V בממתח קדמי → LED1 דולקת!"
+            },
+            {
+              "p": "• ענף LED2: הפרש המתח 5 V − 0 V = 5 V > 1.9 V בממתח קדמי → LED2 דולקת!"
+            },
+            {
+              "p": "• ענף LED3: הפרש המתח 5 V − 5 V = 0 V < 1.9 V → LED3 כבויה."
+            },
+            {
+              "p": "2. כאשר V_in = 5 V ('1'), מוצא המהפך הוא V_out = V_OL = 0 V (מצב Sink):"
+            },
+            {
+              "p": "• ענף LED1 בממתח אחורי (0 V − 2 V = −2 V) → LED1 כבויה; ענף LED2 באפס מתח → LED2 כבויה; ענף LED3 מקבל 5 V − 0 V = 5 V > 1.9 V → LED3 בלבד דולקת!"
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב זרמי ה-LED ובדיקת עומס השער"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED1</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>−</mo><mn>2</mn></mrow><msub><mi>R</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.9</mn><mo>−</mo><mn>2</mn></mrow><mn>110</mn></mfrac><mo>=</mo><mfrac><mn>1.1</mn><mn>110</mn></mfrac><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED2</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub></mrow><msub><mi>R</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.9</mn></mrow><mn>260</mn></mfrac><mo>=</mo><mfrac><mn>3.1</mn><mn>260</mn></mfrac><mo>=</mo><mn>11.92</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED3</mi></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub><mo>−</mo><msub><mi>V</mi><mi>OL</mi></msub></mrow><msub><mi>R</mi><mn>3</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.9</mn><mo>−</mo><mn>0</mn></mrow><mn>200</mn></mfrac><mo>=</mo><mfrac><mn>3.1</mn><mn>200</mn></mfrac><mo>=</mo><mn>15.5</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "במצב HIGH (V_in = 0 V), שתי הדיודות LED1 ו-LED2 מוזנות במקביל ממוצא השער:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>out,H</mi></msub><mo>=</mo><msub><mi>I</mi><mi>LED1</mi></msub><mo>+</mo><msub><mi>I</mi><mi>LED2</mi></msub><mo>=</mo><mn>10</mn><mo>+</mo><mn>11.92</mn><mo>=</mo><mn>21.92</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≤</mo><mn>32</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב הערך המזערי של R_2"
+            },
+            {
+              "p": "במצב HIGH, הרכיב הלוגי מוגבל ל-|I_OH| = 32 mA, וכבר מספק I_LED1 = 10 mA לענף הראשון. לכן הזרם המרבי המותר בענף 2 לפי מגבלת השער הוא:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED2,max(gate)</mi></msub><mo>=</mo><mo>|</mo><msub><mi>I</mi><mi>OH</mi></msub><mo>|</mo><mo>−</mo><msub><mi>I</mi><mi>LED1</mi></msub><mo>=</mo><mn>32</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>22</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-22 mA < I_LEDmax = 25 mA, השער הלוגי הוא הגורם המגביל (גם הדיודה מוגנת!). נחשב את R_2,min:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>2,min</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>OH</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub></mrow><msub><mi>I</mi><mi>LED2,max</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>1.9</mn></mrow><mrow><mn>22</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>140.91</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת KCL בצומת המוצא בגבול R_2,min",
+                "text": "כאשר R_2 = 140.91 Ω, סכום הזרמים היוצאים מהשער שווה בדיוק לגבול המותר 32 mA:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED1</mi></msub><mo>+</mo><msub><mi>I</mi><mi>LED2</mi></msub><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mn>3.1</mn><mn>140.91</mn></mfrac><mo>=</mo><mn>10</mn><mo>+</mo><mn>22</mn><mo>=</mo><mn>32</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מצב הדיודות",
+                    "<bdi dir=\"ltr\">V_in=0V: LED1, LED2 ON | V_in=5V: LED3 ON</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרמי ה-LED",
+                    "<bdi dir=\"ltr\">I_1 = 10 mA , I_2 = 11.92 mA , I_3 = 15.5 mA (I_H,tot = 21.92 mA)</bdi>"
+                  ],
+                  [
+                    "ג׳ — ערך מזערי R_2,min",
+                    "<bdi dir=\"ltr\">I_2,max = min(32−10, 25) = 22 mA → R_2,min = 140.91 Ω (E12: 150 Ω)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "טעות נפוצה בסעיף ג׳: שוכחים ש-LED1 דולקת במקביל ל-LED2 ולוקחים 32 mA או 25 mA במקום 32 − 10 = 22 mA!",
+                  "שימו לב תמיד לכיוון החץ של כל דיודת LED — במעגל זה LED1 מחוברת הפוך ל-LED3 ולכן דולקת במצב Source אל מקור +2 V."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q29",
+          "label": "שאלה 29 (מתקדם)",
+          "title": "שאלה 29 — תכנון פס נתונים תלת-מצבי עם מפענח, זרמי זליגה ב-Hi-Z וזמן מת למניעת התנגשות",
+          "badge": "מתקדם",
+          "statement": "פס נתונים משותף (1 סיבית) מחבר 4 חוצצים תלת-מצביים מסוג 74LS125 (המאופשרים ע\"י מפענח 2-ל-4 כך שבכל רגע רק אחד פעיל), ומזין 5 כניסות של 74LS (I_IH = 20 µA, I_IL = −0.4 mA). נתוני 74LS125: I_OH = −2.6 mA, I_OL = 24 mA, זרמי זליגה במצב Hi-Z: I_OZH = +20 µA, I_OZL = −20 µA, וזמני מיתוג: t_PZH = 15 ns, t_PHZ = 18 ns, t_PZL = 18 ns, t_PLZ = 20 ns. א. חשבו את סך זרמי העומס במצב HIGH ובמצב LOW ובדקו תקינות. ב. מהו המספר המרבי M_max של חוצצי 74LS125 שניתן לחבר על אותו פס (1 פעיל + M−1 ב-Hi-Z) לצד 5 המקלטים? ג. בעת החלפת משדר פעיל מ-B0 ל-B1 באותו רגע, בדקו האם תיווצר התנגשות רגעית וחשבו את זמן המת (Dead-Time) המזערי הנדרש (כולל מרווח ביטחון של 20%).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 190\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_h2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_h2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_h2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_h2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"178\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- Left: 2-to-4 Decoder -->\n      <rect x=\"16\" y=\"28\" width=\"56\" height=\"84\" rx=\"4\" fill=\"#f5f3ff\" stroke=\"#6d28d9\" stroke-width=\"1.6\"/>\n      <text x=\"44\" y=\"58\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#6d28d9\">2-to-4</text>\n      <text x=\"44\" y=\"72\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#6d28d9\">Decoder</text>\n      <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-size=\"7.5\" fill=\"#475569\">OE0&#39;..OE3&#39;</text>\n      <!-- 3 drawn Tri-State buffers (representing 4) -->\n      <rect x=\"104\" y=\"20\" width=\"38\" height=\"24\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"1.5\"/>\n      <text x=\"123\" y=\"35\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#14804a\">B0 ON</text>\n      <rect x=\"104\" y=\"54\" width=\"38\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n      <text x=\"123\" y=\"69\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"700\" fill=\"#64748b\">B1 Hi-Z</text>\n      <rect x=\"104\" y=\"88\" width=\"38\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/>\n      <text x=\"123\" y=\"103\" text-anchor=\"middle\" font-size=\"7.8\" font-weight=\"700\" fill=\"#64748b\">B2,3 Hi-Z</text>\n      <!-- Enable lines -->\n      <line x1=\"72\" y1=\"36\" x2=\"104\" y2=\"36\" stroke=\"#14804a\" stroke-width=\"1.4\"/>\n      <line x1=\"72\" y1=\"66\" x2=\"104\" y2=\"66\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n      <line x1=\"72\" y1=\"98\" x2=\"104\" y2=\"98\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n      <!-- Shared Data Bus -->\n      <line x1=\"142\" y1=\"32\" x2=\"176\" y2=\"32\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n      <line x1=\"142\" y1=\"66\" x2=\"176\" y2=\"66\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n      <line x1=\"142\" y1=\"100\" x2=\"176\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n      <line x1=\"176\" y1=\"24\" x2=\"176\" y2=\"110\" stroke=\"#1565c0\" stroke-width=\"2.6\"/>\n      <text x=\"184\" y=\"24\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1565c0\">Bus</text>\n      <!-- 5x 74LS Receivers -->\n      <line x1=\"176\" y1=\"66\" x2=\"218\" y2=\"66\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n      <rect x=\"218\" y=\"42\" width=\"144\" height=\"48\" rx=\"5\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.5\"/>\n      <text x=\"290\" y=\"61\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"800\" fill=\"#1565c0\">5× מקלטי 74LS</text>\n      <text x=\"290\" y=\"77\" text-anchor=\"middle\" font-size=\"8\" fill=\"#475569\">I_H=160µA | I_L=2.06mA</text>\n      <!-- Bottom: Timing overlap diagram -->\n      <rect x=\"16\" y=\"122\" width=\"346\" height=\"54\" rx=\"5\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"189\" y=\"135\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#c62828\">תזמון החלפת משדר: t_PLZ = 20 ns &gt; t_PZH = 15 ns → חפיפת 5 ns!</text>\n      <!-- B0 disabling bar (20ns) -->\n      <rect x=\"44\" y=\"142\" width=\"160\" height=\"11\" rx=\"2\" fill=\"#bbf7d0\" stroke=\"#14804a\" stroke-width=\"1.1\"/>\n      <text x=\"124\" y=\"150\" text-anchor=\"middle\" font-size=\"7.5\" font-weight=\"700\" fill=\"#14804a\">B0 active → Hi-Z (t_PLZ = 20 ns)</text>\n      <!-- B1 enabling bar (starts at 15ns) -->\n      <rect x=\"164\" y=\"157\" width=\"160\" height=\"11\" rx=\"2\" fill=\"#bfdbfe\" stroke=\"#1565c0\" stroke-width=\"1.1\"/>\n      <text x=\"244\" y=\"165\" text-anchor=\"middle\" font-size=\"7.5\" font-weight=\"700\" fill=\"#1565c0\">B1 active (t_PZH = 15 ns)</text>\n      <!-- Contention window -->\n      <rect x=\"164\" y=\"141\" width=\"40\" height=\"28\" fill=\"#ef4444\" opacity=\"0.28\" stroke=\"#c62828\" stroke-width=\"1.2\" stroke-dasharray=\"2,2\"/>\n      <text x=\"184\" y=\"174\" text-anchor=\"middle\" font-size=\"7.5\" font-weight=\"800\" fill=\"#c62828\">5 ns</text>\n    </svg>",
+              "caption": "איור 1 — פס נתונים תלת-מצבי עם 4 חוצצי 74LS125, 5 מקלטי 74LS ודיאגרמת החפיפה בין t_PLZ ל-t_PZH."
+            },
+            {
+              "subheading": "סעיף א׳ — מאזן זרמים על הפס (כולל זליגת 3 החוצצים ב-Hi-Z)"
+            },
+            {
+              "p": "כאשר חוצץ אחד פעיל, 3 החוצצים הנותרים נמצאים ב-Hi-Z ותורמים זרם זליגה (20 µA כל אחד) בנוסף ל-5 מקלטי ה-74LS:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>H,tot</mi></msub><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>µA</mi><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>20</mn><mspace width=\"0.2em\"/><mi>µA</mi><mo>=</mo><mn>100</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>160</mn><mspace width=\"0.25em\"/><mi>µA</mi><mo>≤</mo><mn>2600</mn><mspace width=\"0.25em\"/><mi>µA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L,tot</mi></msub><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>0.4</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>0.02</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>=</mo><mn>2.0</mn><mo>+</mo><mn>0.06</mn><mo>=</mo><mn>2.06</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>≤</mo><mn>24</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mtext>(תקין)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — המספר המרבי M_max של חוצצי 74LS125 על הפס"
+            },
+            {
+              "p": "עבור M חוצצים (1 פעיל ו-(M−1) במצב Hi-Z) נבדוק את שתי המגבלות:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>HIGH:</mtext><mspace width=\"0.4em\"/><mn>100</mn><mo>+</mo><mo>(</mo><mi>M</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>⋅</mo><mn>20</mn><mo>≤</mo><mn>2600</mn><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><mi>M</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mn>125</mn><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><msub><mi>M</mi><mi>H</mi></msub><mo>=</mo><mn>126</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>LOW:</mtext><mspace width=\"0.4em\"/><mn>2.0</mn><mo>+</mo><mo>(</mo><mi>M</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>⋅</mo><mn>0.02</mn><mo>≤</mo><mn>24</mn><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><mi>M</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mn>1100</mn><mspace width=\"0.4em\"/><mo>⇒</mo><mspace width=\"0.4em\"/><msub><mi>M</mi><mi>L</mi></msub><mo>=</mo><mn>1100</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>M</mi><mi>max</mi></msub><mo>=</mo><mi>min</mi><mo>(</mo><mn>126</mn><mo>,</mo><mn>1100</mn><mo>)</mo><mo>=</mo><mn>126</mn><mspace width=\"0.25em\"/><mtext>חוצצים (מצב HIGH מגביל)</mtext></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — התנגשות מיתוג וחישוב זמן מת (Dead-Time)"
+            },
+            {
+              "p": "כדי שלא תהיה חפיפה בין המשדר הנסגר למשדר הנפתח, נבדוק את זמן הסגירה האיטי ביותר (max(t_PHZ, t_PLZ) = 20 ns) לעומת זמן הפתיחה המהיר ביותר (min(t_PZH, t_PZL) = 15 ns):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>dead,min</mi></msub><mo>=</mo><mi>max</mi><mo>(</mo><msub><mi>t</mi><mi>PHZ</mi></msub><mo>,</mo><msub><mi>t</mi><mi>PLZ</mi></msub><mo>)</mo><mo>−</mo><mi>min</mi><mo>(</mo><msub><mi>t</mi><mi>PZH</mi></msub><mo>,</mo><msub><mi>t</mi><mi>PZL</mi></msub><mo>)</mo><mo>=</mo><mn>20</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר ש-t_PLZ > t_PZH, מיתוג בו-זמני יוצר חפיפה (Bus Contention) של 5 ns! עם מרווח ביטחון של 20%:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mi>dead,design</mi></msub><mo>=</mo><mn>1.2</mn><mo>×</mo><mn>5</mn><mspace width=\"0.2em\"/><mi>ns</mi><mo>=</mo><mn>6</mn><mspace width=\"0.25em\"/><mi>ns</mi></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת מגבלת הזרם ב-M = 126 חוצצים",
+                "text": "עם 126 חוצצים (125 ב-Hi-Z) ו-5 מקלטים, זרם ה-HIGH מגיע בדיוק ל-2.6 mA:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>5</mn><mo>×</mo><mn>20</mn><mo>+</mo><mn>125</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>100</mn><mo>+</mo><mn>2500</mn><mo>=</mo><mn>2600</mn><mspace width=\"0.25em\"/><mi>µA</mi><mo>=</mo><mn>2.6</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — מאזן זרמי הפס",
+                    "<bdi dir=\"ltr\">I_H = 160 µA ≤ 2.6 mA | I_L = 2.06 mA ≤ 24 mA</bdi>"
+                  ],
+                  [
+                    "ב׳ — מקסימום חוצצים (DC)",
+                    "<bdi dir=\"ltr\">M_max = 126 buffers (HIGH state limits)</bdi>"
+                  ],
+                  [
+                    "ג׳ — חפיפה וזמן מת",
+                    "<bdi dir=\"ltr\">Overlap = 5 ns → Dead-Time ≥ 6 ns (with 20% margin)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "חוצץ במצב Hi-Z אינו בעל זרם אפס מוחלט — בדפי נתונים הוא צורך זרם זליגה I_OZ (±20 µA ב-74LS125) שחייבים לכלול בחישוב פס גדול.",
+                  "בפועל, עוד לפני שמגיעים ל-126 חוצצים ב-DC, קיבול הפס המצטבר (C_bus) יגביל את מהירות העבודה (AC)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig06-q30",
+          "label": "שאלה 30 (מתקדם)",
+          "title": "שאלה 30 — ניתוח מערכת משולבת: ירידת מתח אספקה, עומס LED, שולי רעש ו-Fan-Out בשער 74HC",
+          "badge": "מתקדם",
+          "statement": "שער מהפך 74HC04 מוזן ממתח אספקה ירוד V_DD = 4.5 V (−10% מתחת ל-5 V). דף הנתונים ב-4.5 V מגדיר: התנגדות מוצא אפקטיבית R_out,H = 130 Ω במצב HIGH ו-R_out,L = 65 Ω במצב LOW, זרם מוצא מרבי I_OH = −4 mA, I_OL = 4 mA, V_OLmax = 0.26 V, V_IHmin = 3.15 V, V_ILmax = 1.35 V. מוצא השער מפעיל בו-זמנית LED בחיבור Active-High (V_LED = 2.0 V, R_LED = 470 Ω) וגם N כניסות של 74LS (V_IHmin = 2.0 V, V_ILmax = 0.8 V, I_IH = 20 µA, I_IL = −0.4 mA). א. חשבו את זרם ה-LED ואת מתח המוצא העמוס V_OH,loaded במצב HIGH (הזניחו I_IH הזניח). ב. חשבו את שולי הרעש NM_H ו-NM_L הן עבור כניסות ה-74LS והן אם מחברים גם כניסת 74HC נוספת. ג. כמה כניסות 74LS מרביות (N_max) ניתן להזין במצב LOW כדי לשמור על V_OL ≤ 0.4 V, ומהי המגבלה הקובעת לפי דף הנתונים (I_OLmax = 4 mA)?",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 178\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aB_h3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1565c0\"/></marker><marker id=\"aR_h3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#c62828\"/></marker><marker id=\"aG_h3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#14804a\"/></marker><marker id=\"aK_h3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1.5 L8,5 L0,8.5 Z\" fill=\"#1e293b\"/></marker></defs>\n      <rect x=\"6\" y=\"6\" width=\"368\" height=\"166\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n      <!-- 74HC04 Equivalent Output Model -->\n      <rect x=\"16\" y=\"24\" width=\"128\" height=\"134\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1565c0\" stroke-width=\"1.6\"/>\n      <text x=\"80\" y=\"40\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#1565c0\">74HC04 (V_DD = 4.5V)</text>\n      <!-- Top PMOS R_out,H -->\n      <text x=\"80\" y=\"54\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"700\" fill=\"#c62828\">+4.5V</text>\n      <line x1=\"80\" y1=\"57\" x2=\"80\" y2=\"63\" stroke=\"#c62828\" stroke-width=\"1.5\"/>\n      <rect x=\"73\" y=\"63\" width=\"14\" height=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.4\"/>\n      <text x=\"92\" y=\"77\" font-size=\"7.8\" font-weight=\"700\" fill=\"#c62828\">R_H=130Ω</text>\n      <line x1=\"80\" y1=\"85\" x2=\"80\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <!-- Bottom NMOS R_out,L -->\n      <rect x=\"73\" y=\"108\" width=\"14\" height=\"22\" fill=\"#ffffff\" stroke=\"#1565c0\" stroke-width=\"1.4\"/>\n      <text x=\"92\" y=\"122\" font-size=\"7.8\" font-weight=\"700\" fill=\"#1565c0\">R_L=65Ω</text>\n      <line x1=\"80\" y1=\"130\" x2=\"80\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <line x1=\"71\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n      <!-- Output Node -->\n      <circle cx=\"80\" cy=\"96\" r=\"3.2\" fill=\"#1e293b\"/>\n      <line x1=\"80\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n      <text x=\"174\" y=\"88\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#14804a\">V_OH=3.96V</text>\n      <!-- Branch 1: LED Active-High (Source) -->\n      <circle cx=\"210\" cy=\"96\" r=\"3.2\" fill=\"#1e293b\"/>\n      <line x1=\"210\" y1=\"96\" x2=\"210\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"1.7\"/>\n      <rect x=\"203\" y=\"108\" width=\"14\" height=\"22\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"1.4\"/>\n      <text x=\"223\" y=\"122\" font-size=\"8\" font-weight=\"700\" fill=\"#b45309\">470Ω</text>\n      <line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"138\" stroke=\"#b45309\" stroke-width=\"1.7\"/>\n      <polygon points=\"202,138 218,138 210,151\" fill=\"#fef08a\" stroke=\"#b45309\" stroke-width=\"1.4\"/>\n      <line x1=\"202\" y1=\"151\" x2=\"218\" y2=\"151\" stroke=\"#b45309\" stroke-width=\"1.6\"/>\n      <line x1=\"210\" y1=\"151\" x2=\"210\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.4\"/>\n      <line x1=\"201\" y1=\"160\" x2=\"219\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.5\"/>\n      <text x=\"223\" y=\"148\" font-size=\"8\" font-weight=\"700\" fill=\"#b45309\">LED 2V</text>\n      <!-- Branch 2: N x 74LS loads -->\n      <line x1=\"210\" y1=\"96\" x2=\"262\" y2=\"96\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n      <rect x=\"262\" y=\"34\" width=\"102\" height=\"104\" rx=\"5\" fill=\"#ffffff\" stroke=\"#14804a\" stroke-width=\"1.5\"/>\n      <text x=\"313\" y=\"52\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#14804a\">N× כניסות 74LS</text>\n      <text x=\"313\" y=\"69\" text-anchor=\"middle\" font-size=\"8\" fill=\"#1e293b\">V_IH=2.0V, V_IL=0.8V</text>\n      <text x=\"313\" y=\"84\" text-anchor=\"middle\" font-size=\"8\" fill=\"#1e293b\">I_IL = −0.4 mA</text>\n      <text x=\"313\" y=\"102\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1565c0\">NM_H = 1.96 V</text>\n      <text x=\"313\" y=\"116\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"700\" fill=\"#1565c0\">NM_L = 0.54 V</text>\n      <text x=\"313\" y=\"131\" text-anchor=\"middle\" font-size=\"8.2\" font-weight=\"800\" fill=\"#c62828\">N_max = 10</text>\n    </svg>",
+              "caption": "איור 1 — מודל מוצא שקול של 74HC04 ב-4.5V המזין במקביל LED (470Ω) ו-N כניסות 74LS."
+            },
+            {
+              "subheading": "סעיף א׳ — זרם ה-LED ומתח המוצא העמוס V_OH,loaded"
+            },
+            {
+              "p": "במצב HIGH, ההתנגדות הפנימית R_out,H = 130 Ω נמצאת בטור עם R_LED = 470 Ω, ולכן נוצר מפל מתח שמוריד את V_OH מתחת ל-4.5 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>LED</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>DD</mi></msub><mo>−</mo><msub><mi>V</mi><mi>LED</mi></msub></mrow><mrow><msub><mi>R</mi><mi>out,H</mi></msub><mo>+</mo><msub><mi>R</mi><mi>LED</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4.5</mn><mo>−</mo><mn>2.0</mn></mrow><mrow><mn>130</mn><mo>+</mo><mn>470</mn></mrow></mfrac><mo>=</mo><mfrac><mn>2.5</mn><mn>600</mn></mfrac><mo>=</mo><mn>4.17</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>OH,loaded</mi></msub><mo>=</mo><msub><mi>V</mi><mi>DD</mi></msub><mo>−</mo><msub><mi>I</mi><mi>LED</mi></msub><mo>⋅</mo><msub><mi>R</mi><mi>out,H</mi></msub><mo>=</mo><mn>4.5</mn><mo>−</mo><mn>4.17</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>×</mo><mn>130</mn><mspace width=\"0.2em\"/><mi>Ω</mi><mo>=</mo><mn>3.96</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — שולי רעש בכניסות 74LS לעומת כניסת 74HC"
+            },
+            {
+              "p": "1. עבור כניסות ה-74LS (V_IHmin = 2.0 V, V_ILmax = 0.8 V):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H(LS)</mi></msub><mo>=</mo><mn>3.96</mn><mo>−</mo><mn>2.0</mn><mo>=</mo><mn>1.96</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>NM</mi><mi>L(LS)</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.26</mn><mo>=</mo><mn>0.54</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "2. עבור כניסת 74HC נוספת (V_IHmin = 3.15 V, V_ILmax = 1.35 V):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>NM</mi><mi>H(HC)</mi></msub><mo>=</mo><mn>3.96</mn><mo>−</mo><mn>3.15</mn><mo>=</mo><mn>0.81</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><msub><mi>NM</mi><mi>L(HC)</mi></msub><mo>=</mo><mn>1.35</mn><mo>−</mo><mn>0.26</mn><mo>=</mo><mn>1.09</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "למרות עומס ה-LED וירידת מתח האספקה ל-4.5 V, שולי הרעש נשארים חיוביים ותקינים בשתי המשפחות."
+            },
+            {
+              "subheading": "סעיף ג׳ — מגבלת Fan-Out במצב LOW (מתח לעומת זרם נקוב)"
+            },
+            {
+              "p": "במצב LOW ה-LED כבויה ואינה מושכת זרם. לפי מגבלת המתח V_OL ≤ 0.4 V בלבד:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>OL(0.4V)</mi></msub><mo>=</mo><mfrac><mn>0.4</mn><mn>65</mn></mfrac><mo>=</mo><mn>6.15</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.6em\"/><msub><mi>N</mi><mi>V</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><mn>6.15</mn><mn>0.4</mn></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>15</mn></mrow></math>"
+            },
+            {
+              "p": "אולם לפי מגבלת הזרם המרבי המובטח בדף הנתונים (I_OLmax = 4 mA):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>N</mi><mi>spec</mi></msub><mo>=</mo><mrow><mo>⌊</mo><mfrac><mrow><mn>4</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow><mrow><mn>0.4</mn><mspace width=\"0.2em\"/><mi>mA</mi></mrow></mfrac><mo>⌋</mo></mrow><mo>=</mo><mn>9</mn><mspace width=\"0.25em\"/><mtext>כניסות 74LS (המגבלה הקובעת!)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת V_OH,loaded משני צדי המחלק",
+                "text": "חישוב V_OH מתוך ענף ה-LED (V_LED + I_LED·R_LED) נותן אותה תוצאה בדיוק:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>2.0</mn><mo>+</mo><mn>4.167</mn><mspace width=\"0.2em\"/><mi>mA</mi><mo>×</mo><mn>470</mn><mspace width=\"0.2em\"/><mi>Ω</mi><mo>=</mo><mn>2.0</mn><mo>+</mo><mn>1.96</mn><mo>=</mo><mn>3.96</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / פרמטר",
+                  "תוצאה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — זרם LED ו-V_OH עמוס",
+                    "<bdi dir=\"ltr\">I_LED = 4.17 mA , V_OH,loaded = 3.96 V</bdi>"
+                  ],
+                  [
+                    "ב׳ — שולי רעש (74LS / 74HC)",
+                    "<bdi dir=\"ltr\">74LS: NM_H=1.96V, NM_L=0.54V | 74HC: NM_H=0.81V, NM_L=1.09V</bdi>"
+                  ],
+                  [
+                    "ג׳ — מקסימום עומסי 74LS",
+                    "<bdi dir=\"ltr\">By V_OL≤0.4V: 15 | By I_OLmax=4mA: N_max = 9 (binding)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "חיבור LED ישירות למוצא שער שמזין גם שערים לוגיים נוספים עלול להפיל את V_OH ולפגוע ב-NM_H — לכן תמיד בודקים את V_OH העמוס (או משתמשים בחוצץ נפרד ל-LED).",
+                  "תכנון הנדסי אמין מתבצע תמיד לפי הגבול המחמיר ביותר (כאן I_OLmax = 4 mA → N = 10, ולא 15)."
                 ]
               }
             }

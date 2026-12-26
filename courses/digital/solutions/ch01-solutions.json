@@ -3,8 +3,8 @@
     {
       "id": "sol-dig-01",
       "badge": "פרק 1 · פתרון תרגילים (אלקטרוניקה ספרתית 11.9003)",
-      "title": "פתרון 20 תרגילים — פרק 1: מעגלי דפקים (RC/RL, קטימה והזזה)",
-      "lead": "פתרונות מלאים ומדורגים (6 קל · 8 בינוני · 6 מתקדם) לכל 20 התרגילים של פרק 1 באלקטרוניקה ספרתית (11.9003): תופעות מעבר RC/RL, רשתות LP/HP במצב מעבר ובמצב יציב, מעגלי איפוס, קוטמים, מהדקים ומכפיל מתח — כולל נוסחאות MathML, שרטוטים וקטוריים ממוספרים, אופייני מעבר וגלים, בדיקות אימות וטבלאות סיכום.",
+      "title": "פתרון 30 תרגילים — פרק 1: מעגלי דפקים (RC/RL, קטימה והזזה)",
+      "lead": "פתרונות מלאים ומדורגים (9 קל · 12 בינוני · 9 מתקדם) לכל 30 התרגילים של פרק 1 באלקטרוניקה ספרתית (11.9003): תופעות מעבר RC/RL, רשתות LP/HP במצב מעבר ובמצב יציב, מעגלי איפוס, קוטמים, מהדקים ומכפיל מתח — כולל נוסחאות MathML, שרטוטים וקטוריים ממוספרים, אופייני מעבר וגלים, בדיקות אימות וטבלאות סיכום.",
       "actions": [
         {
           "label": "קובץ התרגילים (PDF)",
@@ -505,8 +505,282 @@
         },
         {
           "id": "dig01-q07",
-          "label": "שאלה 7 (בינוני)",
-          "title": "שאלה 7 — תופעת מעבר במעגל RC רב-נגדים (משפט תבנין)",
+          "label": "שאלה 7 (קל)",
+          "title": "שאלה 7 — תופעת מעבר במעגל RC עם קבל במקביל לנגד טורי",
+          "badge": "קל",
+          "statement": "במעגל הנתון מחוברים מקור מתח V₁ = 10 V, מפסק S₁ הנסגר ברגע t = 0, קבל פרוק תחילית C₁ = 1 μF במקביל לנגד R₁ = 1 kΩ, ונגד מוצא R₂ = 2 kΩ לאדמה. א. חשב את vₒ(0⁺), את vₒ(∞) ואת קבוע הזמן τ של המעגל. ב. רשום את משוואת מתח המוצא vₒ(t) עבור t ≥ 0. ג. חשב את הזמן t₁ שבו מתח המוצא יורד לערך 8 V.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 175\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"55\" y1=\"45\" x2=\"55\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"44\" y1=\"86\" x2=\"66\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"49.5\" y1=\"94\" x2=\"60.5\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><text x=\"67\" y=\"88\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"41\" y=\"88\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">V₁</text><text x=\"41\" y=\"101\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">10 V</text><line x1=\"55\" y1=\"94\" x2=\"55\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"55\" y1=\"145\" x2=\"290\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"55\" y1=\"45\" x2=\"85\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"85\" cy=\"45\" r=\"2.4\" fill=\"#1f1630\"/><circle cx=\"120\" cy=\"45\" r=\"2.4\" fill=\"#1f1630\"/><line x1=\"85\" y1=\"45\" x2=\"118\" y2=\"35\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><path d=\"M 100.5 33 Q 107.5 39 106.5 44\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.2\" marker-end=\"url(#aG)\"/><text x=\"102.5\" y=\"29\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#14804a\" text-anchor=\"middle\" font-weight=\"600\">S₁ (t=0)</text><line x1=\"120\" y1=\"45\" x2=\"150\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"150\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"150\" y1=\"24\" x2=\"192\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"192.0\" y1=\"15.0\" x2=\"192.0\" y2=\"33.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"198.0\" y1=\"15.0\" x2=\"198.0\" y2=\"33.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"195\" y=\"13\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">C₁</text><text x=\"195\" y=\"43\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 μF</text><line x1=\"198\" y1=\"24\" x2=\"240\" y2=\"24\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"240\" y1=\"24\" x2=\"240\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"150\" y1=\"68\" x2=\"178\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"178.0\" y=\"62.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"195\" y=\"58\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₁</text><text x=\"195\" y=\"86\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 kΩ</text><line x1=\"212\" y1=\"68\" x2=\"240\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"240\" cy=\"68\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"240\" y1=\"68\" x2=\"290\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"290\" cy=\"68\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"290\" y1=\"68\" x2=\"290\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"284.0\" y=\"88.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"303\" y=\"102\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₂</text><text x=\"303\" y=\"115\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">2 kΩ</text><line x1=\"290\" y1=\"122\" x2=\"290\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"290\" cy=\"145\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"290\" y1=\"145\" x2=\"290\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"280\" y1=\"151\" x2=\"300\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"284\" y1=\"155\" x2=\"296\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"287.5\" y1=\"159\" x2=\"292.5\" y2=\"159\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"290\" y1=\"68\" x2=\"335\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"335\" cy=\"68\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"352\" y=\"72\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text></svg>",
+              "caption": "איור 1 — מעגל RC עם קבל C₁ במקביל לנגד R₁ ומפסק S₁ הנסגר ברגע t = 0."
+            },
+            {
+              "subheading": "סעיף א׳ — תנאי התחלה vₒ(0⁺), מצב יציב vₒ(∞) וקבוע הזמן τ"
+            },
+            {
+              "p": "ברגע t = 0⁺ הקבל פרוק תחילית ולכן מתנהג כקצר (מקצר את R₁). כל מתח המקור מופיע על R₂:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (t → ∞) הקבל נטען במלואו ומתנהג כנתק, ולכן נוצר מחלק מתח פשוט בין R₁ ל-R₂:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>10</mn><mo>·</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>6.67</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "לקביעת קבוע הזמן מקצרים את מקור המתח V₁ (לאחר סגירת המפסק) ומוצאים את התנגדות תבנין הנראית מהדקי הקבל C₁:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>·</mo><mn>2</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>0.667</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><msub><mi>R</mi><mi>th</mi></msub><mo>·</mo><msub><mi>C</mi><mn>1</mn></msub><mo>=</mo><mn>666.7</mn><mo>·</mo><mn>1</mn><mo>×</mo><msup><mn>10</mn><mo>−</mo><mn>6</mn></msup><mo>=</mo><mn>0.667</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — משוואת מתח המוצא vₒ(t)"
+            },
+            {
+              "p": "מציבים במשוואת הדפקים הכללית v(t) = v(∞) + [v(0⁺) − v(∞)]e^(−t/τ):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>6.67</mn><mo>+</mo><mo>(</mo><mn>10</mn><mo>−</mo><mn>6.67</mn><mo>)</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>0.667</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>=</mo><mn>6.67</mn><mo>+</mo><mn>3.33</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>0.667</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב הזמן להגעה למתח vₒ = 8 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>8</mn><mo>=</mo><mn>6.667</mn><mo>+</mo><mn>3.333</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>⇒</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>=</mo><mfrac><mrow><mn>1.333</mn></mrow><mrow><mn>3.333</mn></mrow></mfrac><mo>=</mo><mn>0.4</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mo>−</mo><mi>τ</mi><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.4</mn><mo>)</mo><mo>=</mo><mn>0.667</mn><mo>·</mo><mn>0.9163</mn><mo>=</mo><mn>0.611</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 168\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"140\" x2=\"342\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"140\" x2=\"50\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"16\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">vₒ(t) [V]</text><line x1=\"50\" y1=\"73.33333333333333\" x2=\"335\" y2=\"73.33333333333333\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"44\" y=\"77.33333333333333\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">6.67</text><text x=\"44\" y=\"44.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">10</text><text x=\"44\" y=\"64.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">8</text><text x=\"44\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">0</text><line x1=\"50\" y1=\"60.0\" x2=\"98.86883903328828\" y2=\"60.0\" stroke=\"#c62828\" stroke-width=\"1.1\" stroke-dasharray=\"3,3\"/><line x1=\"98.86883903328828\" y1=\"60.0\" x2=\"98.86883903328828\" y2=\"140\" stroke=\"#c62828\" stroke-width=\"1.1\" stroke-dasharray=\"3,3\"/><text x=\"98.86883903328828\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"600\">0.61</text><text x=\"330\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">3.5</text><polyline points=\"50.0,40.0 54.7,42.8 59.3,45.4 64.0,47.7 68.7,49.8 73.3,51.8 78.0,53.6 82.7,55.3 87.3,56.8 92.0,58.2 96.7,59.4 101.3,60.6 106.0,61.7 110.7,62.6 115.3,63.5 120.0,64.4 124.7,65.1 129.3,65.8 134.0,66.4 138.7,67.0 143.3,67.5 148.0,68.0 152.7,68.5 157.3,68.9 162.0,69.3 166.7,69.6 171.3,69.9 176.0,70.2 180.7,70.5 185.3,70.7 190.0,70.9 194.7,71.1 199.3,71.3 204.0,71.5 208.7,71.6 213.3,71.8 218.0,71.9 222.7,72.0 227.3,72.1 232.0,72.2 236.7,72.3 241.3,72.4 246.0,72.5 250.7,72.6 255.3,72.6 260.0,72.7 264.7,72.7 269.3,72.8 274.0,72.8 278.7,72.9 283.3,72.9 288.0,72.9 292.7,73.0 297.3,73.0 302.0,73.0 306.7,73.1 311.3,73.1 316.0,73.1 320.7,73.1 325.3,73.1 330.0,73.2\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"50\" cy=\"40.0\" r=\"3.0\" fill=\"#1565c0\"/><circle cx=\"98.86883903328828\" cy=\"60.0\" r=\"3.2\" fill=\"#c62828\"/><text x=\"235\" y=\"61.33333333333333\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">vₒ(∞) = 6.67 V</text></svg>",
+              "caption": "איור 2 — דעיכת מתח המוצא vₒ(t) מ-10 V אל 6.67 V וסימון נקודת המעבר ב-8 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת הצבה חוזרת ברגע t₁ = 0.611 ms",
+                "text": "הצבת t₁ במשוואת המוצא משחזרת במדויק את המתח המבוקש:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mn>0.611</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>6.667</mn><mo>+</mo><mn>3.333</mn><mo>·</mo><msup><mi>e</mi><mo>−</mo><mn>0.9163</mn></msup><mo>=</mo><mn>8.00</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">v_o(0⁺) = 10 V , v_o(∞) = 6.67 V , τ = 0.667 ms</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">v_o(t) = 6.67 + 3.33·e^(−t / 0.667 ms) V</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">t₁ = 0.611 ms</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "קבל המחובר במקביל לנגד טורי (Speed-up Capacitor) גורם לקפיצה ראשונית חדה במתח המוצא (10 V) לפני התייצבות למתח מחלק הנגדים (6.67 V).",
+                  "תמיד מצא את R_th מהדקי הקבל בלבד לאחר קיצור מקורות מתח בלתי תלויים — כאן שני הנגדים מחוברים במקביל להדקי הקבל."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q08",
+          "label": "שאלה 8 (קל)",
+          "title": "שאלה 8 — קביעת רוחב דופק מלבני ברשת LPF לקבלת מתח שיא נתון",
+          "badge": "קל",
+          "statement": "לכניסת רשת LPF טורית עם R = 1 kΩ ו-C = 2 μF (קבל פרוק תחילית) מוזן דופק מלבני בודד במשרעת 10 V וברוחב לא ידוע tₚ (המתחיל ברגע t = 0). א. חשב את קבוע הזמן τ של הרשת. ב. מצא את רוחב הדופק tₚ כך שהמתח המרבי במוצא יהיה 2 V. ג. רשום את משוואות מתח המוצא בשני התחומים וחשב את מתח המוצא ברגע t = tₚ + 2 ms.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 350 145\" style=\"width:100%;max-width:350px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"45\" cy=\"48\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"25\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><line x1=\"48\" y1=\"48\" x2=\"115\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"115.0\" y=\"42.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"132\" y=\"37\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R</text><text x=\"132\" y=\"67\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 kΩ</text><line x1=\"149\" y1=\"48\" x2=\"225\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"225\" cy=\"48\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"225\" y1=\"48\" x2=\"225\" y2=\"76\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"215.0\" y1=\"81.0\" x2=\"235.0\" y2=\"81.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"215.0\" y1=\"87.0\" x2=\"235.0\" y2=\"87.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"240\" y=\"81\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">C</text><text x=\"240\" y=\"94\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">2 μF</text><line x1=\"225\" y1=\"92\" x2=\"225\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"225\" y1=\"118\" x2=\"225\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"124\" x2=\"235\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"219\" y1=\"128\" x2=\"231\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"222.5\" y1=\"132\" x2=\"227.5\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"225\" y1=\"48\" x2=\"295\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"295\" cy=\"48\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"315\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text></svg>",
+              "caption": "איור 1 — רשת LPF טורית (R = 1 kΩ, C = 2 μF) המוזנת מדופק מלבני בודד."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב קבוע הזמן τ"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mi>R</mi><mo>·</mo><mi>C</mi><mo>=</mo><mn>1</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mo>·</mo><mn>2</mn><mo>×</mo><msup><mn>10</mn><mo>−</mo><mn>6</mn></msup><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — מציאת רוחב הדופק tₚ למתח שיא 2 V"
+            },
+            {
+              "p": "במהלך הדופק (0 ≤ t ≤ tₚ) הקבל נטען מ-0 V לכיוון 10 V, ולכן השיא מתקבל בסוף הדופק (t = tₚ):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msub><mi>t</mi><mi>p</mi></msub><mo>)</mo><mo>=</mo><mn>10</mn><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mi>p</mi></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>)</mo><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mi>p</mi></msub></mrow><mrow><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo>=</mo><mn>0.8</mn><mo>⇒</mo><msub><mi>t</mi><mi>p</mi></msub><mo>=</mo><mo>−</mo><mn>2</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.8</mn><mo>)</mo><mo>=</mo><mn>0.446</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — משוואות המוצא והמתח ברגע t = tₚ + 2 ms"
+            },
+            {
+              "p": "בתחום 0 ≤ t ≤ 0.446 ms הקבל נטען, ובתחום t ≥ 0.446 ms מתח הכניסה חוזר ל-0 V והקבל נפרק מ-2 V אל 0 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>)</mo><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>(</mo><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>0.446</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>·</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi><mo>−</mo><mn>0.446</mn></mrow><mrow><mn>2</mn></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>(</mo><mi>t</mi><mo>≥</mo><mn>0.446</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo></mrow></math>"
+            },
+            {
+              "p": "ברגע t = tₚ + 2 ms = 2.446 ms חלף בדיוק קבוע זמן אחד (Δt = τ) מתחילת הפריקה:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msub><mi>t</mi><mi>p</mi></msub><mo>+</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>·</mo><msup><mi>e</mi><mo>−</mo><mn>1</mn></msup><mo>=</mo><mn>0.736</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 165\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"138\" x2=\"342\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"138\" x2=\"50\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"142\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"16\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">v(t) [V]</text><polyline points=\"50,138 50,42.5 77.8,42.5 77.8,138 330,138\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"83.76897527465721\" y=\"46.54545454545455\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#14804a\" text-anchor=\"start\" font-weight=\"600\">vᵢₙ = 10 V</text><polyline points=\"50.0,138.0 51.2,137.1 52.3,136.2 53.5,135.4 54.6,134.5 55.8,133.7 56.9,132.8 58.1,132.0 59.3,131.2 60.4,130.3 61.6,129.5 62.7,128.7 63.9,127.9 65.0,127.1 66.2,126.3 67.4,125.6 68.5,124.8 69.7,124.0 70.8,123.3 72.0,122.5 73.1,121.8 74.3,121.1 75.5,120.3 76.6,119.6 77.8,118.9 77.8,118.9 83.5,119.8 89.2,120.6 95.0,121.4 100.7,122.1 106.4,122.8 112.2,123.5 117.9,124.2 123.6,124.8 129.4,125.4 135.1,126.0 140.8,126.5 146.6,127.0 152.3,127.5 158.0,128.0 163.8,128.4 169.5,128.9 175.2,129.3 181.0,129.7 186.7,130.0 192.4,130.4 198.2,130.7 203.9,131.1 209.6,131.4 215.3,131.7 221.1,132.0 226.8,132.2 232.5,132.5 238.3,132.7 244.0,133.0 249.7,133.2 255.5,133.4 261.2,133.6 266.9,133.8 272.7,134.0 278.4,134.2 284.1,134.4 289.9,134.5 295.6,134.7 301.3,134.8 307.1,135.0 312.8,135.1 318.5,135.2 324.3,135.4 330.0,135.5\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"77.76897527465721\" cy=\"118.9090909090909\" r=\"3.0\" fill=\"#c62828\"/><circle cx=\"202.21341971910164\" cy=\"130.97684703218155\" r=\"2.8\" fill=\"#1565c0\"/><line x1=\"50\" y1=\"118.9090909090909\" x2=\"77.76897527465721\" y2=\"118.9090909090909\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><line x1=\"202.21341971910164\" y1=\"130.97684703218155\" x2=\"202.21341971910164\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"44\" y=\"46.54545454545455\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#14804a\" text-anchor=\"end\">10</text><text x=\"44\" y=\"122.9090909090909\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">2</text><text x=\"44\" y=\"142\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">0</text><text x=\"77.76897527465721\" y=\"152\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"600\">tₚ=0.45</text><text x=\"202.21341971910164\" y=\"152\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">2.45</text><text x=\"206.21341971910164\" y=\"124.97684703218155\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#1565c0\" text-anchor=\"start\">0.74 V</text></svg>",
+              "caption": "איור 2 — דופק הכניסה vᵢₙ(t) (קו מקווקו) ותגובת רשת ה-LPF (קו כחול)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת קירוב ליניארי (משלב) עבור tₚ ≪ τ",
+                "text": "מאחר ש-tₚ/τ = 0.223 קטן, ניתן להעריך את מתח השיא לפי שיפוע הטעינה ההתחלתי Vᵢₙ·(tₚ/τ):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>V</mi><mi>in</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>t</mi><mi>p</mi></msub></mrow><mrow><mi>τ</mi></mrow></mfrac><mo>=</mo><mn>10</mn><mo>·</mo><mfrac><mrow><mn>0.446</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>2.23</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≈</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">τ = 2 ms</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">t_p = 0.446 ms</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">v_o(t_p + 2 ms) = 0.736 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "ברשת LPF מתח המוצא (מתח הקבל) אינו יכול לקפוץ בבת אחת, ולכן השיא תמיד מתקבל בקצה הדופק t = tₚ.",
+                  "כאשר הדופק קצר משמעותית מ-τ (כאן tₚ ≈ 0.22τ), המעגל מתנהג כמעט כמשלב וצורת הגל במוצא נראית כמשולש חד עם זנב דעיכה."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q09",
+          "label": "שאלה 9 (קל)",
+          "title": "שאלה 9 — קוטם מקבילי דו-כיווני א-סימטרי עם שתי דיודות אידיאליות",
+          "badge": "קל",
+          "statement": "במעגל הקטימה הנתון שתי הדיודות D₁ ו-D₂ אידיאליות, הנגד הטורי R = 5 kΩ, ומקורות הממתח הם E₁ = 5 V ו-E₂ = 3 V (כמסומן בשרטוט). א. מצא את אופיין המעבר vₒᵤₜ(vᵢₙ) בכל שלושת התחומים ושרטט אותו. ב. לכניסה מוזן אות סינוסי vᵢₙ(t) = 10 sin(2000t) V; שרטט את אות המוצא וחשב את הזרמים המרביים הזורמים דרך D₁ ו-D₂.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"45\" cy=\"45\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"25\" y=\"49\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><line x1=\"48\" y1=\"45\" x2=\"95\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"95.0\" y=\"39.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"112\" y=\"34\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R</text><text x=\"112\" y=\"64\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">5 kΩ</text><line x1=\"129\" y1=\"45\" x2=\"325\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"185\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"265\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"325\" cy=\"45\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"348\" y=\"49\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒᵤₜ</text><line x1=\"185\" y1=\"45\" x2=\"185\" y2=\"73\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><polygon points=\"178,73 192,73 185,87\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.7\"/><line x1=\"178\" y1=\"87\" x2=\"192\" y2=\"87\" stroke=\"#c62828\" stroke-width=\"2.0\"/><text x=\"197\" y=\"84\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">D₁</text><line x1=\"185\" y1=\"87\" x2=\"185\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"174\" y1=\"114\" x2=\"196\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"179.5\" y1=\"122\" x2=\"190.5\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><text x=\"197\" y=\"116\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"171\" y=\"116\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">E₁</text><text x=\"171\" y=\"129\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">5 V</text><line x1=\"185\" y1=\"122\" x2=\"185\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"73\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><polygon points=\"258,87 272,87 265,73\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.7\"/><line x1=\"258\" y1=\"73\" x2=\"272\" y2=\"73\" stroke=\"#c62828\" stroke-width=\"2.0\"/><text x=\"277\" y=\"84\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">D₂</text><line x1=\"265\" y1=\"87\" x2=\"265\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"259.5\" y1=\"114\" x2=\"270.5\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><line x1=\"254\" y1=\"122\" x2=\"276\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"277\" y=\"125\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"251\" y=\"116\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">E₂</text><text x=\"251\" y=\"129\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">3 V</text><line x1=\"265\" y1=\"122\" x2=\"265\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"45\" y1=\"155\" x2=\"325\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"185\" cy=\"155\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"265\" cy=\"155\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"225\" y1=\"155\" x2=\"225\" y2=\"161\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"161\" x2=\"235\" y2=\"161\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"219\" y1=\"165\" x2=\"231\" y2=\"165\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"222.5\" y1=\"169\" x2=\"227.5\" y2=\"169\" stroke=\"#1f1630\" stroke-width=\"1.3\"/></svg>",
+              "caption": "איור 1 — קוטם מקבילי דו-כיווני א-סימטרי עם שתי דיודות אידיאליות (E₁ = 5 V, E₂ = 3 V)."
+            },
+            {
+              "subheading": "סעיף א׳ — ניתוח מצבי הדיודות ואופיין המעבר"
+            },
+            {
+              "p": "ענף D₁ מוליך (קצר) כאשר vₒᵤₜ שואף לעלות מעל +5 V, ומקבע את המוצא ל-+5 V. ענף D₂ מוליך כאשר vₒᵤₜ שואף לרדת מתחת ל-−3 V (מאחר שההדק השלילי של E₂ מחובר לאנודה של D₂), ומקבע את המוצא ל-−3 V. בתחום הביניים שתי הדיודות מנותקות ואין זרם בנגד R:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><mo>−</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><mo>(</mo><msub><mi>v</mi><mi>in</mi></msub><mo>&lt;</mo><mo>−</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>)</mo><mspace width=\"0.4em\"/><mo>[</mo><msub><mi>D</mi><mn>2</mn></msub><mspace width=\"0.2em\"/><mi>ON</mi><mo>]</mo></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><msub><mi>v</mi><mi>in</mi></msub><mspace width=\"0.8em\"/><mo>(</mo><mo>−</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>≤</mo><msub><mi>v</mi><mi>in</mi></msub><mo>≤</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>)</mo><mspace width=\"0.4em\"/><mo>[</mo><msub><mi>D</mi><mn>1</mn></msub><mo>,</mo><msub><mi>D</mi><mn>2</mn></msub><mspace width=\"0.2em\"/><mi>OFF</mi><mo>]</mo></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><mo>(</mo><msub><mi>v</mi><mi>in</mi></msub><mo>&gt;</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mo>)</mo><mspace width=\"0.4em\"/><mo>[</mo><msub><mi>D</mi><mn>1</mn></msub><mspace width=\"0.2em\"/><mi>ON</mi><mo>]</mo></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — אות המוצא והזרמים המרביים בדיודות"
+            },
+            {
+              "p": "בשיא החיובי (vᵢₙ = +10 V) מוליכה D₁ בלבד והמוצא נקטם ל-+5 V; בשיא השלילי (vᵢₙ = −10 V) מוליכה D₂ בלבד והמוצא נקטם ל-−3 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>D1,max</mi></msub><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>5</mn></mrow><mrow><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.0</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>D2,max</mi></msub><mo>=</mo><mfrac><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>10</mn><mo>)</mo></mrow><mrow><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>7</mn></mrow><mrow><mn>5</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.4</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 380 175\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"26\" y1=\"92\" x2=\"172\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"98\" y1=\"156\" x2=\"98\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><text x=\"172\" y=\"87\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">vᵢₙ</text><text x=\"102\" y=\"22\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"start\">vₒᵤₜ</text><line x1=\"129.0\" y1=\"61.0\" x2=\"129.0\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.9\" stroke-dasharray=\"2,2\"/><line x1=\"79.4\" y1=\"110.6\" x2=\"79.4\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.9\" stroke-dasharray=\"2,2\"/><text x=\"129.0\" y=\"103\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"middle\">5</text><text x=\"79.4\" y=\"88\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"middle\">−3</text><text x=\"92\" y=\"64.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"end\">5</text><text x=\"104\" y=\"114.6\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"start\">−3</text><polyline points=\"36.0,110.6 79.4,110.6 129.0,61.0 160.0,61.0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"129.0\" cy=\"61.0\" r=\"2.6\" fill=\"#c62828\"/><circle cx=\"79.4\" cy=\"110.6\" r=\"2.6\" fill=\"#c62828\"/><text x=\"98\" y=\"168\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">אופיין מעבר vₒᵤₜ(vᵢₙ)</text><line x1=\"208\" y1=\"92\" x2=\"368\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"208\" y1=\"156\" x2=\"208\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><text x=\"368\" y=\"87\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">t</text><text x=\"212\" y=\"22\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"start\">v(t)</text><polyline points=\"208.0,92.0 209.9,87.4 211.8,82.9 213.6,78.5 215.5,74.1 217.4,69.8 219.2,65.7 221.1,61.7 223.0,57.9 224.9,54.3 226.8,51.0 228.6,47.9 230.5,45.1 232.4,42.5 234.2,40.3 236.1,38.4 238.0,36.8 239.9,35.6 241.8,34.7 243.6,34.2 245.5,34.0 247.4,34.2 249.2,34.7 251.1,35.6 253.0,36.8 254.9,38.4 256.8,40.3 258.6,42.5 260.5,45.1 262.4,47.9 264.2,51.0 266.1,54.3 268.0,57.9 269.9,61.7 271.8,65.7 273.6,69.8 275.5,74.1 277.4,78.5 279.2,82.9 281.1,87.4 283.0,92.0 284.9,96.6 286.8,101.1 288.6,105.5 290.5,109.9 292.4,114.2 294.2,118.3 296.1,122.3 298.0,126.1 299.9,129.7 301.8,133.0 303.6,136.1 305.5,138.9 307.4,141.5 309.2,143.7 311.1,145.6 313.0,147.2 314.9,148.4 316.8,149.3 318.6,149.8 320.5,150.0 322.4,149.8 324.2,149.3 326.1,148.4 328.0,147.2 329.9,145.6 331.8,143.7 333.6,141.5 335.5,138.9 337.4,136.1 339.2,133.0 341.1,129.7 343.0,126.1 344.9,122.3 346.8,118.3 348.6,114.2 350.5,109.9 352.4,105.5 354.2,101.1 356.1,96.6 358.0,92.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><polyline points=\"208.0,92.0 209.9,87.4 211.8,82.9 213.6,78.5 215.5,74.1 217.4,69.8 219.2,65.7 221.1,63.0 223.0,63.0 224.9,63.0 226.8,63.0 228.6,63.0 230.5,63.0 232.4,63.0 234.2,63.0 236.1,63.0 238.0,63.0 239.9,63.0 241.8,63.0 243.6,63.0 245.5,63.0 247.4,63.0 249.2,63.0 251.1,63.0 253.0,63.0 254.9,63.0 256.8,63.0 258.6,63.0 260.5,63.0 262.4,63.0 264.2,63.0 266.1,63.0 268.0,63.0 269.9,63.0 271.8,65.7 273.6,69.8 275.5,74.1 277.4,78.5 279.2,82.9 281.1,87.4 283.0,92.0 284.9,96.6 286.8,101.1 288.6,105.5 290.5,109.4 292.4,109.4 294.2,109.4 296.1,109.4 298.0,109.4 299.9,109.4 301.8,109.4 303.6,109.4 305.5,109.4 307.4,109.4 309.2,109.4 311.1,109.4 313.0,109.4 314.9,109.4 316.8,109.4 318.6,109.4 320.5,109.4 322.4,109.4 324.2,109.4 326.1,109.4 328.0,109.4 329.9,109.4 331.8,109.4 333.6,109.4 335.5,109.4 337.4,109.4 339.2,109.4 341.1,109.4 343.0,109.4 344.9,109.4 346.8,109.4 348.6,109.4 350.5,109.4 352.4,105.5 354.2,101.1 356.1,96.6 358.0,92.0\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.2\"/><text x=\"204\" y=\"66.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\">+5</text><text x=\"204\" y=\"112.4\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\">−3</text><text x=\"204\" y=\"37.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#64748b\" text-anchor=\"end\">+10</text><text x=\"285\" y=\"168\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">אות מוצא לגל סינוס 10 V</text></svg>",
+              "caption": "איור 2 — משמאל: אופיין המעבר vₒᵤₜ(vᵢₙ); מימין: גל הכניסה (אפור) ואות המוצא הקטום (אדום)."
+            },
+            {
+              "verify": {
+                "title": "בדיקת חוק קירכהוף למתחים (KVL) בשני השיאים",
+                "text": "בשיא החיובי מפל המתח על R הוא 1 mA × 5 kΩ = 5 V, ולכן 5 V + 5 V = 10 V = vᵢₙ,max. בשיא השלילי מפל המתח על R הוא 1.4 mA × 5 kΩ = 7 V, ולכן −3 V − 7 V = −10 V = vᵢₙ,min:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>1.0</mn><mo>·</mo><mn>5</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.8em\"/><mo>,</mo><mspace width=\"0.8em\"/><mo>−</mo><mn>3</mn><mo>−</mo><mn>1.4</mn><mo>·</mo><mn>5</mn><mo>=</mo><mo>−</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — תחום שלילי",
+                    "<bdi dir=\"ltr\">v_out = −3 V  (v_in < −3 V)</bdi>"
+                  ],
+                  [
+                    "א׳ — תחום ליניארי",
+                    "<bdi dir=\"ltr\">v_out = v_in  (−3 V ≤ v_in ≤ 5 V)</bdi>"
+                  ],
+                  [
+                    "א׳ — תחום חיובי",
+                    "<bdi dir=\"ltr\">v_out = +5 V  (v_in > 5 V)</bdi>"
+                  ],
+                  [
+                    "ב׳ — זרמי שיא",
+                    "<bdi dir=\"ltr\">I_D1,max = 1.0 mA , I_D2,max = 1.4 mA</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "שים לב תמיד לקוטביות הסוללה בטור לדיודה: כאשר ההדק השלילי פונה לדיודה (כמו ב-E₂), מתח הסף הוא שלילי (−3 V).",
+                  "שתי הדיודות אינן יכולות להוליך בו-זמנית כי תנאי ההולכה שלהן זרים (v_out > +5 V מול v_out < −3 V)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q10",
+          "label": "שאלה 10 (בינוני)",
+          "title": "שאלה 10 — תופעת מעבר במעגל RC רב-נגדים (משפט תבנין)",
           "badge": "בינוני",
           "statement": "במעגל RC רב-נגדים מחובר מקור מדרגה E = 24 V ברגע t = 0 דרך R₁ = 3 kΩ לצומת ממנו יורד R₂ = 6 kΩ לאדמה, ומהצומת ממשיך R₃ = 6 kΩ בטור לקבל פרוק תחילית C = 2 μF (מתח המוצא v_o נמדד על הקבל). א. מצא את שקול תבנין הרואה הקבל (V_Th, R_Th) ואת קבוע הזמן τ. ב. רשום את משוואת v_o(t) וחשב את v_o(16 ms). ג. כעבור כמה זמן יגיע מתח המוצא ל-12 V?",
           "blocks": [
@@ -589,9 +863,9 @@
           ]
         },
         {
-          "id": "dig01-q08",
-          "label": "שאלה 8 (בינוני)",
-          "title": "שאלה 8 — תופעת מעבר במעגל RL רב-נגדים ופתיחת מפסק",
+          "id": "dig01-q11",
+          "label": "שאלה 11 (בינוני)",
+          "title": "שאלה 11 — תופעת מעבר במעגל RL רב-נגדים ופתיחת מפסק",
           "badge": "בינוני",
           "statement": "במעגל RL מחובר מקור E = 18 V דרך מפסק S ונגד R₁ = 300 Ω לצומת שממנו מסתעפים במקביל נגד R₂ = 600 Ω וסליל L = 100 mH (i_L(0⁻) = 0, מתח המוצא v_o על הסליל). א. ברגע t = 0 נסגר המפסק S — מצא את V_Th, R_Th, קבוע הזמן τ₁, המתח v_o(0⁺) וזרם הסליל במצב יציב i_L(∞). ב. רשום את משוואת v_o(t) וחשב מתי v_o יורד ל-3 V. ג. לאחר שהמעגל הגיע למצב יציב, המפסק S נפתח — חשב את קבוע הזמן החדש τ₂ ואת שיא המתח השלילי המיידי על הסליל v_o(0⁺_open).",
           "blocks": [
@@ -680,9 +954,9 @@
           ]
         },
         {
-          "id": "dig01-q09",
-          "label": "שאלה 9 (בינוני)",
-          "title": "שאלה 9 — השפעת היחס t_p/τ על תגובת LPF ו-HPF (משלב וגוזר)",
+          "id": "dig01-q12",
+          "label": "שאלה 12 (בינוני)",
+          "title": "שאלה 12 — השפעת היחס t_p/τ על תגובת LPF ו-HPF (משלב וגוזר)",
           "badge": "בינוני",
           "statement": "דופק מלבני בגובה 12 V וברוחב t_p = 1 ms מוזן לרשת RC בשלושה מקרים: τ₁ = 0.1 ms (t_p = 10τ), τ₂ = 1 ms (t_p = τ), ו-τ₃ = 10 ms (t_p = 0.1τ). א. חשב את מתח המוצא בסוף הדופק v_o(t_p⁻) ברשת LPF בשלושת המקרים וקבע איזה מקרה משמש כמעגל משלב (Integrator). ב. חשב את v_o(t_p⁻) ו-v_o(t_p⁺) ברשת HPF בשלושת המקרים וקבע איזה מקרה משמש כמעגל גוזר (Differentiator). ג. סכם באיזה תנאי כל רשת מעבירה את הדופק כמעט ללא עיוות.",
           "blocks": [
@@ -768,9 +1042,9 @@
           ]
         },
         {
-          "id": "dig01-q10",
-          "label": "שאלה 10 (בינוני)",
-          "title": "שאלה 10 — מעגל איפוס בהפעלה (Power-On Reset)",
+          "id": "dig01-q13",
+          "label": "שאלה 13 (בינוני)",
+          "title": "שאלה 13 — מעגל איפוס בהפעלה (Power-On Reset)",
           "badge": "בינוני",
           "statement": "מעגל איפוס בהפעלה (POR) אקטיבי-נמוך (RESET*) בנוי מנגד R = 10 kΩ ל-V_CC = 5 V, קבל C = 10 μF לאדמה ודיודה D במקביל לנגד (קתודה ל-V_CC). ברגע t = 0 עולה V_CC מ-0 ל-5 V (הקבל פרוק תחילית). סף המעבר ל-'1' לוגי של המעבד הוא V_IH = 2.0 V. א. חשב את קבוע הזמן τ ואת משך זמן האיפוס t_reset (עד ש-v_C מגיע ל-2.0 V). ב. הסבר את תפקיד הדיודה D בעת הפסקת מתח מהירה (V_CC יורד ל-0 V). ג. איזה ערך קבל C_new נדרש (עם אותו R = 10 kΩ) כדי לקבל זמן איפוס של 100 ms?",
           "blocks": [
@@ -850,9 +1124,9 @@
           ]
         },
         {
-          "id": "dig01-q11",
-          "label": "שאלה 11 (בינוני)",
-          "title": "שאלה 11 — קוטם מקבילי חיובי עם מקור ממתח",
+          "id": "dig01-q14",
+          "label": "שאלה 14 (בינוני)",
+          "title": "שאלה 14 — קוטם מקבילי חיובי עם מקור ממתח",
           "badge": "בינוני",
           "statement": "במעגל קוטם מקבילי מחובר נגד טורי R = 2 kΩ, ובמקביל למוצא ענף הכולל דיודת סיליקון D (V_γ = 0.7 V, אנודה למעלה) בטור למקור V_B = 4 V (+ למעלה). אות הכניסה הוא v_in(t) = 10·sin(ωt) V. א. מצא את רמת הקטימה V_clip ורשום את משוואת v_out(v_in). ב. חשב את זרם הדיודה המרבי I_D,max ואת ההספק המרבי בנגד P_R,max בשיא החיובי. ג. סרטט את אופיין המעבר ואת צורת גל המוצא.",
           "blocks": [
@@ -929,9 +1203,9 @@
           ]
         },
         {
-          "id": "dig01-q12",
-          "label": "שאלה 12 (בינוני)",
-          "title": "שאלה 12 — קוטם מקבילי שלילי עם מקור ממתח וגל משולש",
+          "id": "dig01-q15",
+          "label": "שאלה 15 (בינוני)",
+          "title": "שאלה 15 — קוטם מקבילי שלילי עם מקור ממתח וגל משולש",
           "badge": "בינוני",
           "statement": "במעגל קוטם מקבילי שלילי מחובר נגד R = 1.5 kΩ, ובמקביל למוצא ענף הכולל דיודת סיליקון D (V_γ = 0.7 V, קתודה למעלה) בטור למקור V_B = 3 V (קוטב שלילי למעלה). לכניסה מוזן גל משולש סימטרי בתחום ±12 V. א. מצא את סף הקטימה V_clip ואת תחום ההולכה של הדיודה. ב. חשב את v_out ואת זרם הנגד |I_R| עבור v_in = +8 V, v_in = −3 V ו-v_in = −12 V. ג. סרטט את אופיין המעבר וצורת גל המוצא.",
           "blocks": [
@@ -1008,9 +1282,9 @@
           ]
         },
         {
-          "id": "dig01-q13",
-          "label": "שאלה 13 (בינוני)",
-          "title": "שאלה 13 — קוטם דו-כיווני באמצעות שתי דיודות זנר גב-אל-גב",
+          "id": "dig01-q16",
+          "label": "שאלה 16 (בינוני)",
+          "title": "שאלה 16 — קוטם דו-כיווני באמצעות שתי דיודות זנר גב-אל-גב",
           "badge": "בינוני",
           "statement": "במעגל קטימה דו-כיווני מחובר נגד טורי R = 1 kΩ, ובמקביל למוצא שתי דיודות זנר בטור גב-אל-גב (אנודות מחוברות יחד): D_Z1 עליונה (V_Z1 = 5.1 V, קתודה למעלה) ו-D_Z2 תחתונה (V_Z2 = 3.3 V, קתודה למטה), לשתיהן V_γ = 0.7 V. הכניסה היא v_in(t) = 12·sin(ωt) V. א. קבע את רמות הקטימה החיובית V_o+ והשלילית V_o−. ב. חשב את הזרם המרבי בענף הזנרים בחצי המחזור החיובי ובשלילי, ואת ההספק המרבי המתפזר בכל דיודת זנר. ג. סרטט את אופיין המעבר v_out(v_in).",
           "blocks": [
@@ -1087,9 +1361,9 @@
           ]
         },
         {
-          "id": "dig01-q14",
-          "label": "שאלה 14 (בינוני)",
-          "title": "שאלה 14 — מעגל הידוק / הזזה חיובי (Positive Clamper)",
+          "id": "dig01-q17",
+          "label": "שאלה 17 (בינוני)",
+          "title": "שאלה 17 — מעגל הידוק / הזזה חיובי (Positive Clamper)",
           "badge": "בינוני",
           "statement": "גל מלבני סימטרי ±8 V בתדר f = 1 kHz מוזן למעגל הידוק חיובי הכולל קבל C = 10 μF בטור, דיודת סיליקון D (V_γ = 0.7 V, קתודה למעלה) ונגד R = 100 kΩ במקביל למוצא. א. בדוק שתנאי ההידוק τ = RC ≫ T/2 מתקיים. ב. חשב את מתח הקבל במצב היציב V_C ואת רמות המוצא V_o,min ו-V_o,max. ג. כיצד ישתנו V_o,min ו-V_o,max אם נוסיף מקור V_B = 2 V (+ למעלה) בטור לדיודה?",
           "blocks": [
@@ -1175,9 +1449,380 @@
           ]
         },
         {
-          "id": "dig01-q15",
-          "label": "שאלה 15 (מתקדם)",
-          "title": "שאלה 15 — מצב יציב של רשת LPF לגל מלבני מחזורי סימטרי",
+          "id": "dig01-q18",
+          "label": "שאלה 18 (בינוני)",
+          "title": "שאלה 18 — תופעת מעבר במעגל RL מקבילי רב-נגדים",
+          "badge": "בינוני",
+          "statement": "במעגל הנתון מחוברים מקור מתח V₂ = 10 V, מפסק S₂ הנסגר ברגע t = 0, נגד טורי R₃ = 2 kΩ, ומשם שני ענפים מקביליים לאדמה: ענף הכולל סליל L₁ = 1 H (זרם התחלתי אפס) בטור לנגד R₄ = 4 kΩ, וענף נגד R₅ = 4 kΩ. א. חשב את vₒ(0⁺), את vₒ(∞) ואת קבוע הזמן τ. ב. רשום את משוואות מתח המוצא vₒ(t) וזרם הסליל i_L(t). ג. חשב את הזמן t₁ שבו מתח המוצא יורד ל-6 V.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 380 185\" style=\"width:100%;max-width:380px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"45\" x2=\"50\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"39\" y1=\"96\" x2=\"61\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"44.5\" y1=\"104\" x2=\"55.5\" y2=\"104\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><text x=\"62\" y=\"98\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"36\" y=\"98\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">V₂</text><text x=\"36\" y=\"111\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">10 V</text><line x1=\"50\" y1=\"104\" x2=\"50\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"50\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"50\" y1=\"45\" x2=\"76\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"76\" cy=\"45\" r=\"2.4\" fill=\"#1f1630\"/><circle cx=\"110\" cy=\"45\" r=\"2.4\" fill=\"#1f1630\"/><line x1=\"76\" y1=\"45\" x2=\"108\" y2=\"35\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><path d=\"M 91.0 33 Q 98.0 39 97.0 44\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.2\" marker-end=\"url(#aG)\"/><text x=\"93.0\" y=\"29\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#14804a\" text-anchor=\"middle\" font-weight=\"600\">S₂ (t=0)</text><line x1=\"110\" y1=\"45\" x2=\"134\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"134.0\" y=\"39.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"151\" y=\"34\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₃</text><text x=\"151\" y=\"64\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">2 kΩ</text><line x1=\"168\" y1=\"45\" x2=\"338\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"220\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"300\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"338\" cy=\"45\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"356\" y=\"49\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text><line x1=\"220\" y1=\"45\" x2=\"220\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><path d=\"M 220 62.0 A 4.5 4.5 0 0 1 220 71.0 A 4.5 4.5 0 0 1 220 80.0 A 4.5 4.5 0 0 1 220 89.0 A 4.5 4.5 0 0 1 220 98.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"232\" y=\"77\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">L₁</text><text x=\"232\" y=\"90\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">1 H</text><line x1=\"220\" y1=\"98\" x2=\"220\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"214.0\" y=\"110.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"232\" y=\"124\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₄</text><text x=\"232\" y=\"137\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">4 kΩ</text><line x1=\"220\" y1=\"144\" x2=\"220\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"220\" cy=\"160\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"294.0\" y=\"86.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"312\" y=\"100\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₅</text><text x=\"312\" y=\"113\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">4 kΩ</text><line x1=\"300\" y1=\"120\" x2=\"300\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"300\" cy=\"160\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"260\" y1=\"160\" x2=\"260\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"250\" y1=\"166\" x2=\"270\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"254\" y1=\"170\" x2=\"266\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"257.5\" y1=\"174\" x2=\"262.5\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"1.3\"/></svg>",
+              "caption": "איור 1 — מעגל RL רב-נגדים עם מפסק S₂ הנסגר ברגע t = 0."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב vₒ(0⁺), vₒ(∞) וקבוע הזמן τ"
+            },
+            {
+              "p": "ברגע t = 0⁺ זרם הסליל אפס (נתק), ולכן המוצא נקבע ממחלק המתח R₃ ו-R₅:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>10</mn><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>5</mn></msub></mrow><mrow><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><msub><mi>R</mi><mn>5</mn></msub></mrow></mfrac><mo>=</mo><mn>10</mn><mo>·</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>4</mn></mrow></mfrac><mo>=</mo><mn>6.67</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (t → ∞) הסליל מתנהג כקצר, ולכן R₄ ∥ R₅ = 4 kΩ ∥ 4 kΩ = 2 kΩ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>·</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "התנגדות תבנין הנראית מהדקי הסליל L₁ (כאשר V₂ מקוצר לאדמה) היא R₄ בטור למקביל של R₃ ו-R₅:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>4</mn></msub><mo>+</mo><mo>(</mo><msub><mi>R</mi><mn>3</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>5</mn></msub><mo>)</mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>1.333</mn><mo>=</mo><mn>5.333</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mn>1</mn></msub></mrow><mrow><msub><mi>R</mi><mi>th</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>5333.3</mn></mrow></mfrac><mo>=</mo><mn>0.1875</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — משוואות vₒ(t) וזרם הסליל i_L(t)"
+            },
+            {
+              "p": "זרם הסליל עולה מ-0 אל i_L(∞) = vₒ(∞)/R₄ = 5 V / 4 kΩ = 1.25 mA:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>5</mn><mo>+</mo><mn>1.67</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>0.1875</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>i</mi><mi>L</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1.25</mn><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>0.1875</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>)</mo><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב הזמן להגעה למתח vₒ = 6 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>6</mn><mo>=</mo><mn>5</mn><mo>+</mo><mn>1.667</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>⇒</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>=</mo><mn>0.6</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mo>−</mo><mn>0.1875</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.6</mn><mo>)</mo><mo>=</mo><mn>0.096</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 165\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"140\" x2=\"342\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"140\" x2=\"50\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"16\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">vₒ(t) [V]</text><line x1=\"50\" y1=\"71.25\" x2=\"335\" y2=\"71.25\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"50\" y1=\"57.5\" x2=\"76.81834524771452\" y2=\"57.5\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><line x1=\"76.81834524771452\" y1=\"57.5\" x2=\"76.81834524771452\" y2=\"140\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"44\" y=\"51.33333333333333\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">6.67</text><text x=\"44\" y=\"61.5\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">6</text><text x=\"44\" y=\"75.25\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">5</text><text x=\"44\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">0</text><text x=\"76.81834524771452\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"600\">0.096</text><text x=\"330\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">1.0</text><polyline points=\"50.0,48.3 54.7,50.3 59.3,52.1 64.0,53.7 68.7,55.2 73.3,56.6 78.0,57.8 82.7,58.9 87.3,60.0 92.0,61.0 96.7,61.8 101.3,62.6 106.0,63.4 110.7,64.0 115.3,64.6 120.0,65.2 124.7,65.7 129.3,66.2 134.0,66.6 138.7,67.0 143.3,67.4 148.0,67.7 152.7,68.0 157.3,68.3 162.0,68.5 166.7,68.8 171.3,69.0 176.0,69.2 180.7,69.3 185.3,69.5 190.0,69.7 194.7,69.8 199.3,69.9 204.0,70.0 208.7,70.1 213.3,70.2 218.0,70.3 222.7,70.4 227.3,70.5 232.0,70.5 236.7,70.6 241.3,70.7 246.0,70.7 250.7,70.7 255.3,70.8 260.0,70.8 264.7,70.9 269.3,70.9 274.0,70.9 278.7,71.0 283.3,71.0 288.0,71.0 292.7,71.0 297.3,71.0 302.0,71.1 306.7,71.1 311.3,71.1 316.0,71.1 320.7,71.1 325.3,71.1 330.0,71.1\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"50\" cy=\"48.33333333333333\" r=\"2.8\" fill=\"#1565c0\"/><circle cx=\"76.81834524771452\" cy=\"57.5\" r=\"3.0\" fill=\"#c62828\"/><text x=\"250\" y=\"61.25\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">vₒ(∞) = 5 V</text></svg>",
+              "caption": "איור 2 — דעיכת מתח המוצא vₒ(t) מ-6.67 V אל 5 V וסימון הנקודה vₒ(0.096 ms) = 6 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת KCL בצומת המוצא במצב יציב (t → ∞)",
+                "text": "במצב יציב הזרם ב-R₃ שווה לסכום הזרמים ב-R₄ וב-R₅:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mn>R3</mn></msub><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mn>5</mn></mrow><mrow><mn>2</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>=</mo><mn>1.25</mn><mo>+</mo><mn>1.25</mn><mspace width=\"0.25em\"/><mi>mA</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">v_o(0⁺) = 6.67 V , v_o(∞) = 5 V , τ = 0.1875 ms</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">v_o(t) = 5 + 1.67·e^(−t / 0.1875 ms) V , i_L(∞) = 1.25 mA</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">t₁ = 0.096 ms</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "במעגל RL הסליל הוא נתק ברגע t = 0⁺ וקצר במצב יציב (t → ∞) — בדיוק הפוך מקבל.",
+                  "קבוע הזמן של סליל הוא תמיד L/R_th (ולא L·R_th) — הקפד להמיר kΩ ל-Ω כדי לקבל יחידות של ms או μs."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q19",
+          "label": "שאלה 19 (בינוני)",
+          "title": "שאלה 19 — תופעת מעבר במעגל RC בין שני מקורות עם מתח התחלתי בקבל",
+          "badge": "בינוני",
+          "statement": "במעגל הטורי הנתון מחוברים בין מקור +10 V למקור −2 V הנגד R₁ = 10 kΩ, הקבל C = 2 μF והנגד R₂ = 2 kΩ. ברגע t = 0⁻ טעון הקבל למתח התחלתי של 3 V בקוטביות המסומנת (הדק שלילי כלפי R₁ והדק חיובי כלפי צומת המוצא vₒ). א. חשב את vₒ(0⁺), את vₒ(∞) ואת קבוע הזמן τ. ב. רשום את פונקציית מתח המוצא vₒ(t). ג. חשב את הזמן t₀ שבו מתח המוצא מתאפס (vₒ = 0 V).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 320 215\" style=\"width:100%;max-width:320px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"150\" cy=\"22\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"150\" y=\"12\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"700\">+10 V</text><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"42\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"144.0\" y=\"42.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"164\" y=\"56\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₁</text><text x=\"164\" y=\"69\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">10 kΩ</text><line x1=\"150\" y1=\"76\" x2=\"150\" y2=\"102\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"140.0\" y1=\"105.0\" x2=\"160.0\" y2=\"105.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"140.0\" y1=\"111.0\" x2=\"160.0\" y2=\"111.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"166\" y=\"105\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">C</text><text x=\"166\" y=\"118\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">2 μF</text><text x=\"126\" y=\"98\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">−</text><text x=\"122\" y=\"111\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">3 V</text><text x=\"126\" y=\"123\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">+</text><line x1=\"150\" y1=\"114\" x2=\"150\" y2=\"146\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"150\" cy=\"134\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"150\" y1=\"134\" x2=\"218\" y2=\"134\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"218\" cy=\"134\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"236\" y=\"138\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text><rect x=\"144.0\" y=\"146.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"164\" y=\"160\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₂</text><text x=\"164\" y=\"173\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">2 kΩ</text><line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"194\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"150\" cy=\"197\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"150\" y=\"212\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">−2 V</text></svg>",
+              "caption": "איור 1 — ענף RC טורי בין +10 V ל-−2 V עם מתח התחלתי 3 V בקבל."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב vₒ(0⁺), vₒ(∞) וקבוע הזמן τ"
+            },
+            {
+              "p": "ברגע t = 0⁺ הקבל שומר על מתחו ההתחלתי (3 V, חיובי למטה) ומתנהג כמקור מתח המסייע לזרם היורד מ-+10 V אל −2 V. לפי KVL בחוג הטורי:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mfrac><mrow><mn>10</mn><mo>+</mo><mn>3</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>15</mn></mrow><mrow><mn>12</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.25</mn><mspace width=\"0.25em\"/><mi>mA</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mi>I</mi><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>1.25</mn><mo>·</mo><mn>2</mn><mo>=</mo><mo>+</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (t → ∞) הקבל מהווה נתק, הזרם מתאפס (I(∞) = 0), ומתח המוצא משתווה למקור התחתון:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mo>(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>)</mo><mo>·</mo><mi>C</mi><mo>=</mo><mn>12</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>μF</mi><mo>=</mo><mn>24</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — פונקציית מתח המוצא vₒ(t)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mo>[</mo><mn>0.5</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo><mo>]</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>24</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>2.5</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>24</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — חישוב זמן חציית האפס (vₒ = 0 V)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0</mn><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>2.5</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>0</mn></msub></mrow><mrow><mn>24</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>⇒</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>0</mn></msub></mrow><mrow><mn>24</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.8</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mn>0</mn></msub><mo>=</mo><mo>−</mo><mn>24</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.8</mn><mo>)</mo><mo>=</mo><mn>5.36</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 175\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"100\" x2=\"342\" y2=\"100\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"22\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"95\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"18\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">vₒ(t) [V]</text><line x1=\"50\" y1=\"156.0\" x2=\"335\" y2=\"156.0\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><text x=\"44\" y=\"89.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">+0.5</text><text x=\"44\" y=\"104\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">0</text><text x=\"44\" y=\"160.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">−2</text><polyline points=\"50.0,86.0 54.7,88.9 59.3,91.6 64.0,94.2 68.7,96.7 73.3,99.2 78.0,101.5 82.7,103.7 87.3,105.8 92.0,107.9 96.7,109.9 101.3,111.7 106.0,113.5 110.7,115.3 115.3,116.9 120.0,118.5 124.7,120.1 129.3,121.5 134.0,122.9 138.7,124.3 143.3,125.6 148.0,126.8 152.7,128.0 157.3,129.2 162.0,130.2 166.7,131.3 171.3,132.3 176.0,133.3 180.7,134.2 185.3,135.1 190.0,135.9 194.7,136.8 199.3,137.5 204.0,138.3 208.7,139.0 213.3,139.7 218.0,140.4 222.7,141.0 227.3,141.6 232.0,142.2 236.7,142.8 241.3,143.3 246.0,143.8 250.7,144.3 255.3,144.8 260.0,145.3 264.7,145.7 269.3,146.1 274.0,146.5 278.7,146.9 283.3,147.3 288.0,147.6 292.7,148.0 297.3,148.3 302.0,148.6 306.7,148.9 311.3,149.2 316.0,149.5 320.7,149.8 325.3,150.0 330.0,150.3\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"50\" cy=\"86.0\" r=\"2.8\" fill=\"#1565c0\"/><circle cx=\"74.99207774719149\" cy=\"100\" r=\"3.2\" fill=\"#c62828\"/><text x=\"78.99207774719149\" y=\"92\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">t₀ = 5.36 ms</text><text x=\"255\" y=\"148.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">vₒ(∞) = −2 V</text></svg>",
+              "caption": "איור 2 — דעיכת מתח המוצא מ-+0.5 V אל −2 V וחציית ציר האפס ברגע t₀ = 5.36 ms."
+            },
+            {
+              "verify": {
+                "title": "בדיקת KVL ברגע t = 0⁺ מהצד העליון",
+                "text": "חישוב vₒ(0⁺) דרך הענף העליון (+10 V, R₁ והקבל) חייב לתת את אותו ערך:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>10</mn><mo>−</mo><mn>1.25</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo>+</mo><mn>0.5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">v_o(0⁺) = +0.5 V , v_o(∞) = −2 V , τ = 24 ms</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">v_o(t) = −2 + 2.5·e^(−t / 24 ms) V</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">t₀ = 5.36 ms</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "כאשר לקבל יש מתח התחלתי שאינו אפס, החלף אותו ברגע t = 0⁺ במקור מתח אידיאלי בערך ובקוטביות הנתונים.",
+                  "שגיאת סימן בקוטביות המתח ההתחלתי של הקבל היא הטעות הנפוצה ביותר — בדוק תמיד KVL משני צידי צומת המוצא."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q20",
+          "label": "שאלה 20 (בינוני)",
+          "title": "שאלה 20 — תופעת מעבר ברשת RC רב-נגדים (ענף RC במקביל לנגד)",
+          "badge": "בינוני",
+          "statement": "לכניסת הרשת הנתונה מוזנת מדרגת מתח מ-0 V ל-24 V ברגע t = 0 (הקבל פרוק תחילית). נתונים: R₁ = 3 kΩ, R₂ = 6 kΩ, R₃ = 6 kΩ, C = 2 μF. א. חשב את vₒ(0⁺) ואת vₒ(∞). ב. חשב את התנגדות תבנין הנראית מהדקי הקבל ואת קבוע הזמן τ. ג. רשום את משוואת מתח המוצא vₒ(t) וחשב את המתח ברגע t = 16 ms.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 385 175\" style=\"width:100%;max-width:385px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"42\" cy=\"65\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"22\" y=\"69\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><text x=\"42\" y=\"108\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#14804a\" text-anchor=\"middle\" font-weight=\"600\">0 → 24 V</text><line x1=\"45\" y1=\"65\" x2=\"90\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"90\" cy=\"65\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"90\" y1=\"65\" x2=\"90\" y2=\"32\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"90\" y1=\"32\" x2=\"152\" y2=\"32\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"152.0\" y=\"26.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"169\" y=\"22\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₁</text><text x=\"169\" y=\"51\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">3 kΩ</text><line x1=\"186\" y1=\"32\" x2=\"248\" y2=\"32\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"248\" y1=\"32\" x2=\"248\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"90\" y1=\"65\" x2=\"128\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"128.0\" y1=\"56.0\" x2=\"128.0\" y2=\"74.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"134.0\" y1=\"56.0\" x2=\"134.0\" y2=\"74.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"131\" y=\"54\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">C</text><text x=\"131\" y=\"85\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">2 μF</text><line x1=\"134\" y1=\"65\" x2=\"185\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"185.0\" y=\"59.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"202\" y=\"55\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₂</text><text x=\"202\" y=\"84\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">6 kΩ</text><line x1=\"219\" y1=\"65\" x2=\"248\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"248\" cy=\"65\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"248\" y1=\"65\" x2=\"295\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"295\" cy=\"65\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"295\" y1=\"65\" x2=\"295\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"289.0\" y=\"88.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"308\" y=\"102\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₃</text><text x=\"308\" y=\"115\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">6 kΩ</text><line x1=\"295\" y1=\"122\" x2=\"295\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"295\" y1=\"145\" x2=\"295\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"285\" y1=\"151\" x2=\"305\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"289\" y1=\"155\" x2=\"301\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"292.5\" y1=\"159\" x2=\"297.5\" y2=\"159\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"295\" y1=\"65\" x2=\"342\" y2=\"65\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"342\" cy=\"65\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"360\" y=\"69\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text></svg>",
+              "caption": "איור 1 — רשת RC רב-נגדים עם ענף C+R₂ במקביל ל-R₁."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב vₒ(0⁺) ו-vₒ(∞)"
+            },
+            {
+              "p": "ברגע t = 0⁺ הקבל מתנהג כקצר, ולכן R₁ ו-R₂ מחוברים במקביל: R₁ ∥ R₂ = 3 kΩ ∥ 6 kΩ = 2 kΩ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>24</mn><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow><mrow><mo>(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>2</mn></msub><mo>)</mo><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mn>24</mn><mo>·</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>18</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (t → ∞) הקבל מתנהג כנתק, הענף של R₂ מנותק, ומתקבל מחלק מתח בין R₁ ל-R₃:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mn>24</mn><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mn>24</mn><mo>·</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mn>3</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — התנגדות תבנין וקבוע הזמן τ"
+            },
+            {
+              "p": "מקצרים את מקור הכניסה לאדמה ומתבוננים מהדקי הקבל C: הדק שמאל של C מחובר לאדמה, ומהדק ימין רואים את R₂ בטור למקביל של R₁ ו-R₃:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><mo>(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>3</mn></msub><mo>)</mo><mo>=</mo><mn>6</mn><mo>+</mo><mfrac><mrow><mn>3</mn><mo>·</mo><mn>6</mn></mrow><mrow><mn>3</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><msub><mi>R</mi><mi>th</mi></msub><mo>·</mo><mi>C</mi><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>μF</mi><mo>=</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — משוואת מתח המוצא וערכו ברגע t = 16 ms"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>16</mn><mo>+</mo><mn>2</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>16</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mn>16</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>16</mn><mo>+</mo><mn>2</mn><msup><mi>e</mi><mo>−</mo><mn>1</mn></msup><mo>=</mo><mn>16.74</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 165\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"140\" x2=\"342\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"140\" x2=\"50\" y2=\"20\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"16\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">vₒ(t) [V]</text><line x1=\"50\" y1=\"98.0\" x2=\"335\" y2=\"98.0\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"50\" y1=\"82.5490634707994\" x2=\"106.0\" y2=\"82.5490634707994\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><line x1=\"106.0\" y1=\"82.5490634707994\" x2=\"106.0\" y2=\"140\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"44\" y=\"60.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">18</text><text x=\"44\" y=\"86.5490634707994\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">16.74</text><text x=\"44\" y=\"102.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">16</text><text x=\"44\" y=\"144\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#64748b\" text-anchor=\"end\">14</text><text x=\"106.0\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"600\">τ=16</text><text x=\"330\" y=\"154\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">80</text><polyline points=\"50.0,56.0 54.7,59.4 59.3,62.4 64.0,65.3 68.7,67.9 73.3,70.3 78.0,72.5 82.7,74.6 87.3,76.4 92.0,78.2 96.7,79.7 101.3,81.2 106.0,82.5 110.7,83.8 115.3,84.9 120.0,86.0 124.7,86.9 129.3,87.8 134.0,88.6 138.7,89.4 143.3,90.1 148.0,90.7 152.7,91.3 157.3,91.8 162.0,92.3 166.7,92.8 171.3,93.2 176.0,93.6 180.7,93.9 185.3,94.3 190.0,94.6 194.7,94.8 199.3,95.1 204.0,95.3 208.7,95.5 213.3,95.7 218.0,95.9 222.7,96.1 227.3,96.2 232.0,96.4 236.7,96.5 241.3,96.6 246.0,96.7 250.7,96.8 255.3,96.9 260.0,97.0 264.7,97.1 269.3,97.2 274.0,97.2 278.7,97.3 283.3,97.3 288.0,97.4 292.7,97.4 297.3,97.5 302.0,97.5 306.7,97.6 311.3,97.6 316.0,97.6 320.7,97.7 325.3,97.7 330.0,97.7\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"50\" cy=\"56.0\" r=\"2.8\" fill=\"#1565c0\"/><circle cx=\"106.0\" cy=\"82.5490634707994\" r=\"3.0\" fill=\"#c62828\"/></svg>",
+              "caption": "איור 2 — דעיכת מתח המוצא מ-18 V אל 16 V עם קבוע זמן τ = 16 ms."
+            },
+            {
+              "verify": {
+                "title": "בדיקת מתח הקבל במצב יציב",
+                "text": "במצב יציב אין זרם דרך R₂, ולכן מתח הקבל שווה להפרש בין הכניסה (24 V) למוצא (16 V):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>C</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mn>24</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>8</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">v_o(0⁺) = 18 V , v_o(∞) = 16 V</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">R_th = 8 kΩ , τ = 16 ms</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">v_o(t) = 16 + 2·e^(−t / 16 ms) V , v_o(16 ms) = 16.74 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "ברשתות מרובות נגדים עם קבל אחד בלבד, משוואת הדפקים הכללית תקפה לכל מתח וזרם במעגל עם אותו קבוע זמן τ = R_th·C.",
+                  "שים לב ש-R₂ נמצא בטור לקבל ולכן תמיד מתווסף ישירות להתנגדות המקבילית R₁ ∥ R₃."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q21",
+          "label": "שאלה 21 (בינוני)",
+          "title": "שאלה 21 — קוטם דו-כיווני עם מחלק מתח (שתי דיודות אידיאליות) וגל משולש",
+          "badge": "בינוני",
+          "statement": "במעגל הנתון שתי הדיודות D₁ ו-D₂ אידיאליות, הנגדים R₁ = 1 kΩ ו-R₃ = 3 kΩ, ומקורות הממתח E₁ = 5 V ו-E₂ = 10 V. א. מצא את אופיין המעבר vₒᵤₜ(vᵢₙ) בכל שלושת התחומים (כולל נקודות השבירה). ב. לכניסה מוזן גל משולש סימטרי בין −8 V ל-+8 V; שרטט את אות המוצא וציין באילו תחומים מתרחשת קטימה.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 390 190\" style=\"width:100%;max-width:390px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"40\" cy=\"45\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"22\" y=\"49\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><line x1=\"43\" y1=\"45\" x2=\"78\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"78.0\" y=\"39.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"95\" y=\"34\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₁</text><text x=\"95\" y=\"64\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 kΩ</text><line x1=\"112\" y1=\"45\" x2=\"336\" y2=\"45\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"158\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"232\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"298\" cy=\"45\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"336\" cy=\"45\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"358\" y=\"49\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒᵤₜ</text><line x1=\"158\" y1=\"45\" x2=\"158\" y2=\"73\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><polygon points=\"151,87 165,87 158,73\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.7\"/><line x1=\"151\" y1=\"73\" x2=\"165\" y2=\"73\" stroke=\"#c62828\" stroke-width=\"2.0\"/><text x=\"170\" y=\"84\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">D₁</text><line x1=\"158\" y1=\"87\" x2=\"158\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"152.5\" y1=\"118\" x2=\"163.5\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><line x1=\"147\" y1=\"126\" x2=\"169\" y2=\"126\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"170\" y=\"129\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"144\" y=\"120\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">E₁</text><text x=\"144\" y=\"133\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">5 V</text><line x1=\"158\" y1=\"126\" x2=\"158\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"232\" y1=\"45\" x2=\"232\" y2=\"74\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"221\" y1=\"74\" x2=\"243\" y2=\"74\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"226.5\" y1=\"82\" x2=\"237.5\" y2=\"82\" stroke=\"#1f1630\" stroke-width=\"2.8\"/><text x=\"244\" y=\"76\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"700\">+</text><text x=\"218\" y=\"76\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">E₂</text><text x=\"218\" y=\"89\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">10 V</text><line x1=\"232\" y1=\"82\" x2=\"232\" y2=\"113\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><polygon points=\"225,113 239,113 232,127\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"1.7\"/><line x1=\"225\" y1=\"127\" x2=\"239\" y2=\"127\" stroke=\"#c62828\" stroke-width=\"2.0\"/><text x=\"244\" y=\"124\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">D₂</text><line x1=\"232\" y1=\"127\" x2=\"232\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"298\" y1=\"45\" x2=\"298\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"292.0\" y=\"86.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"310\" y=\"100\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₃</text><text x=\"310\" y=\"113\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">3 kΩ</text><line x1=\"298\" y1=\"120\" x2=\"298\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"158\" y1=\"160\" x2=\"298\" y2=\"160\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"232\" cy=\"160\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"232\" y1=\"160\" x2=\"232\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"222\" y1=\"166\" x2=\"242\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"226\" y1=\"170\" x2=\"238\" y2=\"170\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"229.5\" y1=\"174\" x2=\"234.5\" y2=\"174\" stroke=\"#1f1630\" stroke-width=\"1.3\"/></svg>",
+              "caption": "איור 1 — קוטם מקבילי דו-כיווני עם נגד עומס R₃ = 3 kΩ היוצר מחלק מתח."
+            },
+            {
+              "subheading": "סעיף א׳ — ניתוח תחום הביניים ונקודות השבירה"
+            },
+            {
+              "p": "כאשר שתי הדיודות מנותקות (OFF), הנגדים R₁ ו-R₃ יוצרים מחלק מתח ליניארי:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><msub><mi>v</mi><mi>in</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac><msub><mi>v</mi><mi>in</mi></msub><mo>=</mo><mn>0.75</mn><msub><mi>v</mi><mi>in</mi></msub></mrow></math>"
+            },
+            {
+              "p": "הדיודה D₁ מתחילה להוליך כאשר vₒᵤₜ יורד מתחת ל-−5 V, והדיודה D₂ מתחילה להוליך כאשר vₒᵤₜ עולה מעל +10 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.75</mn><msub><mi>v</mi><mi>in</mi></msub><mo>&lt;</mo><mo>−</mo><mn>5</mn><mo>⇒</mo><msub><mi>v</mi><mi>in</mi></msub><mo>&lt;</mo><mo>−</mo><mn>6.67</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><mo>−</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.75</mn><msub><mi>v</mi><mi>in</mi></msub><mo>&gt;</mo><mn>10</mn><mo>⇒</mo><msub><mi>v</mi><mi>in</mi></msub><mo>&gt;</mo><mn>13.33</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><msub><mi>v</mi><mi>out</mi></msub><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — תגובה לגל משולש ±8 V"
+            },
+            {
+              "p": "במחצית החיובית השיא vᵢₙ = +8 V נמוך מנקודת השבירה העליונה (+13.33 V), ולכן D₂ נשארת מנותקת לכל אורך המחצית החיובית ומתקבל משולש מונחת לשיא +6 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>out,max</mi></msub><mo>=</mo><mn>0.75</mn><mo>·</mo><mn>8</mn><mo>=</mo><mo>+</mo><mn>6</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.4em\"/><mo>(</mo><mi>ללא קטימה</mi><mo>)</mo></mrow></math>"
+            },
+            {
+              "p": "במחצית השלילית האות יורד עד −8 V < −6.67 V, ולכן D₁ נכנסת להולכה וקוטמת את הקודקוד השלילי לרמה שטוחה של −5 V."
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 385 175\" style=\"width:100%;max-width:385px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"22\" y1=\"112\" x2=\"172\" y2=\"112\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"156\" x2=\"82\" y2=\"22\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><text x=\"172\" y=\"107\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">vᵢₙ</text><text x=\"86\" y=\"24\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"start\">vₒᵤₜ</text><line x1=\"143.33333333333331\" y1=\"60.0\" x2=\"143.33333333333331\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"0.9\" stroke-dasharray=\"2,2\"/><line x1=\"51.333333333333336\" y1=\"138.0\" x2=\"51.333333333333336\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"0.9\" stroke-dasharray=\"2,2\"/><text x=\"143.33333333333331\" y=\"123\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"middle\">13.3</text><text x=\"51.333333333333336\" y=\"108\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"middle\">−6.67</text><text x=\"77\" y=\"63.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"end\">10</text><text x=\"87\" y=\"142.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"start\">−5</text><polyline points=\"26.8,138.0 51.3,138.0 143.3,60.0 155.6,60.0\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"143.33333333333331\" cy=\"60.0\" r=\"2.5\" fill=\"#c62828\"/><circle cx=\"51.333333333333336\" cy=\"138.0\" r=\"2.5\" fill=\"#c62828\"/><text x=\"96\" y=\"168\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">אופיין מעבר (שיפוע 0.75)</text><line x1=\"212\" y1=\"92\" x2=\"372\" y2=\"92\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"212\" y1=\"156\" x2=\"212\" y2=\"22\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><text x=\"372\" y=\"87\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">t</text><text x=\"216\" y=\"24\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"start\">v(t)</text><polyline points=\"212.0,92.0 213.9,89.4 215.8,86.8 217.6,84.2 219.5,81.6 221.4,79.0 223.2,76.4 225.1,73.8 227.0,71.2 228.9,68.6 230.8,66.0 232.6,63.4 234.5,60.8 236.4,58.2 238.2,55.6 240.1,53.0 242.0,50.4 243.9,47.8 245.8,45.2 247.6,42.6 249.5,40.0 251.4,42.6 253.2,45.2 255.1,47.8 257.0,50.4 258.9,53.0 260.8,55.6 262.6,58.2 264.5,60.8 266.4,63.4 268.2,66.0 270.1,68.6 272.0,71.2 273.9,73.8 275.8,76.4 277.6,79.0 279.5,81.6 281.4,84.2 283.2,86.8 285.1,89.4 287.0,92.0 288.9,94.6 290.8,97.2 292.6,99.8 294.5,102.4 296.4,105.0 298.2,107.6 300.1,110.2 302.0,112.8 303.9,115.4 305.8,118.0 307.6,120.6 309.5,123.2 311.4,125.8 313.2,128.4 315.1,131.0 317.0,133.6 318.9,136.2 320.8,138.8 322.6,141.4 324.5,144.0 326.4,141.4 328.2,138.8 330.1,136.2 332.0,133.6 333.9,131.0 335.8,128.4 337.6,125.8 339.5,123.2 341.4,120.6 343.2,118.0 345.1,115.4 347.0,112.8 348.9,110.2 350.8,107.6 352.6,105.0 354.5,102.4 356.4,99.8 358.2,97.2 360.1,94.6 362.0,92.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><polyline points=\"212.0,92.0 213.9,90.0 215.8,88.1 217.6,86.2 219.5,84.2 221.4,82.2 223.2,80.3 225.1,78.3 227.0,76.4 228.9,74.5 230.8,72.5 232.6,70.5 234.5,68.6 236.4,66.7 238.2,64.7 240.1,62.8 242.0,60.8 243.9,58.9 245.8,56.9 247.6,55.0 249.5,53.0 251.4,55.0 253.2,56.9 255.1,58.8 257.0,60.8 258.9,62.8 260.8,64.7 262.6,66.7 264.5,68.6 266.4,70.5 268.2,72.5 270.1,74.5 272.0,76.4 273.9,78.3 275.8,80.3 277.6,82.2 279.5,84.2 281.4,86.2 283.2,88.1 285.1,90.0 287.0,92.0 288.9,93.9 290.8,95.9 292.6,97.8 294.5,99.8 296.4,101.8 298.2,103.7 300.1,105.7 302.0,107.6 303.9,109.6 305.8,111.5 307.6,113.4 309.5,115.4 311.4,117.3 313.2,119.3 315.1,121.2 317.0,123.2 318.9,124.5 320.8,124.5 322.6,124.5 324.5,124.5 326.4,124.5 328.2,124.5 330.1,124.5 332.0,123.2 333.9,121.2 335.8,119.3 337.6,117.3 339.5,115.4 341.4,113.4 343.2,111.5 345.1,109.6 347.0,107.6 348.9,105.7 350.8,103.7 352.6,101.8 354.5,99.8 356.4,97.8 358.2,95.9 360.1,93.9 362.0,92.0\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.2\"/><text x=\"208\" y=\"43.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#64748b\" text-anchor=\"end\">+8</text><text x=\"208\" y=\"56.0\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">+6</text><text x=\"208\" y=\"127.5\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">−5</text><text x=\"290\" y=\"168\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">גל משולש ±8 V ← מוצא (+6 V / −5 V)</text></svg>",
+              "caption": "איור 2 — משמאל: אופיין המעבר; מימין: גל הכניסה המשולש (±8 V) ואות המוצא."
+            },
+            {
+              "verify": {
+                "title": "בדיקת רציפות אופיין המעבר בנקודות השבירה",
+                "text": "הצבת נקודות השבירה במשוואת התחום הליניארי משחזרת את רמות הקטימה:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mn>0.75</mn><mo>·</mo><mo>(</mo><mo>−</mo><mn>6.667</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>5</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>,</mo><mspace width=\"0.6em\"/><mn>0.75</mn><mo>·</mo><mn>13.333</mn><mo>=</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳ — קטימה שלילית",
+                    "<bdi dir=\"ltr\">v_out = −5 V  (v_in < −6.67 V)</bdi>"
+                  ],
+                  [
+                    "א׳ — תחום ליניארי",
+                    "<bdi dir=\"ltr\">v_out = 0.75·v_in  (−6.67 V ≤ v_in ≤ 13.33 V)</bdi>"
+                  ],
+                  [
+                    "א׳ — קטימה חיובית",
+                    "<bdi dir=\"ltr\">v_out = +10 V  (v_in > 13.33 V)</bdi>"
+                  ],
+                  [
+                    "ב׳ — גל משולש ±8 V",
+                    "<bdi dir=\"ltr\">v_out,max = +6 V (ללא קטימה) , v_out,min = −5 V (קטום)</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "נוכחות נגד עומס R₃ לאדמה מנחיתה את השיפוע בתחום הליניארי ל-R₃/(R₁+R₃) ומגדילה בהתאמה את ערכי הסף של vᵢₙ.",
+                  "אל תניח אוטומטית ששתי הדיודות קוטמות! בדוק תמיד האם משרעת אות הכניסה אכן עוברת את נקודות השבירה."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q22",
+          "label": "שאלה 22 (מתקדם)",
+          "title": "שאלה 22 — מצב יציב של רשת LPF לגל מלבני מחזורי סימטרי",
           "badge": "מתקדם",
           "statement": "גל מלבני מחזורי סימטרי (מחזור פעולה 50%) בין 0 V ל-10 V בעל זמן מחזור T = 2 ms מוזן לרשת LPF עם R = 1 kΩ ו-C = 1 μF. א. פתח וחשב בנוסחה סגורה את ערכי השיא והשפל של המוצא במצב היציב (V_max ו-V_min). ב. חשב את מתח האדווה שיא-לשיא ΔV ואת הערך הממוצע (DC) של המוצא. ג. סרטט שני מחזורים של גל המוצא במצב היציב ובדוק סימטריה סביב הממוצע.",
           "blocks": [
@@ -1260,9 +1905,9 @@
           ]
         },
         {
-          "id": "dig01-q16",
-          "label": "שאלה 16 (מתקדם)",
-          "title": "שאלה 16 — מצב יציב של רשת HPF לגל מלבני מחזורי סימטרי",
+          "id": "dig01-q23",
+          "label": "שאלה 23 (מתקדם)",
+          "title": "שאלה 23 — מצב יציב של רשת HPF לגל מלבני מחזורי סימטרי",
           "badge": "מתקדם",
           "statement": "גל מלבני מחזורי סימטרי בין 0 V ל-12 V בעל זמן מחזור T = 4 ms מוזן לרשת HPF המורכבת מ-C = 1 μF ו-R = 2 kΩ. א. מצא את ארבע נקודות הקיצון של גל המוצא במצב היציב (V₁ מיד בעלייה, V₂ לפני הירידה, V₃ מיד בירידה, V₄ לפני העלייה). ב. הסבר מדוע הערך הממוצע של המוצא הוא 0 V ומצא את מתח ה-DC הממוצע על הקבל V_C,avg. ג. חשב את אחוז הנפילה (Tilt / Sag) לאורך חצי המחזור וסרטט שני מחזורים של גל המוצא.",
           "blocks": [
@@ -1342,9 +1987,9 @@
           ]
         },
         {
-          "id": "dig01-q17",
-          "label": "שאלה 17 (מתקדם)",
-          "title": "שאלה 17 — גל מלבני א-סימטרי (Duty Cycle 25%) על רשת HPF במצב יציב",
+          "id": "dig01-q24",
+          "label": "שאלה 24 (מתקדם)",
+          "title": "שאלה 24 — גל מלבני א-סימטרי (Duty Cycle 25%) על רשת HPF במצב יציב",
           "badge": "מתקדם",
           "statement": "גל מלבני מחזורי א-סימטרי בגובה V_H = 12 V למשך t₁ = 1 ms ובגובה 0 V למשך t₂ = 3 ms (זמן מחזור T = 4 ms, מחזור פעולה D = 25%) מוזן לרשת HPF בעלת קבוע זמן τ = 2 ms. א. רשום את משוואות המעבר והקפיצה ופתור את המערכת לקבלת ארבע רמות המוצא במצב היציב (V₁, V₂, V₃, V₄). ב. אמת שהשטח החיובי שווה לשטח השלילי (ממוצע מוצא 0 V) ומצא את מתח ה-DC על הקבל V_C,avg. ג. לאילו רמות יתכנס גל המוצא אם נגדיל מאוד את קבוע הזמן כך ש-τ ≫ T?",
           "blocks": [
@@ -1430,9 +2075,9 @@
           ]
         },
         {
-          "id": "dig01-q18",
-          "label": "שאלה 18 (מתקדם)",
-          "title": "שאלה 18 — תופעת מעבר דו-שלבית במעגל RC עם מפסק מיתוג",
+          "id": "dig01-q25",
+          "label": "שאלה 25 (מתקדם)",
+          "title": "שאלה 25 — תופעת מעבר דו-שלבית במעגל RC עם מפסק מיתוג",
           "badge": "מתקדם",
           "statement": "קבל פרוק תחילית C = 2.5 μF (v_C(0⁻) = 0) מחובר ברגע t = 0 באמצעות מפסק S למצב 1: מקור E₁ = 20 V דרך נגד R₁ = 4 kΩ. ברגע t = 10 ms עובר המפסק למצב 2 ומחבר את הקבל דרך נגד R₂ = 6 kΩ למקור שלילי E₂ = −5 V. א. חשב את τ₁ ואת מתח הקבל ברגע המיתוג v_C(10 ms). ב. חשב את τ₂, רשום את משוואת v_C(t) עבור t ≥ 10 ms ומצא את הזמן הכולל t_zero שבו מתח הקבל חוצה את 0 V. ג. חשב את זרם הקבל המיידי לאחר המיתוג i_C(10⁺ ms).",
           "blocks": [
@@ -1518,9 +2163,9 @@
           ]
         },
         {
-          "id": "dig01-q19",
-          "label": "שאלה 19 (מתקדם)",
-          "title": "שאלה 19 — קוטם חלון דו-דיודתי עם אופיין מעבר מדורג (Soft + Hard Clipping)",
+          "id": "dig01-q26",
+          "label": "שאלה 26 (מתקדם)",
+          "title": "שאלה 26 — קוטם חלון דו-דיודתי עם אופיין מעבר מדורג (Soft + Hard Clipping)",
           "badge": "מתקדם",
           "statement": "במעגל קוטם חלון מחובר נגד טורי R₁ = 2 kΩ, ובמקביל למוצא שני ענפים: ענף 1 כולל דיודת סיליקון D₁ (אנודה למעלה, V_γ = 0.7 V) בטור לנגד R₂ = 2 kΩ ומקור V₁ = 4 V (+ למעלה); ענף 2 כולל דיודת סיליקון D₂ (קתודה למעלה, V_γ = 0.7 V) בטור למקור V₂ = 3 V (− למעלה). לכניסה מוזן v_in(t) = 12·sin(ωt) V. א. מצא את שני מתחי הסף שבהם D₁ ו-D₂ מתחילות להוליך. ב. רשום את משוואת v_out(v_in) ואת שיפוע אופיין המעבר בכל אחד משלושת התחומים, וחשב את V_o,max ו-V_o,min. ג. סרטט את אופיין המעבר וצורת גל המוצא.",
           "blocks": [
@@ -1600,9 +2245,9 @@
           ]
         },
         {
-          "id": "dig01-q20",
-          "label": "שאלה 20 (מתקדם)",
-          "title": "שאלה 20 — מכפיל מתח חצי-גל (Voltage Doubler)",
+          "id": "dig01-q27",
+          "label": "שאלה 27 (מתקדם)",
+          "title": "שאלה 27 — מכפיל מתח חצי-גל (Voltage Doubler)",
           "badge": "מתקדם",
           "statement": "במעגל מכפיל מתח חצי-גל (Villard-Greinacher) מחובר מקור AC סינוסואידלי v_in(t) = 10·sin(ωt) V בתדר f = 1 kHz, קבל הזזה C₁ = 10 μF, שתי דיודות סיליקון D₁ ו-D₂ (V_γ = 0.7 V), קבל סינון C₂ = 10 μF ונגד עומס R_L = 100 kΩ. א. הסבר בקצרה את אופן הפעולה של שני השלבים (הידוק ב-C₁, D₁ ויישור שיא ב-D₂, C₂). ב. חשב את מתח המוצא במצב ריקם V_o,nl (ללא עומס) ואת מתח הפריצה ההפוך המרבי (PIV) על כל דיודה. ג. עבור עומס R_L = 100 kΩ, חשב את קבוע הזמן τ_L = R_L·C₂, את מתח האדווה המקורב ΔV_r ואת המתח הממוצע V_DC על העומס.",
           "blocks": [
@@ -1679,6 +2324,307 @@
                 "items": [
                   "מכפיל מתח הוא למעשה שילוב טורי של שני מעגלים שלמדנו בפרק: מעגל הידוק חיובי (שאלה 14) + מיישר שיא!",
                   "במכפיל מתח חצי-גל כל דיודה נדרשת לעמוד במתח הפוך של 2V_p — חשוב מאוד בבחירת רכיבים מעשיים."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q28",
+          "label": "שאלה 28 (מתקדם)",
+          "title": "שאלה 28 — תגובת רשת RC בעלת שני נגדים למדרגת מתח כפולה",
+          "badge": "מתקדם",
+          "statement": "במעגל הנתון מחוברים נגד R₁ = 1 kΩ בין הכניסה למוצא, וענף טורי של R₂ = 1 kΩ וקבל פרוק תחילית C = 1 μF בין המוצא לאדמה. לכניסה מוזן אות מדרגה כפולה: vᵢₙ = 8 V בתחום 0 ≤ t < 4 ms, ו-vᵢₙ = 16 V עבור t ≥ 4 ms. א. חשב את קבוע הזמן τ ואת משוואות v_C(t) ו-vₒ(t) בתחום 0 ≤ t ≤ 4 ms. ב. חשב את v_C(4 ms) ואת ערכי המוצא מיד לפני ומיד אחרי הקפיצה השנייה (t = 4 ms⁻, 4 ms⁺). ג. רשום את משוואת vₒ(t) עבור t ≥ 4 ms וחשב את המתח ברגע t = 10 ms.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 350 175\" style=\"width:100%;max-width:350px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"42\" cy=\"48\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"22\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><line x1=\"45\" y1=\"48\" x2=\"108\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"108.0\" y=\"42.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"125\" y=\"37\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₁</text><text x=\"125\" y=\"67\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 kΩ</text><line x1=\"142\" y1=\"48\" x2=\"285\" y2=\"48\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"215\" cy=\"48\" r=\"2.6\" fill=\"#1f1630\"/><circle cx=\"285\" cy=\"48\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"305\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text><line x1=\"215\" y1=\"48\" x2=\"215\" y2=\"68\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"209.0\" y=\"68.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"228\" y=\"82\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₂</text><text x=\"228\" y=\"95\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">1 kΩ</text><line x1=\"215\" y1=\"102\" x2=\"215\" y2=\"124\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"205.0\" y1=\"127.0\" x2=\"225.0\" y2=\"127.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><line x1=\"205.0\" y1=\"133.0\" x2=\"225.0\" y2=\"133.0\" stroke=\"#1f1630\" stroke-width=\"2.1\"/><text x=\"230\" y=\"127\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">C</text><text x=\"230\" y=\"140\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">1 μF</text><line x1=\"215\" y1=\"136\" x2=\"215\" y2=\"152\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"152\" x2=\"215\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"205\" y1=\"158\" x2=\"225\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"209\" y1=\"162\" x2=\"221\" y2=\"162\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"212.5\" y1=\"166\" x2=\"217.5\" y2=\"166\" stroke=\"#1f1630\" stroke-width=\"1.3\"/></svg>",
+              "caption": "איור 1 — רשת RC דו-נגדית המוזנת מאות מדרגה כפולה (0 → 8 V → 16 V)."
+            },
+            {
+              "subheading": "סעיף א׳ — קבוע הזמן והתחום הראשון (0 ≤ t ≤ 4 ms)"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mo>(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>)</mo><mo>·</mo><mi>C</mi><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>kΩ</mi><mo>·</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>μF</mi><mo>=</mo><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "p": "ברגע t = 0⁺ הקבל פרוק (קצר), ולכן מתח המוצא קופץ למחצית המדרגה: vₒ(0⁺) = 8 · R₂/(R₁+R₂) = 4 V. במצב יציב הקבל נתק ולכן vₒ(∞) = 8 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>C</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>8</mn><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mo>)</mo><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>8</mn><mo>−</mo><mn>4</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>2</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.5em\"/><mo>(</mo><mn>0</mn><mo>≤</mo><mi>t</mi><mo>&lt;</mo><mn>4</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — המצב ברגע הקפיצה השנייה t = 4 ms"
+            },
+            {
+              "p": "ברגע t = 4 ms⁻ חלפו שני קבועי זמן (t/τ = 2):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>C</mi></msub><mo>(</mo><mn>4</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>8</mn><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mn>2</mn></msup><mo>)</mo><mo>=</mo><mn>6.92</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>−</mo></msup><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>8</mn><mo>−</mo><mn>4</mn><msup><mi>e</mi><mo>−</mo><mn>2</mn></msup><mo>=</mo><mn>7.46</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "ברגע t = 4 ms⁺ מתח הכניסה קופץ ב-Δvᵢₙ = +8 V. מתח הקבל אינו יכול לקפוץ, ולכן הפרש הקפיצה מתחלק שווה בשווה בין R₁ ל-R₂ (Δvₒ = +4 V):"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>+</mo></msup><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>7.46</mn><mo>+</mo><mn>8</mn><mo>·</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>11.46</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — משוואת המוצא עבור t ≥ 4 ms והמתח ברגע t = 10 ms"
+            },
+            {
+              "p": "בתחום t ≥ 4 ms מתח המוצא דועך מ-11.46 V אל ערך המצב היציב החדש vₒ(∞) = 16 V עם אותו קבוע זמן τ = 2 ms:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>16</mn><mo>−</mo><mn>4.54</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi><mo>−</mo><mn>4</mn></mrow><mrow><mn>2</mn></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.5em\"/><mo>(</mo><mi>t</mi><mo>≥</mo><mn>4</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mn>10</mn><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mn>16</mn><mo>−</mo><mn>4.54</mn><msup><mi>e</mi><mo>−</mo><mn>3</mn></msup><mo>=</mo><mn>15.77</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 365 170\" style=\"width:100%;max-width:365px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"142\" x2=\"345\" y2=\"142\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"142\" x2=\"50\" y2=\"18\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"350\" y=\"146\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"15\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">v(t) [V]</text><polyline points=\"50,142 50,89.4 162.0,89.4 162.0,36.9 330,36.9\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"50,142 50.0,115.7 52.8,114.4 55.6,113.2 58.4,112.1 61.2,110.9 64.0,109.9 66.8,108.9 69.6,108.0 72.4,107.0 75.2,106.2 78.0,105.4 80.8,104.6 83.6,103.9 86.4,103.2 89.2,102.5 92.0,101.8 94.8,101.2 97.6,100.7 100.4,100.1 103.2,99.6 106.0,99.1 108.8,98.6 111.6,98.2 114.4,97.8 117.2,97.3 120.0,97.0 122.8,96.6 125.6,96.2 128.4,95.9 131.2,95.6 134.0,95.3 136.8,95.0 139.6,94.7 142.4,94.5 145.2,94.2 148.0,94.0 150.8,93.8 153.6,93.6 156.4,93.4 159.2,93.2 162.0,93.0 162.0,66.7 164.8,65.2 167.6,63.9 170.4,62.5 173.2,61.3 176.0,60.1 178.8,59.0 181.6,57.9 184.4,56.9 187.2,55.9 190.0,55.0 192.8,54.1 195.6,53.2 198.4,52.4 201.2,51.7 204.0,51.0 206.8,50.3 209.6,49.6 212.4,49.0 215.2,48.4 218.0,47.8 220.8,47.3 223.6,46.8 226.4,46.3 229.2,45.8 232.0,45.4 234.8,45.0 237.6,44.6 240.4,44.2 243.2,43.9 246.0,43.5 248.8,43.2 251.6,42.9 254.4,42.6 257.2,42.3 260.0,42.0 262.8,41.8 265.6,41.5 268.4,41.3 271.2,41.1 274.0,40.9 276.8,40.7 279.6,40.5 282.4,40.3 285.2,40.2 288.0,40.0 290.8,39.8 293.6,39.7 296.4,39.6 299.2,39.4 302.0,39.3 304.8,39.2 307.6,39.1 310.4,39.0 313.2,38.9 316.0,38.8 318.8,38.7 321.6,38.6 324.4,38.5 327.2,38.4 330.0,38.3\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"50\" cy=\"115.71428571428572\" r=\"2.8\" fill=\"#c62828\"/><circle cx=\"162.0\" cy=\"92.98595601650524\" r=\"2.8\" fill=\"#c62828\"/><circle cx=\"162.0\" cy=\"66.70024173079096\" r=\"2.8\" fill=\"#c62828\"/><text x=\"44\" y=\"39.85714285714286\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#14804a\" text-anchor=\"end\">16</text><text x=\"44\" y=\"92.42857142857143\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#14804a\" text-anchor=\"end\">8</text><text x=\"44\" y=\"118.71428571428572\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">4</text><text x=\"44\" y=\"146\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#1f1630\" text-anchor=\"end\">0</text><text x=\"162.0\" y=\"156\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">4</text><text x=\"330\" y=\"156\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">10</text><text x=\"167.0\" y=\"102.98595601650524\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">7.46 V</text><text x=\"167.0\" y=\"62.700241730790964\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">11.46 V</text><text x=\"290\" y=\"30.85714285714286\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#14804a\" text-anchor=\"middle\">vᵢₙ = 16 V</text></svg>",
+              "caption": "איור 2 — אות הכניסה (מדרגה כפולה, ירוק) ותגובת המוצא vₒ(t) (כחול) עם שתי קפיצות בנות +4 V."
+            },
+            {
+              "verify": {
+                "title": "בדיקת vₒ(4 ms⁺) ישירות ממתח הקבל v_C(4 ms)",
+                "text": "מתח המוצא הוא תמיד ממוצע משוקלל של vᵢₙ ו-v_C (מאחר ש-R₁ = R₂):",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>+</mo></msup><mspace width=\"0.25em\"/><mi>ms</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>16</mn><mo>+</mo><mn>6.92</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>11.46</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">τ = 2 ms , v_o(t) = 8 − 4·e^(−t / 2 ms) V</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">v_C(4 ms) = 6.92 V , v_o(4⁻) = 7.46 V , v_o(4⁺) = 11.46 V</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">v_o(t) = 16 − 4.54·e^(−(t−4)/2) V , v_o(10 ms) = 15.77 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "ברשת מסוג Lag-Lead (נגד בטור לקבל), בכל קפיצה Δvᵢₙ בכניסה מתרחשת קפיצה מיידית במוצא בגודל Δvₒ = Δvᵢₙ · R₂/(R₁+R₂).",
+                  "תמיד שמור על רציפות מתח הקבל v_C(t₀⁺) = v_C(t₀⁻) — זו הדרך הבטוחה ביותר לבדוק את הקפיצה במוצא."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q29",
+          "label": "שאלה 29 (מתקדם)",
+          "title": "שאלה 29 — תופעת מעבר במעגל RL בין שני מקורות מתח עם נגד במקביל לסליל",
+          "badge": "מתקדם",
+          "statement": "במעגל הנתון מחוברים בין +10 V ל-−2 V הנגד R₁ = 10 kΩ, חיבור מקבילי של סליל L = 1 mH (זרם התחלתי אפס) ונגד R₂ = 1 kΩ, והנגד R₃ = 1 kΩ. א. מצא את vₒ(0⁺) ואת vₒ(∞). ב. חשב את התנגדות תבנין הנראית מהדקי הסליל ואת קבוע הזמן τ. ג. רשום את פונקציית מתח המוצא vₒ(t) וחשב את הזמן שבו מתח המוצא מגיע ל-−0.95 V.",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 330 225\" style=\"width:100%;max-width:330px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"165\" cy=\"20\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"165\" y=\"11\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"700\">+10 V</text><line x1=\"165\" y1=\"23\" x2=\"165\" y2=\"38\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"159.0\" y=\"38.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"178\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₁</text><text x=\"178\" y=\"65\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">10 kΩ</text><line x1=\"165\" y1=\"72\" x2=\"165\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"165\" cy=\"86\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"165\" y1=\"86\" x2=\"115\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"115\" y1=\"86\" x2=\"115\" y2=\"96\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"109.0\" y=\"96.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"103\" y=\"110\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"end\" font-weight=\"600\">R₂</text><text x=\"103\" y=\"123\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"end\">1 kΩ</text><line x1=\"115\" y1=\"130\" x2=\"115\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"115\" y1=\"140\" x2=\"165\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"165\" y1=\"86\" x2=\"165\" y2=\"95\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><path d=\"M 165 95.0 A 4.5 4.5 0 0 1 165 104.0 A 4.5 4.5 0 0 1 165 113.0 A 4.5 4.5 0 0 1 165 122.0 A 4.5 4.5 0 0 1 165 131.0\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"177\" y=\"110\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">L</text><text x=\"177\" y=\"123\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">1 mH</text><line x1=\"165\" y1=\"131\" x2=\"165\" y2=\"140\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"165\" cy=\"140\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"165\" y1=\"140\" x2=\"165\" y2=\"158\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"165\" cy=\"149\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"165\" y1=\"149\" x2=\"235\" y2=\"149\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"235\" cy=\"149\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"253\" y=\"153\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text><rect x=\"159.0\" y=\"158.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"178\" y=\"172\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₃</text><text x=\"178\" y=\"185\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">1 kΩ</text><line x1=\"165\" y1=\"192\" x2=\"165\" y2=\"204\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"165\" cy=\"207\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"165\" y=\"222\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">−2 V</text></svg>",
+              "caption": "איור 1 — ענף RL בין +10 V ל-−2 V כאשר הסליל L מחובר במקביל לנגד R₂."
+            },
+            {
+              "subheading": "סעיף א׳ — חישוב vₒ(0⁺) ו-vₒ(∞)"
+            },
+            {
+              "p": "ברגע t = 0⁺ הסליל מהווה נתק, ולכן כל הזרם עובר דרך R₁ + R₂ + R₃ = 12 kΩ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mfrac><mrow><mn>10</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>10</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>1.0</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>⇒</mo><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>0</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>1</mn><mo>=</mo><mo>−</mo><mn>1.0</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (t → ∞) הסליל מהווה קצר ומקצר את R₂, ולכן ההתנגדות הכוללת היא R₁ + R₃ = 11 kΩ:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>I</mi><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>11</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1.091</mn><mspace width=\"0.25em\"/><mi>mA</mi><mo>⇒</mo><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>∞</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>1.091</mn><mo>·</mo><mn>1</mn><mo>=</mo><mo>−</mo><mn>0.909</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ב׳ — התנגדות תבנין וקבוע הזמן τ"
+            },
+            {
+              "p": "מקצרים את שני מקורות המתח (+10 V ו-−2 V) לאדמה. מהדקי הסליל רואים את R₂ במקביל לטור R₁ + R₃:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mo>∥</mo><mo>(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>·</mo><mn>11</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>11</mn></mrow></mfrac><mo>=</mo><mn>916.7</mn><mspace width=\"0.25em\"/><mi>Ω</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>th</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>×</mo><msup><mn>10</mn><mo>−</mo><mn>3</mn></msup></mrow><mrow><mn>916.7</mn></mrow></mfrac><mo>=</mo><mn>1.091</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "subheading": "סעיף ג׳ — משוואת vₒ(t) והזמן להגעה ל-−0.95 V"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>0.909</mn><mo>−</mo><mn>0.0909</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><mi>t</mi></mrow><mrow><mn>1.091</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></mfrac></msup><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>−</mo><mn>0.95</mn><mo>=</mo><mo>−</mo><mn>0.9091</mn><mo>−</mo><mn>0.09091</mn><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>⇒</mo><msup><mi>e</mi><mo>−</mo><mfrac><mrow><msub><mi>t</mi><mn>1</mn></msub></mrow><mrow><mi>τ</mi></mrow></mfrac></msup><mo>=</mo><mfrac><mrow><mn>0.04091</mn></mrow><mrow><mn>0.09091</mn></mrow></mfrac><mo>=</mo><mn>0.45</mn></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mo>−</mo><mn>1.091</mn><mo>·</mo><mi>ln</mi><mo>(</mo><mn>0.45</mn><mo>)</mo><mo>=</mo><mn>0.87</mn><mspace width=\"0.25em\"/><mi>μs</mi></mrow></math>"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 360 165\" style=\"width:100%;max-width:360px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"55\" y1=\"138\" x2=\"342\" y2=\"138\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"138\" x2=\"55\" y2=\"18\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><text x=\"348\" y=\"142\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"end\">t (μs)</text><text x=\"50\" y=\"14\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10\" fill=\"#1f1630\" text-anchor=\"start\">vₒ(t) [V]</text><line x1=\"55\" y1=\"50.85714285714275\" x2=\"335\" y2=\"50.85714285714275\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"55\" y1=\"82.99999999999994\" x2=\"102.91046177306626\" y2=\"82.99999999999994\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><line x1=\"102.91046177306626\" y1=\"82.99999999999994\" x2=\"102.91046177306626\" y2=\"138\" stroke=\"#c62828\" stroke-width=\"1.0\" stroke-dasharray=\"3,3\"/><text x=\"49\" y=\"53.85714285714275\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#475569\" text-anchor=\"end\">−0.909</text><text x=\"49\" y=\"85.99999999999994\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">−0.95</text><text x=\"49\" y=\"125.28571428571428\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">−1.00</text><text x=\"102.91046177306626\" y=\"152\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#c62828\" text-anchor=\"middle\" font-weight=\"600\">0.87</text><text x=\"330\" y=\"152\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">5.0</text><polyline points=\"55.0,122.3 59.6,117.0 64.2,112.2 68.8,107.7 73.3,103.5 77.9,99.6 82.5,96.0 87.1,92.7 91.7,89.6 96.2,86.8 100.8,84.1 105.4,81.7 110.0,79.4 114.6,77.3 119.2,75.4 123.8,73.6 128.3,71.9 132.9,70.4 137.5,68.9 142.1,67.6 146.7,66.4 151.2,65.2 155.8,64.2 160.4,63.2 165.0,62.3 169.6,61.4 174.2,60.7 178.8,59.9 183.3,59.3 187.9,58.7 192.5,58.1 197.1,57.5 201.7,57.1 206.2,56.6 210.8,56.2 215.4,55.8 220.0,55.4 224.6,55.1 229.2,54.8 233.8,54.5 238.3,54.2 242.9,54.0 247.5,53.7 252.1,53.5 256.7,53.3 261.2,53.2 265.8,53.0 270.4,52.8 275.0,52.7 279.6,52.5 284.2,52.4 288.8,52.3 293.3,52.2 297.9,52.1 302.5,52.0 307.1,51.9 311.7,51.8 316.2,51.8 320.8,51.7 325.4,51.6 330.0,51.6\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.2\"/><circle cx=\"55\" cy=\"122.28571428571428\" r=\"2.8\" fill=\"#1565c0\"/><circle cx=\"102.91046177306626\" cy=\"82.99999999999994\" r=\"3.0\" fill=\"#c62828\"/></svg>",
+              "caption": "איור 2 — עליית מתח המוצא מ-−1.00 V אל −0.909 V וסימון הנקודה t₁ = 0.87 μs."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שיעור השינוי המדויק בשבר רציונלי",
+                "text": "היחס (vₒ(t₁) − vₒ(∞)) / (vₒ(0⁺) − vₒ(∞)) מצטמצם לשבר מדויק 9/20 = 0.45:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mfrac><mrow><mo>−</mo><mn>0.95</mn><mo>−</mo><mo>(</mo><mo>−</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>)</mo></mrow><mrow><mo>−</mo><mn>1</mn><mo>−</mo><mo>(</mo><mo>−</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>)</mo></mrow></mfrac><mo>=</mo><mn>0.45</mn><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / גודל",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">v_o(0⁺) = −1.00 V , v_o(∞) = −0.909 V</bdi>"
+                  ],
+                  [
+                    "ב׳",
+                    "<bdi dir=\"ltr\">R_th = 916.7 Ω , τ = 1.091 μs</bdi>"
+                  ],
+                  [
+                    "ג׳",
+                    "<bdi dir=\"ltr\">v_o(t) = −0.909 − 0.091·e^(−t / 1.091 μs) V , t₁ = 0.87 μs</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "כאשר הפרש המתחים בין vₒ(0⁺) ל-vₒ(∞) קטן (כאן רק 91 mV), שמור לפחות 3-4 ספרות משמעותיות בחישובי ביניים כדי למנוע שגיאת עיגול גדולה ב-ln.",
+                  "בקיצור מקורות מתח למציאת R_th, גם מקור +10 V וגם מקור −2 V מחוברים לאדמה, ולכן R₁ ו-R₃ מתחברים בטור זה לזה."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "dig01-q30",
+          "label": "שאלה 30 (מתקדם)",
+          "title": "שאלה 30 — תגובת רשת RL רב-נגדים לסדרת דפקים דו-קוטבית",
+          "badge": "מתקדם",
+          "statement": "במעגל הנתון מחוברים בין הכניסה למוצא שני ענפים מקביליים: ענף טורי של L = 3 H ו-R₁ = 1 kΩ, וענף נגד R₂ = 3 kΩ; מהמוצא לאדמה מחובר נגד R₃ = 6 kΩ. לכניסה מוזן אות דו-קוטבי: vᵢₙ = +27 V בתחום 0 ≤ t < 2 ms, vᵢₙ = 0 V בתחום 2 ≤ t < 3 ms, vᵢₙ = −27 V בתחום 3 ≤ t < 4 ms, ו-vᵢₙ = 0 V עבור t ≥ 4 ms. א. חשב את קבוע הזמן τ ואת הקפיצה המיידית במוצא לכל קפיצה Δvᵢₙ בכניסה. ב. חשב את מתח המוצא בקצוות כל ארבעת התחומים (t = 0⁺, 2⁻, 2⁺, 3⁻, 3⁺, 4⁻, 4⁺ ms). ג. שרטט את צורת גל המוצא vₒ(t).",
+          "blocks": [
+            {
+              "svg": "<svg viewBox=\"0 0 385 175\" style=\"width:100%;max-width:385px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><circle cx=\"40\" cy=\"62\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"22\" y=\"66\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"11.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"700\">vᵢₙ</text><line x1=\"43\" y1=\"62\" x2=\"85\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"85\" cy=\"62\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"85\" y1=\"62\" x2=\"85\" y2=\"34\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"85\" y1=\"34\" x2=\"108\" y2=\"34\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><path d=\"M 108.0 34 A 4.5 4.5 0 0 1 117.0 34 A 4.5 4.5 0 0 1 126.0 34 A 4.5 4.5 0 0 1 135.0 34 A 4.5 4.5 0 0 1 144.0 34\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><text x=\"126\" y=\"22\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">L</text><text x=\"126\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">3 H</text><line x1=\"144\" y1=\"34\" x2=\"184\" y2=\"34\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"184.0\" y=\"28.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"201\" y=\"24\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₁</text><text x=\"201\" y=\"52\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">1 kΩ</text><line x1=\"218\" y1=\"34\" x2=\"245\" y2=\"34\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"245\" y1=\"34\" x2=\"245\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"85\" y1=\"62\" x2=\"85\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"85\" y1=\"86\" x2=\"148\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"148.0\" y=\"80.0\" width=\"34\" height=\"12\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"165\" y=\"76\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"middle\" font-weight=\"600\">R₂</text><text x=\"165\" y=\"104\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"middle\">3 kΩ</text><line x1=\"182\" y1=\"86\" x2=\"245\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"245\" y1=\"86\" x2=\"245\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"245\" cy=\"62\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"245\" y1=\"62\" x2=\"295\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"295\" cy=\"62\" r=\"2.6\" fill=\"#1f1630\"/><line x1=\"295\" y1=\"62\" x2=\"295\" y2=\"88\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><rect x=\"289.0\" y=\"88.0\" width=\"12\" height=\"34\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.7\" rx=\"1\"/><text x=\"308\" y=\"102\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"10.5\" fill=\"#1f1630\" text-anchor=\"start\" font-weight=\"600\">R₃</text><text x=\"308\" y=\"115\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#475569\" text-anchor=\"start\">6 kΩ</text><line x1=\"295\" y1=\"122\" x2=\"295\" y2=\"145\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"295\" y1=\"145\" x2=\"295\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><line x1=\"285\" y1=\"151\" x2=\"305\" y2=\"151\" stroke=\"#1f1630\" stroke-width=\"1.8\"/><line x1=\"289\" y1=\"155\" x2=\"301\" y2=\"155\" stroke=\"#1f1630\" stroke-width=\"1.5\"/><line x1=\"292.5\" y1=\"159\" x2=\"297.5\" y2=\"159\" stroke=\"#1f1630\" stroke-width=\"1.3\"/><line x1=\"295\" y1=\"62\" x2=\"342\" y2=\"62\" stroke=\"#1f1630\" stroke-width=\"1.7\"/><circle cx=\"342\" cy=\"62\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/><text x=\"360\" y=\"66\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"12\" fill=\"#1565c0\" text-anchor=\"middle\" font-weight=\"700\">vₒ</text></svg>",
+              "caption": "איור 1 — רשת RL רב-נגדים ((L+R₁) ∥ R₂ עם עומס R₃ = 6 kΩ)."
+            },
+            {
+              "subheading": "סעיף א׳ — קבוע הזמן τ ויחס הקפיצה המיידית"
+            },
+            {
+              "p": "מקצרים את מקור הכניסה לאדמה ומוצאים את R_th מהדקי הסליל L:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>th</mi></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><msub><mi>R</mi><mn>2</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>3</mn></msub><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></math>"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mi>L</mi></mrow><mrow><msub><mi>R</mi><mi>th</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mspace width=\"0.25em\"/><mi>H</mi></mrow><mrow><mn>3</mn><mspace width=\"0.25em\"/><mi>kΩ</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.25em\"/><mi>ms</mi></mrow></math>"
+            },
+            {
+              "p": "מאחר שזרם הסליל i_L אינו יכול לקפוץ, בכל קפיצה Δvᵢₙ בכניסה מתנהג הסליל כמקור זרם קבוע והשינוי מתחלק דרך R₂ ו-R₃ בלבד:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>Δ</mi><msub><mi>v</mi><mi>o</mi></msub><mo>=</mo><mi>Δ</mi><msub><mi>v</mi><mi>in</mi></msub><mo>·</mo><mfrac><mrow><msub><mi>R</mi><mn>3</mn></msub></mrow><mrow><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mi>Δ</mi><msub><mi>v</mi><mi>in</mi></msub></mrow></math>"
+            },
+            {
+              "p": "במצב יציב (L קצר) מתקבל R₁ ∥ R₂ = 0.75 kΩ, ולכן ערך השאיפה לכל רמת כניסה קבועה הוא vₒ(∞) = (6/6.75)·vᵢₙ = (8/9)·vᵢₙ (כלומר ±24 V עבור ±27 V)."
+            },
+            {
+              "subheading": "סעיף ב׳ — חישוב ערכי המוצא בכל התחומים"
+            },
+            {
+              "p": "תחום 1 (0 ≤ t < 2 ms, vᵢₙ = +27 V): vₒ(0⁺) = (2/3)·27 = 18 V, vₒ(∞) = 24 V:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>2</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><mn>24</mn><mo>−</mo><mn>6</mn><msup><mi>e</mi><mo>−</mo><mn>2</mn></msup><mo>=</mo><mn>23.19</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>2</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>23.19</mn><mo>−</mo><mn>18</mn><mo>=</mo><mn>5.19</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "תחום 2 (2 ≤ t < 3 ms, vᵢₙ = 0 V): דעיכה אל 0 V למשך τ = 1 ms:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>3</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><mn>5.19</mn><msup><mi>e</mi><mo>−</mo><mn>1</mn></msup><mo>=</mo><mn>1.91</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>3</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mn>1.91</mn><mo>−</mo><mn>18</mn><mo>=</mo><mo>−</mo><mn>16.09</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "תחום 3 (3 ≤ t < 4 ms, vᵢₙ = −27 V): שאיפה מ-−16.09 V אל −24 V למשך τ = 1 ms:"
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>24</mn><mo>+</mo><mn>7.91</mn><msup><mi>e</mi><mo>−</mo><mn>1</mn></msup><mo>=</mo><mo>−</mo><mn>21.09</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>⇒</mo><mspace width=\"0.3em\"/><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>21.09</mn><mo>+</mo><mn>18</mn><mo>=</mo><mo>−</mo><mn>3.09</mn><mspace width=\"0.25em\"/><mi>V</mi></mrow></math>"
+            },
+            {
+              "p": "תחום 4 (t ≥ 4 ms, vᵢₙ = 0 V): המוצא דועך מעריכית מ-−3.09 V חזרה ל-0 V עם τ = 1 ms."
+            },
+            {
+              "subheading": "סעיף ג׳ — שרטוט גל המוצא vₒ(t)"
+            },
+            {
+              "svg": "<svg viewBox=\"0 0 375 182\" style=\"width:100%;max-width:375px;height:auto;direction:ltr;display:block;margin:4px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"aK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1f1630\"/></marker><marker id=\"aB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#1565c0\"/></marker><marker id=\"aR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#c62828\"/></marker><marker id=\"aG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9Z\" fill=\"#14804a\"/></marker></defs><line x1=\"50\" y1=\"94\" x2=\"345\" y2=\"94\" stroke=\"#1f1630\" stroke-width=\"1.4\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"14\" stroke=\"#1f1630\" stroke-width=\"1.4\"/><text x=\"352\" y=\"89\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"end\">t (ms)</text><text x=\"46\" y=\"14\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"9.5\" fill=\"#1f1630\" text-anchor=\"start\">v(t) [V]</text><polyline points=\"50.0,94.0 50.0,22.5 145.0,22.5 145.0,94.0 192.5,94.0 192.5,165.6 240.0,165.6 240.0,94.0 335.0,94.0\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><polyline points=\"50.0,94.0 50.0,46.3 54.0,45.0 57.9,43.9 61.9,42.8 65.8,41.8 69.8,40.9 73.8,40.0 77.7,39.3 81.7,38.6 85.6,37.9 89.6,37.3 93.5,36.8 97.5,36.2 101.5,35.8 105.4,35.4 109.4,35.0 113.3,34.6 117.3,34.3 121.2,33.9 125.2,33.7 129.2,33.4 133.1,33.2 137.1,32.9 141.0,32.7 145.0,32.6 145.0,80.3 148.4,81.2 151.8,82.1 155.2,82.9 158.6,83.7 162.0,84.4 165.4,85.0 168.8,85.7 172.1,86.2 175.5,86.8 178.9,87.3 182.3,87.7 185.7,88.2 189.1,88.6 192.5,88.9 192.5,136.6 195.9,138.1 199.3,139.4 202.7,140.7 206.1,141.9 209.5,142.9 212.9,143.9 216.2,144.9 219.6,145.8 223.0,146.6 226.4,147.3 229.8,148.0 233.2,148.7 236.6,149.3 240.0,149.9 240.0,102.2 244.0,101.5 247.9,100.9 251.9,100.4 255.8,99.9 259.8,99.4 263.8,99.0 267.7,98.6 271.7,98.2 275.6,97.9 279.6,97.6 283.5,97.3 287.5,97.0 291.5,96.8 295.4,96.6 299.4,96.3 303.3,96.2 307.3,96.0 311.2,95.8 315.2,95.7 319.2,95.5 323.1,95.4 327.1,95.3 331.0,95.2 335.0,95.1\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.1\"/><text x=\"44\" y=\"25.450000000000003\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#14804a\" text-anchor=\"end\">+27</text><text x=\"44\" y=\"49.300000000000004\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1565c0\" text-anchor=\"end\" font-weight=\"600\">+18</text><text x=\"44\" y=\"168.55\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#14804a\" text-anchor=\"end\">−27</text><text x=\"44\" y=\"97\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#1f1630\" text-anchor=\"end\">0</text><text x=\"145.0\" y=\"106\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#334155\" text-anchor=\"middle\">2</text><text x=\"192.5\" y=\"89\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#334155\" text-anchor=\"middle\">3</text><text x=\"240.0\" y=\"89\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8.5\" fill=\"#334155\" text-anchor=\"middle\">4</text><circle cx=\"145.0\" cy=\"32.55183100346215\" r=\"2.5\" fill=\"#c62828\"/><circle cx=\"145.0\" cy=\"80.25183100346214\" r=\"2.5\" fill=\"#c62828\"/><circle cx=\"192.5\" cy=\"136.64233127242312\" r=\"2.5\" fill=\"#c62828\"/><circle cx=\"240.0\" cy=\"149.89010454024282\" r=\"2.5\" fill=\"#c62828\"/><text x=\"141.0\" y=\"26.551831003462148\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">23.2</text><text x=\"149.0\" y=\"77.25183100346214\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">5.2</text><text x=\"188.5\" y=\"140.64233127242312\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"end\" font-weight=\"600\">-16.1</text><text x=\"244.0\" y=\"153.89010454024282\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\" font-size=\"8\" fill=\"#c62828\" text-anchor=\"start\" font-weight=\"600\">-21.1</text></svg>",
+              "caption": "איור 2 — אות הכניסה הדו-קוטבי (ירוק מקווקו) ותגובת המוצא vₒ(t) (כחול) על ציר הזמן."
+            },
+            {
+              "verify": {
+                "title": "בדיקת שימור זרם הסליל ברגע t = 4 ms",
+                "text": "לפי KCL בצומת המוצא מתקיים vₒ = (2/3)vᵢₙ + 2 kΩ · i_L. ברגע t = 4 ms⁻ הזרם i_L = −1.545 mA נותן:",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>−</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>18</mn><mo>+</mo><mn>2</mn><mo>·</mo><mo>(</mo><mo>−</mo><mn>1.545</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>21.09</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.6em\"/><mo>,</mo><mspace width=\"0.6em\"/><msub><mi>v</mi><mi>o</mi></msub><mo>(</mo><msup><mn>4</mn><mo>+</mo></msup><mo>)</mo><mo>=</mo><mo>−</mo><mn>3.09</mn><mspace width=\"0.25em\"/><mi>V</mi><mspace width=\"0.3em\"/><mi>✓</mi></mrow></math>"
+              }
+            },
+            {
+              "summaryTable": {
+                "headers": [
+                  "סעיף / רגע",
+                  "תשובה סופית"
+                ],
+                "rows": [
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">τ = 1 ms , Δv_o = (2/3)·Δv_in = ±18 V</bdi>"
+                  ],
+                  [
+                    "ב׳ (0⁺, 2⁻, 2⁺)",
+                    "<bdi dir=\"ltr\">18.00 V → 23.19 V → 5.19 V</bdi>"
+                  ],
+                  [
+                    "ב׳ (3⁻, 3⁺)",
+                    "<bdi dir=\"ltr\">1.91 V → -16.09 V</bdi>"
+                  ],
+                  [
+                    "ב׳ (4⁻, 4⁺)",
+                    "<bdi dir=\"ltr\">-21.09 V → -3.09 V</bdi>"
+                  ]
+                ]
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט (הנדסאים)",
+                "items": [
+                  "במעגל עם סדרת דפקים, חשב פעם אחת את יחס הקפיצה המיידית Δvₒ/Δvᵢₙ ואת יחס המצב היציב vₒ(∞)/vᵢₙ — ואז כל תחום הופך לחישוב מהיר של צעד אחד.",
+                  "בכל מעבר בין תחומים קבוע הזמן τ אינו משתנה, כי מבנה המעגל הליניארי זהה בכל התחומים."
                 ]
               }
             }
