@@ -42,6 +42,15 @@ This document defines the unified visual, structural, and technical standards fo
 
 ---
 
-## 5. Official Exam Banks (711001 / 815381)
+## 5. Printable Laboratory Worksheets (A4 PDF)
+- **Approved Visual Styles** (chosen from the 16-sheet A4 lab moodboard, harmonized with the Gamma palette and print-friendly for classroom distribution):
+  - **Style #2 — Snow White & Crimson Tech:** crisp white page, bold black typography, sharp crimson-red vertical/top accent stripe, clean schematic & measurement tables (pairs with Gamma #8).
+  - **Style #4 — Cloud Grey & Electric Orange:** cool light-grey header band, charcoal headings, crisp electric-orange accent bar & step indicators (pairs with Gamma #11).
+  - **Style #7 — Classic Academic Monochrome:** ultra-clean Swiss black-and-white with subtle silver hairline rules — optimal for high-volume B&W classroom printing.
+- **Required Elements:** Lab header (number, title, subject code 11.9012 / 11.9011), objectives & components box, crisp IEC/Mike SVG circuit schematic (`−` on TOP, `+` on BOTTOM for OpAmps), structured measurement tables, analysis questions, and `CS-001` footer on every page.
+
+---
+
+## 6. Official Exam Banks (711001 / 815381)
 - Every exam question includes: official exam page scan (`img`) + clean Hebrew question statement (`נוסח השאלה`) + full step-by-step solution + verification & summary table.
 - Always verify official subject codes, hours, chapters, and labs from the MoE Electronics Curriculum portal (`י״ג` / `י״ד`).
