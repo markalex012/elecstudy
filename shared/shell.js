@@ -16,13 +16,29 @@
       `<button type="button" class="sidebar-toggle" aria-label="כווץ או הרחב תפריט צד" title="כווץ / הרחב תפריט צד">»</button>` +
       `</div>`
     );
+    const renderIcon = (item) =>
+      item.iconImg
+        ? `<img class="side-icon-img" src="${base}${item.iconImg}" alt="" width="34" height="34">`
+        : `<span class="side-icon" aria-hidden="true">${item.icon || ""}</span>`;
+
     if (s.featured) {
       parts.push(
         `<a class="featured" href="${s.featured.href}"><i aria-hidden="true">${s.featured.icon}</i><strong dir="ltr">${s.featured.title}</strong><span>${s.featured.subtitle}</span></a>`
       );
     }
 
-    for (const g of s.groups) {
+    for (const d of (s.directLinks || [])) {
+      const titleHtml = d.bidi ? `<bdi>${d.title}</bdi>` : d.title;
+      const isExt = /^https?:\/\//i.test(d.href);
+      const attrs = isExt
+        ? `href="${d.href}" target="_blank" rel="noopener"`
+        : `href="${d.href}"`;
+      parts.push(
+        `<a class="side-direct-link" ${attrs}>${renderIcon(d)}<span class="side-link-label">${titleHtml}</span></a>`
+      );
+    }
+
+    for (const g of (s.groups || [])) {
       const linksHtml = g.links
         .map((l) => {
           const href =
@@ -31,23 +47,24 @@
               : /^(https?:\/\/|#|mailto:)/i.test(l.href)
                 ? l.href
                 : `${base}${l.href}`;
-          return `<a href="${href}">${l.label}<span aria-hidden="true">‹</span></a>`;
+          const ext = /^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener"' : "";
+          return `<a href="${href}"${ext}>${l.label}<span aria-hidden="true">‹</span></a>`;
         })
         .join("");
       const titleHtml = g.bidi ? `<bdi>${g.title}</bdi>` : g.title;
       parts.push(
-        `<details class="side-group"><summary><span class="side-icon" aria-hidden="true">${g.icon}</span>${titleHtml}</summary>${linksHtml}</details>`
+        `<details class="side-group"><summary>${renderIcon(g)}<span class="side-link-label">${titleHtml}</span><b class="side-caret" aria-hidden="true">⌄</b></summary>${linksHtml}</details>`
       );
     }
 
     const ytHtml = s.youtube.links
       .map((l) => {
         const inner = l.bidi ? `<bdi>${l.label}</bdi>` : l.label;
-        return `<a href="${l.href}">${inner}<span aria-hidden="true">‹</span></a>`;
+        return `<a href="${l.href}" target="_blank" rel="noopener">${inner}<span aria-hidden="true">‹</span></a>`;
       })
       .join("");
     parts.push(
-      `<details class="side-group"><summary class="youtube"><span aria-hidden="true">▶</span>${s.youtube.title} <b aria-hidden="true">⌄</b></summary>${ytHtml}</details>`
+      `<details class="side-group"><summary class="youtube-summary">${renderIcon(s.youtube)}<span class="side-link-label"><bdi>${s.youtube.title}</bdi></span><b class="side-caret" aria-hidden="true">⌄</b></summary>${ytHtml}</details>`
     );
 
     parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi>PayPal</bdi></span>`);
