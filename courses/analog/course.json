@@ -431,56 +431,57 @@
   ],
   "exams": {
     "tabLabel": "בחינות גמר 711001",
-    "title": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה תקבילית בלבד)",
+    "code": "711001",
+    "heading": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה תקבילית בלבד)",
     "lead": "כל שאלוני 711001 מהמאגר הרשמי (bagmgr) שבהם הופיע פרק אלקטרוניקה תקבילית א׳ (2012–2026), ערוכים כך שכל קובץ מכיל את שער השאלון, שאלות תקבילית בלבד ונספחי הרכיבים הרלוונטיים.",
     "items": [
       {
         "year": "2026",
-        "title": "בחינת גמר 711001 — אביב 2026 (תשפ״ו)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ו)",
-        "examUrl": "../../materials/analog/exams/711001-2026-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״ו",
+        "pdfUrl": "../../materials/analog/exams/711001-2026-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
       },
       {
         "year": "2023",
-        "title": "בחינת גמר 711001 — אביב 2023 (תשפ״ג)",
-        "summary": "שאלות 1–4 + נספח א׳ לשאלה 3 (אביב תשפ״ג)",
-        "examUrl": "../../materials/analog/exams/711001-2023-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״ג · כולל נספח",
+        "pdfUrl": "../../materials/analog/exams/711001-2023-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
       },
       {
         "year": "2022",
-        "title": "בחינת גמר 711001 — אביב 2022 (תשפ״ב)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשפ״ב)",
-        "examUrl": "../../materials/analog/exams/711001-2022-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״ב",
+        "pdfUrl": "../../materials/analog/exams/711001-2022-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
       },
       {
         "year": "2018",
-        "title": "בחינת גמר 711001 — אביב 2018 (תשע״ח)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ח)",
-        "examUrl": "../../materials/analog/exams/711001-2018-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ח",
+        "pdfUrl": "../../materials/analog/exams/711001-2018-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
       },
       {
         "year": "2016",
-        "title": "בחינת גמר 711001 — אביב 2016 (תשע״ו)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ו)",
-        "examUrl": "../../materials/analog/exams/711001-2016-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ו",
+        "pdfUrl": "../../materials/analog/exams/711001-2016-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
       },
       {
         "year": "2013",
-        "title": "בחינת גמר 711001 — אביב 2013 (תשע״ג)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ג)",
-        "examUrl": "../../materials/analog/exams/711001-2013-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ג",
+        "pdfUrl": "../../materials/analog/exams/711001-2013-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
       },
       {
         "year": "2012",
-        "title": "בחינת גמר 711001 — אביב 2012 (תשע״ב)",
-        "summary": "שאלות 1–4 — אלקטרוניקה תקבילית א׳ (אביב תשע״ב)",
-        "examUrl": "../../materials/analog/exams/711001-2012-analog.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ב",
+        "pdfUrl": "../../materials/analog/exams/711001-2012-analog.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
       }
     ]

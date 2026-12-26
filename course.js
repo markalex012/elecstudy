@@ -546,7 +546,7 @@
   function renderExamsCatalog(exams) {
     const card = el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
-        el("h3", {}, exams.heading || "מאגר בחינות גמר לפי שנים")
+        el("h3", {}, exams.heading || exams.title || "מאגר בחינות גמר לפי שנים")
       ]),
       el("div", { className: "section-card-body" }, [
         exams.lead ? el("p", { className: "section-lead" }, exams.lead) : null,
@@ -558,10 +558,10 @@
                 el("article", { className: "exam-card" }, [
                   el("div", { className: "exam-card-top" }, [
                     el("span", { className: "exam-year" }, String(item.year)),
-                    el("span", { className: "exam-session" }, item.session)
+                    item.session ? el("span", { className: "exam-session" }, item.session) : null
                   ]),
                   el("div", { className: "exam-actions" }, [
-                    makeTileBtn({ label: `שאלון ${item.code || exams.code || ""} (PDF)`, url: item.pdfUrl, kind: "pdf", full: true }),
+                    makeTileBtn({ label: `שאלון ${item.code || exams.code || ""} (PDF)`, url: item.pdfUrl || item.examUrl, kind: "pdf", full: true }),
                     makeTileBtn({
                       label: item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)",
                       url: item.solutionUrl || null,

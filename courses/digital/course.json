@@ -291,63 +291,64 @@
   ],
   "exams": {
     "tabLabel": "בחינות גמר 711001",
-    "title": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה ספרתית בלבד)",
+    "code": "711001",
+    "heading": "בחינות גמר משרד החינוך — שאלון 711001 (פרק אלקטרוניקה ספרתית בלבד)",
     "lead": "כל 8 שאלוני 711001 מהמאגר הרשמי (bagmgr) שבהם הופיע פרק אלקטרוניקה ספרתית (2014–2025), ערוכים כך שכל קובץ מכיל את שער השאלון, שאלות אלקטרוניקה ספרתית בלבד (שאלות 1–4) ונספחי הרכיבים הרלוונטיים, עם פתרונות מלאים ומאומתים לכל 32 השאלות.",
     "items": [
       {
         "year": "2025",
-        "title": "בחינת גמר 711001 — אביב 2025 (תשפ״ה)",
-        "summary": "שאלות 1–4 + נספח א׳ לשאלה 3 (LM555) — אלקטרוניקה ספרתית (אביב תשפ״ה)",
-        "examUrl": "../../materials/digital/exams/711001-2025-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״ה · כולל נספח LM555",
+        "pdfUrl": "../../materials/digital/exams/711001-2025-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2025"
       },
       {
         "year": "2024",
-        "title": "בחינת גמר 711001 — אביב 2024 (תשפ״ד)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשפ״ד)",
-        "examUrl": "../../materials/digital/exams/711001-2024-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״ד",
+        "pdfUrl": "../../materials/digital/exams/711001-2024-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2024"
       },
       {
         "year": "2021",
-        "title": "בחינת גמר 711001 — אביב 2021 (תשפ״א)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשפ״א)",
-        "examUrl": "../../materials/digital/exams/711001-2021-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשפ״א",
+        "pdfUrl": "../../materials/digital/exams/711001-2021-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2021"
       },
       {
         "year": "2020",
-        "title": "בחינת גמר 711001 — אביב 2020 (תש״ף)",
-        "summary": "שאלות 1–4 + נספח א׳ לשאלה 3 (CD4511) — אלקטרוניקה ספרתית (אביב תש״ף)",
-        "examUrl": "../../materials/digital/exams/711001-2020-digital.pdf",
+        "code": "711001",
+        "session": "אביב תש״ף · כולל נספח CD4511",
+        "pdfUrl": "../../materials/digital/exams/711001-2020-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2020"
       },
       {
         "year": "2019",
-        "title": "בחינת גמר 711001 — אביב 2019 (תשע״ט)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשע״ט)",
-        "examUrl": "../../materials/digital/exams/711001-2019-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ט",
+        "pdfUrl": "../../materials/digital/exams/711001-2019-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2019"
       },
       {
         "year": "2017",
-        "title": "בחינת גמר 711001 — אביב 2017 (תשע״ז)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשע״ז)",
-        "examUrl": "../../materials/digital/exams/711001-2017-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ז",
+        "pdfUrl": "../../materials/digital/exams/711001-2017-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2017"
       },
       {
         "year": "2015",
-        "title": "בחינת גמר 711001 — אביב 2015 (תשע״ה)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשע״ה)",
-        "examUrl": "../../materials/digital/exams/711001-2015-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ה",
+        "pdfUrl": "../../materials/digital/exams/711001-2015-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2015"
       },
       {
         "year": "2014",
-        "title": "בחינת גמר 711001 — אביב 2014 (תשע״ד)",
-        "summary": "שאלות 1–4 — אלקטרוניקה ספרתית (אביב תשע״ד)",
-        "examUrl": "../../materials/digital/exams/711001-2014-digital.pdf",
+        "code": "711001",
+        "session": "אביב תשע״ד",
+        "pdfUrl": "../../materials/digital/exams/711001-2014-digital.pdf",
         "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2014"
       }
     ]
