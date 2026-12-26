@@ -5,7 +5,7 @@
       "id": "sol-mit-08",
       "badge": "פרק 8 · פתרון תרגילים (מיתוג ומערכות ספרתיות 11.9007)",
       "title": "פרק 8 — מעגלים עוקבים: Latches, פליפ-פלופים וטבלאות עירור: פתרונות מלאים (20 שאלות)",
-      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 8 במיתוג ומערכות ספרתיות (11.9007): Latch SR/D, FF SR/D/T/JK, טבלאות עירור, Preset/Clear, המרות ותרשימי זמנים — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
+      "lead": "פתרונות מלאים ומדורגים (8 קל · 8 בינוני · 4 מתקדם) לכל 20 התרגילים של פרק 8 במיתוג ומערכות ספרתיות (11.9007): Latch SR/D, FF SR/D/T/JK, טבלאות עירור, Preset/Clear, המרות ותרשימי זים — כולל נוסחאות MathML, דיאגרמות SVG, בדיקות אימות וטבלאות סיכום.",
       "actions": [
         {
           "label": "קובץ התרגילים (PDF)",
@@ -26,13 +26,41 @@
           "statement": "הסבירו במשפט את ההבדל בין מעגל צירופי למעגל עוקב.",
           "blocks": [
             {
-              "subheading": "הגדרה"
+              "subheading": "סעיף א׳ — Combinational"
             },
             {
-              "p": "במעגל צירופי המוצא תלוי רק בקלט הנוכחי; במעגל עוקב המוצא תלוי גם בהיסטוריה (מצב נשמר)."
+              "p": "הפלט הוא פונקציה של הקלט הנוכחי בלבד: Y=f(X). אין זיכרון."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y(t) = f(X(t), Q(t))</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Sequential"
+            },
+            {
+              "p": "הפלט תלוי בקלט <b>ובמצב הקודם</b>: Y=f(X,Q). מכיל Flip-Flops ושעון."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "ההבדל המרכזי: ל-Sequential יש <b>זיכרון/משוב</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צירופי: חסר זיכרון; עוקב: כולל FF ושעון</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "אותו קלט יכול להפיק פלט שונה במצב אחר ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>צירופי: חסר זיכרון; עוקב: כולל FF ושעון</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "צירופי: Y=f(X)",
+                  "עוקב: Y=f(X,Q) + FLIP-FLOP"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -58,13 +86,41 @@
           "statement": "כתבו את טבלת האמת של Latch SR הבנוי מ-2 שערי NOR (כניסות S,R פעילות-גבוה).",
           "blocks": [
             {
-              "subheading": "SR NOR"
+              "subheading": "סעיף א׳ — מבנה"
             },
             {
-              "p": "S=1,R=0 → Q=1 (Set); S=0,R=1 → Q=0 (Reset); S=0,R=0 → זכירה; S=1,R=1 → אסור (Q=Q̄=0)."
+              "p": "2 שערי NOR מחוברים במשוב פוזיטיבי: Q = (S+R')' ; Q' = (R+S')'."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = S + R̄Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — טבלת אמת"
+            },
+            {
+              "p": "S=1,R=0 ⇒ Set (Q=1); S=0,R=1 ⇒ Reset (Q=0); S=0,R=0 ⇒ Hold (שמירה); S=1,R=1 ⇒ אסור."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "מצב (1,1) גורם ל-Q=Q'=0 ואחריו מצב non-steady/race."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Set=10, Reset=01, Hold=00, Forbidden=11</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S=0,R=0 ⇒ Q נשמר (זיכרון!) ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Set=10, Reset=01, Hold=00, Forbidden=11</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "S:R = 10 Set, 01 Reset, 00 Hold, 11 FORBIDDEN",
+                  "NOR latch = פעילสูง"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -90,13 +146,41 @@
           "statement": "מה תפקיד Latch D ומה המשוואה שלו?",
           "blocks": [
             {
-              "subheading": "D Latch"
+              "subheading": "סעיף א׳ — תפקיד"
             },
             {
-              "p": "מונע מצב אסור: D=S, R=S̄. כאשר EN=1 → Q+=D; כאשר EN=0 → Q+=Q."
+              "p": "Latch D (שקוף) שומר על ערך D כל עוד EN=1, ומקפיא כשהדקה EN=0."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = EN·D + EN̄·Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואה"
+            },
+            {
+              "p": "Q⁺ = EN·D + EN'·Q."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן EN=1 ⇒ Q⁺=D (שקוף); EN=0 ⇒ Q⁺=Q (שמירה)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = EN·D + EN&#x27;·Q</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "EN=1 ⇒ Q עוקב אחרי D; EN=0 ⇒ Q נשאר ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = EN·D + EN&#x27;·Q</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Latch D = 'שקוף' ברמה",
+                  "Q⁺=EN·D+EN'·Q"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -122,13 +206,41 @@
           "statement": "במה שונה Flip-Flop D מ-Latch D?",
           "blocks": [
             {
-              "subheading": "D-FF"
+              "subheading": "סעיף א׳ — Latch"
             },
             {
-              "p": "FF מעדכן מצב רק ברגע הקצה (Edge) של השעון — לא כל זמן שה-Enable גבוה."
+              "p": "Latch הוא רגיש-רמה (Level-Triggered): שקוף כל זמן ש-EN=1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = D @ rising CLK</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Flip-Flop"
+            },
+            {
+              "p": "FF D הוא קצה-מופעל (Edge-Triggered): קולט את D רק ב-<b>רגע</b> הקצה (עולה/יורד)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן FF הוא יציב לאורך רוב המחזור — פחות חשוף לגליצ'ים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Latch: Level; FF: Edge-Triggered</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Latch: שקוף כל ה-EN=1; FF: קולט בקצה בלבד ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Latch: Level; FF: Edge-Triggered</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Latch = רמה; FF = קצה",
+                  "FF D מורכב מ-2 latches (מאסטר-סלייב)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -154,13 +266,41 @@
           "statement": "כתבו את משוואת ה-Flip-Flop T והסבירו.",
           "blocks": [
             {
-              "subheading": "T-FF"
+              "subheading": "סעיף א׳ — משוואה"
             },
             {
-              "p": "כש-T=0 שומר; כש-T=1 מהפך (Toggle)."
+              "p": "T-FF (Toggle): Q⁺ = T⊕Q = T'·Q + T·Q'."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = T⊕Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משמעות"
+            },
+            {
+              "p": "T=0 ⇒ Q⁺=Q (שמירה); T=1 ⇒ Q⁺=Q' (היפוך)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש במונים (Counter) — כל FF מתהפך בכל דופק."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = T⊕Q</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "T=0 שמירה; T=1 היפוך ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = T⊕Q</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T=Toggle",
+                  "Q⁺ = T⊕Q"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -186,13 +326,41 @@
           "statement": "מה היתרון של JK על SR?",
           "blocks": [
             {
-              "subheading": "JK-FF"
+              "subheading": "סעיף א׳ — בעיית SR"
             },
             {
-              "p": "כש-J=K=1 המצב מתהפך (Toggle) במקום מצב אסור."
+              "p": "ה-SR-FF אוסר על S=R=1 (מצב אסור)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = JQ̄ + K̄Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תיקון JK"
+            },
+            {
+              "p": "JK מגדיר J=K=1 ⇒ <b>Toggle</b> (Q⁺=Q') במקום אסור."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כך כל 4 צירופי הכניסות חוקיים ⇒ JK גמיש ואוניברסלי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=K=1 ⇒ Toggle (Q⁺=Q&#x27;)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "J=K=1 ⇒ Q⁺=Q' (היפוך) — אין מצב אסור ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=K=1 ⇒ Toggle (Q⁺=Q&#x27;)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "J=K=1 = Toggle",
+                  "JK = SR + תיקון מצב 11"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -218,13 +386,41 @@
           "statement": "מדוע JK נחשב כללי יותר מ-SR?",
           "blocks": [
             {
-              "subheading": "JK"
+              "subheading": "סעיף א׳ — הכללה"
             },
             {
-              "p": "SR הוא מקרה פרטי של JK (ללא Toggle); JK מאפשר גם Set, Reset, Hold ו-Toggle."
+              "p": "SR הוא מקרה פרטי של JK: JK עם J=S, K=R (כשלא משתמשים ב-J=K=1)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>SR ⊂ JK</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "JK מוסיף את פעולת ה-Toggle, לכן ניתן לממש כל FF אחר (D, T, SR) מו."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן JK הוא 'אוניברסלי' מבין ה-FF."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>JK מכיל SR + Toggle ⇒ אוניברסלי</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "JK(S,R) = SR; JK(J=K=1) = T ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>JK מכיל SR + Toggle ⇒ אוניברסלי</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "SR ⊂ JK",
+                  "JK ⇒ D (J=D,K=D'), T (J=K=T)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -250,13 +446,41 @@
           "statement": "מהי טבלת העירור (Excitation Table) של D-FF?",
           "blocks": [
             {
-              "subheading": "Excitation D"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "עבור Q→0: D=0; עבור Q→1: D=1. כלומר D = Q+."
+              "p": "טבלת העירור נותנת את הכניסה הדרושה למעבר Q→Q⁺."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D = Q+</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — D-FF"
+            },
+            {
+              "p": "D=Q⁺ תמיד: 0→0: D=0; 0→1: D=1; 1→0: D=0; 1→1: D=1."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "הכי פשוטה — עותק של Q⁺."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D = Q⁺</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D = Q⁺ (אין תנאי) ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D = Q⁺</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "D-FF: D=Q⁺",
+                  "המרה פשוטה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -282,13 +506,41 @@
           "statement": "מהי טבלת העירור של T-FF?",
           "blocks": [
             {
-              "subheading": "Excitation T"
+              "subheading": "סעיף א׳ — מעבר"
             },
             {
-              "p": "ללא שינוי → T=0; הפיכה → T=1. כלומר T = Q⊕Q+."
+              "p": "T=0 כשהמצב לא משתנה (0→0, 1→1); T=1 כשמתהפך (0→1, 1→0)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T = Q⊕Q+</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואה"
+            },
+            {
+              "p": "T = Q⊕Q⁺."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "טבלה: 0→0:T=0; 0→1:T=1; 1→0:T=1; 1→1:T=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T = Q⊕Q⁺</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "T=1 ⇔ Q⁺=Q' ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T = Q⊕Q⁺</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T = Q⊕Q⁺",
+                  "Toggle כאשר Q משתנה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -314,13 +566,41 @@
           "statement": "מהי טבלת העירור של JK-FF?",
           "blocks": [
             {
-              "subheading": "Excitation JK"
+              "subheading": "סעיף א׳ — טבלה"
             },
             {
               "p": "0→0: J=0,K=X; 0→1: J=1,K=X; 1→0: J=X,K=1; 1→1: J=X,K=0."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J = Q+, K = Q̄+ (כאשר X=don't care)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — כלל"
+            },
+            {
+              "p": "J קובע את 0→1 (Set), K קובע את 1→0 (Reset); X = 'don't care'."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש לתכנון מונים ו-FSM."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>0→0: J0 KX; 0→1: J1 KX; 1→0: JX K1; 1→1: JX K0</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "0→1: J=1; 1→0: K=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>0→0: J0 KX; 0→1: J1 KX; 1→0: JX K1; 1→1: JX K0</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "J=Set, K=Reset; X=לא אכפת",
+                  "טבלת העירור JK"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -346,13 +626,41 @@
           "statement": "כיצד בנוי Latch SR משערי NAND (S̄,R̄ פעילים-נמוך)?",
           "blocks": [
             {
-              "subheading": "SR NAND"
+              "subheading": "סעיף א׳ — מבנה"
             },
             {
-              "p": "כניסות אקטיביות נמוך: S̄=0 → Set; R̄=0 → Reset; שניהם 1 → Hold; אסור: שניהם 0."
+              "p": "2 שערי NAND במשוב: כניסות S' (Set-bar) ו-R' (Reset-bar)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q+ = S̄ + R·Q (S=1,R=0→Set)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פעולה"
+            },
+            {
+              "p": "S'=0,R'=1 ⇒ Set; S'=1,R'=0 ⇒ Reset; 1,1 ⇒ Hold; 0,0 ⇒ אסור."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "פעיל-נמוך (Active-Low) — היפוך מה-NOR latch."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S&#x27;R&#x27;=01 Set; 10 Reset; 11 Hold; 00 אסור</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S'=0 ⇒ Q=1 (Set) ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S&#x27;R&#x27;=01 Set; 10 Reset; 11 Hold; 00 אסור</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NAND latch = פעיל נמוך",
+                  "0 מפעיל (בניגוד ל-NOR)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -378,13 +686,41 @@
           "statement": "כיצד בונים D-FF עם Enable (DFFE) בעזרת MUX 2:1?",
           "blocks": [
             {
-              "subheading": "DFFE"
+              "subheading": "סעיף א׳ — DFFE"
             },
             {
-              "p": "D_in של FF = EN?D:Q. ה-MUX בוחר בין D ל-Q לפי EN."
+              "p": "Flip-Flop D עם Enable: מעדכן רק כשהשעון והמעטפת ET=1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D_FF = EN·D + EN̄·Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — MUX"
+            },
+            {
+              "p": "MUX 2:1 עם כניסת בקרה EN: D_FF = EN·D + EN'·Q."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כש-EN=1: D נכנס ל-FF; כש-EN=0: Q מוזרם חזרה (שמירה)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D_FF = EN·D + EN&#x27;·Q</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "EN=0 ⇒ D_FF=Q (keep); EN=1 ⇒ D_FF=D ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D_FF = EN·D + EN&#x27;·Q</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "DFFE = FF + MUX 2:1",
+                  "D_FF = EN·D + EN'·Q"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -410,13 +746,41 @@
           "statement": "מה תפקיד כניסות Preset ו-Clear אסינכרוניות?",
           "blocks": [
             {
-              "subheading": "Async"
+              "subheading": "סעיף א׳ — תפקיד"
             },
             {
-              "p": "קובעות את Q ל-1 (Preset) או ל-0 (Clear) מיד, ללא תלות בשעון; פעילות-נמוך לרוב."
+              "p": "Preset (Set) קובע Q=1 ו-Clear (Reset) קובע Q=0 <b>מיידית</b>, ללא תלות בשעון."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>PRE=0 → Q=1, CLR=0 → Q=0</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "משמשים לאתחול (Initialization) המערכת בעליית מתח או בהפעלת כפתור."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "אסינכרוני ⇒ פועל בכל רגע (לא צריך דופק שעון)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Preset Q=1; Clear Q=0; אסינכרוני</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "PRESET=1 ⇒ Q=1 מיידית ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Preset Q=1; Clear Q=0; אסינכרוני</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אסינכרוני = מיידי",
+                  "אתחול מערכת / Reset"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -442,13 +806,41 @@
           "statement": "מה ההבדל בין Preset/Clear סינכרוני לאסינכרוני?",
           "blocks": [
             {
-              "subheading": "Sync"
+              "subheading": "סעיף א׳ — אסינכרוני"
             },
             {
-              "p": "סינכרוני פועל רק בקצה השעון; אסינכרוני פועל מיד."
+              "p": "פועל מיידית בכל רגע, גם ללא שעון (אך דורש Recovery/Removal)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Sync: only at CLK edge</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — סינכרוני"
+            },
+            {
+              "p": "נלקח בחשבון רק בקצה השעון (D-input לוגיקה) — פחות מהיר אך בטוח."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "אסינכרוני מסוכן אם משתחרר קרוב לקצה (metastability)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>אסינכרוני מיידי; סינכרוני בקצה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "אסינכרוני: מיידי; סינכרוני: בקצה ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>אסינכרוני מיידי; סינכרוני בקצה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אסינכרוני = ללא שעון",
+                  "סינכרוני = בקצה השעון"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -474,13 +866,41 @@
           "statement": "כיצד ממירים JK-FF ל-D-FF?",
           "blocks": [
             {
-              "subheading": "Conversion"
+              "subheading": "סעיף א׳ — מיפוי"
             },
             {
-              "p": "J=D, K=D̄. ואז J=K → Q+=Q, אחרת Q+=D."
+              "p": "D-FF: Q⁺=D. JK: Q⁺=J·Q' + K'·Q."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J=D, K=D̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — השוואה"
+            },
+            {
+              "p": "מציבים K=D' ⇒ K'=D ⇒ Q⁺=J·Q' + D·Q = D (כש-J=D)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן J=D, K=D' (או K=D̄)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=D, K=D&#x27;</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D=1: J=1,K=0 ⇒ Set; D=0: J=0,K=1 ⇒ Reset ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=D, K=D&#x27;</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "JK→D: J=D, K=D'",
+                  "פשט את משוואת העירור"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -506,13 +926,41 @@
           "statement": "FF D מקבל CLK עם קצה עולה, D=1 לפני הקצה ואחריו D=0. מה Q?",
           "blocks": [
             {
-              "subheading": "Timing"
+              "subheading": "סעיף א׳ — הקצה"
             },
             {
-              "p": "הדגימה מתרחשת ברגע הקצה: Q=1 (למרות ש-D ירד אחרי)."
+              "p": "FF D קולט את D <b>רק ברגע הקצה העולה</b> של CLK."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q = D(CLK↑) = 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מצב"
+            },
+            {
+              "p": "D=1 לפני הקצה ⇒ Q=1 אחרי הקצה; D=0 אחרי הקצה (במהלך המחזור) לא משפיע."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "השינוי הבא ייקלט רק בקצה העולה הבא."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q = 1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D=1 לפני קצה ⇒ Q=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q = 1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Edge: Q = D(אר V + t_su)",
+                  "D אחרי הקצה לא משנה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -535,16 +983,44 @@
           "label": "שאלה 17",
           "title": "שאלה 17 — זמן מינימלי לשעון",
           "badge": "מתקדם",
-          "statement": "מדוע נדרש זמן mínimal pulse width לשעון ב-FF?",
+          "statement": "מדוע נדרש זמן minimal pulse width לשעון ב-FF?",
           "blocks": [
             {
-              "subheading": "Pulse width"
+              "subheading": "סעיף א׳ — סיבה"
             },
             {
-              "p": "ה-FF זקוק למשך מינימלי כדי להעביר את המצב הפנימי; אחרת עלול להיות metastable."
+              "p": "ל-FF נדרש זמן מינימלי ברוחב דופק השעון (t_pw) כדי שהמשוב הפנימי יתייצב."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_W ≥ t_pw(min)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תוצאה"
+            },
+            {
+              "p": "דופק קצר מדי ⇒ ה-FF לא מתהפך כראוי ⇒ Q לא מוגדר / metastability."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "t_pw_min לרוב נקבע ע״י היצרן (למשל 5-10ns)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pw ≥ t_pw_min (אחרת metastability)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "t_pw < t_pw_min ⇒ FF לא לוכד נכון ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pw ≥ t_pw_min (אחרת metastability)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "רוחב דופק מינימלי",
+                  "דופק קצר = אי-ודאות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -570,13 +1046,41 @@
           "statement": "כיצד מחברים JK-FF למצב Toggle?",
           "blocks": [
             {
-              "subheading": "Toggle"
+              "subheading": "סעיף א׳ — חיבור"
             },
             {
-              "p": "J=1, K=1 תמיד; או J=K=T."
+              "p": "מחברים J=K=T (או J=K=1 למצב Toggle קבוע)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>J=K=1 → Q+=Q̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "אם T=1 קבוע: Q⁺=Q' בכל קצה ⇒ FF מתחלק ב-2."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "אם כניסת T חיצונית: Q⁺=T⊕Q."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=K=1 (Toggle, Q⁺=Q&#x27;)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "J=K=1 ⇒ Q מתהפך בכל קצה ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>J=K=1 (Toggle, Q⁺=Q&#x27;)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Toggle: J=K=1",
+                  "שימוש במונים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -602,13 +1106,41 @@
           "statement": "כיצד ממירים SR-FF ל-D-FF?",
           "blocks": [
             {
-              "subheading": "Conversion"
+              "subheading": "סעיף א׳ — מיפוי"
             },
             {
-              "p": "S=D, R=D̄ (מונע S=R=1)."
+              "p": "SR: Q⁺=S+R'·Q (כש-S·R=0). D-FF: Q⁺=D."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S=D, R=D̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — הצבה"
+            },
+            {
+              "p": "S=D, R=D' ⇒ Q⁺=D + D·Q = D."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לא נוצר מצב S=R=1 (כי D ו-D' לעולם וגדים)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=D, R=D&#x27;</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D=1 ⇒ S=1,R=0 ⇒ Set; D=0 ⇒ S=0,R=1 ⇒ Reset ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=D, R=D&#x27;</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "SR→D: S=D, R=D'",
+                  "SR עם S,R משלימים = D"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -634,13 +1166,41 @@
           "statement": "מה קורה ל-Latch SR מ-NOR כאשר S=R=1 ואז עוברים ל-S=R=0?",
           "blocks": [
             {
-              "subheading": "Race"
+              "subheading": "סעיף א׳ — מצב 11"
             },
             {
-              "p": "שני המוצאים 0; במעבר ל-0-0 עלול להיווצר מצב לא-מוגדר/תחרות בין השערים."
+              "p": "S=R=1 ב-NOR latch ⇒ Q=0, Q'=0 שניהם."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S=R=1 → forbidden; S=R=0 → race</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מעבר ל-00"
+            },
+            {
+              "p": "שיחרור ה-1-ים בדיוק יחד ⇒ Q ו-Q' 'רצים' לתפוס את 1 — race."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "התוצאה <b>לא-מוגדרת/אקראית</b> (תלוי בשיהוי השערים)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מצב לא-מוגדר (race/indeterminate)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "מצב 11 אסור ⇒ מעבר ל-00 indeterministic ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מצב לא-מוגדר (race/indeterminate)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "S=R=1 ⇒ Q=0, Q'=0 (אסור)",
+                  "מעבר ל-00 ⇒ מצב לא מוגדר"
+                ]
+              }
             },
             {
               "summaryTable": {

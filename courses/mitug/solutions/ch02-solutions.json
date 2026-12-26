@@ -25,9 +25,41 @@
           "badge": "קל",
           "statement": "למספר הבינארי 101101₂ קבעו: א. מהו ה-MSB וה-LSB. ב. חשבו את ערכו העשרוני. ג. כתבו אותו בהקסדצימלי ובאוקטלי.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — MSB ו-LSB"
+            },
+            {
+              "p": "בביטוי 101101₂ הביט השמאלי ביותר (ביט 5) הוא <b>MSB</b>=1, והביט היי ביותר (ביט 0) הוא <b>LSB</b>=1."
+            },
+            {
+              "subheading": "סעיף ב׳ — ערך עשרוני"
+            },
+            {
+              "p": "1·32 + 0·16 + 1·8 + 1·4 + 0·2 + 1·1 = 32+8+4+1 = <b>45</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — hex ואוקטלי"
+            },
+            {
+              "p": "4 סיביות: 0010 1101 ⇒ 2D₁₆; 3 סיביות: 101 101 ⇒ 55₈. בדיקה: 2·16+13 = 45; 5·8+5 = 45 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>45₁₀ = 2D₁₆ = 55₈</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "32+8+4+1=45; 45=2D₁₆=55₈",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>45₁₀ = 2D₁₆ = 55₈</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "קיבוץ hex/oct מתחילים מהביט היי (LSB)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -36,8 +68,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "MSB/LSB",
-                  "<bdi dir=\"ltr\">MSB = 1 (bit 5), LSB = 1 (bit 0)</bdi>"
+                  [
+                    "MSB/LSB",
+                    "<bdi dir=\"ltr\">MSB = 1 (bit 5), LSB = 1 (bit 0)</bdi>"
+                  ]
                 ]
               }
             }
@@ -50,9 +84,41 @@
           "badge": "קל",
           "statement": "המירו לעשרוני: א. 1101.101₂. ב. 2A.F₁₆.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 1101.101₂"
+            },
+            {
+              "p": "שלם: 8+4+1 = 13; שבר: 1/2 + 1/8 = 0.625 ⇒ <b>13.625₁₀</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 2A.F₁₆"
+            },
+            {
+              "p": "2·16+10 = 42; 0.F₁₆ = 15/16 = 0.9375 ⇒ <b>42.9375₁₀</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "5/8 = 0.625 ✔; 15/16 = 0.9375 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>13.625₁₀; 42.9375₁₀</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1101.101₂=13.625; 2A.F₁₆=42.9375",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>13.625₁₀; 42.9375₁₀</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שבר hex: d₁·16⁻¹"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -61,8 +127,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "א׳",
-                  "<bdi dir=\"ltr\">13.625₁₀</bdi>"
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">13.625₁₀</bdi>"
+                  ]
                 ]
               }
             }
@@ -75,9 +143,41 @@
           "badge": "קל",
           "statement": "המירו לעשרוני-בינארי: א. 173₁₀. ב. 0.6875₁₀. ג. 173.6875₁₀.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 173₁₀"
+            },
+            {
+              "p": "חלוקות ב-2: 173→86 r1, 86→43 r0, 43→21 r1, 21→10 r1, 10→5 r0, 5→2 r1, 2→1 r0, 1→0 r1 ⇒ <b>10101101₂</b> (128+32+8+4+1=173 ✔)."
+            },
+            {
+              "subheading": "סעיף ב׳ — 0.6875₁₀"
+            },
+            {
+              "p": "0.6875·2=1.375→1; 0.375·2=0.75→0; 0.75·2=1.5→1; 0.5·2=1→1 ⇒ <b>0.1011₂</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — 173.6875₁₀"
+            },
+            {
+              "p": "מחברים: <b>10101101.1011₂</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>10101101.1011₂</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "173=10101101₂; 0.6875=0.1011₂; ⇒ 10101101.1011₂",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>10101101.1011₂</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שלם: שאריות מלמטה למעלה; שבר: ספרות מלמעלה למטה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -86,8 +186,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "א׳",
-                  "<bdi dir=\"ltr\">10101101₂</bdi>"
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">10101101₂</bdi>"
+                  ]
                 ]
               }
             }
@@ -100,9 +202,41 @@
           "badge": "קל",
           "statement": "המירו 111010011111₂ לאוקטלי ולהקסדצימלי, והמירו 5B3₁₆ לבינארי.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — לאוקטלי"
+            },
+            {
+              "p": "111010011111 → 111 010 011 111 ⇒ <b>7237₈</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — להקסדצימלי"
+            },
+            {
+              "p": "1110 1001 1111 ⇒ <b>E9F₁₆</b>. בדיקה: 14·256+9·16+15 = 3743; 7237₈ = 7·512+2·64+3·8+7 = 3743 ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — 5B3₁₆"
+            },
+            {
+              "p": "5→0101, B→1011, 3→0011 ⇒ <b>0101 1011 0011₂ = 10110110011₂</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>7237₈; E9F₁₆; 10110110011₂</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "7237₈ = E9F₁₆ = 3743₁₀; 5B3₁₆ = 10110110011₂",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>7237₈; E9F₁₆; 10110110011₂</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "hex→bin: 4 ביטים לכל ספרה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -111,8 +245,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "א׳",
-                  "<bdi dir=\"ltr\">7237₈ = E9F₁₆</bdi>"
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">7237₈ = E9F₁₆</bdi>"
+                  ]
                 ]
               }
             }
@@ -125,9 +261,41 @@
           "badge": "קל",
           "statement": "בצעו: א. 101101₂ + 11011₂. ב. 101101₂ − 11011₂.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 45 + 27"
+            },
+            {
+              "p": "101101₂ = 32+8+4+1 = 45; 11011₂ = 16+8+2+1 = 27. 45+27 = 72 = <b>1001000₂</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 45 − 27"
+            },
+            {
+              "p": "45−27 = 18 = <b>10010₂</b>. במשלים ל-7 ביטים: 2C של 0101101 = 1010011; 0101101+1010011 = 1 0010010 ⇒ 0010010=18 ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "1001000₂ = 64+8 = 72; 10010₂ = 16+2 = 18 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1001000₂; 10010₂</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "45+27=72=1001000₂; 45−27=18=10010₂",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1001000₂; 10010₂</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "בדיקת ערך עשרוני לפני החיבור"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -136,8 +304,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "א׳",
-                  "<bdi dir=\"ltr\">1001000₂ (72)</bdi>"
+                  [
+                    "א׳",
+                    "<bdi dir=\"ltr\">1001000₂ (72)</bdi>"
+                  ]
                 ]
               }
             }
@@ -150,9 +320,41 @@
           "badge": "קל",
           "statement": "חשבו 1011₂ × 101₂.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 1011₂ × 101₂"
+            },
+            {
+              "p": "11 × 5 = 55 = (1011<<2) + (1011<<0) = 101100 + 1011 = <b>110111₂</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — בדיקה"
+            },
+            {
+              "p": "110111₂ = 32+16+4+2+1 = 55 ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — כלל"
+            },
+            {
+              "p": "הזזה שמאלה = הכפלה ב-2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>110111₂ (55)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "11×5=55=110111₂",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>110111₂ (55)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "כל 1 במכפיל = הוספת shifted copy"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -161,8 +363,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "תוצאה",
-                  "<bdi dir=\"ltr\">110111₂ (55₁₀)</bdi>"
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">110111₂ (55₁₀)</bdi>"
+                  ]
                 ]
               }
             }
@@ -175,9 +379,41 @@
           "badge": "קל",
           "statement": "מהו הטווח של מספרים ללא סימן (Unsigned) ברוחב 8 ו-16 סיביות?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 8 ביט Unsigned"
+            },
+            {
+              "p": "0 עד 2⁸−1 ⇒ <b>0..255</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 16 ביט Unsigned"
+            },
+            {
+              "p": "0 עד 2¹⁶−1 ⇒ <b>0..65535</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — כלל"
+            },
+            {
+              "p": "0 ≤ X ≤ 2ⁿ−1 (2ⁿ ערכים)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "8-bit: 0..255; 16-bit: 0..65535",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Unsigned: כל הביטים בעלי משקל חיובי"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -186,8 +422,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "8 סיביות",
-                  "<bdi dir=\"ltr\">0 … 255</bdi>"
+                  [
+                    "8 סיביות",
+                    "<bdi dir=\"ltr\">0 … 255</bdi>"
+                  ]
                 ]
               }
             }
@@ -200,9 +438,41 @@
           "badge": "קל",
           "statement": "המירו 9 ל-BCD 8421 והציגו את 0x9C כ-8421 BCD?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 9 ב-BCD"
+            },
+            {
+              "p": "9 ⇒ <b>1001</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 0x9C כ-BCD?"
+            },
+            {
+              "p": "1001 1100: הספרה השנייה 1100 = 12 > 9 — <b>אינה BCD חוקית</b>. כבינארי 156; ב-BCD נכון: 156 = 0001 0101 0110."
+            },
+            {
+              "subheading": "סעיף ג׳ — הכלל"
+            },
+            {
+              "p": "ב-BCD חוקי כל nibble ∈ 0..9."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1001; 0x9C לא BCD</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "9→1001; 0x9C לא BCD חוקי; 156 BCD=0001 0101 0110",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1001; 0x9C לא BCD</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "BCD חוקי: nibble ≤ 1001₂"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -211,8 +481,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "</bdi>",
-                  "<bdi dir=\"ltr\">9 → 1001 BCD</bdi>"
+                  [
+                    "</bdi>",
+                    "<bdi dir=\"ltr\">9 → 1001 BCD</bdi>"
+                  ]
                 ]
               }
             }
@@ -225,9 +497,41 @@
           "badge": "בינוני",
           "statement": "ייצגו −25 כקוד משלים ל-2 ברוחב 8 סיביות. חשבו גם SM ו-1C.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 25 ב-8 ביט"
+            },
+            {
+              "p": "25 = 00011001₂."
+            },
+            {
+              "subheading": "סעיף ב׳ — SM"
+            },
+            {
+              "p": "1 0011001 ⇒ <b>10011001₂</b> = −25."
+            },
+            {
+              "subheading": "סעיף ג׳ — 1C ו-2C"
+            },
+            {
+              "p": "1C: היפוך גודל 0011001→1100110 ⇒ 11100110. 2C: 11100110+1 = <b>11100111</b> (256−25=231 ✔)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SM 10011001; 1C 11100110; 2C 11100111</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "SM=10011001; 1C=11100110; 2C=11100111",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SM 10011001; 1C 11100110; 2C 11100111</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "2C = ~25 + 1"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -236,8 +540,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "2C",
-                  "<bdi dir=\"ltr\">11100111₂ = E7₁₆</bdi>"
+                  [
+                    "2C",
+                    "<bdi dir=\"ltr\">11100111₂ = E7₁₆</bdi>"
+                  ]
                 ]
               }
             }
@@ -250,9 +556,41 @@
           "badge": "בינוני",
           "statement": "מהו הערך העשרוני של 11010110₂ כקוד משלים ל-2?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — סימן"
+            },
+            {
+              "p": "11010110₂: MSB=1 ⇒ שלילי."
+            },
+            {
+              "subheading": "סעיף ב׳ — היפוך+1"
+            },
+            {
+              "p": "~11010110 = 00101001 + 1 = 00101010 = 42 ⇒ <b>−42</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "214 − 256 = −42 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>−42</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "11010110₂ (2C) = −42",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>−42</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "ערך 2C: X − 2ⁿ אם MSB=1"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -261,8 +599,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "ערך",
-                  "<bdi dir=\"ltr\">−42₁₀</bdi>"
+                  [
+                    "ערך",
+                    "<bdi dir=\"ltr\">−42₁₀</bdi>"
+                  ]
                 ]
               }
             }
@@ -275,9 +615,41 @@
           "badge": "בינוני",
           "statement": "בצעו 01101100₂ + 01010101₂ ברוחב 8 סיביות (2C). האם יש גלישה (Overflow)?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — הסכום"
+            },
+            {
+              "p": "108 + 85 = 193 = 11000001₂, Cout=0."
+            },
+            {
+              "subheading": "סעיף ב׳ — Overflow"
+            },
+            {
+              "p": "שני חיוביים + תוצאה שלילית ⇒ <b>Overflow</b>. Cin ל-MSB=1, Cout=0 ⇒ V = 1⊕0 = 1."
+            },
+            {
+              "subheading": "סעיף ג׳ — טווח"
+            },
+            {
+              "p": "193 > 127 ⇒ חריגה מטווח Signed 8-bit."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11000001₂, Overflow=1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "108+85=193=11000001₂; V=1",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11000001₂, Overflow=1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "V = Cin(MSB) ⊕ Cout(MSB)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -286,8 +658,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "תוצאה",
-                  "<bdi dir=\"ltr\">11000001₂</bdi>"
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">11000001₂</bdi>"
+                  ]
                 ]
               }
             }
@@ -300,9 +674,41 @@
           "badge": "בינוני",
           "statement": "חשבו 35 − 58 ברוחב 8 סיביות בשיטת משלים ל-2.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 2C של 58"
+            },
+            {
+              "p": "58=00111010 → 11000101+1 = 11000110."
+            },
+            {
+              "subheading": "סעיף ב׳ — חיבור"
+            },
+            {
+              "p": "35=00100011; 00100011+11000110 = 11101001₂."
+            },
+            {
+              "subheading": "סעיף ג׳ — פענוח"
+            },
+            {
+              "p": "11101001 = 233−256 = <b>−23</b> ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11101001₂ (−23)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "35−58 = 11101001₂ = −23",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11101001₂ (−23)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "A−B = A + (~B + 1)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -311,8 +717,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "תוצאה",
-                  "<bdi dir=\"ltr\">11101001₂ (−23₁₀)</bdi>"
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">11101001₂ (−23₁₀)</bdi>"
+                  ]
                 ]
               }
             }
@@ -325,9 +733,41 @@
           "badge": "בינוני",
           "statement": "מהם הטווחים ב-2C ברוחב 8 ו-16 סיביות?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 8 ביט"
+            },
+            {
+              "p": "<b>−128..+127</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 16 ביט"
+            },
+            {
+              "p": "<b>−32768..+32767</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — כלל"
+            },
+            {
+              "p": "[−2^{n−1}, 2^{n−1}−1]."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "8-bit: −128..127; 16-bit: −32768..32767",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "יש ערך שלילי אחד יותר מ-ערך חיובי"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -336,8 +776,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "8-bit",
-                  "<bdi dir=\"ltr\">−128 … +127</bdi>"
+                  [
+                    "8-bit",
+                    "<bdi dir=\"ltr\">−128 … +127</bdi>"
+                  ]
                 ]
               }
             }
@@ -350,9 +792,41 @@
           "badge": "בינוני",
           "statement": "המירו 101101₂ לקוד Gray.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 101101₂"
+            },
+            {
+              "p": "g = b ⊕ (b>>1) = 101101 ⊕ 010110 = <b>111011₂</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — צעד-צעד"
+            },
+            {
+              "p": "g5=b5=1; g4=b5⊕b4=1; g3=b4⊕b3=1; g2=b3⊕b2=0; g1=b2⊕b1=1; g0=b1⊕b0=1 ⇒ 111011."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "Gray(44)=101100⊕010110=111010 — שונה מ-Gray(45)=111011 בביט אחד ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>111011₂</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "101101₂ → Gray 111011₂",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>111011₂</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "B→G: g_i = b_i ⊕ b_{i+1} (b_n=0)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -361,8 +835,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "Gray",
-                  "<bdi dir=\"ltr\">111011</bdi>"
+                  [
+                    "Gray",
+                    "<bdi dir=\"ltr\">111011</bdi>"
+                  ]
                 ]
               }
             }
@@ -375,9 +851,41 @@
           "badge": "בינוני",
           "statement": "המירו Gray 110110 לבינארי.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — Gray 110110"
+            },
+            {
+              "p": "b5=1; b4=1⊕1=0; b3=0⊕0=0; b2=0⊕1=1; b1=1⊕1=0; b0=0⊕0=0 ⇒ 100100₂."
+            },
+            {
+              "subheading": "סעיף ב׳ — ערך"
+            },
+            {
+              "p": "100100₂ = 32+4 = <b>36</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "Gray(36) = 100100⊕010010 = 110110 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>100100₂ (36)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "110110_Gray = 100100₂ = 36",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>100100₂ (36)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "G→B: סוכמים XOR מצטבר MSB→LSB"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -386,8 +894,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "בינארי",
-                  "<bdi dir=\"ltr\">100100₂</bdi>"
+                  [
+                    "בינארי",
+                    "<bdi dir=\"ltr\">100100₂</bdi>"
+                  ]
                 ]
               }
             }
@@ -400,9 +910,41 @@
           "badge": "בינוני",
           "statement": "מה מייצג ASCII 0x41 ו-0x61? מהי תוספת BETWEEN אותיות גדולות וקטנות?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 0x41"
+            },
+            {
+              "p": "65 ⇒ <b>'A'</b>."
+            },
+            {
+              "subheading": "סעיף ב׳ — 0x61"
+            },
+            {
+              "p": "97 ⇒ <b>'a'</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — הפרש"
+            },
+            {
+              "p": "97−65 = <b>32 = 0x20 = 2⁵</b> — ביט 5 מבדיל case."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A / a / 32</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "'A'=65; 'a'=97; diff=32=0x20",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A / a / 32</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "המרת case = XOR 0x20"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -411,8 +953,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "0x41",
-                  "<bdi dir=\"ltr\">'A'</bdi>"
+                  [
+                    "0x41",
+                    "<bdi dir=\"ltr\">'A'</bdi>"
+                  ]
                 ]
               }
             }
@@ -425,9 +969,41 @@
           "badge": "מתקדם",
           "statement": "חשבו BCD: 0110 1000 + 0100 1001 = 68 + 49. תקנו תיקון +0110 בספרות.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — חיבור"
+            },
+            {
+              "p": "68 = 0110 1000; 49 = 0100 1001; סכום בינארי: 1011 0001."
+            },
+            {
+              "subheading": "סעיף ב׳ — תיקון +0110"
+            },
+            {
+              "p": "nibble נמוך 0001 ≤ 9 (ללא תיקון); nibble גבוה 1011 = 11 > 9 ⇒ +0110 = 1 0001 ⇒ נשא Carry לספרה שלישית ⇒ <b>0001 0001 0111</b> = 1,1,7."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "68+49 = 117 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>0001 0001 0111</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "68+49=117 → BCD 0001 0001 0111",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>0001 0001 0111</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "BCD add: nibble > 9 או Carry ⇒ הוסף 0110"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -436,8 +1012,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "BCD",
-                  "<bdi dir=\"ltr\">0001 0001 0111 (117)</bdi>"
+                  [
+                    "BCD",
+                    "<bdi dir=\"ltr\">0001 0001 0111 (117)</bdi>"
+                  ]
                 ]
               }
             }
@@ -450,9 +1028,41 @@
           "badge": "מתקדם",
           "statement": "בחיבור 8-bit unknown: 1111 1010 + 0000 1010 = 250 + 10. חישבו תוצאה ונשא Carry.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — סכום"
+            },
+            {
+              "p": "11111010 (250) + 00001010 (10) = 1 00000100."
+            },
+            {
+              "subheading": "סעיף ב׳ — Carry"
+            },
+            {
+              "p": "Cout = <b>1</b>, S = <b>00000100</b> = 4 (260 mod 256)."
+            },
+            {
+              "subheading": "סעיף ג׳ — מסקנה"
+            },
+            {
+              "p": "ל-260 נדרשים 9 ביטים; ב-8 ביט Unsigned יש גלישה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=00000100, Cout=1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Cout=1, S=00000100 (260 mod 256)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=00000100, Cout=1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Unsigned carry נשמר בנפרד"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -461,8 +1071,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "תוצאה",
-                  "<bdi dir=\"ltr\">00000100₂ (4)</bdi>"
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">00000100₂ (4)</bdi>"
+                  ]
                 ]
               }
             }
@@ -475,9 +1087,47 @@
           "badge": "מתקדם",
           "statement": "כמה סיביות אחרי הנקודה נדרשות לייצוג 0.1₁₀ בטווח שגיאה < 10⁻³?",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 0.1₂"
+            },
+            {
+              "p": "0.1 = 0.0001100110011...₂ (מחזור 0011)."
+            },
+            {
+              "subheading": "סעיף ב׳ — n=9"
+            },
+            {
+              "p": "0.000110011₂ = 51/512 = 0.099609375; שגיאה = 0.000390625 < 10⁻³ ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — n=8"
+            },
+            {
+              "p": "0.00011001₂ = 25/256 = 0.09765625; שגיאה = 0.00234 > 10⁻³ ✘."
+            },
+            {
+              "subheading": "סעיף ד׳ — תשובה"
+            },
+            {
+              "p": "נדרשים <b>9 סיביות שבר</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>9 bits</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "n=9: 0.000110011₂, שגיאה 0.00039 < 10⁻³",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>9 bits</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שגיאת truncation < 2⁻ⁿ; 2⁻⁹≈0.00195, בפועל 0.00039"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -486,8 +1136,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "סיביות",
-                  "<bdi dir=\"ltr\">10 סיביות (0.00011…₂)</bdi>"
+                  [
+                    "סיביות",
+                    "<bdi dir=\"ltr\">10 סיביות (0.00011…₂)</bdi>"
+                  ]
                 ]
               }
             }
@@ -500,9 +1152,41 @@
           "badge": "מתקדם",
           "statement": "חשבו (−5) × (+3) בשיטת 2C ברוחב 8 סיביות.",
           "blocks": [
-            "subheading",
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow><mrow><mtext>פתרון מלא:</mtext></mrow></mrow></mstyle></math>"
+              "subheading": "סעיף א׳ — 2C"
+            },
+            {
+              "p": "−5 = 11111011 (251); +3 = 00000011."
+            },
+            {
+              "subheading": "סעיף ב׳ — כפל mod 256"
+            },
+            {
+              "p": "251×3 = 753; 753 − 512 = 241 = <b>11110001₂</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — פענוח"
+            },
+            {
+              "p": "241−256 = <b>−15</b> ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11110001₂ (−15)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "−5=11111011; ×3=11110001₂=−15",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11110001₂ (−15)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "כפל 2C: תוצאה תקינה בטווח; כאן −15 ∈ [−128,127]"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -511,8 +1195,10 @@
                   "תשובה סופית"
                 ],
                 "rows": [
-                  "תוצאה",
-                  "<bdi dir=\"ltr\">11110001₂ (−15₁₀)</bdi>"
+                  [
+                    "תוצאה",
+                    "<bdi dir=\"ltr\">11110001₂ (−15₁₀)</bdi>"
+                  ]
                 ]
               }
             }

@@ -26,13 +26,41 @@
           "statement": "הגדירו MUX 2:1 וכתבו את משוואת המוצא.",
           "blocks": [
             {
-              "subheading": "MUX 2:1"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "בורר בין 2 כניסות בעזרת בקרה S אחת: Y = S̄·D0 + S·D1."
+              "p": "MUX 2:1 (Multiplexer) בוחר בין שתי כניסות נתונים D0, D1 לפי סיבית בקרה בודדת S, ומעביר למוצא אחד Y."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y = S̄D0 + SD1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואה"
+            },
+            {
+              "p": "Y = S'·D0 + S·D1 — רישום SOP של 2 מינטרמים."
+            },
+            {
+              "subheading": "סעיף ג׳ — מימוש"
+            },
+            {
+              "p": "2 AND (אחד עם NOT על S) + 1 OR = 3 שערים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y = S&#x27;·D0 + S·D1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S=0 ⇒ Y=D0; S=1 ⇒ Y=D1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y = S&#x27;·D0 + S·D1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "MUX 2:1 = 'בורר' בין 2 כניסות",
+                  "משוואה: Y = S'D0 + SD1"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -58,13 +86,35 @@
           "statement": "מהו מספר כניסות הבקרה של MUX 4:1?",
           "blocks": [
             {
-              "subheading": "MUX 4:1"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "2 כניסות בקרה (2²=4)."
+              "p": "מספר כניסות הנתונים = 2ⁿ, כאשר n = מספר ביטי הבקרה."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S: 2 bits → 4 inputs</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חישוב"
+            },
+            {
+              "p": "MUX 4:1 ⇒ 2ⁿ=4 ⇒ n = 2 ביטי בקרה (S1, S0)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 ביטי בקרה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "2 ביטים בוחרים 00,01,10,11 = 4 כניסות ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 ביטי בקרה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "n בקרה ⇒ 2ⁿ כניסות",
+                  "4:1 ⇒ 2 ביטי בקרה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -90,13 +140,41 @@
           "statement": "כמה כניסות בקרה ב-MUX 8:1?",
           "blocks": [
             {
-              "subheading": "MUX 8:1"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "3 סיביות (2³=8)."
+              "p": "n = log₂(מספר הכניסות)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>n=3</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חישוב"
+            },
+            {
+              "p": "MUX 8:1 ⇒ log₂8 = 3 ביטי בקרה (S2, S1, S0)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "8 כניסות נתונים D0..D7."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 ביטי בקרה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "2³ = 8 ⇒ 3 ביטים ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 ביטי בקרה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "8:1 ⇒ 3 ביטי בקרה",
+                  "2ⁿ כניסות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -122,13 +200,41 @@
           "statement": "הגדירו DMUX 1:2 וכתבו משוואות.",
           "blocks": [
             {
-              "subheading": "DMUX"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "Y0 = D·S̄, Y1 = D·S."
+              "p": "DMUX 1:2 (Demultiplexer) מעביר כניסה אחת D אל אחת משתי יציאות Y0, Y1 לפי S."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y0 = D·S̄, Y1 = D·S</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואות"
+            },
+            {
+              "p": "Y0 = D·S' ; Y1 = D·S."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "זהו ההפך של MUX 2:1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y0 = D·S&#x27; ; Y1 = D·S</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S=0 ⇒ Y0=D, Y1=0; S=1 ⇒ Y1=D, Y0=0 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y0 = D·S&#x27; ; Y1 = D·S</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "DMUX = הפוך של MUX",
+                  "Y0=DS', Y1=DS"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -154,13 +260,41 @@
           "statement": "כמה יציאות ומספר ביטי בקרה ב-DMUX 1:4?",
           "blocks": [
             {
-              "subheading": "DMUX 1:4"
+              "subheading": "סעיף א׳ — יציאות"
             },
             {
-              "p": "4 יציאות, 2 ביטי בקרה."
+              "p": "DMUX 1:4 ⇐ 4 יציאות Y0..Y3."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>4 outputs, 2 select bits</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בקרה"
+            },
+            {
+              "p": "2ⁿ = 4 ⇒ n = 2 ביטי בקרה (S1, S0)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Yᵢ = D·mᵢ(S1,S0) — בדיוק אחת פעילה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 יציאות, 2 ביטי בקרה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "00→Y0, 01→Y1, 10→Y2, 11→Y3 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 יציאות, 2 ביטי בקרה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "4 יציאות, 2 ביטי בקרה",
+                  "Yᵢ = D·mᵢ"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -190,13 +324,41 @@
           "statement": "כיצד ממשים F(A,B) = Σm(1,2) ב-MUX 4:1?",
           "blocks": [
             {
-              "subheading": "MUX realization"
+              "subheading": "סעיף א׳ — מיפוי מינטרמים"
             },
             {
-              "p": "D0=0,D1=1,D2=1,D3=0."
+              "p": "Σm(1,2) ⇒ F=1 בביטויים A=0,B=1 (m1) ו-A=1,B=0 (m2)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=0101? D0=0,D1=1,D2=1,D3=0</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חיבור ל-MUX"
+            },
+            {
+              "p": "המשתנים A,B מחוברים לבקרה; כניסות D0..D3 = ערכי F לפי מינטרם."
+            },
+            {
+              "subheading": "סעיף ג׳ — ערכים"
+            },
+            {
+              "p": "D0=0 (m0), D1=1 (m1), D2=1 (m2), D3=0 (m3)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0=0, D1=1, D2=1, D3=0</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F(A,B)=A⊕B — D = [0,1,1,0] ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0=0, D1=1, D2=1, D3=0</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "D_i = F(minterm i)",
+                  "כל פונקציית n משתנים ב-MUX 2ⁿ:1"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -222,13 +384,41 @@
           "statement": "הגדירו מפענח 2:4.",
           "blocks": [
             {
-              "subheading": "Decoder"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "Y_i=1 רק עבור הקלט A1A0=i (2 ביטים → 4 יציאות)."
+              "p": "מפענח (Decoder) 2:4 הופך קוד בינארי של 2 ביטים לאחת מ-4 שורות One-Hot."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y_i = m_i</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואות"
+            },
+            {
+              "p": "Yᵢ = mᵢ(A1,A0): Y0=A1'A0', Y1=A1'A0, Y2=A1A0', Y3=A1A0."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "זהו בעצם מחולל מינטרמים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 יציאות One-Hot (Yᵢ=mᵢ)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "קלט 10 ⇒ Y2=1 בלבד ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 יציאות One-Hot (Yᵢ=mᵢ)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Decoder = מחולל מינטרמים",
+                  "n כניסות → 2ⁿ יציאות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -254,13 +444,41 @@
           "statement": "מדוע מפענח עם Enable שקול ל-DMUX?",
           "blocks": [
             {
-              "subheading": "Decoder=DMUX"
+              "subheading": "סעיף א׳ — מבנה"
             },
             {
-              "p": "כאשר Enable=D, היציאה הפעילה מעבירה את D — בדיוק DMUX."
+              "p": "Decoder עם כניסת Enable (E) ו-n כניסות בחירה מפעיל יציאה אחת רק כש-E=1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Decoder(E=D) ≡ DMUX</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — שקילות"
+            },
+            {
+              "p": "אם E משמש ככניסת הנתונים D, מקבלים Yᵢ = D·mᵢ — בדיוק DMUX."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן Decoder+Enable ≡ DMUX (1:n)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Decoder+Enable ≡ DMUX</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "E=0 ⇒ כל היציאות 0; E=1 ⇒ יציאה אחת = 1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Decoder+Enable ≡ DMUX</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Decoder+Enable = DMUX",
+                  "Yᵢ = E·mᵢ"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -286,13 +504,41 @@
           "statement": "כיצד ממשים MUX 8:1 משני MUX 4:1?",
           "blocks": [
             {
-              "subheading": "tree"
+              "subheading": "סעיף א׳ — רמה ראשונה"
             },
             {
-              "p": "שני MUX 4:1 עם בקרה S0,S1 ואז MUX 2:1 על S2."
+              "p": "שני MUX 4:1 מקבלים D0..D3 ו-D4..D7 בהתאמה."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>8:1 = 2×(4:1) + (2:1)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — רמה שנייה"
+            },
+            {
+              "p": "MUX 2:1 בוחר בין היציאות; הבקרה S1,S0 משותפת לשניהם."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "ה-MSB S2 בוחר את ה-MUX הסופי ⇒ 8:1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2×MUX 4:1 + MUX 2:1 (S2)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "3 ביטי בקרה (S2,S1,S0) — 2+1 שלבים ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2×MUX 4:1 + MUX 2:1 (S2)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "עץ MUX: 4:1+4:1 → 2:1",
+                  "S1,S0 משותפים; S2 בוחר"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -313,18 +559,46 @@
         {
           "id": "mit07-q10",
           "label": "שאלה 10",
-          "title": "שאלה 10 — DMUX דו-ממדי",
+          "title": "שאלה 10 — DMUX 1:8 בו-זמנית",
           "badge": "בינוני",
           "statement": "כיצד ממשים DMUX 1:8 בו-זמנית?",
           "blocks": [
             {
-              "subheading": "2D"
+              "subheading": "סעיף א׳ — פירוק"
             },
             {
-              "p": "3 כניסות בקרה, 8 יציאות; גזירה משתי שכבות DMUX."
+              "p": "DMUX 1:8 = DMUX 1:2 (שלב ראשון) ואחריו שני DMUX 1:4."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1:8 = 3-to-8 decoder with D</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בקרה"
+            },
+            {
+              "p": "3 ביטי בקרה S2,S1,S0: S2 בוחר את ה-1:2, S1,S0 את ה-1:4."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "יציאה אחת בלבד מקבלת את D, השאר 0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>DMUX 1:2 + 2×DMUX 1:4</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "100 ⇒ Y4=D ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>DMUX 1:2 + 2×DMUX 1:4</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "DMUX 1:8 = 1:2 + 2×(1:4)",
+                  "3 ביטי בקרה"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -350,13 +624,41 @@
           "statement": "F(A,B,C)=Σm(0,3,5,7) ב-MUX 8:1 — מה ערכי D?",
           "blocks": [
             {
-              "subheading": "MUX8"
+              "subheading": "סעיף א׳ — מיפוי"
             },
             {
-              "p": "D0=1,D3=1,D5=1,D7=1, השאר 0."
+              "p": "F(A,B,C)=Σm(0,3,5,7): מינטרמים 0,3,5,7 = 1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=10010101? D indices 0,3,5,7 = 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חיבור"
+            },
+            {
+              "p": "A,B,C לבקרה (S2,S1,S0); Dᵢ = 1 עבור i∈{0,3,5,7}, אחרת 0."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "D0=1, D3=1, D5=1, D7=1; D1=D2=D4=D6=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0,D3,D5,D7 = 1 (השאר 0)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=1 ב-000, 011, 101, 111 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0,D3,D5,D7 = 1 (השאר 0)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "D_i=1 ⇒ מינטרם i",
+                  "MUX 8:1 = LUT 3 כניסות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -382,13 +684,41 @@
           "statement": "הסבירו את השימוש ב-MUX כממיר מקבילי-לטורי.",
           "blocks": [
             {
-              "subheading": "PISO"
+              "subheading": "סעיף א׳ — Paralel→Serial"
             },
             {
-              "p": "הקלט המקבילי נרשם, ובקרה S בוחרת סדר-כתובת לטורי."
+              "p": "MUX משמש כממיר מקבילי-לטורי (PISO): קובץ FF טוען את הנתונים במקביל."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>MUX → PISO serializer</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פעולה"
+            },
+            {
+              "p": "הבקרה S=1 בוחרת את הסיבית הבאה (D1), S=0 בוחר את לולאת ה-FF (D0) במצב שמירה/הזזה."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בכל הקשה מועבר ביט אחד ליציאה Y, והשאר זז שמאלה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>MUX כממיר PISO</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "MUX בוחר בין 'טעינה' ל'הזזה' ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>MUX כממיר PISO</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "MUX = בורר מקור ל-FF",
+                  "PISO: MUX+FF"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -414,13 +744,41 @@
           "statement": "כמה יציאות למפענח 3:8?",
           "blocks": [
             {
-              "subheading": "Decoder"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "8 יציאות; כל קלט מפעיל יציאה אחת."
+              "p": "Decoder n:2ⁿ ⇒ n כניסות, 2ⁿ יציאות."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>2³=8</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חישוב"
+            },
+            {
+              "p": "3:8 ⇒ 2³ = 8 יציאות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כל קלט 3-ביט מדליק יציאה אחת."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>8 יציאות</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "000→Y0 ... 111→Y7 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>8 יציאות</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "n→2ⁿ יציאות",
+                  "3:8 ⇒ 8 יציאות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -446,13 +804,41 @@
           "statement": "כיצד ממשים F(A,B,C)=Σm(1,4,6) עם Decoder 3:8 ו-OR?",
           "blocks": [
             {
-              "subheading": "Decoder+SOP"
+              "subheading": "סעיף א׳ — מינטרמים"
             },
             {
-              "p": "Y1+Y4+Y6 באמצעות OR אחד."
+              "p": "F(A,B,C)=Σm(1,4,6) — יציאות Decoder 1, 4, 6."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Y1+Y4+Y6</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — OR"
+            },
+            {
+              "p": "F = OR(Y1, Y4, Y6) — OR על 3 היציאות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כל פונקציה במבוי = Σ mᵢ = OR של היציאות המתאימות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Y1 + Y4 + Y6</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=1 ב-001, 100, 110 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Y1 + Y4 + Y6</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Decoder+OR = מימוש SOP קנוני",
+                  "OR על יציאות המינטרמים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -478,13 +864,41 @@
           "statement": "מה משתנה במימוש Active-Low ב-Decoder?",
           "blocks": [
             {
-              "subheading": "NAND"
+              "subheading": "סעיף א׳ — Active-High"
             },
             {
-              "p": "הפיכת OR ל-NAND על מיניטרמים (בגלל יציאות 0 פעילות)."
+              "p": "ב-Decoder רגיל היציאה הנבחרת = 1 והאחרות 0."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>NAND over chosen Y_i</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Active-Low"
+            },
+            {
+              "p": "היציאה הנבחרת = 0 והאחרות 1 — היפוך בכל היציאות (NAND במקום AND)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "F=Σm ⇒ צריך NAND על היציאות (דה-מורגן) במקום OR, או היפוך."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Active-Low: Y_i=0 נבחר (NAND)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Active-Low: Yᵢ' = 1 רק עבור i≠קלט ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Active-Low: Y_i=0 נבחר (NAND)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "74138 = Decoder 3:8 Active-Low",
+                  "יציאות 0 למבוקש"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -510,13 +924,41 @@
           "statement": "מהו הסיכון בעומס יציאות MUX כשמחברים MUX רבים?",
           "blocks": [
             {
-              "subheading": "loading"
+              "subheading": "סעיף א׳ — Fan-out"
             },
             {
-              "p": "עומס קיבולי/זרם גדל; נדרש buffers."
+              "p": "לכל יציאה יש מגבלת עומס קיבולי (Fan-out) — מספר כניסות שהיא יכולה להניע."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>fan-out → buffers</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — סיכון"
+            },
+            {
+              "p": "חיבור MUX רבים ליציאה אחת ⇒ עומס קיבולי זי עלייה/ירידה ⇒ איטיות ושגיאות לוגיות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "פתרון: Buffer/Dese רמות (buffers) או פיצול לעומסים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מגבלת Fan-out ⇒ צורך ב-Buffers</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "עומס יתר ⇒ רמות לוגיות לא תקינות ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מגבלת Fan-out ⇒ צורך ב-Buffers</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Fan-out = מגבלת כניסות ליציאה",
+                  "פתרון: buffers / decoupling"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -542,13 +984,41 @@
           "statement": "F(A,B)=A⊕B — ערכי D0..D3 ב-MUX 4:1?",
           "blocks": [
             {
-              "subheading": "XOR MUX"
+              "subheading": "סעיף א׳ — טבלה"
             },
             {
-              "p": "0,1,1,0 → D0=0,D1=1,D2=1,D3=0."
+              "p": "A⊕B = 1 כש-A≠B: 00→0 (D0), 01→1 (D1), 10→1 (D2), 11→0 (D3)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D=0110</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — ערכים"
+            },
+            {
+              "p": "D0=0, D1=1, D2=1, D3=0."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "MUX 4:1 מכסה כל פונקציה בשני משתנים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0=0, D1=1, D2=1, D3=0</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F(0,1)=1, F(1,0)=1, F(0,0)=F(1,1)=0 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>D0=0, D1=1, D2=1, D3=0</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "A⊕B = [0,1,1,0]",
+                  "MUX 4:1 = לוגיקה של 2 משתנים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -574,13 +1044,41 @@
           "statement": "כיצד Decoder משמש למיפוי זיכרון?",
           "blocks": [
             {
-              "subheading": "memory"
+              "subheading": "סעיף א׳ — מיפוי זיכרון"
             },
             {
-              "p": "כל כתובת מפעילה שורה (Word Line) אחת בזיכרון."
+              "p": "Decoder בשורות ה-PCB משמש ל-Address Decoding: כל כתובת מפעילה שורת מילים (Word Line) אחת."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>address → one word line</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "ב-ROM/RAM: ביטי כתובת High-order בוחרים Chip/Row; ביטי Low-order בוחרים עמודה (Column MUX)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בכך נבחרת מילה אחת מתוך 2ⁿ."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Decoder ⇒ Word Line / Chip Select</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A2..A0=101 ⇒ Word Line 5 פעיל ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Decoder ⇒ Word Line / Chip Select</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Address Decoder = Word Line",
+                  "n ביטי כתובת → 2ⁿ מילים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -606,13 +1104,41 @@
           "statement": "מהי המשוואה ל-MUX 2:1 עם Enable E?",
           "blocks": [
             {
-              "subheading": "MUX+EN"
+              "subheading": "סעיף א׳ — Enable"
             },
             {
-              "p": "Y = E·(S̄D0 + SD1) (אם E=0 → Y=0)."
+              "p": "כש-E=0 ה-MUX מושתק (Y=0); כש-E=1 הוא פועל כ-MUX רגיל."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Y = E(S̄D0 + SD1)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואה"
+            },
+            {
+              "p": "Y = E·(S'·D0 + S·D1)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "שערי AND עם E על כל אחד מהמינטרמים (3 INPUTs)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y = E·(S&#x27;·D0 + S·D1)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "E=0 ⇒ Y=0 בלי קשר ל-S,D ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y = E·(S&#x27;·D0 + S·D1)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Enable = שער כבוי",
+                  "Y=E(S'D0+SD1)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -638,13 +1164,41 @@
           "statement": "כיצד בנוי DMUX 1:8 מ-DMUX 1:2 ו-1:4?",
           "blocks": [
             {
-              "subheading": "tree DMUX"
+              "subheading": "סעיף א׳ — שלב 1"
             },
             {
-              "p": "השכבה הראשונה מפצלת ל-2 ענפים, כל ענף DMUX 1:4."
+              "p": "DMUX 1:2 מחלק את D לשני ערוצים לפי S2 (MSB)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1:8 = 1:2 + 2×(1:4)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — שלב 2"
+            },
+            {
+              "p": "כל ערוץ נכנס ל-DMUX 1:4 שנשלט על-ידי S1,S0 ⇒ 8 יציאות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "סה״כ 1:2 + 2×(1:4) = 8 יציאות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>DMUX 1:2 + 2×DMUX 1:4</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S2S1S0=011 ⇒ ערוץ 0 → Y3=D ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>DMUX 1:2 + 2×DMUX 1:4</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "DMUX 1:8 = 1:2 + 2×(1:4)",
+                  "3 ביטי בקרה"
+                ]
+              }
             },
             {
               "summaryTable": {

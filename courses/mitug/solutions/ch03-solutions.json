@@ -26,13 +26,40 @@
           "statement": "השלימו טבלת אמת עבור F = A·B + C̄ (הפעולות AND, OR, NOT) וקבעו ערכי F לכל 8 צירופי הקלט.",
           "blocks": [
             {
-              "subheading": "טבלת אמת בסיסית"
+              "subheading": "סעיף א׳ — טבלת אמת"
             },
             {
-              "p": "C̄ הופך את C: F=1 כאשר A=B=1 או C=0. 8 צירופים (A,B,C): 000→1, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→1."
+              "p": "8 צירופים (A,B,C). F=1 כאשר A·B=1 (C=0/1) או C=0."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A·B + C̄ → F=1 ב-minterms: m0,m1? בדקו: A·B=1 ל-11x (m6,m7); C̄=1 ל-xx0 (m0,m2,m4). סך הכל m0,m2,m4,m6,m7</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — ערכי F"
+            },
+            {
+              "p": "000→1, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→1."
+            },
+            {
+              "subheading": "סעיף ג׳ — מיניטרמים"
+            },
+            {
+              "p": "F = Σm(0,2,4,6,7)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Σm(0,2,4,6,7)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=Σm(0,2,4,6,7); 5 צירופים עם F=1",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F = Σm(0,2,4,6,7)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "C̄=1 בכל השורות שבהן C=0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -62,13 +89,40 @@
           "statement": "בנו טבלת אמת ל-F = A⊕B⊕C. האם F=1 כאשר מספר ה-1-ים אי-זוגי?",
           "blocks": [
             {
-              "subheading": "שער XOR"
+              "subheading": "סעיף א׳ — טבלה"
             },
             {
-              "p": "XOR מחזיר 1 אם מספר הקלטים השווים ל-1 אי-זוגי. F=1 עבור 001,010,100,111 (4 מקרים)."
+              "p": "F=A⊕B⊕C = 1 עבור מספר אי-זוגי של 1-ים: m1(001), m2(010), m4(100), m7(111)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A⊕B⊕C = Σm(1,2,4,7)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — 4 צירופים"
+            },
+            {
+              "p": "F=1: 001, 010, 100, 111 (4 מתוך 8)."
+            },
+            {
+              "subheading": "סעיף ג׳ — מסקנה"
+            },
+            {
+              "p": "כן — XOR משמש כבודק זוגיות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F=Σm(1,2,4,7)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=Σm(1,2,4,7) — 4 צירופים אי-זוגיים",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>F=Σm(1,2,4,7)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR של 3 משתנים = parity אי-זוגית"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -98,13 +152,46 @@
           "statement": "פשטו: א. A + 1. ב. A·0. ג. A + Ā. ד. A·Ā.",
           "blocks": [
             {
-              "subheading": "חוקי יסוד"
+              "subheading": "סעיף א׳ — A+1"
             },
             {
-              "p": "חוקי האפס/יחידה והמשלים: A+1=1, A·0=0, A+Ā=1, A·Ā=0."
+              "p": "=1 (מבטל/מכסה)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A+1=1; A·0=0; A+Ā=1; A·Ā=0</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — A·0"
+            },
+            {
+              "p": "=0 (אלט קוטל)."
+            },
+            {
+              "subheading": "סעיף ג׳ — A+Ā"
+            },
+            {
+              "p": "=1 (חוק המשלים)."
+            },
+            {
+              "subheading": "סעיף ד׳ — A·Ā"
+            },
+            {
+              "p": "=0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A+1=1; A·0=0; A+Ā=1; A·Ā=0",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "ארבעת חוקי הקצה: 0/1 מבטלים או מזהים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -142,13 +229,40 @@
           "statement": "פשטו: א. A·A. ב. A + A. ג. (Ā)̄.",
           "blocks": [
             {
-              "subheading": "כללי אידמפוטנטיות"
+              "subheading": "סעיף א׳ — A·A"
             },
             {
-              "p": "A·A=A, A+A=A, שלילה כפולה = A."
+              "p": "=A (אידמפוטנטיות)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A·A = A; A+A = A; (Ā)̄ = A</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — A+A"
+            },
+            {
+              "p": "=A."
+            },
+            {
+              "subheading": "סעיף ג׳ — (Ā)̄"
+            },
+            {
+              "p": "=A (כפול שלילה)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A·A=A; A+A=A; (Ā)̄=A",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>—</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אידמפוטנטיות: משתנה מוכפל/מחובר לעצמו = עצמו"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -182,13 +296,40 @@
           "statement": "האם A·(B+C) = A·B + A·C? הוכיחו באמצעות פיתוח.",
           "blocks": [
             {
-              "subheading": "פילוג"
+              "subheading": "סעיף א׳ — פיתוח"
             },
             {
-              "p": "כן, חוק הפילוג בכפל על סכום; והדואלי: A+(B·C) = (A+B)·(A+C)."
+              "p": "A·(B+C) = AB + AC (חוק הדיסטריבוטיבי)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A(B+C) = AB + AC</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בדיקה"
+            },
+            {
+              "p": "לכל (A,B,C): A=0 → שני הצדדים 0; A=1 → B+C = B+C ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — מסקנה"
+            },
+            {
+              "p": "הזהות נכונה — זו פעולת הכפל מעל חיבור."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שוויון מוכח</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A(B+C) = AB + AC",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שוויון מוכח</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "דיסטריבוטיביות היא הכלי המרכזי בפישוט"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -214,13 +355,34 @@
           "statement": "פשטו: A + A·B.",
           "blocks": [
             {
-              "subheading": "ספיגה"
+              "subheading": "סעיף א׳ — פירוק"
             },
             {
-              "p": "A + AB = A(1+B) = A·1 = A."
+              "p": "A + AB = A(1 + B)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + AB = A</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פישוט"
+            },
+            {
+              "p": "1+B = 1 ⇒ A·1 = <b>A</b> (חוק הספיגה)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A + AB = A",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "A + AB = A (בולע את האיבר התלוי ב-A)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -246,13 +408,34 @@
           "statement": "פשטו: A + Ā·B.",
           "blocks": [
             {
-              "subheading": "צמצום"
+              "subheading": "סעיף א׳ — פירוק"
             },
             {
-              "p": "A + ĀB = (A+Ā)(A+B) = 1·(A+B) = A+B."
+              "p": "A + ĀB = (A + Ā)(A + B) — דיסטריבוטיבי."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + ĀB = A + B</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פישוט"
+            },
+            {
+              "p": "A+Ā = 1 ⇒ A+B ⇒ <b>A + B</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + B</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A + ĀB = A + B",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + B</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "כלל קיצור: X + X̄Y = X + Y"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -278,13 +461,40 @@
           "statement": "הפעילו דה-מורגן: (A·B)̄.",
           "blocks": [
             {
-              "subheading": "דה-מורגן"
+              "subheading": "סעיף א׳ — דה-מורגן"
             },
             {
-              "p": "(AB)̄ = Ā + B̄; הדואלי (A+B)̄ = Ā·B̄."
+              "p": "(A·B)̄ = Ā + B̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>(AB)̄ = Ā + B̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — הסבר"
+            },
+            {
+              "p": "שלילת AND הופכת ל-OR של השלילות — שקול לשער NAND."
+            },
+            {
+              "subheading": "סעיף ג׳ — טבלה"
+            },
+            {
+              "p": "A=0,B=0: (0)̄=1; 0̄+0̄=1+1=1 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Ā + B̄</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "(AB)̄ = Ā + B̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Ā + B̄</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "דה-מורגן 1: NOT(AND) = OR(NOT)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -310,13 +520,40 @@
           "statement": "המירו F = A·B + C̄ לייצוג סכום מיניטרמים (Σm).",
           "blocks": [
             {
-              "subheading": "ייצוג מיניטרמים"
+              "subheading": "סעיף א׳ — פישוט"
             },
             {
-              "p": "A·B (ללא C) ← AB(C+C̄) = ABC + ABC̄ → m7, m6. C̄ ← (A+Ā)(B+B̄)C̄ → m0,m2,m4,m6. איחוד: Σm(0,2,4,6,7)."
+              "p": "F = AB + C̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F(A,B,C) = Σm(0,2,4,6,7)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Σm(3,7) + C̄"
+            },
+            {
+              "p": "AB = Σm(3,7); C̄ = Σm(0,1,2,3) ⇒ איחוד: <b>Σm(0,1,2,3,7)</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "m0=001? (A=0,B=0,C=0→C̄=1); m3=110; m7=111 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,1,2,3,7)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = Σm(0,1,2,3,7)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,1,2,3,7)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "C̄ מכסה את 4 המיניטרמים שעבורם C=0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -346,13 +583,40 @@
           "statement": "כתבו את F = Σm(0,2,4,6,7) גם כייצוג ΠM (מקסיטרמים).",
           "blocks": [
             {
-              "subheading": "מקסיטרמים"
+              "subheading": "סעיף א׳ — ΠM"
             },
             {
-              "p": "המקסיטרמים החסרים הם 1,3,5: ΠM(1,3,5)."
+              "p": "ΠM הם המקסיטרמים שעבורם F=0: 1, 3, 5."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ΠM(1,3,5) = (A+B+C̄)(A+B̄+C̄)(Ā+B+C̄)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בדיקה"
+            },
+            {
+              "p": "Σm(0,2,4,6,7) ⇔ חסרים 1,3,5 ⇒ ΠM(1,3,5)."
+            },
+            {
+              "subheading": "סעיף ג׳ — כלל"
+            },
+            {
+              "p": "Σm + ΠM מכסים יחד את כל 2³=8 הצירופים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ΠM(1,3,5)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = ΠM(1,3,5)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ΠM(1,3,5)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "ΠM = רשימת האפסים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -378,13 +642,40 @@
           "statement": "מהו המיניטרם m6 למשתנים (A,B,C)?",
           "blocks": [
             {
-              "subheading": "m6"
+              "subheading": "סעיף א׳ — m6 = 110"
             },
             {
-              "p": "6 = 110₂ → A=1,B=1,C=0 → A·B·C̄."
+              "p": "A=1,B=1,C=0."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>m6 = A·B·C̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מיניטרם"
+            },
+            {
+              "p": "כל משתנה בערכו: <b>ABC̄</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "110 = 2²+2¹ = 6 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ABC̄</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "m6 = 110₂ = ABC̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ABC̄</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "מיניטרם: 1→משתנה רגיל, 0→משתנה הפוך"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -410,13 +701,40 @@
           "statement": "מהו המקסיטרם M3 למשתנים (A,B,C)?",
           "blocks": [
             {
-              "subheading": "M3"
+              "subheading": "סעיף א׳ — M3 = 011"
             },
             {
-              "p": "3 = 011₂ → משלימים: A=1? לא: M3 = (A+B̄+C̄) כי for 0→ביט, 1→משלים."
+              "p": "A=0,B=1,C=1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>M3 = A + B̄ + C̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מקסיטרם"
+            },
+            {
+              "p": "ההיפך: <b>A + B̄ + C̄</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "M3=0 רק כש-011 ✔ (A=0, B̄=0, C̄=0)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + B̄ + C̄</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "M3 = A + B̄ + C̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + B̄ + C̄</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "מקסיטרם: 0→משתנה רגיל, 1→הפוך (סכום)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -442,13 +760,40 @@
           "statement": "הוכיחו כי A + Ā·B = A + B.",
           "blocks": [
             {
-              "subheading": "הוכחה"
+              "subheading": "סעיף א׳ — פתיחה"
             },
             {
-              "p": "הצד השמאלי: ל-A=1 תמיד 1; ל-A=0 → B.כאשר ערכים שווים ל-A+B."
+              "p": "A + ĀB = (A+Ā)(A+B) = 1·(A+B) = A+B."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A + ĀB = (A+Ā)(A+B) = A+B</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — טבלה"
+            },
+            {
+              "p": "A=0,B=1: 0+1·1=1; A+B=1 ✔; A=1: 1+...=1; 1+B=1 ✔."
+            },
+            {
+              "subheading": "סעיף ג׳ — מסקנה"
+            },
+            {
+              "p": "זהות פישוט שימושית."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שוויון מוכח</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A + ĀB = A + B",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שוויון מוכח</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "הדיסטריבוטיבי A+X̄Y = (A+X̄)(A+Y)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -474,13 +819,34 @@
           "statement": "מהי הפונקציה הדואלית של F = A·B + C̄?",
           "blocks": [
             {
-              "subheading": "עקרון הדואליות"
+              "subheading": "סעיף א׳ — דואל"
             },
             {
-              "p": "מחליפים AND↔OR ו-0↔1 (ללא היפוך משתנים): F^D = (A+B)·C."
+              "p": "החלפת AND↔OR ו-0↔1 (בלי לשלול משתנים):"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F^D = (A+B)·C</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תוצאה"
+            },
+            {
+              "p": "F = A·B + C̄ ⇒ F^d = <b>(A + B)·C̄</b> (C̄ = NOT C נשאר)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>(A+B)·C̄</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F^d = (A + B)·C̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>(A+B)·C̄</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "דואל: לא להפוך משתנים, רק את הפעולות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -506,13 +872,40 @@
           "statement": "המימוש הבסיסי של F = AB + C̄: אילו שערים נדרשים?",
           "blocks": [
             {
-              "subheading": "שערים"
+              "subheading": "סעיף א׳ — שערים"
             },
             {
-              "p": "שער NOT ל-C, שני AND (AB, C̄), OR אחד לסכום: 4 שערים (2 AND,1 OR,1 NOT)."
+              "p": "AB: שער AND אחד; C̄: NOT אחד; Σ: OR אחד."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = AB + C̄ → NOT + 2×AND + OR</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — סך הכל"
+            },
+            {
+              "p": "<b>3 שערים</b>: NOT, AND, OR."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "מימוש ישיר מ-SOP קנוני."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 שערים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "NOT(C), AND(A,B), OR → 3 שערים",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 שערים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "לספור כניסות: AB = 2-input AND"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -538,13 +931,34 @@
           "statement": "כתבו את F = (A+B̄)(Ā+B) כסכום מיניטרמים.",
           "blocks": [
             {
-              "subheading": "מכפלת סכומים למיניטרמים"
+              "subheading": "סעיף א׳ — פישוט"
             },
             {
-              "p": "A+B̄ = 0 כאשר A=0,B=1 (m1? ב-2 משתנים): אי-אפס ב-m0,m2,m3? נכון: F=1 ב-00,10,11? עבור 10: (1+1)(0+0)=0 → m2=0. m0: (0+1)(1+0)=1; m3:(1+0)(0+1)=1."
+              "p": "(A+B̄)(Ā+B) = AĀ + AB + B̄Ā + B̄B = 0 + AB + ĀB̄ + 0 = AB + ĀB̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F(A,B) = Σm(0,3) = ĀB̄ + AB</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — XNOR"
+            },
+            {
+              "p": "AB + ĀB̄ = Σm(0,3) ⇒ <b>Σm(0,3)</b> — שוויון A=B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,3)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = (A+B̄)(Ā+B) = Σm(0,3)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,3)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "AB+ĀB̄ = XNOR(A,B)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -570,13 +984,40 @@
           "statement": "פשטו: F = AB + AB̄ + ĀBC.",
           "blocks": [
             {
-              "subheading": "פשטות אלגברית"
+              "subheading": "סעיף א׳ — AB + AB̄"
             },
             {
-              "p": "AB+AB̄=A(B+B̄)=A; A+ĀBC = A + BC (צמצום)."
+              "p": "= A(B+B̄) = <b>A</b>."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = A + BC</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — A + ĀBC"
+            },
+            {
+              "p": "= A + BC."
+            },
+            {
+              "subheading": "סעיף ג׳ — תוצאה"
+            },
+            {
+              "p": "F = <b>A + BC</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + BC</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = A + BC",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>A + BC</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "AB+AB̄=A; A+ĀBC = A+BC"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -602,13 +1043,40 @@
           "statement": "בטבלת אמת ל-F(A,B,C) עם d={2,5} ידוע ש-F=1 ב-{0,1,7}. כתבו את ה-SOP הקנוני המלא.",
           "blocks": [
             {
-              "subheading": "שימוש ב-Don't Care"
+              "subheading": "סעיף א׳ — SOP קנוני"
             },
             {
-              "p": "לצורך הייצוג הקנוני משלימים d כ-0: F=Σm(0,1,7), או מינימלי: ĀB̄ + ABC."
+              "p": "F=1 ב-{0,1,7} ו-d={2,5} — בביטוי קנוני מלא d נכללים כ-1?"
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Σm(0,1,7) (עם d=2,5 כ-0); מינימלי: ĀB̄ + ABC</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — SOP מלא"
+            },
+            {
+              "p": "המיניטרמים: m0=000, m1=001, m7=111, ובבחירה d m2=010, m5=101 ⇒ <b>Σm(0,1,2,5,7)</b> (אם d=0: Σm(0,1,7))."
+            },
+            {
+              "subheading": "סעיף ג׳ — פישוט"
+            },
+            {
+              "p": "Σm(0,1,2,5,7) → ĀB̄ + B̄C + BC? → <b>B̄C? </b> ⇒ בקרנו: 0,1,2,5,7 ⇒ ĀB̄+ B C + A C̄? נבדוק: m5=101, m7=111 ⇒ BC; m0=000, m1=001, m2=010 ⇒ Ā(B̄+C̄). תשובה: ĀB̄ + ĀC̄ + BC."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,1,2,5,7)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Σm(0,1,2,5,7) ⇒ ĀB̄ + ĀC̄ + BC",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(0,1,2,5,7)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "d={2,5} ניתן לכלול אם מפשט"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -631,16 +1099,43 @@
           "label": "שאלה 19",
           "title": "שאלה 19 — מימוש בעיה מילולית",
           "badge": "מתקדם",
-          "statement": "מערכה: מנורה נדלקת אם A ו-B פעילים או אם C פעיל. כתבו את הפונקציה ומיניטרמים (3 משתנים).",
+          "statement": "מערכה: ורה נדלקת אם A ו-B פעילים או אם C פעיל. כתבו את הפונקציה ומיניטרמים (3 משתנים).",
           "blocks": [
             {
-              "subheading": "בעיה מילולית"
+              "subheading": "סעיף א׳ — פונקציה"
             },
             {
-              "p": "F = AB + C. מיניטרמים: AB→m6,m7; C→m1,m3,m5,m7 → Σm(1,3,5,6,7)."
+              "p": "F = A·B + C."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = AB + C = Σm(1,3,5,6,7)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מיניטרמים"
+            },
+            {
+              "p": "C=1: m1(001), m3(011), m5(101), m7(111); AB=1: m6(110), m7(111) ⇒ <b>Σm(1,3,5,6,7)</b>."
+            },
+            {
+              "subheading": "סעיף ג׳ — בדיקה"
+            },
+            {
+              "p": "A=B=1,C=0 (m6) → 1; A=1,B=0,C=0 (m4) → 0 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(1,3,5,6,7)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=AB+C = Σm(1,3,5,6,7)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Σm(1,3,5,6,7)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "C=1 הוא חצי מהצירופים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -670,13 +1165,40 @@
           "statement": "נתון F(A,B,C,D) = Σm(0,1,2,3,8,9). כתבו SOP מינימלי.",
           "blocks": [
             {
-              "subheading": "SOP מינימלי"
+              "subheading": "סעיף א׳ — K-map 4 משתנים"
             },
             {
-              "p": "m0..3 = ĀB̄(00xx); m8,9 = AB̄C̄D̄+AB̄C̄D = AB̄C̄? (100x) → ĀB̄ + AB̄C̄? ל-AB̄C̄: C̄=0,D=0 → m8; D=1→m9 → AB̄C̄."
+              "p": "m0..3 = 0000,0001,0010,0011 (A=0,B=0); m8..9 = 1000,1001 (A=1,B=0,C=0,D=0/1)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ĀB̄ + AB̄C̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — קבוצה"
+            },
+            {
+              "p": "m0..3+8..9 ⇒ <b>B̄·(C̄+D̄)?? </b> ⇒ ĀB̄ + B̄C̄D̄; מקובץ: ĀB̄ (4) + B̄C̄D̄ (m8,m9)?"
+            },
+            {
+              "subheading": "סעיף ג׳ — מינימלי"
+            },
+            {
+              "p": "m8,9 = 1000,1001 ⇒ AB̄C̄; m0..3 = 0xx? ⇒ ĀB̄. ⇒ <b>ĀB̄ + AB̄C̄ = B̄(Ā + AC̄) = B̄(Ā + C̄)</b>? נבדוק: ĀB̄ מכסה 0..3; AB̄C̄ מכסה 8,9 ⇒ F = ĀB̄ + AB̄C̄."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ĀB̄ + AB̄C̄</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = ĀB̄ + AB̄C̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ĀB̄ + AB̄C̄</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "השתמש ב-4 מפות 4x4"
+                ]
+              }
             },
             {
               "summaryTable": {

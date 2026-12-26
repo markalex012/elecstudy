@@ -430,6 +430,13 @@
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mrow><msub><mrow><mi>Y</mi></mrow><mrow><mtext>comb</mtext></mrow></msub><mo>=</mo><mi>f</mi><mo>(</mo><mi>X</mi><mo>)</mo><mo>,</mo><mspace width=\"0.25em\"/><msub><mrow><mi>Y</mi></mrow><mrow><mtext>seq</mtext></mrow></msub><mo>=</mo><mi>f</mi><mo>(</mo><mi>X</mi><mo>,</mo><msub><mrow><mi>Q</mi></mrow><mrow><mtext>prev</mtext></mrow></msub><mo>)</mo></mrow></mrow></math>"
             },
             {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "ארבעת הבלוקים: קלט → Combinational → Sequential → Memory → פלט + משוב.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Y_comb=f(X); Y_seq=f(X,Q)</mtext></mrow></math>"
+              }
+            },
+            {
               "tips": {
                 "title": "טיפים לסטודנט",
                 "items": [
@@ -447,19 +454,19 @@
                 "rows": [
                   [
                     "Combinational",
-                    "<bdi dir=\"ltr\">פונקציה של קלט נוכחי בלבד ; ALU</bdi>"
+                    "<bdi dir=\"ltr\">Y=f(X) — ללא זיכרון (ALU)</bdi>"
                   ],
                   [
                     "Sequential",
-                    "<bdi dir=\"ltr\">תלוי בקלט ובמצב קודם (FF) ; מונה</bdi>"
+                    "<bdi dir=\"ltr\">Y=f(X,Q) — מכיל FF (מונה)</bdi>"
                   ],
                   [
                     "Memory",
-                    "<bdi dir=\"ltr\">RAM/ROM לאחסון נתונים והוראות</bdi>"
+                    "<bdi dir=\"ltr\">RAM / ROM / Flash</bdi>"
                   ],
                   [
-                    "ADC/DAC",
-                    "<bdi dir=\"ltr\">ממשק בין הספרתי לעולם האנלוגי</bdi>"
+                    "משוב",
+                    "<bdi dir=\"ltr\">פלט Sequential → קלט (יוצר FSM)</bdi>"
                   ]
                 ]
               }
@@ -934,7 +941,7 @@
                   [
                     "דיוק",
                     "תלוי ברכיב (drift)",
-                    "מובנה ; 2^n"
+                    "מובנה ; 2<sup>n</sup>"
                   ],
                   [
                     "רעש",
@@ -943,40 +950,18 @@
                   ],
                   [
                     "אחסון",
-                    "סרט/דיסק",
-                    "RAM/Flash"
+                    "סרט/מכני",
+                    "RAM / Flash"
                   ],
                   [
                     "גמישות",
-                    "קשה",
-                    "קושחה"
+                    "נמוכה",
+                    "גבוהה (תוכנה)"
                   ],
                   [
                     "הספק",
-                    "נמוך (פאסיבי)",
-                    "גבוה יותר (שערים)"
-                  ]
-                ]
-              }
-            },
-            {
-              "summaryTable": {
-                "headers": [
-                  "סעיף / גודל",
-                  "תשובה סופית"
-                ],
-                "rows": [
-                  [
-                    "דיוק/רעש",
-                    "<bdi dir=\"ltr\">ספרתי עדיף</bdi>"
-                  ],
-                  [
-                    "הספק",
-                    "<bdi dir=\"ltr\">אנלוגי חסכוני יותר</bdi>"
-                  ],
-                  [
-                    "התאמה",
-                    "<bdi dir=\"ltr\">(א) אנלוגי ; (ב) ספרתי</bdi>"
+                    "נמוך/פשוט",
+                    "גבוה יותר (שעון)"
                   ]
                 ]
               }

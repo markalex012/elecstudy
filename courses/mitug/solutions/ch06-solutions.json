@@ -26,13 +26,41 @@
           "statement": "מהן משוואות ה-Half Adder (S, C)?",
           "blocks": [
             {
-              "subheading": "HA"
+              "subheading": "סעיף א׳ — HA"
             },
             {
-              "p": "S = A⊕B (XOR), C = A·B (AND)."
+              "p": "חצי-מחבר (Half Adder) מחבר שני ביטים A, B<b> ללא Carry-in</b> ומפיק סכום S ונשיאה C."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A⊕B, C = A·B</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואות"
+            },
+            {
+              "p": "S = A⊕B (1 כשיש 1 בודד); C = A·B (1 כשיש שני 1-ים)."
+            },
+            {
+              "subheading": "סעיף ג׳ — מימוש"
+            },
+            {
+              "p": "HA = שער XOR אחד + שער AND אחד (2 שערים)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S = A⊕B ; C = A·B</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "טבלת האמת: 00→00, 01→10, 10→10, 11→01 — S=1 רק כש-A≠B.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S = A⊕B ; C = A·B</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "HA = XOR + AND (2 שערים, ללא Cin)",
+                  "נשיאה C=1 רק ב-11 (2+2=10₂)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -48,6 +76,10 @@
                   [
                     "C",
                     "<bdi dir=\"ltr\">A·B</bdi>"
+                  ],
+                  [
+                    "שערים",
+                    "<bdi dir=\"ltr\">XOR + AND</bdi>"
                   ]
                 ]
               }
@@ -62,13 +94,41 @@
           "statement": "בנו Half Adder משערים.",
           "blocks": [
             {
-              "subheading": "HA gates"
+              "subheading": "סעיף א׳ — מימוש HA"
             },
             {
-              "p": "שער XOR אחד ושער AND אחד — 2 שערים."
+              "p": "XOR(A,B) לחיבור S; AND(A,B) לנשיאה C."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>HA = XOR + AND</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — טבלת אמת"
+            },
+            {
+              "p": "00→S=0,C=0; 01→1,0; 10→1,0; 11→0,1."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "2 שערים, 0 כניסות Carry-in."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=A⊕B ; C=AB</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "11+1=10₂: S=0, C=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=A⊕B ; C=AB</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "HA = XOR + AND",
+                  "ללא Carry-in"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -94,13 +154,41 @@
           "statement": "כתבו את משוואות ה-Full Adder (S, Cout) עבור A,B,Cin.",
           "blocks": [
             {
-              "subheading": "FA"
+              "subheading": "סעיף א׳ — FA"
             },
             {
-              "p": "S = A⊕B⊕Cin; Cout = AB + Cin(A⊕B)."
+              "p": "מחבר מלא (Full Adder) מחבר A, B ו-Cin ומפיק S ו-Cout."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A⊕B⊕Cin, Cout = AB + Cin(A⊕B)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואות"
+            },
+            {
+              "p": "S = A⊕B⊕Cin; Cout = A·B + Cin·(A⊕B) = A·B + B·Cin + A·Cin (Majority)."
+            },
+            {
+              "subheading": "סעיף ג׳ — מימוש"
+            },
+            {
+              "p": "FA = 2 HA + OR: HA1(A,B)→S1,C1; HA2(S1,Cin)→S,C2; Cout=C1+C2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=A⊕B⊕Cin ; Cout=AB+Cin(A⊕B)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Cout=1 כשלפחות 2 מתוך 3 כניסות הם 1 (Majority).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=A⊕B⊕Cin ; Cout=AB+Cin(A⊕B)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Cout = Majority(A,B,Cin)",
+                  "2 HA + OR = 5 שערים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -115,7 +203,11 @@
                   ],
                   [
                     "Cout",
-                    "<bdi dir=\"ltr\">AB + Cin(A⊕B)</bdi>"
+                    "<bdi dir=\"ltr\">AB+Cin(A⊕B)</bdi>"
+                  ],
+                  [
+                    "מימוש",
+                    "<bdi dir=\"ltr\">2 HA + OR</bdi>"
                   ]
                 ]
               }
@@ -130,13 +222,41 @@
           "statement": "כיצד בונים FA משני HA ושער OR?",
           "blocks": [
             {
-              "subheading": "FA hierarchy"
+              "subheading": "סעיף א׳ — HA1"
             },
             {
-              "p": "HA1(A,B)→S1,C1; HA2(S1,Cin)→S,C2; Cout=C1+C2."
+              "p": "S1=A⊕B; C1=A·B."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>FA = 2×HA + OR</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — HA2"
+            },
+            {
+              "p": "S=S1⊕Cin; C2=S1·Cin."
+            },
+            {
+              "subheading": "סעיף ג׳ — OR"
+            },
+            {
+              "p": "Cout=C1+C2=AB+(A⊕B)·Cin. סה״כ 5 שערים: 2 XOR, 2 AND, 1 OR."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>FA = HA1 + HA2 + OR</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "עבור 111: HA1→S1=0,C1=1; HA2→S=1,C2=0; Cout=1 ⇒ 11₂ ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>FA = HA1 + HA2 + OR</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שרשרת: HA1(A,B) → HA2(S1,Cin) → OR(C1,C2)",
+                  "5 שערים = FA"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -162,13 +282,41 @@
           "statement": "כיצד משרשרים ארבעה FA למחבר 4 סיביות?",
           "blocks": [
             {
-              "subheading": "4-bit adder"
+              "subheading": "סעיף א׳ — שרשור"
             },
             {
-              "p": "C0=0; FA0→C1→FA1→C2→FA2→C3→FA3→C4."
+              "p": "FA0: A0,B0,Cin=0 → S0,C1; FA1: A1,B1,C1 → S1,C2; FA2: A2,B2,C2 → S2,C3; FA3: A3,B3,C3 → S3,Cout."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>4×FA ripple-carry</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — כיוון"
+            },
+            {
+              "p": "ה-Carry זורם מ-LSB ל-MSB — לכן נקרא Ripple Carry Adder."
+            },
+            {
+              "subheading": "סעיף ג׳ — השהיה"
+            },
+            {
+              "p": "במקרה הגרוע Carry עובר ב-4 FA: t_pd = 4·t_FA."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שרשור 4 FA (Ripple)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1111+0001: Carry עובר דרך כל 4 ה-FA עד Cout=1 (0000).",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שרשור 4 FA (Ripple)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Ripple Carry: t_pd ∝ n",
+                  "Cin של FA0 מחובר ל-0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -194,13 +342,41 @@
           "statement": "חשבו 1011₂ + 0110₂ במחבר 4 סיביות.",
           "blocks": [
             {
-              "subheading": "addition"
+              "subheading": "סעיף א׳ — ערך עשרוני"
             },
             {
-              "p": "11 + 6 = 17 → 1 0001₂ (C4=1)."
+              "p": "1011₂ = 11, 0110₂ = 6 ⇒ 11+6 = 17 = 10001₂ (5 ביטים)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1011 + 0110 = 1 0001₂ (17)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — ביט-ביט"
+            },
+            {
+              "p": "S0=1+0=1 (C0=0); S1=1+1=0 (C1=1); S2=0+1+1=0 (C2=1); S3=1+0+1=0 (C3=1) ⇒ S=0001, Cout=1."
+            },
+            {
+              "subheading": "סעיף ג׳ — מסקנה"
+            },
+            {
+              "p": "התוצאה 10001₂ דורשת 5 ביטים, לכן במחבר 4-ביט נשמר Cout=1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11+6=17=10001₂ (S=0001, Cout=1)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "17 = 16+1 ⇒ 1 0001 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>11+6=17=10001₂ (S=0001, Cout=1)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Carry מתפשט לאורך השרשרת",
+                  "1011 + 0110 = 10001₂"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -226,13 +402,41 @@
           "statement": "מתי מתקבל Carry=1 בחיבור ללא סימן 4 סיביות?",
           "blocks": [
             {
-              "subheading": "carry"
+              "subheading": "סעיף א׳ — Carry"
             },
             {
-              "p": "כאשר הסכום ≥ 16 (2⁴); Carry=1 מסמן גלישה ללא סימן."
+              "p": "במחבר 4-ביט Unsigned, Cout=1 כאשר הסכום חורג מ-15."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>sum ≥ 2^n → carry=1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תנאי"
+            },
+            {
+              "p": "Cout=1 ⇔ A+B ≥ 16 = 2⁴."
+            },
+            {
+              "subheading": "סעיף ג׳ — דוגמה"
+            },
+            {
+              "p": "1111+0001 = 1 0000 ⇒ Cout=1, S=0000."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Cout=1 ⇔ A+B ≥ 2ⁿ (16)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "15+1=16=2⁴ ⇒ Cout=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Cout=1 ⇔ A+B ≥ 2ⁿ (16)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "unsigned: Carry = גלישה מעל 2ⁿ−1",
+                  "Cout = ⌊(A+B)/2ⁿ⌋"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -258,13 +462,41 @@
           "statement": "מהי משוואת השוויון (EQ) לשני ביטים A,B?",
           "blocks": [
             {
-              "subheading": "EQ"
+              "subheading": "סעיף א׳ — EQ"
             },
             {
-              "p": "EQ = (A⊕B)̄ = A·B + Ā·B̄."
+              "p": "שער שוויון ביט בודד: EQ = (A⊕B)' = A·B + A'·B' = XNOR."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ = A·B + Ā·B̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — טבלה"
+            },
+            {
+              "p": "00→1; 01→0; 10→0; 11→1."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "EQ=1 רק כאשר A=B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>EQ = XNOR(A,B) = AB + A&#x27;B&#x27;</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "XNOR(0,0)=1, XNOR(1,1)=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>EQ = XNOR(A,B) = AB + A&#x27;B&#x27;</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שוויון ביט = XNOR",
+                  "EQ = NOT(XOR)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -290,13 +522,41 @@
           "statement": "כתבו את A > B עבור ביט בודד.",
           "blocks": [
             {
-              "subheading": "GT"
+              "subheading": "סעיף א׳ — A>B"
             },
             {
-              "p": "A > B מתקיים רק עבור A=1,B=0 → A·B̄."
+              "p": "בביט בודד GT = A·B' (רק 1>0)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>GT = A·B̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — A<B"
+            },
+            {
+              "p": "LT = A'·B (רק 0<1)."
+            },
+            {
+              "subheading": "סעיף ג׳ — EQ"
+            },
+            {
+              "p": "EQ = XNOR: GT+LT+EQ = 1 תמיד (שלושה מקרים זרים pairwise)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>GT = A·B&#x27; ; LT = A&#x27;·B ; EQ = XNOR</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A=1,B=0 ⇒ GT=1; A=0,B=1 ⇒ LT=1; שווים ⇒ EQ=1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>GT = A·B&#x27; ; LT = A&#x27;·B ; EQ = XNOR</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "ביט בודד: GT=A·B', LT=A'·B",
+                  "A>B = 1 0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -322,13 +582,41 @@
           "statement": "כיצד משווים 4-ביט A, B?",
           "blocks": [
             {
-              "subheading": "comparator"
+              "subheading": "סעיף א׳ — MSB קודם"
             },
             {
-              "p": "השוואה מהסיבית הגבוהה; EQ4 = Π EQ_i על כל 4 הביטים."
+              "p": "משווים מלמעלה: ב-MSB הראשון שמבדיל קובעים כיוון."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ4 = (A3≡B3)(A2≡B2)(A1≡B1)(A0≡B0)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואה"
+            },
+            {
+              "p": "GT = Σᵢ (Aᵢ·Bᵢ')·∏_{j>i} EQⱼ ; LT = Σᵢ (Aᵢ'·Bᵢ)·∏_{j>i} EQⱼ ; EQ = ∏ EQᵢ."
+            },
+            {
+              "subheading": "סעיף ג׳ — Cascading"
+            },
+            {
+              "p": "משווים 4-ביט עם כניסות EQ_in/GT_in/Cascading לשרשור ל-8, 16 ביט."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>השוואה MSB→LSB (lexicographic)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1010 > 0111 נקבע כבר ב-MSB (1>0) ללא קשר לשאר הביטים.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>השוואה MSB→LSB (lexicographic)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "בדוק מ-MSB downwards",
+                  "המשווה הבסיסי = 4 XNOR + GT/LT + AND"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -354,13 +642,41 @@
           "statement": "כיצד ממירים מחבר 4-ביט למחבר-מחסר בשיטת 2C?",
           "blocks": [
             {
-              "subheading": "adder-sub"
+              "subheading": "סעיף א׳ — מבנה"
             },
             {
-              "p": "B → B⊕Sub, ו-Cin=Sub: חיבור כשמחסירים משלים 2C."
+              "p": "כניסת SUB מחוברת ל-Cin של FA0 ול-XOR עם כל ביט Bᵢ (Bᵢ⊕SUB)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S = A + (B⊕Sub) + Sub</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פעולה"
+            },
+            {
+              "p": "SUB=0 ⇒ A+B+0; SUB=1 ⇒ A+B'+1 = A−B (משלים לשניים)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "נדרשים 4 שערי XOR + המחבר 4-ביט (חסכון לעומת מחסר נפרד)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SUB=1 ⇒ A+B&#x27;+1 = A−B (2C)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "SUB=1: B'=0101→1010 +1 ⇒ 1011(−5); A+1011 = A−5 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SUB=1 ⇒ A+B&#x27;+1 = A−B (2C)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Add-Sub: B⊕SUB + SUB ל-Cin",
+                  "נדרשים 4 XOR + Adder"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -386,13 +702,41 @@
           "statement": "חשבו 9 − 3 (4-bit 2C) = 1001 − 0011.",
           "blocks": [
             {
-              "subheading": "sub"
+              "subheading": "סעיף א׳ — 2C של 3"
             },
             {
-              "p": "2C(−3)=1101; 1001+1101=1 0110₂? 9+(-3)=6 → 0110 (C4=1)."
+              "p": "3=0011 → היפוך 1100 + 1 = 1101."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1001 + 1101 = 1 0110₂ → 6</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חיבור"
+            },
+            {
+              "p": "1001 + 1101 = 1 0110 ⇒ S=0110, Cout=1."
+            },
+            {
+              "subheading": "סעיף ג׳ — תוצאה"
+            },
+            {
+              "p": "Cout נזרק במשלים-לשניים ⇒ 0110₂ = <b>6</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>6 (0110₂)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "9 + (−3) = 6 ✔ (1001₂=9)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>6 (0110₂)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "9−3=6",
+                  "Carry-out נזרק ב-2C"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -418,13 +762,41 @@
           "statement": "כיצד מתקבל 2C של מספר (שכחת סימן)?",
           "blocks": [
             {
-              "subheading": "2C"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "היפוך כל הסיביות + 1 (1C + 1)."
+              "p": "משלים לשניים: הופכים כל ביט (1C) ומוסיפים 1 ל-LSB."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>2C(N) = N̄ + 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — דוגמה"
+            },
+            {
+              "p": "0101 (5) → 1010 + 1 = 1011 (−5)."
+            },
+            {
+              "subheading": "סעיף ג׳ — אימות"
+            },
+            {
+              "p": "5 + (−5): 0101+1011 = 1 0000 ⇒ Cout=1, S=0000 ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2C(X) = ~X + 1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1011₂ = −8+2+1 = −5 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2C(X) = ~X + 1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "היפוך סיביות ואז +1",
+                  "2C(X) = ~X + 1"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -450,13 +822,41 @@
           "statement": "בחיבור 0111 + 0001 (4-bit), האם יש Overflow מסומן?",
           "blocks": [
             {
-              "subheading": "overflow"
+              "subheading": "סעיף א׳ — הסכום"
             },
             {
-              "p": "7+1=8 → 1000; 8 > 7 → גלישה חיובית מסומנת (V=1)."
+              "p": "0111 (7) + 0001 (1) = 1000."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>V = C_in(MSB) XOR C_out(MSB) = 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Overflow?"
+            },
+            {
+              "p": "טווח Signed 4-bit: −8..+7. 7+1=8 חורג ⇒ V=1. Cin(MSB)=1, Cout=0 ⇒ V=1."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "התוצאה 1000 = −8 — סימן שגוי ⇒ <b>גלישה</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Overflow V=1 (1000=−8)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "V = Cin(MSB)⊕Cout = 1⊕0 = 1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Overflow V=1 (1000=−8)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "V=Cin(MSB)⊕Cout(MSB)",
+                  "Positive+Positive→Negative = Overflow"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -482,13 +882,41 @@
           "statement": "כיצד מחושב הערך המוחלט של מספר 2C 4-bit?",
           "blocks": [
             {
-              "subheading": "|N|"
+              "subheading": "סעיף א׳ — כלל"
             },
             {
-              "p": "אם MSB=1 → 2C(N)=N̄+1; אחרת N."
+              "p": "אם MSB=0: ABS=X. אם MSB=1: ABS = 2C(X) = ~X+1 = −X."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>|N| = (MSB) ? (N̄+1) : N</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — דוגמה"
+            },
+            {
+              "p": "X=1010 (−6): ~1010=0101 + 1 = 0110 = 6."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "או חלופית: ABS = 2ⁿ−X עבור X שלילי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ABS = X (MSB=0) ; ~X+1 (MSB=1)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "−6 → 0110₂ = +6 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ABS = X (MSB=0) ; ~X+1 (MSB=1)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "ABS שלילי = היפוך + 1",
+                  "MSB קובע סימן"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -514,13 +942,41 @@
           "statement": "אילו פעולות ALU 4-bit בסיסיות?",
           "blocks": [
             {
-              "subheading": "ALU"
+              "subheading": "סעיף א׳ — פעולות ALU"
             },
             {
-              "p": "חיבור, חיסור, AND, OR, XOR, NOT/תזוזה."
+              "p": "ADD, SUB, AND, OR, XOR, NOT, SHL/SHR, Compare."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>ALU ops: ADD/SUB/AND/OR/XOR/NOT</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בחירה"
+            },
+            {
+              "p": "ה-opcode בוחר את התוצאה באמצעות MUX על פלטי כל היחידות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "ALU 4-bit: 4 סיביות תוצאה + דגלים Carry, Zero, Overflow, Sign."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ALU: ADD/SUB/AND/OR/XOR/NOT/Shift + flags</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "כל היחידות עובדות במקביל; ה-MUX בוחר אחת לפי ה-opcode.",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>ALU: ADD/SUB/AND/OR/XOR/NOT/Shift + flags</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "MUX על תוצאות היחידות",
+                  "דגלים: C, Z, V, N"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -546,13 +1002,41 @@
           "statement": "כיצד Carry Look Ahead מקצר את זמן ההשהיה?",
           "blocks": [
             {
-              "subheading": "CLA"
+              "subheading": "סעיף א׳ — CLA"
             },
             {
-              "p": "מחשבים Carry ישירות באמצעות G=AB, P=A⊕B ללא  המתנה לשרשרת."
+              "p": "Carry-Lookahead Adder מחשב את ה-Carry מראש במקום שרשרת."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>G_i=A_iB_i, P_i=A_i⊕B_i; C_{i+1}=G_i+P_iC_i</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — נוסחה"
+            },
+            {
+              "p": "Gᵢ=Aᵢ·Bᵢ (Generate), Pᵢ=Aᵢ⊕Bᵢ (Propagate), C_{i+1}=Gᵢ+Pᵢ·Cᵢ."
+            },
+            {
+              "subheading": "סעיף ג׳ — יתרון"
+            },
+            {
+              "p": "עומק שערים קבוע O(log n) במקום O(n) ב-Ripple."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>C_{i+1} = Gᵢ + Pᵢ·Cᵢ</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "C1=G0+P0·C0; C2=G1+P1·G0+P1·P0·C0 — ללא המתנה ל-Carry ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>C_{i+1} = Gᵢ + Pᵢ·Cᵢ</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Generate/Propagate",
+                  "C_{i+1} = Gᵢ + Pᵢ·Cᵢ"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -578,13 +1062,41 @@
           "statement": "מה תוצאת המשווה EQ4 עבור A=1010, B=1010?",
           "blocks": [
             {
-              "subheading": "EQ4"
+              "subheading": "סעיף א׳ — EQ4"
             },
             {
-              "p": "הביטים שווים לכל אורך → EQ4=1."
+              "p": "eq = ∏(Aᵢ XNOR Bᵢ) = eq0·eq1·eq2·eq3."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ4 = 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חישוב"
+            },
+            {
+              "p": "A=1010, B=1010 ⇒ כל 4 ה-XNOR = 1 ⇒ EQ = 1."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כל 4 הביטים שווים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>EQ = 1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "4 XNOR = 1·1·1·1 = 1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>EQ = 1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "כל ביט XNOR=1",
+                  "EQ=AND על כל ביטי XNOR"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -610,13 +1122,41 @@
           "statement": "חשבו 1100 + 1010 (4-bit). האם יש Carry?",
           "blocks": [
             {
-              "subheading": "addition"
+              "subheading": "סעיף א׳ — חיבור"
             },
             {
-              "p": "12+10=22 > 15 → Carry=1; 22−16=6 → 0110₂."
+              "p": "1100 (12) + 1010 (10) = 22 = 1 0110."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>1100+1010 = 1 0110₂ (22)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Carry"
+            },
+            {
+              "p": "22 > 15 ⇒ Cout=1 ⇒ <b>כן</b>."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "S = 0110 (6), Cout = 1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=0110, Cout=1</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "12+10=22 ⇒ 1 0110 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>S=0110, Cout=1</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Unsigned Carry=1",
+                  "12+10=22 > 15"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -642,13 +1182,41 @@
           "statement": "חשבו 5 − 7 (4-bit 2C).",
           "blocks": [
             {
-              "subheading": "2C math"
+              "subheading": "סעיף א׳ — 2C של 7"
             },
             {
-              "p": "5=0101; −7=1001; 0101+1001=1110₂=−2."
+              "p": "7=0111 → ~0111=1000 + 1 = 1001."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>0101 + 1001 = 1110₂ = −2</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חיבור"
+            },
+            {
+              "p": "0101 + 1001 = 1110."
+            },
+            {
+              "subheading": "סעיף ג׳ — תוצאה"
+            },
+            {
+              "p": "1110₂ (signed) = −8+4+2 = <b>−2</b> ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>−2 (1110₂)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "5−7=−2 = 1110₂ ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>−2 (1110₂)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "5−7=−2",
+                  "1110 = −2 ב-2C"
+                ]
+              }
             },
             {
               "summaryTable": {

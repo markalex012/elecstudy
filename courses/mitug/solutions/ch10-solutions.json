@@ -26,13 +26,41 @@
           "statement": "מהו Register מקבילי (Parallel Register)?",
           "blocks": [
             {
-              "subheading": "Parallel Reg"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "אוסף FF שגונן את הבסיס והפלט מוצג במקביל."
+              "p": "Register מקבילי הוא קבוצת Flip-Flops (בדרך כלל D-FF) עם שעון משותף ששומרים מילה בינארית n-bit."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Q[n-1..0] = D[n-1..0] @ CLK</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "כל ה-FF טוענים את כל הנתונים <b>בו-זמנית</b> בקצה השעון."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש כשמירה זמנית, בין יחידות, Activity Register."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>n FF עם CLK משותף (טעינה מקבילית)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "n ביטים = n FF עם CLK משותף ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>n FF עם CLK משותף (טעינה מקבילית)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Register = n FF נטענים יחד",
+                  "מקבילי ⇒ Paralel"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -58,13 +86,41 @@
           "statement": "מהו Shift Register והסוגים העיקריים?",
           "blocks": [
             {
-              "subheading": "Shift Reg"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "SISO, SIPO, PISO, PIPO."
+              "p": "Shift Register: FF בשרשרת, שכל דופק מעביר את הביט ל-FF הבא (Shift)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>SISO, SIPO, PISO, PIPO</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — סוגים"
+            },
+            {
+              "p": "SISO (Serial In-Serial Out), SIPO (Serial In-Parallel Out), PISO (Parallel In-Serial Out), PIPO (Parallel In-Parallel Out)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בחירת סוג לפי כיוון הנתונים: טורי/מקבילי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SISO, SIPO, PISO, PIPO</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "4 וריאנטים: SISO, SIPO, PISO, PIPO ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>SISO, SIPO, PISO, PIPO</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "SIPO = טורי→מקבילי",
+                  "PISO = מקבילי→טורי"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -90,13 +146,41 @@
           "statement": "כמה ביטים מקבל SIPO אחרי 4 דקות שעון מ-4 FF?",
           "blocks": [
             {
-              "subheading": "SIPO"
+              "subheading": "סעיף א׳ — פעולה"
             },
             {
-              "p": "כל דקה נכנס ביט אחד; אחרי 4 דקות ארבעת FF מלאים."
+              "p": "SIPO בעל 4 FF: ביטים נכנסים טורית (1 ביט לכל דופק), אחרי 4 דופקים כל ה-FF מלאים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>N bits after N clocks</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — קריאה"
+            },
+            {
+              "p": "אחרי 4 מחזורי שעון יש 4 ביטים מקבילים ב-Q0..Q3."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן 4 FF מקבלים 4 ביטים אחרי 4 דופקי שעון."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 ביטים (אחרי 4 דופקים)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1 ביט/דופק ⇒ 4 ביטים ב-4 דופקים ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 ביטים (אחרי 4 דופקים)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "SIPO: 1 ביט/CLK נכנס",
+                  "4 FF ⇒ 4 מחזורים למילוי"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -122,13 +206,41 @@
           "statement": "מהו IC 74194 ומה מצבי הפעולה שלו?",
           "blocks": [
             {
-              "subheading": "74194"
+              "subheading": "סעיף א׳ — IC 74194"
             },
             {
-              "p": "Register אוניברסלי 4 ביט: Hold, Shift Left, Shift Right, Parallel Load."
+              "p": "74194 = Universal Shift Register 4-bit (SIPO/PISO), עם כניסות S1,S0 לבחירת מצב."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>74194: 4-bit universal</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מצבים"
+            },
+            {
+              "p": "S1S0=00 Hold (שמירה); 01 Shift Right; 10 Shift Left; 11 Parallel Load."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "מצב נבחר בכל מחזור שעון."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>00 Hold; 01 ShiftR; 10 ShiftL; 11 Load</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "00=Hold, 01=SR, 10=SL, 11=Load ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>00 Hold; 01 ShiftR; 10 ShiftL; 11 Load</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "74194: 00 Hold, 01 ShiftR, 10 ShiftL, 11 Load",
+                  "Universal 4-bit"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -154,13 +266,41 @@
           "statement": "במה שונה מונה סינכרוני ממונה גלים (Ripple)?",
           "blocks": [
             {
-              "subheading": "Counter"
+              "subheading": "סעיף א׳ — סינכרוני"
             },
             {
-              "p": "סינכרוני: כל ה-FF בשעון משותף; גלים: CLK של FF הוא Q של הקודם."
+              "p": "כל ה-FF מקבלים CLK משותף ⇒ כל הביטים מתהפכים <b>באותו רגע</b> (קצה)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Sync: common CLK</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Ripple"
+            },
+            {
+              "p": "ה-FF מחוברים בשרשרת: כל אחד מתהפך בקצה של קודמו ⇒ השהיית-גלים."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Ripple איטי יותר ויש glitches זיים; סינכרוני מהיר ונקי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>סינכרוני: CLK משותף; Ripple: שרשרת</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "סינכרוני: מקבילי ומהיר; Ripple: טורי ואיטי ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>סינכרוני: CLK משותף; Ripple: שרשרת</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "סינכרוני = CLK משותף",
+                  "Ripple = שרשרת יוצרת glitches"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -186,13 +326,41 @@
           "statement": "מה תדר המוצא של מונה 4 ביט (mod-16)?",
           "blocks": [
             {
-              "subheading": "Frequency"
+              "subheading": "סעיף א׳ — mod-16"
             },
             {
-              "p": "כל 16 פריטים = מחזור: f_out=f_in/16."
+              "p": "מונה 4-ביט סופר 0..15 (16 מצבים) ומתאפס."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>f_out = f_in/16</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תדר"
+            },
+            {
+              "p": "MSB (Q3) מתחלף פעם ב-16 דופקי שעון ⇒ f_out = f_clk / 16."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "כל FF נוסף מחלק ב-2."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_clk / 16</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "f/16 = מחלק תדר 2⁴ ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_clk / 16</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "4 ביט ⇒ ÷16",
+                  "MSB = f_clk / 2⁴"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -218,13 +386,41 @@
           "statement": "כיצד בונים מונה סינכרוני 4-ביט up עם T-FF?",
           "blocks": [
             {
-              "subheading": "T-FF Counter"
+              "subheading": "סעיף א׳ — מבנה"
             },
             {
-              "p": "T0=1; T1=Q0; T2=Q0Q1; T3=Q0Q1Q2."
+              "p": "4 T-FF, כולם עם שעון משותף (סינכרוני)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_k = Q0·Q1···Q_{k-1}</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — משוואות"
+            },
+            {
+              "p": "T0=1; T1=Q0; T2=Q0·Q1; T3=Q0·Q1·Q2 (כל FF מתהפך כשלכולם לפניו יש 1)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Tk = ∏_{i<k} Qi — Carry-Lookahead מונה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_k = Q0·Q1·…·Q_{k−1}</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "0000→0001→0010→0011→...→1111→0000 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_k = Q0·Q1·…·Q_{k−1}</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T0=1, T1=Q0, T2=Q0Q1, T3=Q0Q1Q2",
+                  "אפשר עם AND-גייטס"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -250,13 +446,41 @@
           "statement": "מה השהיית Shift Register בעל 5 FF ב-SISO?",
           "blocks": [
             {
-              "subheading": "Delay"
+              "subheading": "סעיף א׳ — SISO"
             },
             {
-              "p": "5 מחזורי שעון."
+              "p": "ב-SISO כל ביט עובר FF-ל-FF אחד לכל דופק."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Delay = N·T_clk</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — השהיה"
+            },
+            {
+              "p": "5 FF ⇒ ביט נכנס ל-FF1 ויוצא מ-FF5 אחרי 5 דופקי שעון."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Delay = N · T_clk (N = מספר FF)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>5 דופקי שעון (5·T_clk)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "5 FF ⇒ 5 מחזורי שעון ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>5 דופקי שעון (5·T_clk)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "SISO: delay = N דופקים",
+                  "5 FF = 5T"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -282,13 +506,41 @@
           "statement": "מה תפקיד PIPO Register?",
           "blocks": [
             {
-              "subheading": "PIPO"
+              "subheading": "סעיף א׳ — PIPO"
             },
             {
-              "p": "טוען ומפליט במקביל — Register בסיסי."
+              "p": "Parallel-In Parallel-Out: Register שמטען את כל n הביטים במקביל ופולט אותם במקביל."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>PIPO: parallel→parallel</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "הוא פועל כ-Buffer/Register רגיל, ללא shift."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש Classic Register — שמירת מילה ואחסון ביניים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>PIPO = register מקבילי (טעינה וקריאה במקביל)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "PIPO = טעינה וקריאה מקבילית ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>PIPO = register מקבילי (טעינה וקריאה במקביל)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "PIPO = Parallel In + Parallel Out",
+                  "Register רגיל"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -314,13 +566,41 @@
           "statement": "מה משוואת Enable של מונה סינכרוני ב-DFFE?",
           "blocks": [
             {
-              "subheading": "Enable"
+              "subheading": "סעיף א׳ — Enable"
             },
             {
-              "p": "D_FF = EN ? Q+ : Q."
+              "p": "מונה סינכרוני עם DFFE: Q⁺ = EN·D_ff + EN'·Q."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D = EN·Q+ + EN̄·Q</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — D_ff"
+            },
+            {
+              "p": "במונה, D_ff = ערך המונה הבא (Q+1)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן Q⁺ = EN·(Q+1) + EN'·Q — ספירה רק כש-EN=1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = EN·(Q+1) + EN&#x27;·Q / D_FF=EN·D+EN&#x27;·Q</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "EN=0 ⇒ Q⁺=Q; EN=1 ⇒ Q⁺=Q+1 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Q⁺ = EN·(Q+1) + EN&#x27;·Q / D_FF=EN·D+EN&#x27;·Q</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "DFFE: D_FF = EN·D + EN'·Q",
+                  "Enabled Counter"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -346,13 +626,41 @@
           "statement": "מהו Ring Counter (מונה סיבובי)?",
           "blocks": [
             {
-              "subheading": "Ring"
+              "subheading": "סעיף א׳ — Ring"
             },
             {
-              "p": "Shift Register עם Q_אחרון בכלל ל-D_ראשון; מצב יחיד פעיל מסתובב."
+              "p": "Ring Counter (מונה סיבובי): מספר של 1-ים בודדים שמסתובבים בשרשרת FF."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>D0 = Q_{n-1}</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "Q0 טוען 1 ראשוני והפלט Q_N-1 מוזרם בחזרה לכניסת D של Q0."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בכל דופק ה-1 זז ב-FF אחד; N FF ⇒ N מצבים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Shift Register מסוג סיבובי (N מצבים)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1000→0100→0010→0001→1000 (4 מצבים) ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Shift Register מסוג סיבובי (N מצבים)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Ring: 1 בודד מסתובב",
+                  "N FF ⇒ N מצבים"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -378,13 +686,41 @@
           "statement": "כמה מצבים ב-Ring Counter עם 4 FF?",
           "blocks": [
             {
-              "subheading": "Ring"
+              "subheading": "סעיף א׳ — חישוב"
             },
             {
-              "p": "4 מצבים (אחד פעיל)."
+              "p": "ב-Ring Counter כל FF יכול להחזיק את ה-1 ⇒ N מצבים סה״כ."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>N states = N</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "עם 4 FF ⇒ 4 מצבים: 1000, 0100, 0010, 0001."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "מצבי One-Hot — קל לפענוח."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 מצבים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1000/0100/0010/0001 = 4 מצבים ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 מצבים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Ring N FF ⇒ N מצבים",
+                  "מצבים One-Hot"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -405,18 +741,46 @@
         {
           "id": "mit10-q13",
           "label": "שאלה 13",
-          "title": "שאלה 13 — Johnson Counter",
+          "title": "שאלה 13 — Johnson Counter (Twisted Ring)",
           "badge": "בינוני",
-          "statement": "מהו Johnson Counter (ל-Generator) עם 4 FF?",
+          "statement": "מהו Johnson Counter (Twisted-Ring) עם 4 FF?",
           "blocks": [
             {
-              "subheading": "Johnson"
+              "subheading": "סעיף א׳ — Johnson (Twisted Ring)"
             },
             {
-              "p": "D0=Q̄_last → מחזור של 2N=8 מצבים."
+              "p": "Johnson Counter: הפלט Q_N-1 מוחזר <b>בניגוד</b> ל-D של Q0 (משוב הפוך)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>mod = 2N = 8</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מצבים"
+            },
+            {
+              "p": "מתחיל 0000: 0000→1000→1100→1110→1111→0111→0011→0001→0000 (8 מצבים)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "עם 4 FF ⇒ 2N = 8 מצבים. נקרא גם Twisted-Ring / Johnson."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Johnson: 8 מצבים (2N) עם 4 FF</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "2N = 8 מצבים עם 4 FF ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Johnson: 8 מצבים (2N) עם 4 FF</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Johnson: 2N מצבים",
+                  "משוב הפוך Q_N-1' → D0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -442,13 +806,41 @@
           "statement": "כיצד עובד PISO?",
           "blocks": [
             {
-              "subheading": "PISO"
+              "subheading": "סעיף א׳ — PISO"
             },
             {
-              "p": "טוען מקבילי, ואז שולח ביטים בשעון לפי סדר."
+              "p": "Parallel-In Serial-Out: טוען n ביטים במקביל (Parallel Load) ואז מוציא אותם טורית."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>PISO: load all, shift out</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "רובו ממומש ב-MUX 2:1 על כל FF (בחירה בין Load ל-Shift)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש לתקשורת טורית (UART, SPI)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Parallel Load → Shift טורי (1 ביט/CLK)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Load מקבילי ⇒ Shift טורי ⇒ יציאה 1 ביט/CLK ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Parallel Load → Shift טורי (1 ביט/CLK)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "PISO = Paralel Load + Shift Out",
+                  "MUX על כל FF"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -474,13 +866,41 @@
           "statement": "כיצד להמיר מונה D ל-Gray?",
           "blocks": [
             {
-              "subheading": "Gray"
+              "subheading": "סעיף א׳ — Gray Code"
             },
             {
-              "p": "ערכים עוקבים שונים בביט אחד."
+              "p": "Gray: כל צעד משתנה ביט אחד בלבד (Hamming=1)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Gray: Hamming dist = 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — המרה"
+            },
+            {
+              "p": "ממונה D בינארי → לוגיקת XOR: G = B ⊕ (B>>1), כלומר Gᵢ=Bᵢ⊕B_{i+1}."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש ב-encoders / מיקום (rotary)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>G = B ⊕ (B&gt;&gt;1) (מונה Gray)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "G = B ⊕ (B>>1) ✔ (000→000, 001→001, 010→011, 011→010)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>G = B ⊕ (B&gt;&gt;1) (מונה Gray)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Gray: Hamming=1",
+                  "G = B ⊕ (B>>1)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -506,13 +926,41 @@
           "statement": "מה קורה ב-Counter 3-bit אחרי 111 + 1?",
           "blocks": [
             {
-              "subheading": "Wrap"
+              "subheading": "סעיף א׳ — ספירה 3-ביט"
             },
             {
-              "p": "חוזר ל-000 (mod-8)."
+              "p": "הספירה 000..111 (0..7) = 8 מצבים (mod-8)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>111+1→000 (mod 8)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — 111+1"
+            },
+            {
+              "p": "111+1 = 1000 ⇒ 4 ביטים, אבל ב-3 ביטים ה-Carry נזרק ⇒ 000."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "המונה מתאפס/gולל (Wrap) ל-000."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>000 (גלילה / Wrap ל-0)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "111+1 = 1 000 ⇒ 3 ביט = 000 ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>000 (גלילה / Wrap ל-0)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "3-ביט ⇒ mod-8",
+                  "7+1 → 0 (wrap)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -538,13 +986,41 @@
           "statement": "מתי Johnson מועדף על Ring?",
           "blocks": [
             {
-              "subheading": "Compare"
+              "subheading": "סעיף א׳ — מצבים"
             },
             {
-              "p": "ל-Johnson יותר מצבים (2N) באותו מספר FF."
+              "p": "Ring: N מצבים; Johnson: 2N מצבים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>2N > N</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — יתרון"
+            },
+            {
+              "p": "Johnson צל טוב יותר את ה-FF ⇒ נותן פי 2 מצבים (יותר כושר מונה)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Johnson מועדף כשצריך יותר מצבים מכל FF, או רצף Gray-like (רק ביט אחד משתנה)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Johnson: 2N מצבים (ניצול כפול)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "2N > N ⇒ Johnson חסכוני ב-FF ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Johnson: 2N מצבים (ניצול כפול)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Johnson = 2× מצבים",
+                  "שינוי ביט אחד בכל צעד"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -570,13 +1046,41 @@
           "statement": "מה קורה ב-74194 כאשר S1=0,S0=0?",
           "blocks": [
             {
-              "subheading": "74194"
+              "subheading": "סעיף א׳ — 74194"
             },
             {
-              "p": "מצב Hold — שומר."
+              "p": "המצבים: S1S0=00 Hold, 01 Shift Right, 10 Shift Left, 11 Parallel Load."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>S1S0=00 → Hold</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — S1S0=00"
+            },
+            {
+              "p": "מצב Hold: ה-FF שומרים על ערכם, אין שינוי בקצה CLK."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Q נשאר קבוע."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Hold — Q נשמר ללא שינוי</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "S1S0=00 ⇒ Q נשאר זהה ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Hold — Q נשמר ללא שינוי</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "74194: 00 Hold",
+                  "אין שינוי ב-CLK"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -602,13 +1106,41 @@
           "statement": "כיצד בונים מונה modulo-6?",
           "blocks": [
             {
-              "subheading": "mod-6"
+              "subheading": "סעיף א׳ — mod-6"
             },
             {
-              "p": "מונה 3-bit שמואפסים כשהוא מגיע ל-110 (6) ל-000."
+              "p": "מונה 6 מצבים: 000→001→010→011→100→101→000."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>detect 110 → reset</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — איפוס"
+            },
+            {
+              "p": "מזהה מצב 110 (6) באמצעות AND על Q2,Q1 ⇒ Reset/Presets asynchronous."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "או עם Clear סינכרוני שנטען ב-6."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Reset ב-110 (6) ⇒ מונה mod-6</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "000..101 = 6 מצבים; 110 ⇒ Reset ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Reset ב-110 (6) ⇒ מונה mod-6</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "mod-6: reset ב-110",
+                  "AND(Q2,Q1) ⇒ CLEAR"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -634,13 +1166,41 @@
           "statement": "מתנד 10MHz דרך מונה mod-10 → מה תדר?",
           "blocks": [
             {
-              "subheading": "Divider"
+              "subheading": "סעיף א׳ — mod-10"
             },
             {
-              "p": "10MHz/10=1MHz."
+              "p": "מונה mod-10 מחלק את התדר ב-10."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>f_out = 10 MHz / 10 = 1 MHz</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חישוב"
+            },
+            {
+              "p": "f_out = 10MHz / 10 = 1MHz."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Duty-Cycle של 50% ⇒ Square Wave 1MHz."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1MHz</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "10MHz ÷ 10 = 1MHz ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>1MHz</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "mod-10 ⇒ ÷10",
+                  "10MHz/10 = 1MHz"
+                ]
+              }
             },
             {
               "summaryTable": {

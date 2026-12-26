@@ -26,13 +26,41 @@
           "statement": "הגדירו זמן התבססות (Setup Time, t_su).",
           "blocks": [
             {
-              "subheading": "t_su"
+              "subheading": "סעיף א׳ — Setup Time"
             },
             {
-              "p": "הפרק הזמן המינימלי שבו הקלט חייב להישאר יציב לפני קצה השעון."
+              "p": "t_su הוא הזמן המינימלי שבו הקלט D חייב להיות יציב <b>לפני</b> קצה השעון."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_su: stable before CLK↑</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "אם D משתנה בתוך חלון ה-t_su ⇒ ה-FF עלול לקלוט ערך שגוי/להיכנס ל-metastability."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "נמדד ביחס לקצה הפעיל של CLK."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_su: D יציב לפני קצה CLK</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D יציב ≥ t_su לפני הקצה ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_su: D יציב לפני קצה CLK</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "t_su = יציבות לפני הקצה",
+                  "מגביל את f_max"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -58,13 +86,41 @@
           "statement": "הגדירו זמן החזקה (Hold Time, t_h).",
           "blocks": [
             {
-              "subheading": "t_h"
+              "subheading": "סעיף א׳ — Hold Time"
             },
             {
-              "p": "הפרק הזמן המינימלי שבו הקלט חייב להישאר יציב אחרי קצה השעון."
+              "p": "t_h הוא הזמן המינימלי שבו הקלט D חייב <b>להישאר יציב אחרי</b> קצה השעון."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_h: stable after CLK↑</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "מגן מפני שינוי מהיר מדיי של D מיד אחרי הלכידה."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "ביחס לקצה הפעיל — בדרך כלל קטן (0..1ns)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_h: D יציב אחרי קצה CLK</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "D יציב ≥ t_h אחרי הקצה ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_h: D יציב אחרי קצה CLK</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "t_h = יציבות אחרי הקצה",
+                  "מגביל את t_pd_min"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -90,13 +146,41 @@
           "statement": "מהו t_co (Clock-to-Output) של FF?",
           "blocks": [
             {
-              "subheading": "t_co"
+              "subheading": "סעיף א׳ — t_co"
             },
             {
-              "p": "השהיה מקצה השעון עד שהמוצא Q מתעדכן."
+              "p": "Clock-to-Output: הזמן מקצה השעון עד שהיציאה Q מתעדכנת לערך החדש."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_co = t_CD(CLK→Q)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "זהו שיהוי ההתפשטות הפנימי של ה-FF (t_cq)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "נכלל במסלול הארוך של ניתוח התזמון: t_co + t_pd + t_su."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_co = שיהוי CLK→Q של ה-FF</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "t_co הוא חלק מ-T_min של המסלול ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_co = שיהוי CLK→Q של ה-FF</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "t_co = CLK→Q",
+                  "נמדד מקצה השעון"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -122,13 +206,41 @@
           "statement": "כתבו את נוסחת התדר המקסימלי f_max של מערכת FF→לוגיקה→FF.",
           "blocks": [
             {
-              "subheading": "f_max"
+              "subheading": "סעיף א׳ — מסלול"
             },
             {
-              "p": "סך השהיות במסלול + t_su; f_max = 1/T_min."
+              "p": "בין שני FF: FF1 → לוגיקה → FF2. התקופה המינימלית: T_min = t_co + t_pd,max + t_su."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_min = t_co + t_pd + t_su, f_max = 1/T_min</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — תדר"
+            },
+            {
+              "p": "f_max = 1 / T_min = 1 / (t_co + t_pd + t_su)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בלי skew; עם skew מתווסף t_skew."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_max = 1 / (t_co + t_pd + t_su)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "T_clk ≥ t_co + t_pd + t_su ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_max = 1 / (t_co + t_pd + t_su)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "f_max = 1/T_min",
+                  "T_min = t_co + t_pd + t_su"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -154,13 +266,41 @@
           "statement": "t_co=2ns, t_pd=5ns, t_su=1ns. חשבו f_max (התעלמו מ-skew).",
           "blocks": [
             {
-              "subheading": "דוגמה"
+              "subheading": "סעיף א׳ — T_min"
             },
             {
-              "p": "T_min=2+5+1=8ns; f_max=125MHz."
+              "p": "T_min = t_co + t_pd + t_su = 2 + 5 + 1 = 8ns."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_min = 8 ns, f_max = 125 MHz</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — f_max"
+            },
+            {
+              "p": "f_max = 1 / 8ns = 125MHz."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "ללא skew — ignore."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min=8ns ⇒ f_max=125MHz</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1 / 8·10⁻⁹ = 125·10⁶ Hz ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min=8ns ⇒ f_max=125MHz</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T_min = 2+5+1 = 8ns",
+                  "f_max = 1/T_min = 125MHz"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -190,13 +330,41 @@
           "statement": "כתבו נוסחה לפחות רוחב דופק שעון (t_pw) מותר.",
           "blocks": [
             {
-              "subheading": "t_pw"
+              "subheading": "סעיף א׳ — rוחב דופק"
             },
             {
-              "p": "לכל FF יש t_pw_min; השעון חייב לספק לפחות את זה."
+              "p": "לכל FF יש רוחב דופק מינימלי t_pw_min (High ו-Low)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_W ≥ t_pw(min)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — ניסוח"
+            },
+            {
+              "p": "t_pw ≥ t_pw_min, כלומר T_clk·duty ≥ t_pw_min."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "אחרת ה-FF לא לוכד נכון / metastability."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pw ≥ t_pw_min (T·duty ≥ t_pw_min)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "למחזור 50%: T_clk/2 ≥ t_pw_min ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pw ≥ t_pw_min (T·duty ≥ t_pw_min)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "t_pw = T·Duty",
+                  "חייב ≥ t_pw_min"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -222,13 +390,41 @@
           "statement": "מהי metastability ומדוע מסוכנת?",
           "blocks": [
             {
-              "subheading": "Metastability"
+              "subheading": "סעיף א׳ — הגדרה"
             },
             {
-              "p": "מצב בלתי-יציב של FF כאשר Setup/Hold מופרים; ייתכן ערך בלתי-מוגדר."
+              "p": "Meta-stability: מצב ביניים בלתי-יציב של FF כאשר D משתנה בתוך חלון t_su/t_h."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>metastable: setup/hold violated</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — סכנה"
+            },
+            {
+              "p": "הפלט Q עלול להתנדנד/להיות לא-חוקי ולעבור לערך אחר — שגיאות במערכת."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "נע ע״י סנכרון (2 FF) ו-Synchronizer."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Metastability: פלט רעוע ⇒ פתרון 2FF sync</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "הפרת t_su/t_h ⇒ metastability ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Metastability: פלט רעוע ⇒ פתרון 2FF sync</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "metastability = מצב ביניים רעוע",
+                  "פתרון: 2-FF synchronizer"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -254,13 +450,41 @@
           "statement": "מהו Slack בשעון ומתי הוא חיובי?",
           "blocks": [
             {
-              "subheading": "Slack"
+              "subheading": "סעיף א׳ — Slack"
             },
             {
-              "p": "הזמן הפנוי בין T_clk לסך ההשהיות; חיובי = עמידה בתזמון."
+              "p": "Slack = T_clk − T_path (הזמן הפנוי במסלול)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Slack = T_clk − T_path,min</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "T_path = t_co + t_pd + t_su (+skew)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Slack ≥ 0 ⇒ חיובי ⇒ המערכת עומדת בתזמון; Slack < 0 ⇒ הפרה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Slack = T_clk − T_path; ≥0 תקין</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Slack = T − T_path; חיובי ⇒ תקין ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Slack = T_clk − T_path; ≥0 תקין</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Slack ≥ 0 = תזמון תקין",
+                  "Slack = T_clk − (t_co+t_pd+t_su)"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -286,13 +510,41 @@
           "statement": "t_co=3, t_pd=7, t_su=2, skew=1ns. חשבו f_max.",
           "blocks": [
             {
-              "subheading": "Skew"
+              "subheading": "סעיף א׳ — מסלול"
             },
             {
-              "p": "T_min=t_co+t_pd+t_su+skew=13ns; f_max≈76.9MHz."
+              "p": "T_path = t_co + t_pd + t_su + skew = 3 + 7 + 2 + 1 = 13ns."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_min=13 ns, f_max≈76.9 MHz</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — f_max"
+            },
+            {
+              "p": "f_max = 1 / 13ns ≈ 76.9MHz."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Shl skew מקטין את f_max."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min=13ns ⇒ f_max≈76.9MHz</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1 / 13·10⁻⁹ ≈ 76.9MHz ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min=13ns ⇒ f_max≈76.9MHz</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T_min = 3+7+2+1 = 13ns",
+                  "f_max ≈ 76.9MHz"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -322,13 +574,41 @@
           "statement": "כיצד קובעים אם יש Hold Violation?",
           "blocks": [
             {
-              "subheading": "Hold"
+              "subheading": "סעיף א׳ — Hold"
             },
             {
-              "p": "נדרש t_co + t_pd(min) ≥ t_h + skew. אחרת הפרת החזקה."
+              "p": "בדיקת Hold: T_clk,min ≥ t_co + t_pd,min ≥ t_h + t_skew."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_co + t_pd(min) ≥ t_h + skew</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "אם Δt = t_co + t_pd,min − t_h − skew < 0 ⇒ Hold Violation."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "Hold לא תלוי בתדר — מתקנים ע״י הוספת שיהוי (buffer) במסלול."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Hold Violation: t_co+t_pd,min &lt; t_h + skew</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Hold Violation כשהמסלול הקצר מהיר מדיי ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Hold Violation: t_co+t_pd,min &lt; t_h + skew</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Hold: t_co+t_pd,min ≥ t_h + skew",
+                  "לא תלוי בתדר; תיקון: delay buffer"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -354,13 +634,41 @@
           "statement": "מהו Recovery Time בכניסות אסינכרוניות?",
           "blocks": [
             {
-              "subheading": "Recovery"
+              "subheading": "סעיף א׳ — Recovery Time"
             },
             {
-              "p": "הזמן שנדרש לשחרור Preset/Clear לפני קצה השעון כדי למנוע metastable."
+              "p": "זמן ההתאוששות: כמה זמן לפני קצה השעון חייבים לשחרר כניסה אסינכרונית (Preset/Clear) כדי שה-FF יתייצב."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_rec: release before CLK↑</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "דומה ל-Setup, אבל עבור כניסות Set/Reset אסינכרוניות."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "הפרה ⇒ metastability."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_rec: שחרור Preset/Clear לפני CLK</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Release של Preset/Clear ≥ t_rec לפני CLK ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_rec: שחרור Preset/Clear לפני CLK</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Recovery ≈ Setup ל-Preset/Clear",
+                  "t_rec"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -386,13 +694,41 @@
           "statement": "מהו Removal Time?",
           "blocks": [
             {
-              "subheading": "Removal"
+              "subheading": "סעיף א׳ — Removal Time"
             },
             {
-              "p": "הזמן המינימלי שחרור Preset/Clear חייב להישאר לאחר קצה השעון."
+              "p": "זמן הסרה: כמה זמן <b>אחרי</b> קצה השעון חייבים להחזיק את Preset/Clear אסינכרוני פעיל."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_rem: release after CLK↑</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "דומה ל-Hold, עבור כניסות Set/Reset."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "הפרה ⇒ metastability/ערך לא מוגדר."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_rem: שחרור Preset/Clear אחרי CLK</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Release ≥ t_rem אחרי CLK ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_rem: שחרור Preset/Clear אחרי CLK</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Removal ≈ Hold ל-Preset/Clear",
+                  "t_rem"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -418,13 +754,41 @@
           "statement": "CLK=20ns (50%). t_pw_min=6ns. האם תקין?",
           "blocks": [
             {
-              "subheading": "t_pw"
+              "subheading": "סעיף א׳ — רוחב דופק"
             },
             {
-              "p": "רוחב=10ns ≥ 6ns → תקין."
+              "p": "T=20ns, Duty=50% ⇒ t_pw = 10ns (גבוה ונמוך)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_high = 10 ns ≥ 6 ns</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בדיקה"
+            },
+            {
+              "p": "t_pw_min = 6ns ⇒ 10ns ≥ 6ns ⇒ <b>תקין</b>."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "יש מרווח 4ns מעל המינימום."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>תקין (t_pw=10ns ≥ 6ns)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "10ns ≥ 6ns ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>תקין (t_pw=10ns ≥ 6ns)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T·duty = 10ns",
+                  "מרווח 4ns"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -450,13 +814,41 @@
           "statement": "T_clk = 15ns; t_co=2, t_pd=9, t_su=1 (skew=0). האם המערכת עובדת?",
           "blocks": [
             {
-              "subheading": "Timing"
+              "subheading": "סעיף א׳ — T_min"
             },
             {
-              "p": "T_min=12ns ≤ 15ns → עובד, Slack=3ns."
+              "p": "T_min = t_co + t_pd + t_su = 2 + 9 + 1 = 12ns."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Slack = 15 − 12 = 3 ns > 0</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — השוואה"
+            },
+            {
+              "p": "T_clk = 15ns ≥ 12ns ⇒ Slack = 3ns > 0."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "המערכת <b>עובדת</b> כראוי."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>עובדת (Slack = +3ns)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "T_min=12ns ≤ 15ns ✔ Slack=3ns",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>עובדת (Slack = +3ns)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T_min=12ns, T=15ns",
+                  "Slack=3ns > 0"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -482,13 +874,41 @@
           "statement": "הגדירו Clock Skew.",
           "blocks": [
             {
-              "subheading": "Skew"
+              "subheading": "סעיף א׳ — Clock Skew"
             },
             {
-              "p": "הפרש זמן ההגעה של השעון בין FF שונים במעגל."
+              "p": "הפרש הזמנים של הגעת קצה השעון בין FF שונים (בגלל עיכובי קווי השעון)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>skew = t_CLK2 − t_CLK1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "t_skew = t_clk2 − t_clk1; חיובי/שלילי."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "מקטין את ה-Slack ומגדיל סיכון ל-Hold Violation."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Clock Skew = הפרש הגעת CLK בין FF</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "skew ⇒ אותו קצה מגיע בזמנים שונים ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>Clock Skew = הפרש הגעת CLK בין FF</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "skew = Δt_CLK בין FF",
+                  "מקטין f_max / פוגע ב-Hold"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -514,13 +934,41 @@
           "statement": "הסבירו בקצרה מדוע Setup ו-Hold חייבים להתקיים יחד.",
           "blocks": [
             {
-              "subheading": "Both"
+              "subheading": "סעיף א׳ — Setup"
             },
             {
-              "p": "Setup מונע שהנתון יגיע מאוחר מדי; Hold מונע שישתנה מוקדם מדי אחרי הקצה."
+              "p": "מגן מפני קלט שמגיע <b>מאוחר</b> מדיי (איטי — מסלול ארוך)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_su AND t_h must hold</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — Hold"
+            },
+            {
+              "p": "מגן מפני קלט שמגיע <b>מוקדם</b> מדיי (מהיר — קצר מדיי)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "שניהם נדרשים יחד — אחרת ה-FF עלול לקלוט ערך שגוי משני הכיוונים."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שניהם חייבים: Setup (איטי) + Hold (מהיר)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "Setup=מאוחר מדיי; Hold=מוקדם מדיי ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שניהם חייבים: Setup (איטי) + Hold (מהיר)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Setup ⇒ מסלול ארוך",
+                  "Hold ⇒ מסלול קצר"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -546,13 +994,41 @@
           "statement": "t_co=2, t_pd=10, t_su=2, skew=2ns. חשבו f_max ו-Slack אם T=25ns.",
           "blocks": [
             {
-              "subheading": "Timing"
+              "subheading": "סעיף א׳ — T_min"
             },
             {
-              "p": "T_min=16ns; f_max=62.5MHz; Slack=25−16=9ns."
+              "p": "T_path = t_co + t_pd + t_su + skew = 2 + 10 + 2 + 2 = 16ns."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_min=16 ns, f_max=62.5 MHz, Slack=9 ns</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — f_max"
+            },
+            {
+              "p": "f_max = 1 / 16ns = 62.5MHz."
+            },
+            {
+              "subheading": "סעיף ג׳ — Slack"
+            },
+            {
+              "p": "T=25ns ⇒ Slack = 25 − 16 = 9ns > 0 ⇒ <b>תקין</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_max=62.5MHz; Slack=+9ns</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "1/16ns = 62.5MHz; 25−16=9ns ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>f_max=62.5MHz; Slack=+9ns</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T_path=16ns",
+                  "f_max=62.5MHz, Slack=+9ns"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -582,13 +1058,41 @@
           "statement": "מדוע לא לערבב FF בקצים שונים?",
           "blocks": [
             {
-              "subheading": "Edges"
+              "subheading": "סעיף א׳ — סיכון"
             },
             {
-              "p": "ערבוב יכול לפגוע ב-Hold או לשנות את כיוון ההרכבה (race)."
+              "p": "FF בקצים שונים (עולה/יורד) ⇒ מסלול עלול לגרום לחפיפה/race בין שני הקצים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>mix CLK↑/CLK↓ → hold risk</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "ה-Hold-analysis מורכב (חצי מחזור) וקל ל-Hold Violation."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "עדיף להמיר שכל ה-FF באותו קצה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מסוכן (Hold / race) — השתמש בקצה אחיד</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "קצים מעורבים ⇒ Hold-risk ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מסוכן (Hold / race) — השתמש בקצה אחיד</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "אין לערבב עולים/יורדים",
+                  "Hold קשה לניתוח"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -614,13 +1118,41 @@
           "statement": "כתבו נוסחה ל-T_min של מערכת FF→לוגיקה→FF.",
           "blocks": [
             {
-              "subheading": "T_min"
+              "subheading": "סעיף א׳ — מסלול"
             },
             {
-              "p": "t_co + t_pd(מקסימלי) + t_su (+skew)."
+              "p": "T_min = t_co + t_pd,max + t_su (+ t_skew)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>T_min = t_co + t_pd,max + t_su</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "זהו הזמן המינימלי של מחזור השעון שמאפשר ל-FF2 לקלוט נכון."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "f_max = 1/T_min."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min = t_co + t_pd,max + t_su (+skew)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "T_min = t_co + t_pd,max + t_su + skew ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>T_min = t_co + t_pd,max + t_su (+skew)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "T_min = t_co + t_pd + t_su (+skew)",
+                  "f_max=1/T_min"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -646,13 +1178,41 @@
           "statement": "T_min=10ns: t_co=1.5, t_su=1.5. חשבו t_pd_max והאם f=90MHz אפשרי.",
           "blocks": [
             {
-              "subheading": "Timing"
+              "subheading": "סעיף א׳ — t_pd_max"
             },
             {
-              "p": "t_pd_max=10−1.5−1.5=7ns; f_max=100MHz; 90MHz אפשרי (T=11.1ns>10ns)."
+              "p": "T_min = t_co + t_pd,max + t_su ⇒ t_pd,max = 10 − 1.5 − 1.5 = 7ns."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>t_pd_max=7 ns, f_max=100 MHz</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — f_max"
+            },
+            {
+              "p": "f_max = 1/10ns = 100MHz."
+            },
+            {
+              "subheading": "סעיף ג׳ — 90MHz"
+            },
+            {
+              "p": "90MHz ⇒ T=11.1ns ≥ 10ns ⇒ <b>אפשרי</b> (עם מרווח)."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pd,max=7ns; f_max=100MHz; 90MHz מותר</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "t_pd,max=7ns; f_max=100MHz; 90MHz ≤ 100MHz ✔",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>t_pd,max=7ns; f_max=100MHz; 90MHz מותר</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "t_pd,max = 10−1.5−1.5 = 7ns",
+                  "90MHz < 100MHz ⇒ אפשרי"
+                ]
+              }
             },
             {
               "summaryTable": {

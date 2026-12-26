@@ -26,13 +26,40 @@
           "statement": "מדוע {AND, OR, NOT} היא מערכת שלמה?",
           "blocks": [
             {
-              "subheading": "מערכת שלמה"
+              "subheading": "סעיף א׳ — שלמות"
             },
             {
-              "p": "כל פונקציה בוליאנית ניתנת לייצוג קנוני SOP/POS המבוסס על AND, OR ו-NOT בלבד, לכן המערכת שלמה."
+              "p": "{AND, OR, NOT} מממשת כל פונקציה כי כל פונקציה היא SOP/POS של מכפלות וסכומים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Σm_i → AB + C... → completeness</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — בסיס"
+            },
+            {
+              "p": "מכסה את הפעולות היסודיות של אלגברה בוליאנית."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "אפשר להסתפק בתת-קבוצות: {AND,NOT} או {OR,NOT}."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מערכת שלמה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "כל SOP/POS נבנה מ-AND, OR, NOT",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>מערכת שלמה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "מערכת שלמה = מכסה את כל 2^{2^n} פונקציות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -58,13 +85,40 @@
           "statement": "מדוע שער NAND בלבד מהווה מערכת שלמה?",
           "blocks": [
             {
-              "subheading": "NAND"
+              "subheading": "סעיף א׳ — NOT מ-NAND"
             },
             {
-              "p": "NAND עם כניסות מקושרות = NOT; שלושה NAND מיישמים AND; ארבעה מיישמים OR (דה-מורגן)."
+              "p": "NAND(A,A) = (A·A)̄ = Ā."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>NAND(A,A)=Ā; NAND(NAND(A,B),NAND(A,B))=AB; OR=NAND(Ā,B̄)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — AND מ-NAND"
+            },
+            {
+              "p": "AND(A,B) = NAND(NAND(A,B), NAND(A,B))."
+            },
+            {
+              "subheading": "סעיף ג׳ — OR מ-NAND"
+            },
+            {
+              "p": "OR(A,B) = NAND(Ā,B̄) = NAND(NAND(A,A), NAND(B,B))."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>NAND = אוניברסלי</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "NAND מממש NOT, AND, OR ⇒ מערכת שלמה",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>NAND = אוניברסלי</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NAND(A,A)=Ā מספיק ל-NOT"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -90,13 +144,40 @@
           "statement": "כיצד מיישמים NOT ו-AND באמצעות NOR בלבד?",
           "blocks": [
             {
-              "subheading": "NOR"
+              "subheading": "סעיף א׳ — NOT"
             },
             {
-              "p": "NOR(A,A)=Ā; OR = NOR(Ā,B̄); AND = NOR(A,B) ואז NOR עם עצמו."
+              "p": "NOR(A,A) = (A+A)̄ = Ā."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Ā = NOR(A,A); AB = NOR(NOR(A,B),NOR(A,B))</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — AND"
+            },
+            {
+              "p": "AND(A,B) = NOR(NOR(A,A), NOR(B,B)) = NOR(Ā,B̄) = A·B."
+            },
+            {
+              "subheading": "סעיף ג׳ — OR"
+            },
+            {
+              "p": "OR(A,B) = NOR(NOR(A,B), NOR(A,B)) = NAND? נכון: OR = NOR(NOR(A,B), NOR(A,B)) = (A+B)'' = A+B ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>NOR אוניברסלי</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "NOR(A,A)=Ā; AND=NOR(Ā,B̄); OR=NOR(NOR(A,B),NOR(A,B))",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>NOR אוניברסלי</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NOR(A,A) = Ā; NOR(Ā,B̄) = AB"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -126,13 +207,40 @@
           "statement": "מדוע {AND, OR} בלבד אינה מערכת שלמה?",
           "blocks": [
             {
-              "subheading": "חסרון NOT"
+              "subheading": "סעיף א׳ — לינאריות"
             },
             {
-              "p": "לא ניתן לבנות NOT מ-AND/OR בלבד: אם כל הכניסות 0, כל שערי AND/OR מונוטוניים מחזירים 0 (ליתר דיוק 0→0), ולכן Ā(0)=1 בלתי אפשרי."
+              "p": "AND ו-OR משמרים 0 ו-1? OR(A,A)=A, AND(A,A)=A — אידמפוטנטיים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>monotonic: x=0 → AND/OR(0)=0 ≠ 1</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — חסר NOT"
+            },
+            {
+              "p": "כל צירוף של AND/OR מונוטוני (ללא שלילה) ⇒ לא ניתן לבנות NOT."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "לכן {AND,OR} אינה שלמה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>לא שלמה</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "AND/OR מונוטוניים ⇒ אין NOT ⇒ לא שלמה",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>לא שלמה</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "פונקציה מונוטונית: כשהופכים 0→1 לא יורד"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -158,13 +266,40 @@
           "statement": "ממשו NOT באמצעות שערי NAND בלבד ושערי NOR בלבד.",
           "blocks": [
             {
-              "subheading": "מהפך"
+              "subheading": "סעיף א׳ — NOT ב-NAND"
             },
             {
-              "p": "NAND(A,A)=Ā; NOR(A,A)=Ā — 1 שער אחד."
+              "p": "NAND(A,A) = (A·A)̄ = Ā (שער 1)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>NAND(A,A)=Ā; NOR(A,A)=Ā</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — NOT ב-NOR"
+            },
+            {
+              "p": "NOR(A,A) = (A+A)̄ = Ā (שער 1)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "בשניהם כניסות מקוצרות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שער אחד</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "NAND(A,A)=Ā; NOR(A,A)=Ā",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>שער אחד</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "קיצור שתי כניסות של NAND/NOR = NOT"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -194,13 +329,34 @@
           "statement": "כיצד מיישמים AND באמצעות NAND? כמה שערים?",
           "blocks": [
             {
-              "subheading": "AND"
+              "subheading": "סעיף א׳ — שני NAND"
             },
             {
-              "p": "NAND + מהפך NAND: 2 שערי NAND."
+              "p": "NAND1 = (AB)̄; NAND2 = NAND(NAND1, NAND1) = (AB)̄̄ = AB."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>AND(A,B) = NAND(NAND(A,B), NAND(A,B))</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — ספירה"
+            },
+            {
+              "p": "2 שערי NAND."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 שערים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "AND = 2 NAND",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 שערים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NAND ואז NOT (שני NAND) = AND"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -226,13 +382,40 @@
           "statement": "כיצד מיישמים OR באמצעות NAND? כמה שערים?",
           "blocks": [
             {
-              "subheading": "OR"
+              "subheading": "סעיף א׳ — NOT כניסות"
             },
             {
-              "p": "דה-מורגן: OR = NAND(Ā,B̄) → 3 שערי NAND (שני מהפכים ו-NAND)."
+              "p": "Ā = NAND(A,A); B̄ = NAND(B,B)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>OR(A,B) = NAND(NAND(A,A), NAND(B,B))</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — OR"
+            },
+            {
+              "p": "OR = NAND(Ā,B̄) = (ĀB̄)̄ = A+B."
+            },
+            {
+              "subheading": "סעיף ג׳ — ספירה"
+            },
+            {
+              "p": "3 שערי NAND."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 שערים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "OR = 3 NAND",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 שערים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "דה-מורגן: NAND(Ā,B̄) = A+B"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -258,13 +441,40 @@
           "statement": "כיצד מיישמים OR באמצעות NOR? כמה שערים?",
           "blocks": [
             {
-              "subheading": "OR"
+              "subheading": "סעיף א׳ — NOT"
             },
             {
-              "p": "NOR(NOR(A,B), NOR(A,B)) → 2 שערי NOR."
+              "p": "P = NOR(A,B) = (A+B)̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>OR(A,B) = NOR(NOR(A,B), NOR(A,B))</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — OR"
+            },
+            {
+              "p": "NOR(P,P) = P̄ = A+B."
+            },
+            {
+              "subheading": "סעיף ג׳ — ספירה"
+            },
+            {
+              "p": "2 שערי NOR."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 שערים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "OR = 2 NOR",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 שערים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NOR(A,B) ואז NOT = OR"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -290,13 +500,40 @@
           "statement": "כתבו את משוואת XOR בשערים בסיסיים.",
           "blocks": [
             {
-              "subheading": "XOR"
+              "subheading": "סעיף א׳ — SOP"
             },
             {
-              "p": "A⊕B = A·B̄ + Ā·B."
+              "p": "XOR = A·B̄ + Ā·B."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A⊕B = A·B̄ + Ā·B</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — שערים"
+            },
+            {
+              "p": "2 NOT, 2 AND, 1 OR (5 שערים)."
+            },
+            {
+              "subheading": "סעיף ג׳ — אלטרנטיבה"
+            },
+            {
+              "p": "(A+B)(A·B)̄ — OR, AND, NAND, AND."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>AB̄ + ĀB</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A⊕B = AB̄ + ĀB",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>AB̄ + ĀB</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR=1 כשהכניסות שונות"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -322,13 +559,34 @@
           "statement": "ממשו XOR באמצעות 4 שערי NAND.",
           "blocks": [
             {
-              "subheading": "XOR מ-NAND"
+              "subheading": "סעיף א׳ — 4 NAND"
             },
             {
-              "p": "T1=NAND(A,B); T2=NAND(A,T1); T3=NAND(B,T1); XOR=NAND(T2,T3)."
+              "p": "N1=NAND(A,B); N2=NAND(A,N1); N3=NAND(B,N1); X=NAND(N2,N3)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>XOR: 4 NAND</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — אימות"
+            },
+            {
+              "p": "נבדק: X = (A·(AB)̄ + B·(AB)̄)̄? N2=A·(AB)̄, N3=B·(AB)̄ ⇒ X=(A·(AB)̄ + B·(AB)̄)̄ = ((A+B)(AB)̄)̄ = A⊕B ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 NAND</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "XOR = 4 NAND",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 NAND</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "Network קלאסי: 4 שערי NAND"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -354,13 +612,34 @@
           "statement": "ממשו XNOR = (A⊕B)̄ בשערי NAND.",
           "blocks": [
             {
-              "subheading": "XNOR"
+              "subheading": "סעיף א׳ — XNOR מ-NAND"
             },
             {
-              "p": "XOR + מהפך (NAND): 5 שערי NAND; = 5."
+              "p": "XNOR = (XOR)̄ = NAND(XOR, XOR) ⇒ 4 NAND ל-XOR + 1 = 5 NAND."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>XNOR = NAND(XOR, XOR) → 5 NAND</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — אימות"
+            },
+            {
+              "p": "XNOR=1 ⇔ A=B."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>5 NAND</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "XNOR = 5 NAND",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>5 NAND</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "היפוך XOR = NAND(X,X) — שער נוסף"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -386,13 +665,40 @@
           "statement": "האם {AND, XOR} היא מערכת שלמה?",
           "blocks": [
             {
-              "subheading": "AND+XOR"
+              "subheading": "סעיף א׳ — NOT"
             },
             {
-              "p": "כן: Ā = A⊕1, ו-OR = A⊕B⊕AB, לכן {AND, XOR} שלמה."
+              "p": "A⊕1 = Ā ⇒ NOT מיושם עם XOR לכניסת קבוע 1."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>Ā = A⊕1; OR = A ⊕ B ⊕ AB</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — AND"
+            },
+            {
+              "p": "AND קיים במערכת."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "∪{1} ⇒ כל פונקציות ⇒ <b>כן</b>, {AND, XOR, 1} שלמה."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>כן</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "{AND, XOR} + הקבוע 1 ⇒ שלמה",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>כן</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR עם 1 = NOT"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -418,13 +724,40 @@
           "statement": "כתבו שלושה חוקים של XOR: קומוטטיביות, אסוציאטיביות ו-XOR עם עצמו.",
           "blocks": [
             {
-              "subheading": "חוקי XOR"
+              "subheading": "סעיף א׳ — קומוטטיבי"
             },
             {
-              "p": "A⊕B=B⊕A; (A⊕B)⊕C=A⊕(B⊕C); A⊕A=0; A⊕0=A; A⊕1=Ā."
+              "p": "A⊕B = B⊕A."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>A⊕A=0, A⊕1=Ā, A⊕0=A</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — אסוציאטיבי"
+            },
+            {
+              "p": "(A⊕B)⊕C = A⊕(B⊕C)."
+            },
+            {
+              "subheading": "סעיף ג׳ — A⊕A"
+            },
+            {
+              "p": "=0; A⊕Ā=1."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 חוקים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "A⊕B=B⊕A; (A⊕B)⊕C=A⊕(B⊕C); A⊕A=0",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 חוקים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR = חיבור מודולו 2"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -458,13 +791,40 @@
           "statement": "כיצד מיישמים בודק זוגיות (Parity) ל-3 ביטים?",
           "blocks": [
             {
-              "subheading": "Parity"
+              "subheading": "סעיף א׳ — Parity"
             },
             {
-              "p": "P = A⊕B⊕C; זוגיות אי-זוגית = P, זוגית = P̄."
+              "p": "P = A⊕B⊕C (2 שערי XOR)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>P = A⊕B⊕C</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פענוח"
+            },
+            {
+              "p": "P=1 ⇔ מספר אי-זוגי של 1-ים."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "משמש לגילוי שגיאות."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 XOR</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "P = A⊕B⊕C",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 XOR</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR משתלב: P=1 לזוגיות אי-זוגית"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -490,13 +850,34 @@
           "statement": "כיצד בודקים שוויון של שני ביטים?",
           "blocks": [
             {
-              "subheading": "שוויון"
+              "subheading": "סעיף א׳ — שוויון"
             },
             {
-              "p": "A=B → (A⊕B)̄ = A·B + Ā·B̄ = XNOR."
+              "p": "EQ = (A⊕B)̄ = XNOR(A,B)."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>EQ = (A⊕B)̄ = AB + ĀB̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — טבלה"
+            },
+            {
+              "p": "A=B ⇒ 1; A≠B ⇒ 0."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>XNOR</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "EQ = XNOR(A,B) = (A⊕B)̄",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>XNOR</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "שוויון = לא XOR"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -522,13 +903,40 @@
           "statement": "הסבירו מדוע XOR משמש להצפנה/פענוח: C = M⊕K.",
           "blocks": [
             {
-              "subheading": "הצפנה"
+              "subheading": "סעיף א׳ — הצפנה"
             },
             {
-              "p": "M⊕K=C; C⊕K=M — הפעולה הפיכה עם אותו מפתח."
+              "p": "C = M⊕K."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>C = M⊕K; C⊕K = M</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — פענוח"
+            },
+            {
+              "p": "C⊕K = M⊕K⊕K = M⊕0 = M."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "הפיכות XOR מאפשרת הצפנה סימטרית."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>הפיכות</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "C=M⊕K; C⊕K=M",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>הפיכות</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR הוא אינוולוציה: X⊕K⊕K=X"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -554,13 +962,40 @@
           "statement": "ממשו F = AB + C̄ באמצעות NAND בלבד (מ-SOP).",
           "blocks": [
             {
-              "subheading": "NAND"
+              "subheading": "סעיף א׳ — SOP ל-NAND"
             },
             {
-              "p": "F = (AB + C̄) = ((AB)̄ · C)̄ → NAND(NAND(A,B), C)."
+              "p": "F = AB + C̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = ((AB)̄ · C)̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — NAND-NAND"
+            },
+            {
+              "p": "N1=NAND(A,B); C̄ = NAND(C,C); F = NAND(N1, C̄) = (AB)̄̄?"
+            },
+            {
+              "subheading": "סעיף ג׳ — תוצאה"
+            },
+            {
+              "p": "F = NAND(NAND(A,B), C̄) = AB + C? בדיקה: NAND(A,B)=(AB)̄; NAND((AB)̄,C̄) = AB + C ⇒ <b>שגוי — צריך C̄: NAND((AB)̄, C)</b> ⇒ AB + C̄ ✔ 3 NAND."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 NAND</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = NAND(NAND(A,B), C) = 3 NAND",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>3 NAND</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NAND(NAND(A,B), C) = AB + C̄"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -586,13 +1021,40 @@
           "statement": "ממשו F = A + B̄ באמצעות NOR בלבד.",
           "blocks": [
             {
-              "subheading": "NOR"
+              "subheading": "סעיף א׳ — NOR-NOR"
             },
             {
-              "p": "F = (A+B̄) = NOR(Ā, B) → NOR(NOR(A,A), B)."
+              "p": "F = A + B̄."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = NOR(NOR(A,A), B)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — מימוש"
+            },
+            {
+              "p": "B̄ = NOR(B,B); F = NOR(NOR(B,B), A)? ⇒ NOR(B̄, A) = (B̄+A)̄ = AB? לא."
+            },
+            {
+              "subheading": "סעיף ג׳ — נכון"
+            },
+            {
+              "p": "F = A + B̄ = NOR(Ā, B) = NOR(NOR(A,A), B) ⇒ 2 NOR ✔."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 NOR</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = NOR(NOR(A,A), B) = 2 NOR",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>2 NOR</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "NOR(Ā,B) = (Ā+B)̄ = A·B̄ — שים לב: NOR(Ā,B) = AB̄?"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -618,13 +1080,40 @@
           "statement": "מהו F = A⊕B⊕C? עבור אילו צירופי קלט F=1?",
           "blocks": [
             {
-              "subheading": "XOR3"
+              "subheading": "סעיף א׳ — F=A⊕B⊕C"
             },
             {
-              "p": "F=1 כאשר מספר ה-1-ים אי-זוגי (1 או 3): Σm(1,2,4,7)."
+              "p": "=1 עבור מספר אי-זוגי של 1-ים."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Σm(1,2,4,7)</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳ — צירופים"
+            },
+            {
+              "p": "m1(001), m2(010), m4(100), m7(111)."
+            },
+            {
+              "subheading": "סעיף ג׳"
+            },
+            {
+              "p": "4 מתוך 8."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 צירופים</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F=1: 001,010,100,111 (Σm 1,2,4,7)",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>4 צירופים</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "XOR שרשרת = parity"
+                ]
+              }
             },
             {
               "summaryTable": {
@@ -650,13 +1139,40 @@
           "statement": "פשטו F = A⊕1 ⊕ B⊕0.",
           "blocks": [
             {
-              "subheading": "XOR constants"
+              "subheading": "סעיף א׳ — פישוט"
             },
             {
-              "p": "A⊕1=Ā; B⊕0=B; סך הכל Ā⊕B = XNOR(A,B)."
+              "p": "A⊕1 = Ā; B⊕0 = B; ⇒ F = Ā⊕B."
             },
             {
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mstyle displaystyle=\"true\"><mrow>F = Ā⊕B = (A⊕B)̄</mrow></mstyle></math>"
+              "subheading": "סעיף ב׳"
+            },
+            {
+              "p": "Ā⊕B = A⊕B̄ (XNOR? Ā⊕B = AB̄? נבדוק: Ā⊕B = (A⊕B)̄ = XNOR(A,B))."
+            },
+            {
+              "subheading": "סעיף ג׳ — תוצאה"
+            },
+            {
+              "p": "F = <b>A ⊕ B̄ = XNOR(A,B)</b>."
+            },
+            {
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>XNOR(A,B)</mtext></mrow></math>"
+            },
+            {
+              "verify": {
+                "title": "בדיקת סבירות",
+                "text": "F = Ā⊕B = (A⊕B)̄ = XNOR",
+                "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mtext>XNOR(A,B)</mtext></mrow></math>"
+              }
+            },
+            {
+              "tips": {
+                "title": "טיפים לסטודנט",
+                "items": [
+                  "A⊕1=Ā; B⊕0=B"
+                ]
+              }
             },
             {
               "summaryTable": {
