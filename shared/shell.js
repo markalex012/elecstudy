@@ -66,7 +66,39 @@
     );
 
     parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi>PayPal</bdi></span>`);
+    if (cfg.counterUrl) {
+      parts.push(
+        `<div class="side-counter" aria-label="סטטיסטיקת כניסות לאתר">` +
+        `<div class="side-counter-cell"><span class="side-counter-num" data-counter="total">—</span><span class="side-counter-lbl">סה״כ כניסות</span></div>` +
+        `<div class="side-counter-div" aria-hidden="true"></div>` +
+        `<div class="side-counter-cell"><span class="side-counter-num" data-counter="today">—</span><span class="side-counter-lbl">היום</span></div>` +
+        `</div>`
+      );
+    }
     aside.innerHTML = parts.join("");
+
+    if (cfg.counterUrl) {
+      const baseApi = cfg.counterUrl.replace(/\/+$/, "");
+      let endpoint = "/hit";
+      try {
+        if (sessionStorage.getItem("elecstudy_counted") === "1") {
+          endpoint = "/stats";
+        } else {
+          sessionStorage.setItem("elecstudy_counted", "1");
+        }
+      } catch (_) {}
+      fetch(baseApi + endpoint, { method: "GET", mode: "cors", cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (!data) return;
+          const fmt = (n) => Number(n || 0).toLocaleString("he-IL");
+          const elTot = aside.querySelector('[data-counter="total"]');
+          const elDay = aside.querySelector('[data-counter="today"]');
+          if (elTot) elTot.textContent = fmt(data.total);
+          if (elDay) elDay.textContent = fmt(data.today);
+        })
+        .catch(() => {});
+    }
 
     const layout = aside.closest(".layout");
     const toggleBtn = aside.querySelector(".sidebar-toggle");

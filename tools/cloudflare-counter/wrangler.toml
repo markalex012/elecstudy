@@ -1,0 +1,10 @@
+name = "elecstudy-counter"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# After creating the KV namespace in Cloudflare:
+#   npx wrangler kv namespace create VISITS_KV
+# paste the returned `id` below and run `npx wrangler deploy`.
+[[kv_namespaces]]
+binding = "VISITS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

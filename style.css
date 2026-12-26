@@ -150,6 +150,42 @@ body{background:radial-gradient(ellipse at 8% 10%,#d9c3f2,transparent 48%),linea
 .youtube:hover { background: #eadcf8; }
 .youtube span { margin: 0; color: white; }
 .paypal { margin-top: 4px; opacity: 1; font-size: .92rem; }
+.side-counter {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 6px;
+  padding: 7px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: linear-gradient(155deg, #ffffff, #f2e9fc);
+  box-shadow: inset 0 1px 0 #fff, 0 2px 6px #3c1b6b18;
+  text-align: center;
+}
+.side-counter-cell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.15;
+}
+.side-counter-num {
+  font-size: 0.98rem;
+  font-weight: 850;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.side-counter-lbl {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b4e8d;
+  margin-top: 2px;
+}
+.side-counter-div {
+  width: 1px;
+  height: 26px;
+  background: #d8c6ee;
+}
 @media (min-width: 1051px) { .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 740px) {
   .layout { grid-template-columns: 1fr; padding: 6px; }
