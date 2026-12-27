@@ -1,29 +1,38 @@
 {
   "slug": "linear-circuits",
-  "title": "מעגלים ליניאריים",
-  "subtitle": "אלקטרוניקה תקבילית ב׳ (סמל 11.9011 · כיתה י״ד · 132 שעות) — מגמת הנדסת אלקטרוניקה ומחשבים",
-  "heroSummary": "קורס מתקדם במעגלים ליניאריים ואנלוגיים לכיתה י״ד (11.9011): היענות תדר של BJT, מקורות זרם, מגברים רב-דרגתיים, מגברי הפרש, מגברי הספק ופיזור חום, מסננים אקטיביים, מתנדים, משוב שלילי ומייצבי מתח ממותגים.",
+  "title": "מעגלים אלקטרוניים",
+  "subtitle": "כיתה י״ד · 139 שעות · 9 פרקים — מגמת הנדסת אלקטרוניקה ומחשבים (תכנית לימודים לפי תוכנית משרד החינוך, יוני 2022)",
+  "heroSummary": "קורס מעגלים אלקטרוניים לכיתה י״ד: מכונות מצבים סינכרוניות, מקורות זרם, מגברי הפרש טרנזיסטוריים, מעגלים אלקטרוניים מיוחדים, מחוללי גל משולש וגל ריבועי, מתנדים סינוס, מגברי הספק, מייצבי מתח ממותגים ומשפחות לוגיות TTL ו-CMOS.",
   "groupName": "נושאים מתקדמים",
   "meta": [
     {
       "label": "כיתה י״ד"
     },
     {
-      "label": "סמל 11.9011 · 132 שעות"
+      "label": "139 שעות · 9 פרקים"
     },
     {
-      "label": "מעבדה 11.9015"
+      "label": "שאלון 711003"
     },
     {
       "label": "מגמת אלקטרוניקה ומחשבים",
       "accent": true
     }
   ],
+  "officialDocsTitle": "מסמכי משרד החינוך הרשמיים",
   "officialDocs": [
     {
-      "label": "תכנית לימודים — אלקטרוניקה תקבילית ב׳ (11.9011 י״ד, PDF)",
-      "url": "../../materials/linear-circuits/docs/TakbilitB_11.9011.pdf",
+      "label": "תכנית לימודים — מעגלים אלקטרוניים (כיתה י״ד, יוני 2022, PDF)",
+      "url": "../../materials/linear-circuits/docs/Takbilit_Magalim_Elektronim_14.pdf",
       "primary": true
+    },
+    {
+      "label": "נוסחאון במעגלים אלקטרוניים — שאלון 711003 (2024, PDF)",
+      "url": "../../materials/linear-circuits/docs/Nuschaon_711003_Magalim_Elektronim.pdf"
+    },
+    {
+      "label": "תוכנית לימודים במעבדה — מעגלים אלקטרונים (כיתה י״ד, 2020, PDF)",
+      "url": "../../materials/linear-circuits/docs/Taabit_Maabad_Magalim_Elektronim_14.pdf"
     },
     {
       "label": "אתר תכניות הלימודים להנדסאים (משרד החינוך)",
@@ -37,43 +46,43 @@
   "chapters": [
     {
       "number": 1,
-      "title": "היענות תדר של טרנזיסטור BJT",
-      "hours": 12,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 19h18M4 17l3-9h10l3 9M7 8v11M17 8v11\"/></svg>",
+      "title": "תכנון, ניתוח, ומימוש של מכונות מצבים סינכרוניות",
+      "hours": 30,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M8 10h8M8 14h5\"/><circle cx=\"17.5\" cy=\"10\" r=\"0.9\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"14\" r=\"0.9\" fill=\"currentColor\"/></svg>",
+      "relatedLabs": null,
       "items": [
         {
           "kind": "lesson",
-          "label": "דף שיעור מלא",
-          "url": "lesson.html?id=ch1"
+          "label": "דף שיעור מלא — בהכנה"
         },
         {
           "kind": "pdf",
-          "label": "מצגת — היענות תדר של טרנזיסטור BJT",
-          "url": "../../materials/linear-circuits/presentations/ch01.pdf"
+          "label": "מצגת — בהכנה"
         },
         {
           "kind": "practice",
-          "label": "תרגול היענות תדר של טרנזיסטור BJT",
-          "url": "../../materials/linear-circuits/practice/ch01-practice.pdf"
+          "label": "תרגול — בהכנה"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים היענות תדר של BJT",
-          "url": "lesson.html?pack=ch01-solutions&id=sol-lc-01"
+          "label": "פתרון תרגילים — בהכנה"
         }
       ],
       "subtopics": [
-        "1.1 הגדרת תדרי חצי הספק (fL, fH) ורוחב פס (BW) של מגבר — תיאור מגברים רחבי סרט וצרי סרט (תדר מרכזי).",
-        "1.2 השפעת קבלי צימוד ועקיפה על היענות התדר של טרנזיסטור דו-נושאי בתדרים נמוכים וחישוב מקורב של תדר חצי הספק תחתון (fL).",
-        "1.3 מעגל תמורה היברידי-π לתדרים גבוהים של טרנזיסטור דו-נושאי בחיבור פולט משותף (CE) והגדרת הפרמטרים של מעגל התמורה.",
-        "1.4 שימוש במשפט מילר — המרת הקיבול הטפילי בין מבוא הטרנזיסטור למוצאו (Cb'c) לשני קיבולים שקולים (במבוא ובמוצא) וחישוב מקורב של תדר חצי הספק עליון (fH)."
+        "1.1 חזרה על טבלאות המצבים וטבלאות העירור של הדלגלגים (FF).",
+        "1.2 תכנון מכונת מצבים כמונה סינכרוני עם יציאות ישירות וכניסות. לדוגמה: מונה בינארי או עשרוני, מונה מעלה מטה (דיאגרמת בועות, טבלת מצבים, צמצום ומימוש באמצעות דלגלגים ושערים).",
+        "1.3 תכנון ומימוש מכונה מסוג Moore/Mealy (דיאגרמת בועות, טבלת מצבים, הקצאת מצבים בקידוד בינרי או בקוד Grey, צמצום ומימוש באמצעות דלגלגים ושערים).",
+        "1.4 תכנון של מערכת עקיבה סינכרונית מסוג Moore/Mealy.",
+        "1.5 בעיות זמנים במכונת מצבים ותדר מקסימלי.",
+        "1.6 מכונת מצבים עם הקצאת מצבים One-Hot (מספר הדלגלגים שווה למספר המצבים)."
       ]
     },
     {
       "number": 2,
-      "title": "מקורות זרם — עקרונות ויישומים",
-      "hours": 10,
+      "title": "מקורות זרם",
+      "hours": 8,
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M12 2v3M12 19v3M12 16V8M9 11l3-3 3 3\"/></svg>",
+      "relatedLabs": "ניסויים 1, 2",
       "items": [
         {
           "kind": "lesson",
@@ -82,7 +91,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת — מקורות זרם: ראי זרם ווילסון",
+          "label": "מצגת — מקורות זרם: עקרונות, ראי זרם ווילסון",
           "url": "../../materials/linear-circuits/presentations/ch02.pdf"
         },
         {
@@ -92,28 +101,27 @@
         },
         {
           "kind": "practice",
-          "label": "תרגול מקורות זרם — עקרונות ויישומים",
+          "label": "תרגול מקורות זרם — עקרונות, ראי זרם ווילסון",
           "url": "../../materials/linear-circuits/practice/ch02-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מקורות זרם",
+          "label": "פתרון תרגילים — מקורות זרם",
           "url": "lesson.html?pack=ch02-solutions&id=sol-lc-02"
         }
       ],
       "subtopics": [
-        "2.1 תכונות מקור זרם: התנגדות מוצא גבוהה וזרם מוצא שאינו תלוי בעומס.",
-        "2.2 מעגלים בסיסיים של מקורות זרם מבוססי טרנזיסטורים (Source / Sink).",
-        "2.3 מקורות זרם מסוג ראי זרם (Current Mirror) וחישוב ערכי זרם ומתח במעגל.",
-        "2.4 מקורות זרם מסוג וילסון (Wilson Current Mirror) וחישוב זרמי הטרנזיסטורים.",
-        "2.5 מקורות זרם מבוססי מגבר שרת לעומס צף ולעומס מאורק — תכנון המעגלים וביצוע חישובים."
+        "2.1 הכרת התכונות של מקורות זרם: התנגדות מוצא גבוהה, זרם מוצא שאינו תלוי בעומס, התנגדות העומס המקסימלית.",
+        "2.2 הכרת מקורות זרם מסוג «ראי זרם» (CURRENT MIRROR), מקור זרם ראי מסוג וילסון, חישובי זרם ומתח במעגל, פיתוח ביטוי לזרם המוצא בתלות רכיבי המעגל ו-β של הטרנזיסטורים.",
+        "2.3 תיאור של מקורות זרם המבוססים על מגבר שרת המחובר לעומס צף ולעומס מוארק. תכנון המעגלים וביצוע חישובים בהם."
       ]
     },
     {
       "number": 3,
-      "title": "מגברי טרנזיסטורים רב-דרגתיים",
+      "title": "מגברי הפרש טרנזיסטורי",
       "hours": 10,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7l7 5-7 5V7zM13 7l7 5-7 5V7zM10 12h3M20 12h2M1 12h2\"/></svg>",
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4v10M17 4v10M7 14l5 3 5-3M12 17v4M4 9h3M17 9h3\"/></svg>",
+      "relatedLabs": null,
       "items": [
         {
           "kind": "lesson",
@@ -122,41 +130,7 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת — מגברי טרנזיסטורים רב-דרגתיים ודרלינגטון",
-          "url": "../../materials/linear-circuits/presentations/ch03.pdf"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול מגברים רב-דרגתיים ודרלינגטון",
-          "url": "../../materials/linear-circuits/practice/ch03-practice.pdf"
-        },
-        {
-          "kind": "solution",
-          "label": "פתרון תרגילים מגברים רב-דרגתיים",
-          "url": "lesson.html?pack=ch03-solutions&id=sol-lc-03"
-        }
-      ],
-      "subtopics": [
-        "3.1 ניתוח מגבר המורכב משני מגברים טרנזיסטוריים דו-נושאיים — חישובי מתח ישר (DC) ומתח חילופין (AC).",
-        "3.2 ניתוח מעגל המורכב ממספר טרנזיסטורים מסוג תוצא-השדה (FET) — חישובי מתח ישר ומתח חילופין.",
-        "3.3 ניתוח מעגל חיבור משולב של טרנזיסטור תוצא-השדה וטרנזיסטור דו-נושאי (BIFET) — חישובי מתח ישר ומתח חילופין.",
-        "3.4 ניתוח מעגל מגבר מסוג דרלינגטון — חישובי מתח ישר ומתח חילופין."
-      ]
-    },
-    {
-      "number": 4,
-      "title": "מגברי הפרש טרנזיסטוריים",
-      "hours": 15,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4v10M17 4v10M7 14l5 3 5-3M12 17v4M4 9h3M17 9h3\"/></svg>",
-      "items": [
-        {
-          "kind": "lesson",
-          "label": "דף שיעור מלא",
-          "url": "lesson.html?id=ch4"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת — מגברי הפרש טרנזיסטוריים",
+          "label": "מצגת — מגברי הפרש טרנזיסטוריים (BJT ו-JFET)",
           "url": "../../materials/linear-circuits/presentations/ch04.pdf"
         },
         {
@@ -166,57 +140,86 @@
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מגברי הפרש",
+          "label": "פתרון תרגילים — מגברי הפרש טרנזיסטוריים",
           "url": "lesson.html?pack=ch04-solutions&id=sol-lc-04"
         }
       ],
       "subtopics": [
-        "4.1 מגברי הפרש המבוססים על טרנזיסטורים דו-נושאיים ומקור זרם — חישוב נקודת העבודה, ההגברים Ad ו-Ac ויחס דחיית האות המשותף (CMRR).",
-        "4.2 מגברי הפרש המבוססים על טרנזיסטורי תוצא-השדה (FET) ומקור זרם — חישוב נקודת העבודה, ההגברים Ad ו-Ac ויחס דחיית האות המשותף (CMRR)."
+        "3.1 הכרת מגברי הפרש המבוססים על טרנזיסטורים דו-נושאיים עם נגד אמיטר או מקור זרם, חישוב נקודת העבודה, חישוב ההגברים A_c ו-A_d ויחס דחיית האות המשותף CMRR.",
+        "3.2 הכרת מגברי הפרש המבוססים על טרנזיסטורים מסוג תוצא-השדה (JFET) עם נגד מקור או מקור זרם, חישוב נקודת העבודה, חישוב ההגברים A_c ו-A_d ויחס דחיית האות המשותף (התנגדות r_d = אינסוף)."
       ]
     },
     {
-      "number": 5,
-      "title": "מגברי הספק ופיזור חום",
-      "hours": 15,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 18V6M8 18V8M12 18V6M16 18V8M20 18V6M3 18h18\"/></svg>",
+      "number": 4,
+      "title": "מעגלים אלקטרוניים מיוחדים",
+      "hours": 21,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/><path d=\"M6 10l3 4M9 10l-3 4\"/></svg>",
+      "relatedLabs": "ניסויים 3, 4",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
-          "url": "lesson.html?id=ch5"
+          "url": "lesson.html?id=ch4"
         },
         {
           "kind": "pdf",
-          "label": "מצגת — מגברי הספק (Class A, B, AB) ופיזור חום",
-          "url": "../../materials/linear-circuits/presentations/ch05.pdf"
+          "label": "מצגת — מעגלים אלקטרוניים מיוחדים: מיישרים מדויקים, סוכם, גוזר וגלאי שיא",
+          "url": "../../materials/linear-circuits/presentations/ch06.pdf"
         },
         {
           "kind": "practice",
-          "label": "תרגול מגברי הספק ופיזור חום",
-          "url": "../../materials/linear-circuits/practice/ch05-practice.pdf"
+          "label": "תרגול מעגלים אלקטרוניים מיוחדים",
+          "url": "../../materials/linear-circuits/practice/ch06-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מגברי הספק",
-          "url": "lesson.html?pack=ch05-solutions&id=sol-lc-05"
+          "label": "פתרון תרגילים — מעגלים אלקטרוניים מיוחדים",
+          "url": "lesson.html?pack=ch06-solutions&id=sol-lc-06"
         }
       ],
       "subtopics": [
-        "5.1 סיווג מגברים על-פי נקודת העבודה שלהם: Class A, Class B ו-Class AB.",
-        "5.2 ניתוח מגבר Class A טרנזיסטורי — חישוב הספק המוצא, הספק הפיזור, הספק המבוא ונצילות המגבר.",
-        "5.3 ניתוח מגבר דחסף בחיבור משלים (Push-Pull) הפועל ב-Class B — מבנה בסיסי, חישוב הספק מרבי, הספק מבוא ונצילות, ובעיית עיוותי המעבר.",
-        "5.4 ניתוח מגבר דחסף משלים הפועל ב-Class AB — שיטת המיקדם באמצעות דיודות לפתרון בעיית עיוותי המעבר, וניתוח מגבר המורכב מדרגת קדם-מגבר (מגבר שרת) ומגבר הספק.",
-        "5.5 ניתוח מגבר המורכב מדרגת קדם-מגבר המבוססת על מגבר שרת ודרגת מגבר הספק.",
-        "5.6 תיאור השימוש בטרנזיסטור Power MOSFET כמגבר הספק.",
-        "5.7 שיקולי פיזור חום והספק, מפלי טמפרטורה וסכמות תמורה לתהליך התרמי — תכנון גוף קירור לטרנזיסטור (Heat Sink)."
+        "4.1 מיישר חד-דרכי מדויק ומיישר דו-דרכי מדויק: ניתוח המעגלים, חישוב ושרטוט צורות הגלים במבוא המיישרים ובמוצאם.",
+        "4.2 תיאור של ממירי עכבה: מדמה סליל, מדמה קבל ומדמה עכבה. פיתוח ביטויים למעגלים.",
+        "4.3 סוכם וגוזר: מגבר סוכם (אינטגרטור) — חישוב וסרטוט של אות המוצא עבור אות מבוא סינוסיאדלי ועבור אות מבוא מסוג גל-ריבועי; מגבר גוזר — חישוב וסרטוט של מתח המוצא בתלות במתח מבוא סינוס וגל המורכב מאות שיפועי וקבוע.",
+        "4.4 גלאי שיא: ניתוח המעגל, חישוב וסרטוט צורות הגלים במבוא ובמוצא הגלאי."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "מחוללי גל משולש וגל ריבועי",
+      "hours": 14,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 18l6-10 4 8 4-8 4 10\"/><path d=\"M2 6h4v4\"/></svg>",
+      "relatedLabs": null,
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא — בהכנה"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — בהכנה"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — בהכנה"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — בהכנה"
+        }
+      ],
+      "subtopics": [
+        "5.1 מימוש רב-רטט חופשי לגל ריבועי וגל משולש באמצעות משווה שמיט וסוכם. חישוב ושרטוט צורות הגלים במוצאים.",
+        "5.2 מחולל שן-מסור מסוג «שרוך נעל» (BOOTSTRAP) הממומש באמצעות מגבר שרת. חישוב ושרטוט צורות הגלים.",
+        "5.3 מחולל המורכב ממעגל משולב (כגון 8038). חישוב ושרטוט צורות הגלים."
       ]
     },
     {
       "number": 6,
-      "title": "יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
-      "hours": 35,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 6h9c3 0 5 2 6 6l3 6M3 18h18\"/></svg>",
+      "title": "מתנדים סינוס לתדר נמוך",
+      "hours": 10,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0 2 3 2 0\"/></svg>",
+      "relatedLabs": "ניסוי 5",
       "items": [
         {
           "kind": "lesson",
@@ -225,37 +228,34 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת — יישומים מתקדמים של מגברי שרת ומסננים אקטיביים",
-          "url": "../../materials/linear-circuits/presentations/ch06.pdf"
+          "label": "מצגת — מתנדים סינוס לתדר נמוך: ברקהאוזן, גשר ווין ו-RLC",
+          "url": "../../materials/linear-circuits/presentations/ch07.pdf"
         },
         {
           "kind": "practice",
-          "label": "תרגול יישומי מגברי שרת ומסננים אקטיביים",
-          "url": "../../materials/linear-circuits/practice/ch06-practice.pdf"
+          "label": "תרגול מתנדים סינוס לתדר נמוך",
+          "url": "../../materials/linear-circuits/practice/ch07-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מסננים אקטיביים ויישומי מגבר שרת",
-          "url": "lesson.html?pack=ch06-solutions&id=sol-lc-06"
+          "label": "פתרון תרגילים — מתנדים סינוס לתדר נמוך",
+          "url": "lesson.html?pack=ch07-solutions&id=sol-lc-07"
         }
       ],
       "subtopics": [
-        "6.1 מגבר סוכם (אינטגרטור): חישוב ושרטוט אות המוצא עבור אות מבוא סינוסואידלי ועבור אות מבוא מסוג גל-ריבועי.",
-        "6.2 מגבר גוזר: שרטוט מתח המוצא בתלות במתח מבוא סינוסואידלי.",
-        "6.3 גלאי שיא: ניתוח המעגל ושרטוט צורות הגלים במבוא ובמוצא הגלאי.",
-        "6.4 מיישר חד-דרכי מדויק ומיישר דו-דרכי מדויק: ניתוח המעגלים ושרטוט צורות הגלים במבוא המיישרים ובמוצאם.",
-        "6.5 מגבר לוגריתמי ומגבר אנטי-לוגריתמי: ניתוח המעגלים ותיאור יישומם כמכפל וכמחלק אנלוגי.",
-        "6.6 מד-טמפרטורה באמצעות מגבר שרת (דיודה או טרנזיסטור משמשים כחיישנים).",
-        "6.7 ממירי עכבה: מדמה סליל, מדמה קבל ומדמה עכבה.",
-        "6.8 מגברי שרת לתחום התדרים הגבוהים.",
-        "6.9 מסננים אקטיביים: מסנן מעביר נמוכים (LPF) ומסנן מעביר גבוהים (HPF), ניתוח ותכנון מסנן Butterworth ומימוש מסוג VCVS (Sallen-Key)."
+        "6.1 תיאור העיקרון של יצירת תנודות במתנד סינוסיאדלי.",
+        "6.2 הכרת קריטריון ברקהאוזן לקיום תנודות במתנד סינוסיאדלי.",
+        "6.3 תיאור תהליך היווצרותן של תנודות ואופן שמירת תנופה קבועה.",
+        "6.4 מתנד גשר ווין באמצעות מגבר שרת: חישוב תדר התנודות, חישוב ההגברה הדרושה לקיום התנודות.",
+        "6.5 מימוש מתנד RLC (טורי ומקבילי) באמצעות מגבר שרת: חישוב תדר התנודות, חישוב ההגברה הדרושה לקיום התנודות."
       ]
     },
     {
       "number": 7,
-      "title": "מתנדים לתדר נמוך",
-      "hours": 10,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12c2-7 4-7 6 0s4 7 6 0 4-7 6 0 2 3 2 0\"/></svg>",
+      "title": "מגברי הספק",
+      "hours": 12,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 18V6M8 18V8M12 18V6M16 18V8M20 18V6M3 18h18\"/></svg>",
+      "relatedLabs": "ניסוי 6",
       "items": [
         {
           "kind": "lesson",
@@ -264,72 +264,38 @@
         },
         {
           "kind": "pdf",
-          "label": "מצגת — מתנדים לתדר נמוך: ברקהאוזן, RC ו-RLC",
-          "url": "../../materials/linear-circuits/presentations/ch07.pdf"
+          "label": "מצגת — מגברי הספק (Class A, B, AB)",
+          "url": "../../materials/linear-circuits/presentations/ch05.pdf"
         },
         {
           "kind": "practice",
-          "label": "תרגול מתנדים לתדר נמוך",
-          "url": "../../materials/linear-circuits/practice/ch07-practice.pdf"
+          "label": "תרגול מגברי הספק (Class A, B, AB)",
+          "url": "../../materials/linear-circuits/practice/ch05-practice.pdf"
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מתנדים לתדר נמוך",
-          "url": "lesson.html?pack=ch07-solutions&id=sol-lc-07"
+          "label": "פתרון תרגילים — מגברי הספק",
+          "url": "lesson.html?pack=ch05-solutions&id=sol-lc-05"
         }
       ],
       "subtopics": [
-        "7.1 תיאור העיקרון של יצירת תנודות במתנד סינוסואידלי.",
-        "7.2 קריטריון ברקהאוזן לקיום תנודות במתנד סינוסואידלי.",
-        "7.3 תהליך היווצרותן של תנודות ואופן שמירה על תנופה קבועה.",
-        "7.4 מתנד RC: תיאור מימוש מתנד RC באמצעות מגבר שרת, חישוב תדר התנודות וההגבר הדרוש לקיום התנודות.",
-        "7.5 מתנד RLC: תיאור מימוש מתנד RLC באמצעות מגבר שרת, חישוב תדר התנודות וההגבר הדרוש לקיום התנודות."
+        "7.1 סיווג של מגברים על-פי נקודת העבודה שלהם: CLASS A, CLASS B, CLASS AB.",
+        "7.2 מגבר דחסף בחיבור משלים, עם שני ספקים ועם ספק אחד, הפועל ב-CLASS B: תיאור המבנה הבסיסי של המגבר, חישוב של ההספק המרבי, הספק המבוא ונצילות המגבר, תיאור של בעיית עיוותי המעבר במגבר.",
+        "7.3 מגבר דחסף בחיבור משלים הפועל ב-CLASS AB: תיאור של שיטת המיקדם באמצעות דיודות לפתרון הבעיה של עיוותי המעבר.",
+        "7.4 מגבר עם משוב לפתרון הבעיה של עיוותי מעבר, המורכב מדרגת קדם-מגבר המבוססת על מגבר שרת ודרגת מגבר הספק."
       ]
     },
     {
       "number": 8,
-      "title": "מגברים עם משוב שלילי",
-      "hours": 10,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9h14l-3-3M20 15H6l3 3M18 9v6M6 15V9\"/></svg>",
+      "title": "מייצבי מתח ממותגים",
+      "hours": 12,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h4V8h4v8h4V8h4v8h4\"/></svg>",
+      "relatedLabs": "ניסוי 7",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch8"
-        },
-        {
-          "kind": "pdf",
-          "label": "מצגת — מערכות הגברה עם משוב שלילי",
-          "url": "../../materials/linear-circuits/presentations/ch08.pdf"
-        },
-        {
-          "kind": "practice",
-          "label": "תרגול מגברים עם משוב שלילי",
-          "url": "../../materials/linear-circuits/practice/ch08-practice.pdf"
-        },
-        {
-          "kind": "solution",
-          "label": "פתרון תרגילים מגברים עם משוב שלילי",
-          "url": "lesson.html?pack=ch08-solutions&id=sol-lc-08"
-        }
-      ],
-      "subtopics": [
-        "8.1 פיתוח משוואת הגבר בחוג סגור.",
-        "8.2 המושגים הגבר חוג פתוח (AOL), מקדם המשוב (β), הגבר חוג (Aβ) והגבר חוג סגור (ACL).",
-        "8.3 ניתוח, באמצעות תרשים מלבנים, של ארבע התצורות הבסיסיות של מערכות עם משוב שלילי.",
-        "8.4 ניתוח השפעת המשוב השלילי על תכונות המגבר."
-      ]
-    },
-    {
-      "number": 9,
-      "title": "מייצבי מתח ממותגים (Buck / Boost)",
-      "hours": 15,
-      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h4V8h4v8h4V8h4v8h4\"/></svg>",
-      "items": [
-        {
-          "kind": "lesson",
-          "label": "דף שיעור מלא",
-          "url": "lesson.html?id=ch9"
         },
         {
           "kind": "pdf",
@@ -343,22 +309,54 @@
         },
         {
           "kind": "solution",
-          "label": "פתרון תרגילים מייצבי מתח ממותגים",
+          "label": "פתרון תרגילים — מייצבי מתח ממותגים",
           "url": "lesson.html?pack=ch09-solutions&id=sol-lc-09"
         }
       ],
       "subtopics": [
-        "9.1 השוואה בין מייצב מתח ממותג למייצב מתח ליניארי: מבנה, אופן פעולה, יעילות ושימושים.",
-        "9.2 ממיר ממותג מסוג Step-Down (Buck) וממיר ממותג מסוג Step-Up (Boost) — מבנה, עקרון פעולה, שרטוט צורות גלים בנקודות שונות, ניתוח ותכנון כולל חישובים.",
-        "9.3 מייצב מתח ממותג הממומש באמצעות מעגל מוכלל (IC) — הסבר המאפיינים החשמליים באמצעות דפי הנתונים."
+        "8.1 השוואה בין מייצב מתח ממותג למייצב מתח ליניארי מבחינת המבנה, אופן הפעולה, היעילות והשימושים.",
+        "8.2 תיאור המבנה ועקרון הפעולה של ממיר ממותג מסוג STEP DOWN – BUCK וממיר ממותג STEP UP – BOOST; סרטוט צורות הגלים בנקודות שונות בממירים, ניתוח ותכנון (כולל חישובים) של ממירים ממותגים."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "משפחות לוגיות TTL, CMOS",
+      "hours": 22,
+      "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4v12M6 16l-3-3M6 16l3-3M18 4v12M18 16l-3-3M18 16l3-3\"/><rect x=\"9\" y=\"8\" width=\"6\" height=\"8\" rx=\"1\"/></svg>",
+      "relatedLabs": null,
+      "items": [
+        {
+          "kind": "lesson",
+          "label": "דף שיעור מלא — בהכנה"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת — בהכנה"
+        },
+        {
+          "kind": "practice",
+          "label": "תרגול — בהכנה"
+        },
+        {
+          "kind": "solution",
+          "label": "פתרון תרגילים — בהכנה"
+        }
+      ],
+      "subtopics": [
+        "9.1 הכרת המאפיינים השונים במשפחות TTL ו-CMOS: מתח ספק, רמות מתחים במבוא ובמוצא, זרמי מוצא וזרמי מבוא, זמן השהיה, תדר פעולה ופיזור הספק; חישוב מניפת מוצא (fan out) וחסינות על פי נתוני הרכיב.",
+        "9.2 הכרת מבנה של שער ממשפחת TTL, מציאת הפונקציה הבוליאנית של השער, מצבי הטרנזיסטורים בכל מצב (ללא חישובים); הבנת סוגי יציאה: Open Collector, Totem Pole, עם נגד PullUp ועכבה גבוהה HZ.",
+        "9.3 הכרת שער מהפך CMOS: חזרה על טרנזיסטור MOS N ו-P מסוג Enhancement ו-Depletion; מהפך CMOS המורכב מ-NMOS/PMOS מסוג Enhancement, אופיין מעבר של המהפך, צריכת הספק (על פי מתח, תדר הפעולה וקביל העומס), רמות מתחים בכניסה ובמוצא; הכרת מהפך עם נגד מושך מעלה, חישוב מתחי המוצא V_OH, V_OL.",
+        "9.4 הכרת שערי CMOS סטטיים, מבנה ותכנון שערים בסיסיים (NOT, NOR, NAND, OR, AND, XOR); מציאת הפונקציה הבוליאנית של המעגל על פי חיבור רכיבי ה-MOS.",
+        "9.5 הכרת שערי תמסורת CMOS, מימוש MUX, NOR, NAND, OR, AND, XOR.",
+        "9.6 ניתוח ותכנון של הממשקים המאפשרים את החיבור בין המשפחות הלוגיות CMOS ו-TTL."
       ]
     }
   ],
-  "labsTitle": "מעבדת גרעין — אלקטרוניקה תקבילית ב׳ (סמל 11.9015)",
-  "labsLead": "7 ניסויי חומרה רשמיים לפי סילבוס 11.9015 (סוג 1 — Hardware): כל ניסוי כולל הדמיה ב-Multisim + הרכבה מעשית על מטריצה (Breadboard), שרטוטי חיבור אוסצילוסקופ/מכשירי מדידה, לפחות 6 מדידות וטבלת שגיאות (Δ / ε%).",
+  "labsTitle": "מעבדה במעגלים אלקטרוניים — כיתה י״ד",
+  "labsLead": "7 ניסויי חומרה (Multisim + Breadboard) בנושאי הסילבוס: מקור זרם וראי זרם, גלאי שיא ומיישר חצי גל מדויק, סוכם וגוזר, מתנד גשר ווין, מגבר הספק Class AB ומייצב ממותג Buck.",
   "labsBooklet": {
-    "label": "סילבוס מעבדת גרעין 11.9015 (PDF)",
-    "url": "../../materials/linear-circuits/docs/MaabGarin_11.9015.pdf"
+    "label": "תוכנית הלימודים במעבדה — מעגלים אלקטרונים (PDF)",
+    "url": "../../materials/linear-circuits/docs/Taabit_Maabad_Magalim_Elektronim_14.pdf"
   },
   "labs": [
     {
@@ -403,7 +401,7 @@
     },
     {
       "title": "ניסוי 3 — גלאי שיא ומיישר חצי גל מדויק (TL081 + 1N4148)",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 4",
       "items": [
         {
           "label": "דף מעבדה להדפסה (PDF)",
@@ -423,7 +421,7 @@
     },
     {
       "title": "ניסוי 4 — מימוש סוכם (אינטגרטור) וגוזר באמצעות מגברי שרת",
-      "chapterRef": "פרק 6",
+      "chapterRef": "פרק 4",
       "items": [
         {
           "label": "דף מעבדה להדפסה (PDF)",
@@ -443,7 +441,7 @@
     },
     {
       "title": "ניסוי 5 — מימוש מתנד RC (גשר וין) באמצעות מגבר שרת (TL081)",
-      "chapterRef": "פרק 7",
+      "chapterRef": "פרק 6",
       "items": [
         {
           "label": "דף מעבדה להדפסה (PDF)",
@@ -463,7 +461,7 @@
     },
     {
       "title": "ניסוי 6 — מגבר הספק משלים Class AB עם קדם-מגבר שרת (BD139/BD140)",
-      "chapterRef": "פרק 5",
+      "chapterRef": "פרק 7",
       "items": [
         {
           "label": "דף מעבדה להדפסה (PDF)",
@@ -483,7 +481,7 @@
     },
     {
       "title": "ניסוי 7 — מייצב מתח ממותג Step-Down (Buck — LM2576-5.0)",
-      "chapterRef": "פרק 9",
+      "chapterRef": "פרק 8",
       "items": [
         {
           "label": "דף מעבדה להדפסה (PDF)",

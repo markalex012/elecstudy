@@ -12,7 +12,7 @@
 - `/courses/digital-systems/` — **מיתוג ומערכות ספרתיות** *(Batch 1 migration)*
 
 ## 2. נושאים מתקדמים (Advanced Subjects)
-- `/courses/linear-circuits/` — **מעגלים ליניאריים**
+- `/courses/linear-circuits/` — **מעגלים אלקטרוניים** (כיתה י״ד, 139 שעות, 9 פרקים, שאלון 711003)
 - `/courses/computer-networks/` — **תקשורת מחשבים (תק״מ)** *(+ YouTube playlist)*
 - `/courses/simulation/` — **תוכנות וסימולציה (MultiSim & Proteus)**
 - `/courses/interesting-circuits/` — **מעגלים מעניינים**
