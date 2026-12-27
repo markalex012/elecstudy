@@ -92,7 +92,7 @@
     const lessonsUrl = root.dataset.lessons || "lessons.json";
     const [res, lRes] = await Promise.all([
       fetch(dataUrl),
-      fetch(lessonsUrl).catch(() => null)
+      root.dataset.lessons ? fetch(lessonsUrl).catch(() => null) : Promise.resolve(null)
     ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     course = await res.json();

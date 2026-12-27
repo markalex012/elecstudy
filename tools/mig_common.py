@@ -55,7 +55,7 @@ def course_page(
 </footer>
 <script src="../../shared/site-config.js?v=5" defer></script>
 <script src="../../shared/shell.js?v=6" defer></script>
-<script src="../../course.js?v=17" defer></script>
+<script src="../../course.js?v=18" defer></script>
 </body>
 </html>
 """
