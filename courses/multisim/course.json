@@ -1,0 +1,545 @@
+{
+  "title": "תוכנה וסימולציה (MultiSim / Proteus)",
+  "subtitle": "סימולציות MultiSim (.ms14) וספריות Proteus — תורת חשמל DC ו-AC, אלקטרוניקה תקבילית, מעגלים ליניאריים, מיקרובקרים ומערכות ספרתיות",
+  "heroSummary": "ספריית קבצי סימולציה ל-MultiSim ו-Proteus: 47 קבצים מקוריים לפי נושאים — תקבילית, מעגלים ליניאריים, מיקרובקרים, תורת חשמל DC/AC, מערכות ספרתיות ומעגלים מעניינים — עם תוספות דיודות ומקורות זרם.",
+  "groupName": "נושאים מתקדמים",
+  "meta": [
+    {
+      "label": "MultiSim / Proteus"
+    },
+    {
+      "label": "47 קבצים + תוספות"
+    },
+    {
+      "label": ".ms14 / .rar / .LIB",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "קבצי סימולציה",
+  "chaptersLeadTitle": "איך משתמשים?",
+  "chaptersLead": "מורידים את קובץ השדה (.ms14) או הארכיון (.rar) ופותחים ב-NI Multisim (גרסה 14 ומעלה). לחלק מהמעגלים מצורפים דף תיאוריה (PDF/DOCX). כתבנו גם מדריך חומרה וחיבור ב-Proteus בקובץ ההגדרות של פרויקטים.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "אלקטרוניקה תקבילית",
+      "items": [
+        {
+          "kind": "archive",
+          "label": "קובץ מיישר חצי גל",
+          "url": "../../materials/multisim/HalfRectifier.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ מעגל עם גשר דיודות",
+          "url": "../../materials/multisim/BridgeRectifier.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ מעגלי קטימה",
+          "url": "../../materials/multisim/Clipper.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ מעגל הזזה",
+          "url": "../../materials/multisim/Clamper.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ מכפיל מתח",
+          "url": "../../materials/multisim/Doubler.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ דיודת זנר",
+          "url": "../../materials/multisim/Zener.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מגבר שרת לא הופך מופע",
+          "url": "../../materials/multisim/OpAmpInverted.ms14"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ טרנזיסטור ביפולארי AC",
+          "url": "../../materials/multisim/TransistorBJT.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ טרנזיסטור AC אוניברסלי",
+          "url": "../../materials/multisim/CE_Transistor.ms14"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "מעגלים ליניאריים",
+      "items": [
+        {
+          "kind": "archive",
+          "label": "קובץ מקורות זרם",
+          "url": "../../materials/multisim/CurrentSource.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מחולל גל משולש, ריבועי",
+          "url": "../../materials/multisim/rect_triangle_generator01.ms14"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ מגברי שרת עם דיודות",
+          "url": "../../materials/multisim/OpAmpDiodes.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ רב רטט אל יציב",
+          "url": "../../materials/multisim/multivibrator.ms14"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "מיקרובקרים",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ DeBounce",
+          "url": "../../materials/multisim/Debounce.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ לוח מקשים אנלוגי",
+          "url": "../../materials/multisim/KeypadAnalog4x4.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ חיישן אור אנלוגי",
+          "url": "../../materials/multisim/LDR.ms14"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "תורת חשמל DC",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ חוק אוהם",
+          "url": "../../materials/multisim/00OhmsLaw.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ נגדים בטור",
+          "url": "../../materials/multisim/01Serial_resistance.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ נגדים במקביל",
+          "url": "../../materials/multisim/02Paralle_resistance.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ חוק אוהם_2",
+          "url": "../../materials/multisim/03OhmsLaw.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מעגל מקבילי",
+          "url": "../../materials/multisim/04ParallelCircuit.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מעגל טורי",
+          "url": "../../materials/multisim/05SerialCircuit.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מעגל מעורב",
+          "url": "../../materials/multisim/06MixedCircuit.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מתחי צמתים",
+          "url": "../../materials/multisim/07CircuitAnalysis.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ חוק קירכהוף לזרמים",
+          "url": "../../materials/multisim/08KirchhoffCurrentLaw.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ חוק קירכהוף למתחים",
+          "url": "../../materials/multisim/09KirchhoffVoltageLaw.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ סופרפוזיציה",
+          "url": "../../materials/multisim/10Superposition.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ תבנין",
+          "url": "../../materials/multisim/11TheveninNorton.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ נורטון",
+          "url": "../../materials/multisim/12Norton.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מתחי צמתים 3 חוגים",
+          "url": "../../materials/multisim/VoltageJunctions.ms14"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "תורת חשמל AC",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ מדידת מתחים וזרמים",
+          "url": "../../materials/multisim/13ACVoltageDCMeasurement.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ RL טורי",
+          "url": "../../materials/multisim/15AC_LRSerial.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ LR טורי",
+          "url": "../../materials/multisim/14AC_LRSerial.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ CR טורי",
+          "url": "../../materials/multisim/16AC_CRSerial.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ RC טורי",
+          "url": "../../materials/multisim/17AC_RCSerial.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מעגל תהודה מקבילי",
+          "url": "../../materials/multisim/18AC_ResonanceParallel.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מעגל תהודה טורי",
+          "url": "../../materials/multisim/19AC_ResonanceSerial.ms14"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "מערכות ספרתיות",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ רשת שערים לוגיים",
+          "url": "../../materials/multisim/LogicGates.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ JK סינכרוני",
+          "url": "../../materials/multisim/JKFF.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ JK סינכרוני נוסף",
+          "url": "../../materials/multisim/JK_Synchro.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מונה JK",
+          "url": "../../materials/multisim/CounterJK.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ שעון JK",
+          "url": "../../materials/multisim/Clock.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ JK פעיל באפס",
+          "url": "../../materials/multisim/JKFF_Neg.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מונה UP",
+          "url": "../../materials/multisim/counter_JK_Up.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ מונה DN",
+          "url": "../../materials/multisim/counter_JK_Dn.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ SR FF",
+          "url": "../../materials/multisim/SRFF.ms14"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "מעגלים מעניינים",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ Flasher",
+          "url": "../../materials/multisim/flasher.ms14"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "דיודות — תוספת (סימולציות ומסמכים)",
+      "badge": "41 קבצים",
+      "items": [
+        {
+          "kind": "doc",
+          "label": "קובץ BridgeRectifier",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifier.docx"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ BridgeRectifier",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifier.ms14"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ BridgeRectifier",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifier.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ BridgeRectifier",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifier.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ BridgeRectifierCapacit",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifierCapacit.docx"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ BridgeRectifierCapacit",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifierCapacit.ms14"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ BridgeRectifierCapacit",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifierCapacit.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ BridgeRectifierCapacitZenner",
+          "url": "../../materials/multisim/diodes-extra/BridgeRectifierCapacitZenner.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ Clamper",
+          "url": "../../materials/multisim/diodes-extra/Clamper.docx"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clamper",
+          "url": "../../materials/multisim/diodes-extra/Clamper.ms14"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ Clamper",
+          "url": "../../materials/multisim/diodes-extra/Clamper.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ Clamper",
+          "url": "../../materials/multisim/diodes-extra/Clamper.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clamper1",
+          "url": "../../materials/multisim/diodes-extra/Clamper1.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clamper2",
+          "url": "../../materials/multisim/diodes-extra/Clamper2.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ Clipper",
+          "url": "../../materials/multisim/diodes-extra/Clipper.docx"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clipper",
+          "url": "../../materials/multisim/diodes-extra/Clipper.ms14"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ Clipper",
+          "url": "../../materials/multisim/diodes-extra/Clipper.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ Clipper",
+          "url": "../../materials/multisim/diodes-extra/Clipper.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clipper2",
+          "url": "../../materials/multisim/diodes-extra/Clipper2.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clipper3",
+          "url": "../../materials/multisim/diodes-extra/Clipper3.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Clipper4",
+          "url": "../../materials/multisim/diodes-extra/Clipper4.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ Doubler",
+          "url": "../../materials/multisim/diodes-extra/Doubler.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ Doubler",
+          "url": "../../materials/multisim/diodes-extra/Doubler.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ Doubler",
+          "url": "../../materials/multisim/diodes-extra/Doubler.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Doubler1",
+          "url": "../../materials/multisim/diodes-extra/Doubler1.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Doubler2",
+          "url": "../../materials/multisim/diodes-extra/Doubler2.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Doubler3",
+          "url": "../../materials/multisim/diodes-extra/Doubler3.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ Doubler4",
+          "url": "../../materials/multisim/diodes-extra/Doubler4.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ HalfRectifier",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifier.docx"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ HalfRectifier",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifier.ms14"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ HalfRectifier",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifier.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ HalfRectifier",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifier.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ HalfRectifierCapacitor",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifierCapacitor.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ HalfRectifierCapacitorZenner",
+          "url": "../../materials/multisim/diodes-extra/HalfRectifierCapacitorZenner.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ Zener",
+          "url": "../../materials/multisim/diodes-extra/Zener.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ Zener",
+          "url": "../../materials/multisim/diodes-extra/Zener.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ Zener",
+          "url": "../../materials/multisim/diodes-extra/Zener.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ ZenerDiode",
+          "url": "../../materials/multisim/diodes-extra/ZenerDiode.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ ZenerDiode2",
+          "url": "../../materials/multisim/diodes-extra/ZenerDiode2.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ ZenerDiode3",
+          "url": "../../materials/multisim/diodes-extra/ZenerDiode3.ms14"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ ZenerDiode4",
+          "url": "../../materials/multisim/diodes-extra/ZenerDiode4.ms14"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "מקורות זרם — תוספת",
+      "badge": "5 קבצים",
+      "items": [
+        {
+          "kind": "code",
+          "label": "קובץ CurrentSource",
+          "url": "../../materials/multisim/linear-extra/CurrentSource.ms14"
+        },
+        {
+          "kind": "archive",
+          "label": "קובץ CurrentSource",
+          "url": "../../materials/multisim/linear-extra/CurrentSource.rar"
+        },
+        {
+          "kind": "code",
+          "label": "קובץ CurrentSource1",
+          "url": "../../materials/multisim/linear-extra/CurrentSource1.ms14"
+        },
+        {
+          "kind": "doc",
+          "label": "קובץ מקורות זרם",
+          "url": "../../materials/multisim/linear-extra/מקורות_זרם.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "קובץ מקורות זרם",
+          "url": "../../materials/multisim/linear-extra/מקורות_זרם.pdf"
+        }
+      ]
+    }
+  ],
+  "slug": "multisim"
+}

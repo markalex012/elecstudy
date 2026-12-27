@@ -1,0 +1,1 @@
+const int redPin=2, greenPin=4, buzzerPin=27; void setup(){pinMode(redPin,OUTPUT); pinMode(greenPin,OUTPUT);} void loop(){bool alarm=touchRead(T0)<40; digitalWrite(redPin,alarm); digitalWrite(greenPin,!alarm); if(alarm) tone(buzzerPin,1400,90); delay(100);}

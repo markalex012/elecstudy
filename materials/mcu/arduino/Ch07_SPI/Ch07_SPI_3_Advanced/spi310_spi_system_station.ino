@@ -1,0 +1,42 @@
+#include <SPI.h>
+#include <SD.h>
+
+const int csSd = 10;
+const int csAdc = 9;
+
+int readMCP3008(int channel) {
+  digitalWrite(csAdc, LOW);
+  SPI.transfer(0x01);
+  int highByte = SPI.transfer((0x08 | channel) << 4);
+  int lowByte = SPI.transfer(0x00);
+  digitalWrite(csAdc, HIGH);
+  return ((highByte & 0x03) << 8) | lowByte;
+}
+
+void setup() {
+  pinMode(csAdc, OUTPUT);
+  digitalWrite(csAdc, HIGH);
+  SPI.begin();
+  Serial.begin(9600);
+
+  if (SD.begin(csSd)) {
+    Serial.println("SPI system station ready");
+  } else {
+    Serial.println("SPI system station: SD failed");
+  }
+}
+
+void loop() {
+  int value = readMCP3008(0);
+
+  File logFile = SD.open("station.txt", FILE_WRITE);
+  if (logFile) {
+    logFile.print("ADC=");
+    logFile.println(value);
+    logFile.close();
+  }
+
+  Serial.print("ADC logged = ");
+  Serial.println(value);
+  delay(1000);
+}

@@ -1,0 +1,9 @@
+const int buttons[] = {13, 14, 25, 26};
+const int leds[] = {2, 4, 5, 18, 19, 21, 22, 23};
+void setup() { for (int i = 0; i < 4; i++) pinMode(buttons[i], INPUT_PULLUP); for (int i = 0; i < 8; i++) pinMode(leds[i], OUTPUT); }
+void writePattern(byte value) { for (int i = 0; i < 8; i++) digitalWrite(leds[i], (value >> i) & 1); }
+void loop() {
+  byte value = 0;
+  for (int i = 0; i < 4; i++) if (digitalRead(buttons[i]) == LOW) value |= (1 << i);
+  writePattern(value);
+}

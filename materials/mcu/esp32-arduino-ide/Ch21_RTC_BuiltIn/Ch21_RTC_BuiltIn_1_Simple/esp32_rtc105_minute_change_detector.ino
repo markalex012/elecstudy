@@ -1,0 +1,1 @@
+#include <time.h>`nint lastMinute=-1; void setup(){Serial.begin(115200); configTime(0,0,"pool.ntp.org");}`nvoid loop(){struct tm timeinfo; if(getLocalTime(&timeinfo) && timeinfo.tm_min!=lastMinute){lastMinute=timeinfo.tm_min; Serial.println(&timeinfo,"New minute %H:%M");} delay(200);}

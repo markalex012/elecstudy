@@ -1,0 +1,9 @@
+﻿from time import sleep
+
+print("ESP32 MicroPython sleep average demo 3")
+print("File: upy_sleep_203_timer_wakeup_console.py")
+print("This is a teaching scaffold for a richer sleep and wakeup classroom example.")
+
+while True:
+    print("Extend this sleep average-level example")
+    sleep(2)

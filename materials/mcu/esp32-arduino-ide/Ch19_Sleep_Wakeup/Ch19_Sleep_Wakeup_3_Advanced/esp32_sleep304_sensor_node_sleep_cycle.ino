@@ -1,0 +1,1 @@
+RTC_DATA_ATTR int sampleId=0; void setup(){Serial.begin(115200); analogSetPinAttenuation(34, ADC_11db); sampleId++; Serial.print(sampleId); Serial.print(" "); Serial.println(analogRead(34)); esp_sleep_enable_timer_wakeup(3000000); esp_deep_sleep_start();} void loop(){}

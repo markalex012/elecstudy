@@ -84,46 +84,6 @@
           "kind": "solution",
           "label": "פתרון תרגילים — דיודת צומת",
           "url": "lesson.html?pack=ch01-solutions&id=sol-an-01"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — מוליכים למחצה",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/Semiconductors.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — ניתוח DC בדיודות",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeDC_Th_01.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — דיודה מעשית",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeDC_Real.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — נקודת עבודה של דיודה",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/Diode_OperationPoint.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — שימושי דיודות",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%A9%D7%99%D7%9E%D7%95%D7%A9%D7%99%D7%9D-%D7%A9%D7%9C-%D7%93%D7%99%D7%95%D7%93%D7%95%D7%AA.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — דיודות זנר ולדים",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ZennerAndLed.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תרגול — תרגול דיודות",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DiodeTirgul.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תרגול — תרגול זנרים",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/%D7%93%D7%99%D7%95%D7%93%D7%AA-%D7%96%D7%A0%D7%A8_%D7%AA%D7%A8%D7%92%D7%95%D7%9C.mp4"
         }
       ],
       "subtopics": [
@@ -351,16 +311,6 @@
           "kind": "solution",
           "label": "פתרון תרגילים מגברי שרת ומגברי מכשור",
           "url": "lesson.html?pack=ch04-solutions&id=sol-an-04"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תיאוריה — מגברי שרת (הסבר)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/OpAmp1.mp4"
-        },
-        {
-          "kind": "video",
-          "label": "וידאו תרגול — מגברי שרת (תרגול)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/OpAmp2.mp4"
         }
       ],
       "subtopics": [

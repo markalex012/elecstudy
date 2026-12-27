@@ -1,0 +1,1 @@
+#include <time.h>`nvoid setup(){pinMode(2,OUTPUT); Serial.begin(115200); configTime(0,0,"pool.ntp.org");}`nvoid loop(){struct tm timeinfo; if(getLocalTime(&timeinfo)){digitalWrite(2,timeinfo.tm_hour%2);} delay(1000);}

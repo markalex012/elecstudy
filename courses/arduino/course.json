@@ -1,0 +1,2163 @@
+{
+  "title": "Arduino",
+  "subtitle": "קורס Arduino Uno — סביבת עבודה, GPIO, PWM, ADC, פסיקות, UART, SPI, I2C ו-OneWire — 9 פרקים עם 350 מערכות קוד (.ino)",
+  "heroSummary": "קורס Arduino Uno מלא: 9 פרקים, 350 סקצ'ים (.ino), מסמכי Word/PDF לכל תת-פרק וארכיונים להורדה — מהדפסת Hello ועד חיישני DS18B20 על I2C.",
+  "groupName": "מיקרובקרים",
+  "meta": [
+    {
+      "label": "Arduino Uno"
+    },
+    {
+      "label": "9 פרקים · 350 סקצ'ים"
+    },
+    {
+      "label": "19 ארכיונים · 16 מסמכים"
+    },
+    {
+      "label": "Arduino IDE",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "פרקי הקורס",
+  "docsTabLabel": "מקורות והתקנה",
+  "officialDocsTitle": "מקורות, פינים, התקנה וארכיונים",
+  "officialDocs": [
+    {
+      "kind": "archive",
+      "label": "כל הקורס — Arduino.rar (1.7MB)",
+      "url": "../../materials/mcu/arduino/Arduino.rar",
+      "primary": true
+    },
+    {
+      "kind": "doc",
+      "label": "מדריך פינים — Arduino Uno (Markdown)",
+      "url": "../../materials/mcu/arduino/Arduino_Uno_Pin_Guide.md"
+    },
+    {
+      "kind": "doc",
+      "label": "ספריות והתקנה — Arduino IDE (Markdown)",
+      "url": "../../materials/mcu/arduino/Libraries_And_Setup.md"
+    },
+    {
+      "kind": "link",
+      "label": "פלייליסט יוטיוב — Arduino",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ggig2II5_RCJMCl_34Jy0"
+    },
+    {
+      "kind": "lesson",
+      "label": "קישורים ומשאבים — Arduino, ESP32 ו-Silicon Labs",
+      "url": "../links/"
+    },
+    {
+      "kind": "lesson",
+      "label": "ספר: אלקטרוניקה ישומית עם Scratch",
+      "url": "../books/"
+    },
+    {
+      "kind": "lesson",
+      "label": "מחשבונים וסימולטורים",
+      "url": "../tools/"
+    },
+    {
+      "kind": "lesson",
+      "label": "ESP32 Arduino IDE — קורס המשך",
+      "url": "../esp32-arduino/"
+    },
+    {
+      "kind": "lesson",
+      "label": "C8051F380 (Silicon Labs)",
+      "url": "../c8051f380/"
+    }
+  ],
+  "chaptersLeadTitle": "איך עובדים עם הקורס",
+  "chaptersLead": "קורס Arduino Uno: 9 פרקים עם 350 מערכות קוד (.ino) ודפי Word/PDF לכל תת-פרק. פרקים 1–4 כוללים מסמכי תרגול וארכיוני RAR; פרקים 5–9 הם ספריות דוגמאות (פסיקות, UART, SPI, I2C, OneWire).",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מבוא — Arduino Uno ו-Serial Monitor",
+      "badge": "10 סקצ'ים",
+      "subtopics": [
+        "10 סקצ'ים בתיקיית הפרק — First steps with Serial Monitor, print/println, reading characters, simple menus and text games."
+      ],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Advanced",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/Ch01_Advanced.pdf"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך — Ch01 Basics",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/Ch01_Basics.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Basics",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/Ch01_Basics.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Intermediate",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/Ch01_Intermediate.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "serial01_hello_monitor",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial01_hello_monitor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial02_print_and_println",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial02_print_and_println.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial03_counter_every_second",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial03_counter_every_second.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial04_multiplication_table",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial04_multiplication_table.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial05_read_one_character",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial05_read_one_character.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial06_echo_terminal",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial06_echo_terminal.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial07_control_builtin_led",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial07_control_builtin_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial08_guess_the_secret_number",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial08_guess_the_secret_number.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial09_read_name_until_enter",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial09_read_name_until_enter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "serial10_simple_text_menu",
+          "url": "../../materials/mcu/arduino/Ch01_Basics/serial10_simple_text_menu.ino"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "קלט ופלט ספרתי — לדים, לחצנים, 7 סגמנט ו-LCD",
+      "badge": "90 סקצ'ים · 9 תת-נושאים",
+      "subtopics": [
+        "Ch02 1 Digital Output (10 סקצ'ים)",
+        "Ch02 2 Digital Input (10 סקצ'ים)",
+        "Ch02 3 Digital Output PortD (10 סקצ'ים)",
+        "Ch02 4 Digital Output Input PortD PortB (10 סקצ'ים)",
+        "Ch02 5 Digital Output PortD 7SegmentCC CA (10 סקצ'ים)",
+        "Ch02 6 Digital Output Input PortD PortB 7SegmentCC CA (10 סקצ'ים)",
+        "Ch02 7 LCD 2x16 (10 סקצ'ים)",
+        "Ch02 8 LCD 2x16 Serial (10 סקצ'ים)",
+        "Ch02 9 Interesting IO (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 1 Digital Output — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/Ch02_1_Digital_Output.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 1 Digital Output — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/Ch02_1_Digital_Output.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "output01_single_led_blink",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output01_single_led_blink.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output02_two_led_alternate",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output02_two_led_alternate.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output03_three_led_running_light",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output03_three_led_running_light.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output04_ping_pong_leds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output04_ping_pong_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output05_binary_counter_leds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output05_binary_counter_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output06_police_flashers",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output06_police_flashers.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output07_traffic_lights_basic",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output07_traffic_lights_basic.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output08_traffic_lights_with_pedestrian_warning",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output08_traffic_lights_with_pedestrian_warning.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output09_random_light_show",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output09_random_light_show.ino"
+        },
+        {
+          "kind": "code",
+          "label": "output10_knight_rider_show",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/output10_knight_rider_show.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 2 Digital Input — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/Ch02_2_Digital_Input.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 2 Digital Input — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/Ch02_2_Digital_Input.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "input01_read_button_state",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input01_read_button_state.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input02_press_to_light_led",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input02_press_to_light_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input03_two_buttons_two_leds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input03_two_buttons_two_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input04_button_changes_blink_speed",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input04_button_changes_blink_speed.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input05_toggle_led_with_button",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input05_toggle_led_with_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input06_count_button_presses",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input06_count_button_presses.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input07_reaction_test_start_button",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input07_reaction_test_start_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input08_quiz_buzzer_two_players",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input08_quiz_buzzer_two_players.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input09_secret_code_two_buttons",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input09_secret_code_two_buttons.ino"
+        },
+        {
+          "kind": "code",
+          "label": "input10_reflex_game_catch_the_light",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/input10_reflex_game_catch_the_light.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_3_Digital_Output_PortD",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 3 Digital Output PortD — Ch02_3_Digital_Output_PortD",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/Ch02_3_Digital_Output_PortD.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 3 Digital Output PortD — Ch02_3_Digital_Output_PortD",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/Ch02_3_Digital_Output_PortD.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "portd01_all_leds_blink",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd01_all_leds_blink.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd02_running_light_left",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd02_running_light_left.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd03_running_light_right",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd03_running_light_right.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd04_ping_pong_runner",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd04_ping_pong_runner.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd05_fill_from_left_and_empty",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd05_fill_from_left_and_empty.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd06_two_sides_to_center",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd06_two_sides_to_center.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd07_binary_counter_0_to_255",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd07_binary_counter_0_to_255.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd08_wave_pattern_show",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd08_wave_pattern_show.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd09_even_odd_flash",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd09_even_odd_flash.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portd10_knight_rider_bar",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_PortD/portd10_knight_rider_bar.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_4_Digital_Output_Input_PortD_PortB",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 4 Digital Output Input PortD PortB — Ch02_4_Digital_Output_Input_PortD_PortB",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/Ch02_4_Digital_Output_Input_PortD_PortB.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 4 Digital Output Input PortD PortB — Ch02_4_Digital_Output_Input_PortD_PortB",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/Ch02_4_Digital_Output_Input_PortD_PortB.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "portdb01_show_button_on_leds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb01_show_button_on_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb02_button0_controls_all_leds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb02_button0_controls_all_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb03_two_buttons_choose_direction",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb03_two_buttons_choose_direction.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb04_three_buttons_speed_control",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb04_three_buttons_speed_control.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb05_mode_switch_light_show",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb05_mode_switch_light_show.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb06_reaction_catch_center",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb06_reaction_catch_center.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb07_quiz_fastest_player",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb07_quiz_fastest_player.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb08_memory_two_patterns",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb08_memory_two_patterns.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb09_binary_value_from_buttons",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb09_binary_value_from_buttons.ino"
+        },
+        {
+          "kind": "code",
+          "label": "portdb10_portb_piano_lights",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_PortD_PortB/portdb10_portb_piano_lights.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_5_Digital_Output_PortD_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 5 Digital Output PortD 7SegmentCC CA — Ch02_5_Digital_Output_PortD_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/Ch02_5_Digital_Output_PortD_7SegmentCC_CA.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 5 Digital Output PortD 7SegmentCC CA — Ch02_5_Digital_Output_PortD_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/Ch02_5_Digital_Output_PortD_7SegmentCC_CA.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "segca01_show_zero_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segca01_show_zero_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segca02_count_0_to_9_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segca02_count_0_to_9_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segca03_launch_countdown_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segca03_launch_countdown_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segca04_odd_numbers_only_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segca04_odd_numbers_only_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segca05_rotating_segment_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segca05_rotating_segment_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcc01_show_zero_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segcc01_show_zero_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcc02_count_0_to_9_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segcc02_count_0_to_9_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcc03_count_9_to_0_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segcc03_count_9_to_0_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcc04_even_numbers_only_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segcc04_even_numbers_only_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcc05_segment_wave_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_5_Digital_Output_PortD_7SegmentCC_CA/segcc05_segment_wave_cc.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 6 Digital Output Input PortD PortB 7SegmentCC CA — Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 6 Digital Output Input PortD PortB 7SegmentCC CA — Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "segcab01_button_count_up_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segcab01_button_count_up_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcab02_up_down_counter_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segcab02_up_down_counter_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcab03_counter_with_reset_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segcab03_counter_with_reset_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcab04_select_small_or_big_numbers_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segcab04_select_small_or_big_numbers_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segcab05_guess_the_hidden_digit_ca",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segcab05_guess_the_hidden_digit_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segccb01_button_count_up_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segccb01_button_count_up_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segccb02_up_down_counter_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segccb02_up_down_counter_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segccb03_counter_with_reset_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segccb03_counter_with_reset_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segccb04_even_odd_mode_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segccb04_even_odd_mode_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "segccb05_reaction_stop_on_8_cc",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_6_Digital_Output_Input_PortD_PortB_7SegmentCC_CA/segccb05_reaction_stop_on_8_cc.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 7 LCD 2x16 — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/Ch02_7_LCD_2x16.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 7 LCD 2x16 — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/Ch02_7_LCD_2x16.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "lcd01_hello_lcd",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd01_hello_lcd.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd02_two_lines_text",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd02_two_lines_text.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd03_counter_on_screen",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd03_counter_on_screen.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd04_clock_seconds",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd04_clock_seconds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd05_scrolling_text",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd05_scrolling_text.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd06_running_word",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd06_running_word.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd07_loading_bar",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd07_loading_bar.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd08_blinking_message",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd08_blinking_message.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd09_bouncing_text",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd09_bouncing_text.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcd10_story_screen",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd10_story_screen.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_8_LCD_2x16_Serial",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 8 LCD 2x16 Serial — Ch02_8_LCD_2x16_Serial",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/Ch02_8_LCD_2x16_Serial.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 8 LCD 2x16 Serial — Ch02_8_LCD_2x16_Serial",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/Ch02_8_LCD_2x16_Serial.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser01_show_serial_character",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser01_show_serial_character.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser02_show_serial_word",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser02_show_serial_word.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser03_serial_counter_command",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser03_serial_counter_command.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser04_button_changes_message",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser04_button_changes_message.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser05_two_buttons_menu",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser05_two_buttons_menu.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser06_serial_name_button_show",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser06_serial_name_button_show.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser07_serial_controls_story",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser07_serial_controls_story.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser08_quiz_true_false",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser08_quiz_true_false.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser09_serial_or_button_counter",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser09_serial_or_button_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "lcdser10_serial_text_reaction_game",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcdser10_serial_text_reaction_game.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch02 9 Interesting IO — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/Ch02_9_Interesting_IO.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch02 9 Interesting IO — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/Ch02_9_Interesting_IO.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "io01_buzzer_alarm_button",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io01_buzzer_alarm_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io02_doorbell_melody_button",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io02_doorbell_melody_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io03_relay_blink_lamp",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io03_relay_blink_lamp.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io04_relay_control_by_button",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io04_relay_control_by_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io05_tilt_sensor_alarm",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io05_tilt_sensor_alarm.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io06_pir_motion_guard",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io06_pir_motion_guard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io07_ir_obstacle_parking_sensor",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io07_ir_obstacle_parking_sensor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io08_digital_flame_sensor_alarm",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io08_digital_flame_sensor_alarm.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io09_digital_light_dark_switch",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io09_digital_light_dark_switch.ino"
+        },
+        {
+          "kind": "code",
+          "label": "io10_l298n_car_5_buttons",
+          "url": "../../materials/mcu/arduino/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/io10_l298n_car_5_buttons.ino"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "PWM פלט אנלוגי — עמעום, RGB, מנוע DC וסרוו",
+      "badge": "50 סקצ'ים · 5 תת-נושאים",
+      "subtopics": [
+        "Ch03 PWM 1 Simple (10 סקצ'ים)",
+        "Ch03 PWM 2 Average (10 סקצ'ים)",
+        "Ch03 PWM 3 Advanced (10 סקצ'ים)",
+        "Ch03 PWM 4 PWM IO (10 סקצ'ים)",
+        "Ch03 PWM 5 PWM IO Extended (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch03_PWM_1_Simple",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch03 PWM 1 Simple — Ch03_PWM_1_Simple",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/Ch03_PWM_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch03 PWM 1 Simple — Ch03_PWM_1_Simple",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/Ch03_PWM_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "pwm01_led_50_percent",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm01_led_50_percent.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm02_led_four_levels",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm02_led_four_levels.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm03_led_fade_up",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm03_led_fade_up.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm04_led_fade_down",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm04_led_fade_down.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm05_led_breathing",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm05_led_breathing.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm06_two_led_alternate_pwm",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm06_two_led_alternate_pwm.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm07_two_led_crossfade",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm07_two_led_crossfade.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm08_candle_effect",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm08_candle_effect.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm09_night_sky_twinkle",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm09_night_sky_twinkle.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm10_traffic_light_soft_levels",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_1_Simple/pwm10_traffic_light_soft_levels.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch03_PWM_2_Average",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch03 PWM 2 Average — Ch03_PWM_2_Average",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/Ch03_PWM_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch03 PWM 2 Average — Ch03_PWM_2_Average",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/Ch03_PWM_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "pwm201_rgb_cc_basic_colors",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm201_rgb_cc_basic_colors.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm202_rgb_cc_mixed_colors",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm202_rgb_cc_mixed_colors.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm203_rgb_cc_smooth_color_cycle",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm203_rgb_cc_smooth_color_cycle.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm204_rgb_ca_basic_colors",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm204_rgb_ca_basic_colors.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm205_rgb_ca_soft_shades",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm205_rgb_ca_soft_shades.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm206_dc_motor_three_speeds",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm206_dc_motor_three_speeds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm207_dc_motor_accelerate_decelerate",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm207_dc_motor_accelerate_decelerate.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm208_servo_0_90_180",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm208_servo_0_90_180.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm209_servo_sweep_0_to_180",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm209_servo_sweep_0_to_180.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm210_servo_gate_open_close",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_2_Average/pwm210_servo_gate_open_close.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch03_PWM_3_Advanced",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch03 PWM 3 Advanced — Ch03_PWM_3_Advanced",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/Ch03_PWM_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch03 PWM 3 Advanced — Ch03_PWM_3_Advanced",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/Ch03_PWM_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "pwm301_rgb_rainbow_cycle_cc",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm301_rgb_rainbow_cycle_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm302_rgb_police_mode_ca",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm302_rgb_police_mode_ca.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm303_rgb_campfire_mood",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm303_rgb_campfire_mood.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm304_dc_motor_soft_start_stop",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm304_dc_motor_soft_start_stop.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm305_dc_motor_forward_backward_ramp",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm305_dc_motor_forward_backward_ramp.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm306_dc_motor_fan_modes",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm306_dc_motor_fan_modes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm307_servo_radar_scan",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm307_servo_radar_scan.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm308_servo_barrier_system",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm308_servo_barrier_system.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm309_servo_two_zone_patrol",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm309_servo_two_zone_patrol.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm310_servo_with_rgb_status",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_3_Advanced/pwm310_servo_with_rgb_status.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch03_PWM_4_PWM_IO",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO.rar"
+        },
+        {
+          "kind": "doc",
+          "label": "Ch03 PWM 4 PWM IO — Ch03_PWM_4_PWM_IO",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/Ch03_PWM_4_PWM_IO.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch03 PWM 4 PWM IO — Ch03_PWM_4_PWM_IO",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/Ch03_PWM_4_PWM_IO.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "pwm401_rgb_cc_button_color_modes_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm401_rgb_cc_button_color_modes_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm402_rgb_ca_two_buttons_brightness_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm402_rgb_ca_two_buttons_brightness_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm403_rgb_cc_three_buttons_color_mixer",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm403_rgb_cc_three_buttons_color_mixer.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm404_dc_motor_speed_up_down_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm404_dc_motor_speed_up_down_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm405_dc_motor_direction_and_stop_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm405_dc_motor_direction_and_stop_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm406_dc_motor_fan_mode_selector_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm406_dc_motor_fan_mode_selector_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm407_servo_manual_positions_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm407_servo_manual_positions_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm408_servo_angle_stepper_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm408_servo_angle_stepper_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm409_servo_scan_start_stop_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm409_servo_scan_start_stop_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm410_pwm_io_control_station_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_4_PWM_IO/pwm410_pwm_io_control_station_serial.ino"
+        },
+        {
+          "kind": "archive",
+          "label": "ארכיון דוגמאות (RAR) — Ch03_PWM_5_PWM_IO_Extended",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended.rar"
+        },
+        {
+          "kind": "code",
+          "label": "pwm501_rgb_cc_scene_selector_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm501_rgb_cc_scene_selector_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm502_rgb_ca_alarm_levels_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm502_rgb_ca_alarm_levels_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm503_rgb_cc_brightness_memory_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm503_rgb_cc_brightness_memory_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm504_dc_motor_two_mode_console_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm504_dc_motor_two_mode_console_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm505_dc_motor_cruise_steps_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm505_dc_motor_cruise_steps_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm506_dc_motor_drive_trainer_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm506_dc_motor_drive_trainer_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm507_servo_checkpoint_system_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm507_servo_checkpoint_system_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm508_servo_patrol_speed_modes_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm508_servo_patrol_speed_modes_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm509_servo_rgb_gate_with_buttons_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm509_servo_rgb_gate_with_buttons_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "pwm510_pwm_training_station_serial",
+          "url": "../../materials/mcu/arduino/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/pwm510_pwm_training_station_serial.ino"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "קלט אנלוגי (ADC) — analogRead וסינון",
+      "badge": "40 סקצ'ים · 4 תת-נושאים",
+      "subtopics": [
+        "Ch04 ADC 1 Simple (10 סקצ'ים)",
+        "Ch04 ADC 2 Average (10 סקצ'ים)",
+        "Ch04 ADC 3 Advanced (10 סקצ'ים)",
+        "Ch04 ADC 4 ADC IO (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "adc101_read_raw_value",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc101_read_raw_value.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc102_raw_value_with_bar_text",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc102_raw_value_with_bar_text.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc103_voltage_display",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc103_voltage_display.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc104_led_threshold",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc104_led_threshold.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc105_three_level_indicator",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc105_three_level_indicator.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc106_average_of_4",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc106_average_of_4.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc107_average_of_10",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc107_average_of_10.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc108_min_max_tracker",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc108_min_max_tracker.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc109_average10_drop_min_max1",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc109_average10_drop_min_max1.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc110_average10_drop_two_extremes",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_1_Simple/adc110_average10_drop_two_extremes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc201_pot_controls_led_brightness",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc201_pot_controls_led_brightness.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc202_pot_controls_blink_speed",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc202_pot_controls_blink_speed.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc203_pot_controls_bargraph_leds",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc203_pot_controls_bargraph_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc204_pot_controls_rgb_cc",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc204_pot_controls_rgb_cc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc205_pot_controls_rgb_gradient",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc205_pot_controls_rgb_gradient.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc206_pot_controls_buzzer_tone",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc206_pot_controls_buzzer_tone.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc207_pot_controls_dc_motor_speed",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc207_pot_controls_dc_motor_speed.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc208_pot_controls_servo_angle",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc208_pot_controls_servo_angle.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc209_two_channel_compare",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc209_two_channel_compare.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc210_filtered_pot_controls_led",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_2_Average/adc210_filtered_pot_controls_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc301_dual_pot_rgb_mixer",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc301_dual_pot_rgb_mixer.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc302_dual_pot_servo_and_motor",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc302_dual_pot_servo_and_motor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc303_filtered_dual_channel_compare",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc303_filtered_dual_channel_compare.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc304_adc_mode_selector_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc304_adc_mode_selector_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc305_smart_threshold_alarm",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc305_smart_threshold_alarm.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc306_pot_controls_rgb_and_buzzer",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc306_pot_controls_rgb_and_buzzer.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc307_sensor_window_motor_control",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc307_sensor_window_motor_control.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc308_dual_sensor_servo_decision",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc308_dual_sensor_servo_decision.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc309_adc_serial_dashboard",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc309_adc_serial_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc310_filtered_command_station",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_3_Advanced/adc310_filtered_command_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc401_pot_led_modes_button_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc401_pot_led_modes_button_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc402_set_threshold_with_pot_and_button",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc402_set_threshold_with_pot_and_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc403_rgb_mode_by_button_with_adc_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc403_rgb_mode_by_button_with_adc_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc404_motor_speed_direction_button_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc404_motor_speed_direction_button_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc405_servo_checkpoint_save_button_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc405_servo_checkpoint_save_button_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc406_freeze_measurement_button_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc406_freeze_measurement_button_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc407_dual_pot_rgb_and_buzzer_console",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc407_dual_pot_rgb_and_buzzer_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc408_password_4pots_4digit_7seg_button",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc408_password_4pots_4digit_7seg_button.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc409_password_1pot_1button_4digit_7seg",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc409_password_1pot_1button_4digit_7seg.ino"
+        },
+        {
+          "kind": "code",
+          "label": "adc410_adc_io_command_station_serial",
+          "url": "../../materials/mcu/arduino/Ch04_ADC/Ch04_ADC_4_ADC_IO/adc410_adc_io_command_station_serial.ino"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "פסיקות (Interrupts)",
+      "badge": "30 סקצ'ים · 3 תת-נושאים",
+      "subtopics": [
+        "Ch05 Interrupts 1 Simple (10 סקצ'ים)",
+        "Ch05 Interrupts 2 Average (10 סקצ'ים)",
+        "Ch05 Interrupts 3 Advanced (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "int101_toggle_led_with_interrupt",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int101_toggle_led_with_interrupt.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int102_interrupt_press_counter",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int102_interrupt_press_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int103_interrupt_changes_blink_speed",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int103_interrupt_changes_blink_speed.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int104_emergency_stop_interrupt",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int104_emergency_stop_interrupt.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int105_two_interrupts_two_leds",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int105_two_interrupts_two_leds.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int106_interrupt_mode_selector_serial",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int106_interrupt_mode_selector_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int107_reaction_start_stop_interrupts",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int107_reaction_start_stop_interrupts.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int108_pulse_counter_sensor_interrupt",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int108_pulse_counter_sensor_interrupt.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int109_interrupt_latched_alarm_reset",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int109_interrupt_latched_alarm_reset.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int110_safe_read_shared_counter",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_1_Simple/int110_safe_read_shared_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int201_interrupt_pwm_brightness_steps",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int201_interrupt_pwm_brightness_steps.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int202_interrupt_servo_positions",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int202_interrupt_servo_positions.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int203_interrupt_start_stop_motor",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int203_interrupt_start_stop_motor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int204_interrupt_rgb_mode_cycle",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int204_interrupt_rgb_mode_cycle.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int205_interrupt_lap_timer",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int205_interrupt_lap_timer.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int206_interrupt_event_logger_serial",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int206_interrupt_event_logger_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int207_interrupt_quiz_buzzer_two_players",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int207_interrupt_quiz_buzzer_two_players.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int208_interrupt_pwm_alarm_levels",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int208_interrupt_pwm_alarm_levels.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int209_interrupt_pause_resume_runner",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int209_interrupt_pause_resume_runner.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int210_safe_shared_time_copy",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_2_Average/int210_safe_shared_time_copy.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int301_interrupt_pwm_override_station",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int301_interrupt_pwm_override_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int302_interrupt_servo_emergency_lock",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int302_interrupt_servo_emergency_lock.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int303_interrupt_motor_priority_stop",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int303_interrupt_motor_priority_stop.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int304_interrupt_dual_player_reaction_console",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int304_interrupt_dual_player_reaction_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int305_interrupt_adc_logger_freeze",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int305_interrupt_adc_logger_freeze.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int306_interrupt_rgb_alarm_console",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int306_interrupt_rgb_alarm_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int307_interrupt_serial_command_override",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int307_interrupt_serial_command_override.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int308_interrupt_pulse_rate_meter",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int308_interrupt_pulse_rate_meter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int309_interrupt_gate_system_rgb_servo",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int309_interrupt_gate_system_rgb_servo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "int310_interrupt_training_station",
+          "url": "../../materials/mcu/arduino/Ch05_Interrupts/Ch05_Interrupts_3_Advanced/int310_interrupt_training_station.ino"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "תקשורת טורית UART / Serial",
+      "badge": "40 סקצ'ים · 4 תת-נושאים",
+      "subtopics": [
+        "Ch06 UART Serial 1 Simple (10 סקצ'ים)",
+        "Ch06 UART Serial 2 Average (10 סקצ'ים)",
+        "Ch06 UART Serial 3 Advanced (10 סקצ'ים)",
+        "Ch06 UART Serial 4 Devices (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "uart101_simplex_tx_hello",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart101_simplex_tx_hello.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart102_simplex_tx_counter",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart102_simplex_tx_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart103_simplex_tx_status_messages",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart103_simplex_tx_status_messages.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart104_simplex_rx_one_char",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart104_simplex_rx_one_char.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart105_simplex_rx_store_word",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart105_simplex_rx_store_word.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart106_half_duplex_echo_char",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart106_half_duplex_echo_char.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart107_half_duplex_string_echo",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart107_half_duplex_string_echo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart108_half_duplex_command_menu",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart108_half_duplex_command_menu.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart109_full_duplex_heartbeat_and_commands",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart109_full_duplex_heartbeat_and_commands.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart110_full_duplex_live_counter_and_control",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_1_Simple/uart110_full_duplex_live_counter_and_control.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart201_serial_led_control_panel",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart201_serial_led_control_panel.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart202_serial_pwm_brightness_console",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart202_serial_pwm_brightness_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart203_serial_password_check",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart203_serial_password_check.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart204_serial_dc_motor_speed_commands",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart204_serial_dc_motor_speed_commands.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart205_serial_servo_angle_console",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart205_serial_servo_angle_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart206_serial_lcd_echo",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart206_serial_lcd_echo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart207_serial_lcd_command_menu",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart207_serial_lcd_command_menu.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart208_serial_chat_with_lcd",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart208_serial_chat_with_lcd.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart209_full_duplex_status_and_commands",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart209_full_duplex_status_and_commands.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart210_serial_io_station",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_2_Average/uart210_serial_io_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart301_text_protocol_led",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart301_text_protocol_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart302_text_protocol_pwm_value",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart302_text_protocol_pwm_value.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart303_text_protocol_servo_value",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart303_text_protocol_servo_value.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart304_text_protocol_motor_control",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart304_text_protocol_motor_control.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart305_serial_password_with_attempts",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart305_serial_password_with_attempts.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart306_serial_lcd_status_center",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart306_serial_lcd_status_center.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart307_serial_chat_lcd_and_led",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart307_serial_chat_lcd_and_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart308_full_duplex_dashboard",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart308_full_duplex_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart309_serial_data_logger_style",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart309_serial_data_logger_style.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart310_serial_control_station_advanced",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_3_Advanced/uart310_serial_control_station_advanced.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart401_gsm_at_test",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart401_gsm_at_test.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart402_gsm_send_sms_demo",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart402_gsm_send_sms_demo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart403_gps_raw_nmea_monitor",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart403_gps_raw_nmea_monitor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart404_gps_gprmc_detector",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart404_gps_gprmc_detector.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart405_rfid_em18_reader",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart405_rfid_em18_reader.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart406_dfplayer_basic_play",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart406_dfplayer_basic_play.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart407_hc05_bluetooth_bridge",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart407_hc05_bluetooth_bridge.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart408_esp01_at_bridge",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart408_esp01_at_bridge.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart409_barcode_scanner_reader",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart409_barcode_scanner_reader.ino"
+        },
+        {
+          "kind": "code",
+          "label": "uart410_device_console_selector",
+          "url": "../../materials/mcu/arduino/Ch06_UART_Serial/Ch06_UART_Serial_4_Devices/uart410_device_console_selector.ino"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "תקשורת SPI",
+      "badge": "30 סקצ'ים · 3 תת-נושאים",
+      "subtopics": [
+        "Ch07 SPI 1 Simple (10 סקצ'ים)",
+        "Ch07 SPI 2 Average (10 סקצ'ים)",
+        "Ch07 SPI 3 Advanced (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "spi101_begin_master",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi101_begin_master.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi102_send_one_byte",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi102_send_one_byte.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi103_send_counter_byte",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi103_send_counter_byte.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi104_send_with_ss_control",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi104_send_with_ss_control.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi105_send_two_bytes",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi105_send_two_bytes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi106_send_text_as_bytes",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi106_send_text_as_bytes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi107_read_return_byte",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi107_read_return_byte.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi108_shift_register_one_led",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi108_shift_register_one_led.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi109_shift_register_running_light",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi109_shift_register_running_light.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi110_shift_register_binary_counter",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_1_Simple/spi110_shift_register_binary_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi201_74hc595_two_bytes",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi201_74hc595_two_bytes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi202_74hc595_knight_rider",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi202_74hc595_knight_rider.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi203_max7219_basic_init",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi203_max7219_basic_init.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi204_max7219_single_digit_demo",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi204_max7219_single_digit_demo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi205_mcp3008_read_channel0",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi205_mcp3008_read_channel0.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi206_mcp3008_two_channels_compare",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi206_mcp3008_two_channels_compare.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi207_sd_card_init_test",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi207_sd_card_init_test.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi208_sd_card_write_log",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi208_sd_card_write_log.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi209_rc522_uid_reader",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi209_rc522_uid_reader.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi210_rc522_simple_access",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_2_Average/spi210_rc522_simple_access.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi301_two_74hc595_dual_patterns",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi301_two_74hc595_dual_patterns.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi302_max7219_with_mcp3008",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi302_max7219_with_mcp3008.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi303_sd_logger_with_mcp3008",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi303_sd_logger_with_mcp3008.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi304_rc522_access_with_servo",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi304_rc522_access_with_servo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi305_rc522_access_with_rgb",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi305_rc522_access_with_rgb.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi306_max7219_bargraph_from_adc",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi306_max7219_bargraph_from_adc.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi307_sd_text_console_logger",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi307_sd_text_console_logger.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi308_mcp3008_dual_channel_led_system",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi308_mcp3008_dual_channel_led_system.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi309_two_chip_select_demo",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi309_two_chip_select_demo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "spi310_spi_system_station",
+          "url": "../../materials/mcu/arduino/Ch07_SPI/Ch07_SPI_3_Advanced/spi310_spi_system_station.ino"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "תקשורת I2C",
+      "badge": "30 סקצ'ים · 3 תת-נושאים",
+      "subtopics": [
+        "Ch08 I2C 1 Simple (10 סקצ'ים)",
+        "Ch08 I2C 2 Average (10 סקצ'ים)",
+        "Ch08 I2C 3 Advanced (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "i2c101_begin_master",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c101_begin_master.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c102_scan_bus",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c102_scan_bus.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c103_send_one_byte_to_device",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c103_send_one_byte_to_device.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c104_send_two_bytes_to_device",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c104_send_two_bytes_to_device.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c105_request_one_byte",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c105_request_one_byte.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c106_request_multiple_bytes",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c106_request_multiple_bytes.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c107_i2c_lcd_hello",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c107_i2c_lcd_hello.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c108_rtc_read_time",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c108_rtc_read_time.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c109_pcf8574_write_outputs",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c109_pcf8574_write_outputs.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c110_bmp280_read_temperature",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_1_Simple/i2c110_bmp280_read_temperature.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c201_oled_hello",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c201_oled_hello.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c202_oled_counter",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c202_oled_counter.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c203_oled_adc_dashboard",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c203_oled_adc_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c204_rtc_lcd_clock",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c204_rtc_lcd_clock.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c205_rtc_serial_and_oled",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c205_rtc_serial_and_oled.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c206_pcf8574_input_reader",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c206_pcf8574_input_reader.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c207_pcf8574_led_control_serial",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c207_pcf8574_led_control_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c208_eeprom_write_read_demo",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c208_eeprom_write_read_demo.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c209_bmp280_oled_weather",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c209_bmp280_oled_weather.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c210_i2c_dashboard_station",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_2_Average/i2c210_i2c_dashboard_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c301_oled_rtc_dashboard",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c301_oled_rtc_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c302_oled_bmp280_dashboard",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c302_oled_bmp280_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c303_lcd_rtc_bmp280_station",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c303_lcd_rtc_bmp280_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c304_pcf8574_lcd_menu",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c304_pcf8574_lcd_menu.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c305_eeprom_password_memory",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c305_eeprom_password_memory.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c306_oled_mode_switch_serial",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c306_oled_mode_switch_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c307_multi_device_scanner_report",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c307_multi_device_scanner_report.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c308_rtc_eeprom_event_logger",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c308_rtc_eeprom_event_logger.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c309_bmp280_lcd_alarm_station",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c309_bmp280_lcd_alarm_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "i2c310_i2c_control_station",
+          "url": "../../materials/mcu/arduino/Ch08_I2C/Ch08_I2C_3_Advanced/i2c310_i2c_control_station.ino"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "חיישני OneWire (DS18B20)",
+      "badge": "30 סקצ'ים · 3 תת-נושאים",
+      "subtopics": [
+        "Ch09 OneWire 1 Simple (10 סקצ'ים)",
+        "Ch09 OneWire 2 Average (10 סקצ'ים)",
+        "Ch09 OneWire 3 Advanced (10 סקצ'ים)"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "onewire101_ds18b20_basic_serial",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire101_ds18b20_basic_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire102_ds18b20_celsius_fahrenheit",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire102_ds18b20_celsius_fahrenheit.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire103_ds18b20_led_threshold",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire103_ds18b20_led_threshold.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire104_ds18b20_three_level_indicator",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire104_ds18b20_three_level_indicator.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire105_ds18b20_lcd_display",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire105_ds18b20_lcd_display.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire106_ds18b20_min_max_tracker",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire106_ds18b20_min_max_tracker.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire107_ds18b20_average_of_5",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire107_ds18b20_average_of_5.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire108_ds18b20_buzzer_alarm",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire108_ds18b20_buzzer_alarm.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire109_ds18b20_relay_thermostat",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire109_ds18b20_relay_thermostat.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire110_ds18b20_serial_dashboard",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_1_Simple/onewire110_ds18b20_serial_dashboard.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire201_search_devices_on_bus",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire201_search_devices_on_bus.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire202_count_devices_on_bus",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire202_count_devices_on_bus.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire203_two_ds18b20_read_by_index",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire203_two_ds18b20_read_by_index.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire204_print_sensor_addresses",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire204_print_sensor_addresses.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire205_read_specific_sensor_by_address",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire205_read_specific_sensor_by_address.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire206_parasite_power_check",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire206_parasite_power_check.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire207_async_temperature_conversion",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire207_async_temperature_conversion.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire208_raw_scratchpad_read",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire208_raw_scratchpad_read.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire209_temperature_logger_serial",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire209_temperature_logger_serial.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire210_dual_sensor_lcd_compare",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_2_Average/onewire210_dual_sensor_lcd_compare.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire301_rom_reader_raw",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire301_rom_reader_raw.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire302_crc_check_rom",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire302_crc_check_rom.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire303_family_code_detector",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire303_family_code_detector.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire304_multisensor_alarm_console",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire304_multisensor_alarm_console.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire305_oled_temperature_station",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire305_oled_temperature_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire306_serial_command_station",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire306_serial_command_station.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire307_thermostat_with_hysteresis",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire307_thermostat_with_hysteresis.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire308_dual_sensor_difference_monitor",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire308_dual_sensor_difference_monitor.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire309_iButton_reader_basic",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire309_iButton_reader_basic.ino"
+        },
+        {
+          "kind": "code",
+          "label": "onewire310_full_temperature_station",
+          "url": "../../materials/mcu/arduino/Ch09_OneWire/Ch09_OneWire_3_Advanced/onewire310_full_temperature_station.ino"
+        }
+      ]
+    }
+  ],
+  "slug": "arduino"
+}

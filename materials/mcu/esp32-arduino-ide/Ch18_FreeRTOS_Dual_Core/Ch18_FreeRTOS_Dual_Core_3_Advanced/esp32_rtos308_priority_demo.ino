@@ -1,0 +1,1 @@
+void highTask(void *pvParameters){ while(true){ Serial.println("High"); vTaskDelay(400 / portTICK_PERIOD_MS);} } void lowTask(void *pvParameters){ while(true){ Serial.println("Low"); vTaskDelay(700 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(highTask,"HIGH",2048,NULL,2,NULL); xTaskCreate(lowTask,"LOW",2048,NULL,1,NULL);} void loop(){}

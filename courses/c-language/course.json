@@ -1,0 +1,84 @@
+{
+  "title": "C Language",
+  "subtitle": "שפת C — מבוא לאלגוריתמים, משתנים, פונקציות, ביצוע מותנה וחוזר, מערכים, מצביעים, מבנים וקבצים",
+  "heroSummary": "קורס שפת C: פלייליסט יוטיוב מלא, סרטון התקנת סביבת עבודה, ספר הלימוד להורדה וסיווג נושאי הקורס.",
+  "groupName": "הנדסת תוכנה",
+  "meta": [
+    {
+      "label": "C Language"
+    },
+    {
+      "label": "ספר + פלייליסט"
+    },
+    {
+      "label": "Code::Blocks / CLion",
+      "accent": true
+    }
+  ],
+  "officialDocsTitle": "חומרי הקורס",
+  "docsTabLabel": "ספר ופלייליסט",
+  "officialDocs": [
+    {
+      "label": "ספר — C Language (מהדורה 3, PDF)",
+      "url": "../../materials/books/C_LangIG_3Version.pdf",
+      "kind": "pdf",
+      "primary": true
+    },
+    {
+      "label": "פלייליסט יוטיוב — C Language Course",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ferR-mnLwaVYHDRpZrD3C",
+      "kind": "link"
+    }
+  ],
+  "chaptersTabLabel": "נושאי הקורס",
+  "chaptersLeadTitle": "מבנה הקורס",
+  "chaptersLead": "הקורס המקיף בסרטונים, בספר ובמצגות: מהצגת אלגוריתמים ותרשימי זרימה, דרך יסודות השפה, עבודה עם מערכים ומצביעים, ועד מבנים וקבצים.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "הצגת הקורס",
+      "badge": "סרטון + ספר",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — התקנת סביבת עבודה",
+          "url": "https://youtu.be/t3oU4rlDWsE"
+        },
+        {
+          "kind": "pdf",
+          "label": "ספר — C Language (PDF)",
+          "url": "../../materials/books/C_LangIG_3Version.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "פלייליסט יוטיוב — כל הקורס",
+          "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ferR-mnLwaVYHDRpZrD3C"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "נושאי הקורס (פרקי הספר)",
+      "badge": "9 נושאים",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "ספר מלא — C Language (PDF)",
+          "url": "../../materials/books/C_LangIG_3Version.pdf"
+        }
+      ],
+      "subtopics": [
+        "מבוא — אלגוריתמים ותרשימי זרימה",
+        "מושגי יסוד — משתנים וטיפוסים",
+        "פונקציות בסיסיות — קלט/פלט (printf, scanf, getch)",
+        "ביצוע מותנה — if / switch",
+        "ביצוע חוזר — for / while / do-while",
+        "מבנה נתונים סדרתי — מערכים ומחרוזות",
+        "מצביעים וכתובות",
+        "מבנה נתונים מורכב — struct / union",
+        "עבודה עם קבצים"
+      ]
+    }
+  ],
+  "slug": "c-language"
+}

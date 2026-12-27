@@ -1,0 +1,2 @@
+#include <Preferences.h>
+Preferences prefs; void setup(){Serial.begin(115200); prefs.begin("dump", false); prefs.putInt("mode",1); prefs.putString("name", "Station"); prefs.putBool("ok", true); Serial.print("mode="); Serial.print(prefs.getInt("mode",0)); Serial.print(", name="); Serial.print(prefs.getString("name", "x")); Serial.print(", ok="); Serial.println(prefs.getBool("ok",false));} void loop(){}

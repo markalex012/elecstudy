@@ -1,0 +1,1 @@
+#include <ESP32Servo.h>\nServo myServo; void setup(){myServo.attach(13); if(esp_sleep_get_wakeup_cause()==ESP_SLEEP_WAKEUP_TOUCHPAD) myServo.write(180); else myServo.write(0); touchAttachInterrupt(T0, NULL, 40); esp_sleep_enable_touchpad_wakeup(); esp_deep_sleep_start();} void loop(){}

@@ -1,0 +1,1 @@
+void setup(){Serial.begin(115200);} void loop(){int a=touchRead(T0), b=touchRead(T3), c=touchRead(T4); int score=0; if(a<40) score+=1; if(b<40) score+=2; if(c<40) score+=4; Serial.println(score); delay(150);}

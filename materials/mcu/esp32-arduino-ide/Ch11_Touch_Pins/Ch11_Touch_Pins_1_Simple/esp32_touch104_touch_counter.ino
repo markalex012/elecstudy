@@ -1,0 +1,1 @@
+int counterValue=0; bool armed=true; void setup(){Serial.begin(115200);} void loop(){if(touchRead(T0)<40 && armed){counterValue++; Serial.println(counterValue); armed=false;} if(touchRead(T0)>45) armed=true; delay(40);}

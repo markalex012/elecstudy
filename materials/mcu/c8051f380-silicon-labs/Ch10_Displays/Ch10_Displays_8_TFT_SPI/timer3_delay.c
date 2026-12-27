@@ -1,0 +1,31 @@
+#include "timer3_delay.h"
+
+void delay_ms(unsigned short ms)
+{
+	while (ms > 0)
+	{
+    TMR3CN = 0;
+		TMR3H = 0xF0;
+		TMR3L = 0x60;
+    TMR3CN |= 0x04;
+    do {
+			ACC = TMR3CN;
+		} while (~ACC_7);
+		ms--;
+	}
+  TMR3CN = 0;
+}
+
+void delay_us(unsigned short us)
+{
+    TMR3CN = 0;
+ 	  us <<= 2;
+    us = 0x10000 - us;
+		TMR3H = (unsigned char)(us >> 8);
+		TMR3L = (unsigned char)us;
+    TMR3CN |= 0x04;
+    do {
+			ACC = TMR3CN;
+		} while (~ACC_7);
+    TMR3CN = 0;
+}

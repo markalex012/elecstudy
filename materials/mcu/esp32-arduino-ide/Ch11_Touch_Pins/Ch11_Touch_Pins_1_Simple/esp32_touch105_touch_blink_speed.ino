@@ -1,0 +1,1 @@
+const int ledPin=2; int delayTime=200; bool armed=true; void setup(){pinMode(ledPin,OUTPUT);} void loop(){if(touchRead(T0)<40 && armed){delayTime+=200; if(delayTime>1000) delayTime=200; armed=false;} if(touchRead(T0)>45) armed=true; digitalWrite(ledPin,HIGH); delay(delayTime); digitalWrite(ledPin,LOW); delay(delayTime);}

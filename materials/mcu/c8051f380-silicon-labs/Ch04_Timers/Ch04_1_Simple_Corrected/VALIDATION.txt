@@ -1,0 +1,4 @@
+PASS: transformed ISO C90 syntax, 14 C translation units, zero GCC diagnostics.
+PASS: 12 Targets, one main per Target, all sources/includes present, distinct output folders.
+PASS: all preload calculations; delay_us arithmetic for every input 0..65535.
+NOT TESTED: native C51 build, device execution, actual delay accuracy, board wiring/debug adapter.

@@ -16,11 +16,27 @@ HTML_FILES = [
     "courses/mitug/lesson.html",
     "courses/linear-circuits/index.html",
     "courses/linear-circuits/lesson.html",
+    "courses/takam/index.html",
+    "courses/multisim/index.html",
+    "courses/interesting-circuits/index.html",
+    "courses/c8051f380/index.html",
+    "courses/arduino/index.html",
+    "courses/esp32-arduino/index.html",
+    "courses/esp32-micropython/index.html",
+    "courses/automation/index.html",
+    "courses/robotics/index.html",
     "projects/equipment/index.html",
     "projects/equipment/electronics-lab-kit.html",
     "projects/equipment/projects-kit.html",
     "projects/equipment/diy-projects.html",
     "projects/equipment/interesting-modules.html",
+    "courses/projects-general/index.html",
+    "courses/esp32-cam/index.html",
+    "courses/c-language/index.html",
+    "courses/scratch/index.html",
+    "courses/books/index.html",
+    "courses/tools/index.html",
+    "courses/links/index.html",
 ]
 
 errors = []
@@ -54,7 +70,31 @@ if not catalog_match:
     errors.append("index.html: missing #catalog nav")
 else:
     cat_links = re.findall(r'<a[^>]+href="([^"]+)"', catalog_match.group(1))
-    if cat_links != ["courses/electricity/#chapters", "courses/analog/#chapters", "courses/digital/#chapters", "courses/mitug/#chapters", "courses/linear-circuits/#chapters", "projects/equipment/"]:
+    expected_cat_links = [
+        "courses/electricity/#chapters",
+        "courses/analog/#chapters",
+        "courses/digital/#chapters",
+        "courses/mitug/#chapters",
+        "courses/linear-circuits/#chapters",
+        "courses/takam/#chapters",
+        "courses/multisim/#chapters",
+        "courses/interesting-circuits/#chapters",
+        "courses/c8051f380/#chapters",
+        "courses/arduino/#chapters",
+        "courses/esp32-arduino/#chapters",
+        "courses/esp32-micropython/#chapters",
+        "courses/automation/#chapters",
+        "courses/robotics/#chapters",
+        "projects/equipment/",
+        "courses/projects-general/#chapters",
+        "courses/esp32-cam/",
+        "courses/c-language/#chapters",
+        "courses/scratch/#chapters",
+        "courses/books/",
+        "courses/tools/",
+        "courses/links/",
+    ]
+    if cat_links != expected_cat_links:
         errors.append(f"index.html: #catalog active links mismatch, found {cat_links}")
 tiles = []
 

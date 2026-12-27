@@ -1,0 +1,46 @@
+{
+  "title": "מעגלים מעניינים",
+  "subtitle": "מעגלים אלקטרוניים מעניינים — Flasher (מהבהב) עם מצגת תיאוריה וקובץ סימולציה ב-MultiSim",
+  "heroSummary": "מעגלים מעניינים: פרויקטי מעגלים בהם נקדכם בכלים מקצועיים — החל מ-Flasher (מהבהב) עם מצגת תיאוריה וקובץ MultiSim.",
+  "groupName": "נושאים מתקדמים",
+  "meta": [
+    {
+      "label": "מעגלים מעניינים"
+    },
+    {
+      "label": "MultiSim"
+    },
+    {
+      "label": "מצגת + סימולציה",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "מעגלים",
+  "chaptersLeadTitle": "סקירה",
+  "chaptersLead": "סדרת מעגלים נבחרים — כל מעגל כולל מצגת תיאוריה להדפסה וקובץ סימולציה לשימוש ב-MultiSim.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Flasher — מעגל מהבהב",
+      "badge": "PDF + DOCX + MS14",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — Flasher (PDF)",
+          "url": "../../materials/interesting-circuits/Flasher.pdf"
+        },
+        {
+          "kind": "doc",
+          "label": "מצגת תיאוריה — Flasher (Word)",
+          "url": "../../materials/interesting-circuits/Flasher.docx"
+        },
+        {
+          "kind": "code",
+          "label": "סימולציה — Flasher.ms14 (MultiSim)",
+          "url": "../../materials/multisim/flasher.ms14"
+        }
+      ]
+    }
+  ],
+  "slug": "interesting-circuits"
+}

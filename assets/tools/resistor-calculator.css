@@ -1,0 +1,261 @@
+.elecstudy-resistor-calculator {
+  --erc-bg: linear-gradient(145deg, #f7f2e8 0%, #fffaf4 45%, #eef6ff 100%);
+  --erc-panel: rgba(255, 255, 255, 0.9);
+  --erc-panel-border: rgba(148, 163, 184, 0.22);
+  --erc-text: #18212f;
+  --erc-muted: #526074;
+  --erc-accent: #bc5a1d;
+  --erc-accent-dark: #8f4213;
+  --erc-shadow: 0 22px 44px rgba(15, 23, 42, 0.12);
+  color: var(--erc-text);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.erc-shell {
+  background: var(--erc-bg);
+  border: 1px solid rgba(188, 90, 29, 0.16);
+  border-radius: 28px;
+  box-shadow: var(--erc-shadow);
+  overflow: hidden;
+  padding: 28px;
+}
+
+.erc-hero {
+  align-items: start;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.erc-eyebrow {
+  color: var(--erc-accent-dark);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+.erc-hero h2,
+.erc-card__header h3 {
+  margin: 0;
+}
+
+.erc-copy,
+.erc-card__header p {
+  color: var(--erc-muted);
+  margin: 10px 0 0;
+  max-width: 64ch;
+}
+
+.erc-toolbar {
+  align-items: end;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.erc-toggle {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 999px;
+  display: inline-flex;
+  padding: 4px;
+}
+
+.erc-toggle button {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--erc-muted);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 16px;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.erc-toggle button.is-active {
+  background: linear-gradient(135deg, #c95f1c 0%, #f29f4b 100%);
+  color: #fff;
+}
+
+.erc-layout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+}
+
+.erc-card {
+  background: var(--erc-panel);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--erc-panel-border);
+  border-radius: 24px;
+  padding: 22px;
+}
+
+.erc-card--result {
+  background:
+    radial-gradient(circle at top right, rgba(242, 194, 48, 0.22), transparent 34%),
+    rgba(255, 255, 255, 0.96);
+  min-height: 100%;
+}
+
+.erc-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 20px;
+}
+
+.erc-grid--encode {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.erc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.erc-field span {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.erc-field input,
+.erc-field select {
+  appearance: none;
+  background: #fff;
+  border: 1px solid rgba(100, 116, 139, 0.25);
+  border-radius: 14px;
+  color: var(--erc-text);
+  font: inherit;
+  min-height: 48px;
+  padding: 0 14px;
+}
+
+.erc-field input:focus,
+.erc-field select:focus,
+.erc-toggle button:focus {
+  outline: 3px solid rgba(188, 90, 29, 0.2);
+  outline-offset: 2px;
+}
+
+.erc-field--compact {
+  min-width: 144px;
+}
+
+.erc-resistor {
+  align-items: center;
+  display: grid;
+  gap: 0;
+  grid-template-columns: 1fr auto 1fr;
+  margin: 26px 0 18px;
+}
+
+.erc-resistor__wire {
+  background: linear-gradient(90deg, #718096 0%, #d1d9e6 100%);
+  height: 6px;
+}
+
+.erc-resistor__body {
+  background: linear-gradient(180deg, #f6d7a9 0%, #e7bd86 100%);
+  border: 1px solid rgba(124, 74, 33, 0.2);
+  border-radius: 24px;
+  box-shadow: inset 0 8px 18px rgba(255, 255, 255, 0.48);
+  display: flex;
+  gap: 16px;
+  min-height: 120px;
+  padding: 18px 26px;
+}
+
+.erc-band {
+  align-items: end;
+  background: var(--band);
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.12);
+  color: var(--band-text);
+  display: flex;
+  justify-content: center;
+  min-height: 84px;
+  min-width: 32px;
+  padding: 12px 4px;
+}
+
+.erc-band__label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-orientation: mixed;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+}
+
+.erc-result__value {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.erc-result__error {
+  color: #b42318;
+  font-weight: 700;
+}
+
+.erc-band-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.erc-band-list span {
+  background: rgba(24, 33, 47, 0.06);
+  border-radius: 999px;
+  font-size: 0.92rem;
+  padding: 8px 12px;
+}
+
+@media (max-width: 900px) {
+  .erc-hero,
+  .erc-layout {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .erc-toolbar {
+    align-items: start;
+  }
+
+  .erc-grid,
+  .erc-grid--encode {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .erc-shell {
+    border-radius: 22px;
+    padding: 18px;
+  }
+
+  .erc-toggle {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .erc-toggle button {
+    width: 100%;
+  }
+
+  .erc-resistor__body {
+    gap: 10px;
+    min-height: 96px;
+    padding: 14px 16px;
+  }
+
+  .erc-band {
+    min-width: 24px;
+  }
+}

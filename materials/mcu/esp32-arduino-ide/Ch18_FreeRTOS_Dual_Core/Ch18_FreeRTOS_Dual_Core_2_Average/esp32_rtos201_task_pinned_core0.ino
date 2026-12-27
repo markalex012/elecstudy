@@ -1,0 +1,1 @@
+void taskCore0(void *pvParameters){ while(true){ Serial.println("Core0 task"); vTaskDelay(500 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreatePinnedToCore(taskCore0,"Core0Task",2048,NULL,1,NULL,0);} void loop(){}

@@ -303,7 +303,7 @@
       "links": [
         {
           "label": "מצגת פרק 1 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מקורות_אנרגיה_DC.pdf",
+          "url": "../../materials/electricity/presentations/ch01.pdf",
           "kind": "lesson"
         },
         {
@@ -394,13 +394,8 @@
       "links": [
         {
           "label": "מצגת פרק 2 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלים_מעורבים.pdf",
+          "url": "../../materials/electricity/presentations/ch02.pdf",
           "kind": "lesson"
-        },
-        {
-          "label": "וידאו: נגדים בטור ובמקביל",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4",
-          "kind": "video"
         },
         {
           "label": "תרגול ממבחנים (27 עמ׳ PDF)",
@@ -481,7 +476,7 @@
       "links": [
         {
           "label": "מצגת פרק 3 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/משפטי_הרשת.pdf",
+          "url": "../../materials/electricity/presentations/ch03.pdf",
           "kind": "lesson"
         },
         {
@@ -564,7 +559,7 @@
       "links": [
         {
           "label": "מצגת פרק 4 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/אלקטרוסטטיקה_וקיבול.pdf",
+          "url": "../../materials/electricity/presentations/ch04.pdf",
           "kind": "lesson"
         },
         {
@@ -771,7 +766,7 @@
       "links": [
         {
           "label": "מצגת פרק 6 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf",
+          "url": "../../materials/electricity/presentations/ch06.pdf",
           "kind": "lesson"
         },
         {
@@ -858,7 +853,7 @@
       "links": [
         {
           "label": "מצגת פרק 7 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_AC.pdf",
+          "url": "../../materials/electricity/presentations/ch07.pdf",
           "kind": "lesson"
         },
         {
@@ -961,7 +956,7 @@
       "links": [
         {
           "label": "מצגת פרק 8 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/הספקים_בAC.pdf",
+          "url": "../../materials/electricity/presentations/ch08.pdf",
           "kind": "lesson"
         },
         {
@@ -1048,7 +1043,7 @@
       "links": [
         {
           "label": "מצגת פרק 9 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מעגלי_תהודה.pdf",
+          "url": "../../materials/electricity/presentations/ch09.pdf",
           "kind": "lesson"
         },
         {
@@ -1520,7 +1515,7 @@
         },
         {
           "label": "מצגת פרק 6 (PDF)",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/מספרים_מרוכבים.pdf",
+          "url": "../../materials/electricity/presentations/ch06.pdf",
           "kind": "pdf"
         }
       ],

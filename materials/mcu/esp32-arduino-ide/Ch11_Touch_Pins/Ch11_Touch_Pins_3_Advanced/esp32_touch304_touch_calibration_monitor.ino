@@ -1,0 +1,1 @@
+void setup(){Serial.begin(115200);} void loop(){Serial.print("T0="); Serial.print(touchRead(T0)); Serial.print(" T3="); Serial.print(touchRead(T3)); Serial.print(" T4="); Serial.print(touchRead(T4)); Serial.print(" T5="); Serial.println(touchRead(T5)); delay(250);}

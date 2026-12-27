@@ -1,0 +1,1 @@
+#include <time.h>`nvoid setup(){Serial.begin(115200); configTime(0,0,"pool.ntp.org"); delay(1000); struct tm timeinfo; if(getLocalTime(&timeinfo)){Serial.println(&timeinfo,"Boot at %H:%M:%S");}}`nvoid loop(){}

@@ -1,0 +1,1 @@
+int modeValue=0; const int ledPin=2; void setup(){pinMode(ledPin,OUTPUT); Serial.begin(115200);} void loop(){if(touchRead(T0)<40) modeValue=0; if(touchRead(T3)<40) modeValue=1; if(touchRead(T4)<40) modeValue=2; digitalWrite(ledPin, modeValue==1); Serial.println(modeValue); delay(150);}

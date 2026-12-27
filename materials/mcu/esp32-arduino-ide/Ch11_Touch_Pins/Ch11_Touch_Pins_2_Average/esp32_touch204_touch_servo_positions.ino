@@ -1,0 +1,1 @@
+#include <ESP32Servo.h>\nServo myServo; void setup(){myServo.attach(13);} void loop(){if(touchRead(T0)<40) myServo.write(0); if(touchRead(T3)<40) myServo.write(90); if(touchRead(T4)<40) myServo.write(180); delay(60);}

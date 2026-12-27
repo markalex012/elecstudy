@@ -1,0 +1,1 @@
+#include <WiFi.h>\nvoid setup(){Serial.begin(115200); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); delay(1000); WiFi.disconnect(true); esp_sleep_enable_timer_wakeup(4000000); esp_deep_sleep_start();} void loop(){}

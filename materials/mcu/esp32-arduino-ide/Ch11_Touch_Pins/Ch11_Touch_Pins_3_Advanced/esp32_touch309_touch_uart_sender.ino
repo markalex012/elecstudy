@@ -1,0 +1,1 @@
+HardwareSerial DeviceSerial(2); void setup(){Serial.begin(115200); DeviceSerial.begin(9600,SERIAL_8N1,16,17);} void loop(){if(touchRead(T0)<40) DeviceSerial.println("A"); if(touchRead(T3)<40) DeviceSerial.println("B"); if(touchRead(T4)<40) DeviceSerial.println("C"); delay(150);}

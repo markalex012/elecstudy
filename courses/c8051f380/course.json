@@ -1,0 +1,1016 @@
+{
+  "title": "C8051F380 (Silicon Labs)",
+  "subtitle": "קורס מיקרובקר C8051F380 בשפת C (Keil uVision) — GPIO, פסיקות, טיימרים, ADC, PWM, UART, I2C, SPI, תצוגות, OneWire ופרויקטי גמר",
+  "heroSummary": "קורס מלא למיקרובקר C8051F380 של Silicon Labs: 12 פרקים, מאות דוגמאות קוד ב-C, דפי מטלה, דפי תפענח-קוד, מסמכי התקנה, ספריית 18 התקני I2C ופרויקטי גמר.",
+  "groupName": "מיקרובקרים",
+  "meta": [
+    {
+      "label": "C8051F380 (Silicon Labs)"
+    },
+    {
+      "label": "12 פרקים + התקנה"
+    },
+    {
+      "label": "≈300 קבצי C · 46 מסמכים"
+    },
+    {
+      "label": "Keil uVision",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "פרקי הקורס",
+  "docsTabLabel": "מקורות והתקנה",
+  "officialDocsTitle": "מקורות, פינים, התקנה ופלייליסט",
+  "officialDocs": [
+    {
+      "kind": "pdf",
+      "label": "התקנת סביבת העבודה — Keil uVision (PDF)",
+      "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/התקנת-סביבת-העבודה.pdf",
+      "primary": true
+    },
+    {
+      "kind": "pdf",
+      "label": "פתיחת פרויקט חדש וקיים (PDF)",
+      "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/פתיחת_פרויקט_חדש_וקיים.pdf"
+    },
+    {
+      "kind": "link",
+      "label": "סרטון התקנת הסביבה (YouTube)",
+      "url": "https://youtu.be/kr-pUEJcmSY"
+    },
+    {
+      "kind": "link",
+      "label": "פלייליסט יוטיוב — Silicon Labs C8051F380",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ggig2II5_RCJMCl_34Jy0"
+    },
+    {
+      "kind": "link",
+      "label": "מדריך פינים — C8051F380",
+      "url": "../../materials/mcu/c8051f380-silicon-labs/C8051F380_Pin_Guide.md"
+    },
+    {
+      "kind": "link",
+      "label": "ספריות והתקנה — Keil uVision",
+      "url": "../../materials/mcu/c8051f380-silicon-labs/Libraries_And_Setup.md"
+    },
+    {
+      "kind": "pdf",
+      "label": "תכנית לימודים 711911 — מיקרובקר (PDF)",
+      "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/711911-Nus_bmicro bakar-Tohnit Limudim Hadasha-2024-FH-5.11.23 (1).pdf"
+    },
+    {
+      "kind": "link",
+      "label": "קישורים ומשאבים — Arduino, ESP32 ו-Silicon Labs",
+      "url": "../links/",
+      "kind2": "lesson"
+    },
+    {
+      "kind": "lesson",
+      "label": "ספר: C8051F380 — מיקרובקר Silicon Labs",
+      "url": "../books/"
+    },
+    {
+      "kind": "lesson",
+      "label": "מחולל C8051F380 (מחשבונים וסימולטורים)",
+      "url": "../tools/"
+    },
+    {
+      "kind": "lesson",
+      "label": "פרויקטים עם ESP32-CAM (בקרוב)",
+      "url": "../esp32-cam/"
+    },
+    {
+      "kind": "lesson",
+      "label": "תכנון פרויקט",
+      "url": "../projects-general/"
+    }
+  ],
+  "chaptersLeadTitle": "איך עובדים עם הקורס",
+  "chaptersLead": "החומרים מתאימים לתלמידי מגמת אלקטרוניקה, מורים ולמתחילים. כל פרק כולל תת-תיקיות לפי רמות (Simple / Average / Advanced), קובצי פרויקט Keil uVision (start.uvproj) ודוגמאות קוד ב-C. עמוד זה כולל גם את דפי השיעור של האתר הישן (PDF) ותיקיות הדוגמאות (RAR).",
+  "chapters": [
+    {
+      "number": 0,
+      "icon": 0,
+      "title": "התקנת סביבת העבודה Keil uVision ופתיחת פרויקט",
+      "badge": "2 מסמכים · סרטון",
+      "subtopics": [
+        "התקנת Keil uVision ו-Silicon Labs IDE",
+        "הגדרת פרויקט חדש / קיים",
+        "מדריך פינים וספריות"
+      ],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "התקנת סביבת העבודה — Keil uVision (PDF)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/התקנת-סביבת-העבודה.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "פתיחת פרויקט חדש וקיים (PDF)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/פתיחת_פרויקט_חדש_וקיים.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "סרטון התקנת הסביבה (YouTube)",
+          "url": "https://youtu.be/kr-pUEJcmSY"
+        },
+        {
+          "kind": "link",
+          "label": "מדריך פינים — C8051F380 (Markdown)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/C8051F380_Pin_Guide.md"
+        },
+        {
+          "kind": "link",
+          "label": "ספריות והתקנה (Markdown)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Libraries_And_Setup.md"
+        },
+        {
+          "kind": "code",
+          "label": "functions.c — פונקציות עזר משותפות",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/functions.c"
+        },
+        {
+          "kind": "code",
+          "label": "functions.h — כותרת פונקציות עזר",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/functions.h"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "title": "יסודות C8051F380 (Silicon Labs): Keil uVision ודוגמת פרויקט",
+      "badge": "3 קבצי C",
+      "badge_note": "basic Keil uVision style • watchdog disable • port mode setup • oscillator setup • crossbar enable",
+      "subtopics": [
+        "Typical Pins: LED examples here use `P0.5`",
+        "What To Connect: one LED with resistor or onboard LED if available"
+      ],
+      "items": []
+    },
+    {
+      "number": 2,
+      "title": "קלט ופלט ספרתי — לדים, לחצנים, 7 סגמנט ו-LCD",
+      "badge": "60 קבצי C · 18 מסמכים",
+      "badge_note": "LEDs, switches, port exercises, `7-segment`, LCD, and first hardware projects",
+      "subtopics": [
+        "תפענח_קוד: 9 קבצי PDF",
+        "כתוב_תוכנית: 9 קבצי PDF",
+        "What To Connect: LEDs, buttons, `7-segment`, LCD `2x16`, and small digital loads",
+        "Ch02_1_Digital_Output: 14 דוגמאות קוד",
+        "Ch02_2_Digital_Input: 13 דוגמאות קוד",
+        "Ch02_5_7SegmentCC_CA: 12 דוגמאות קוד",
+        "Ch02_6_7SegmentCC_CA_With_Buttons: 7 דוגמאות קוד",
+        "Ch02_7_LCD_2x16: 1 דוגמאות קוד",
+        "Ch02_8_LCD_2x16_UART: 3 דוגמאות קוד",
+        "Ch02_9_Interesting_IO: 2 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "check_ledOnOff",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/check_ledOnOff.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01ledOnOff",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/ex01ledOnOff.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01ledOnOff",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/ex01ledOnOff.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex02_2ledsOnOff",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/ex02_2ledsOnOff.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01_7Seg1DigitCC",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/ex01_7Seg1DigitCC.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex02_7Seg1Digit_CA",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/ex02_7Seg1Digit_CA.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01_7Seg1DigitCC",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/ex01_7Seg1DigitCC.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex02_7Seg1Digit_CA",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/ex02_7Seg1Digit_CA.c"
+        },
+        {
+          "kind": "code",
+          "label": "master",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/master.c"
+        },
+        {
+          "kind": "code",
+          "label": "lcd_uart01_tx_message",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_UART/lcd_uart01_tx_message.c"
+        },
+        {
+          "kind": "code",
+          "label": "lcd_uart02_status_screen",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_UART/lcd_uart02_status_screen.c"
+        },
+        {
+          "kind": "code",
+          "label": "dc_motor",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/dc_motor.c"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_1_Digital_Output.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_2_Digital_Input.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_3_Digital_Output_Port",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_3_Digital_Output_Port.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_4_Digital_Output_Input_Port_Port",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_4_Digital_Output_Input_Port_Port.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_5_7SegmentCC_CA",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_5_7SegmentCC_CA.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_6_7SegmentCC_CA_With_Buttons",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_6_7SegmentCC_CA_With_Buttons.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_7_LCD_2x16.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_8_LCD_2x16_UART",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_8_LCD_2x16_UART.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "כתוב_תוכנית — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/כתוב_תוכנית/Ch02_9_Interesting_IO.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_1_Digital_Output_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_1_Digital_Output_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_2_Digital_Input_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_2_Digital_Input_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_3_Digital_Output_Port_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_3_Digital_Output_Port_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_4_Digital_Output_Input_Port_Port_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_4_Digital_Output_Input_Port_Port_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_5_7SegmentCC_CA_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_5_7SegmentCC_CA_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_6_7SegmentCC_CA_With_Buttons_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_6_7SegmentCC_CA_With_Buttons_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_7_LCD_2x16_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_7_LCD_2x16_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_8_LCD_2x16_UART_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_8_LCD_2x16_UART_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תפענח_קוד — Ch02_9_Interesting_IO_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch02_Digital_Input_Output/תפענח_קוד/Ch02_9_Interesting_IO_Trace.pdf"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "פסיקות חיצוניות (External Interrupts)",
+      "badge": "17 קבצי C · 6 מסמכים",
+      "badge_note": "external interrupts, flags, ISR structure, and event-driven logic",
+      "subtopics": [
+        "What To Connect: buttons or external interrupt lines LEDs",
+        "Ch03_1_Simple: 5 דוגמאות קוד",
+        "Ch03_2_Average: 5 דוגמאות קוד",
+        "Ch03_3_Advanced: 5 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_1_Simple (1)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_1_Simple (1).pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_1_Simple_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_1_Simple_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_2_Average (1)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_2_Average (1).pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_2_Average_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_2_Average_Trace.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_3_Advanced (1)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_3_Advanced (1).pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch3 — Ch03_3_Advanced_Trace",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_3_Advanced_Trace.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "Ch3 — Ch03_Interrupts",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_Interrupts.rar"
+        },
+        {
+          "kind": "code",
+          "label": "ex01ledOnOff",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_1_Simple/ex01ledOnOff.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex04ledsleft",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_1_Simple/ex04ledsleft.c"
+        },
+        {
+          "kind": "code",
+          "label": "int01_toggle_led_irq",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_2_Average/int01_toggle_led_irq.c"
+        },
+        {
+          "kind": "code",
+          "label": "int02_irq_counter_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_2_Average/int02_irq_counter_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "int01_toggle_led_irq",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_3_Advanced/int01_toggle_led_irq.c"
+        },
+        {
+          "kind": "code",
+          "label": "int02_irq_counter_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch03_Interrupts/Ch03_3_Advanced/int02_irq_counter_template.c"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "טיימרים ומונים (Timer0, Timer1, Timer2)",
+      "badge": "58 קבצי C · 7 מסמכים",
+      "badge_note": "timer modes, counters, delays, and periodic tasks",
+      "subtopics": [
+        "What To Connect: LEDs optional buzzer or display",
+        "Ch04_1_Simple_Corrected: 12 דוגמאות קוד",
+        "Ch04_2_Average_Corrected: 12 דוגמאות קוד",
+        "Ch04_3_Advanced_Corrected: 12 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "Ch4 — 711911-Nus_bmicro bakar-Tohnit Limudim Hadasha-2024-FH-5.11.23 (1)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/711911-Nus_bmicro bakar-Tohnit Limudim Hadasha-2024-FH-5.11.23 (1).pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "Ch4 — Ch04_1_Simple_Corrected",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_1_Simple_Corrected.zip"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_1_Simple_Corrected_Trace_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_1_Simple_Corrected_Trace_HE.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_1_Simple_Corrected_Write_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_1_Simple_Corrected_Write_HE.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "Ch4 — Ch04_2_Average",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "Ch4 — Ch04_2_Average_Corrected",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average_Corrected.zip"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_2_Average_Corrected_Trace_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average_Corrected_Trace_HE.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_2_Average_Corrected_Write_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average_Corrected_Write_HE.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "Ch4 — Ch04_3_Advanced_Corrected",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_3_Advanced_Corrected.zip"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_3_Advanced_Trace_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_3_Advanced_Trace_HE.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "Ch4 — Ch04_3_Advanced_Write_HE",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_3_Advanced_Write_HE.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "timers01",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_1_Simple_Corrected/timers01.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01_blocking_delay_reference",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average_Corrected/ex01_blocking_delay_reference.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex02_autoreload_reference",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_2_Average_Corrected/ex02_autoreload_reference.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex01_extended_counter32",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_3_Advanced_Corrected/ex01_extended_counter32.c"
+        },
+        {
+          "kind": "code",
+          "label": "ex02_hardware_gated_width",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch04_Timers/Ch04_3_Advanced_Corrected/ex02_hardware_gated_width.c"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "קלט אנלוגי (ADC) — מדידה ובקרה",
+      "badge": "26 קבצי C",
+      "badge_note": "analog input, thresholds, filtering, displays, and ADC-based control logic",
+      "subtopics": [
+        "What To Connect: potentiometer analog sensors LEDs `7-segment` or LCD depending on the subfolder",
+        "Ch05_ADC_1_Simple: 10 דוגמאות קוד",
+        "Ch05_ADC_2_Average: 5 דוגמאות קוד",
+        "Ch05_ADC_3_LCD_7Segment: 5 דוגמאות קוד",
+        "Ch05_ADC_4_ADC_IO: 3 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "adc01_basic_threshold",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_1_Simple/adc01_basic_threshold.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc02_bargraph_p2",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_1_Simple/adc02_bargraph_p2.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc11_7seg_percent_meter",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_2_Average/adc11_7seg_percent_meter.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc12_7seg_voltmeter_mv",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_2_Average/adc12_7seg_voltmeter_mv.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc16_lcd_raw_voltage",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_3_LCD_7Segment/adc16_lcd_raw_voltage.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc17_lcd_dual_channel",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_3_LCD_7Segment/adc17_lcd_dual_channel.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc_io01_threshold_led",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_4_ADC_IO/adc_io01_threshold_led.c"
+        },
+        {
+          "kind": "code",
+          "label": "adc_io03_dual_channel_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch05_ADC/Ch05_ADC_4_ADC_IO/adc_io03_dual_channel_template.c"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "פלט דמוי-אנלוגי (PCA/PWM) — לדים, RGB, מנוע וסרוו",
+      "badge": "16 קבצי C",
+      "badge_note": "PCA/PWM for LEDs, RGB, motors, and servo control",
+      "subtopics": [
+        "What To Connect: LED RGB LED motor driver servo",
+        "Ch06_PCA_PWM_1_Simple: 4 דוגמאות קוד",
+        "Ch06_PCA_PWM_2_Average: 6 דוגמאות קוד",
+        "Ch06_PCA_PWM_3_Advanced: 4 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "pca01_pwm_fixed_75_percent",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_1_Simple/pca01_pwm_fixed_75_percent.c"
+        },
+        {
+          "kind": "code",
+          "label": "pca02_pwm_fade_up_down",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_1_Simple/pca02_pwm_fade_up_down.c"
+        },
+        {
+          "kind": "code",
+          "label": "pca05_rgb_basic_colors",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_2_Average/pca05_rgb_basic_colors.c"
+        },
+        {
+          "kind": "code",
+          "label": "pca06_rgb_mixed_colors",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_2_Average/pca06_rgb_mixed_colors.c"
+        },
+        {
+          "kind": "code",
+          "label": "pwm01_rgb_scene_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_3_Advanced/pwm01_rgb_scene_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "pwm02_motor_ramp_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch06_PCA_PWM/Ch06_PCA_PWM_3_Advanced/pwm02_motor_ramp_template.c"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "תקשורת טורית (UART) — 8 ו-9 סיביות והתקנים חיצוניים",
+      "badge": "22 קבצי C",
+      "badge_note": "simplex, half duplex, 8-bit, 9-bit, parity-like logic, and serial devices",
+      "subtopics": [
+        "Typical Pins: UART routed through crossbar",
+        "What To Connect: PC terminal optional LCD optional UART devices such as GSM, GPS, Bluetooth, RFID, MP3 modules",
+        "Ch07_UART_Serial_1_Simple: 4 דוגמאות קוד",
+        "Ch07_UART_Serial_2_Average: 6 דוגמאות קוד",
+        "Ch07_UART_Serial_3_Advanced: 4 דוגמאות קוד",
+        "Ch07_UART_Serial_4_Devices: 5 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "serial01_8bit_simplex_tx_hello",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_1_Simple/serial01_8bit_simplex_tx_hello.c"
+        },
+        {
+          "kind": "code",
+          "label": "serial02_8bit_simplex_tx_counter",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_1_Simple/serial02_8bit_simplex_tx_counter.c"
+        },
+        {
+          "kind": "code",
+          "label": "serial05_8bit_halfduplex_string_echo",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_2_Average/serial05_8bit_halfduplex_string_echo.c"
+        },
+        {
+          "kind": "code",
+          "label": "serial06_8bit_halfduplex_command_menu",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_2_Average/serial06_8bit_halfduplex_command_menu.c"
+        },
+        {
+          "kind": "code",
+          "label": "serial11_9bit_rx_parity_check",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_3_Advanced/serial11_9bit_rx_parity_check.c"
+        },
+        {
+          "kind": "code",
+          "label": "serial12_9bit_tx_parity_frame",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_3_Advanced/serial12_9bit_tx_parity_frame.c"
+        },
+        {
+          "kind": "code",
+          "label": "uart_dev01_gsm_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_4_Devices/uart_dev01_gsm_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "uart_dev02_gps_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch07_UART_Serial/Ch07_UART_Serial_4_Devices/uart_dev02_gps_template.c"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "תקשורת I2C / SMBus — ספריית התקנים",
+      "badge": "41 קבצי C",
+      "badge_note": "SMBus/I2C communication with many real external devices • RTC, EEPROM, I/O expanders, ADC/DAC, OLED, motion, light, pressure, temperature, humidity, current and PWM driver devices",
+      "subtopics": [
+        "Typical Pins: software I2C examples in the new device folder use `P1.0=SCL` and `P1.1=SDA` status LED examples usually use `P0.5`",
+        "What To Connect: DS1307 or DS3231 RTC PCF8574 or MCP23017 expander AT24C02 EEPROM LM75 or TMP102 temperature sensor BH1750 light sensor SSD1306 OLED PCF8591 ADC/DAC MCP4725 DAC ADS1115 ADC INA219 current sensor MPU6050 motion sensor BME2",
+        "Ch08_I2C_1_Simple: 2 דוגמאות קוד",
+        "Ch08_I2C_2_Average: 2 דוגמאות קוד",
+        "Ch08_I2C_4_Devices: 30 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "I2C_basic",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_1_Simple/I2C_basic.c"
+        },
+        {
+          "kind": "code",
+          "label": "ds1307",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_1_Simple/ds1307.c"
+        },
+        {
+          "kind": "code",
+          "label": "i2c03_lcd_i2c_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_2_Average/i2c03_lcd_i2c_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "i2c05_project_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_2_Average/i2c05_project_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "i2c21_ds3231_rtc_detect",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_4_Devices/i2c21_ds3231_rtc_detect.c"
+        },
+        {
+          "kind": "code",
+          "label": "i2c22_pcf8574_output_expander",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch08_I2C/Ch08_I2C_4_Devices/i2c22_pcf8574_output_expander.c"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "תקשורת SPI — תצוגות ומצגים מהירים",
+      "badge": "6 קבצי C",
+      "badge_note": "SPI basics, displays, and external high-speed peripherals",
+      "subtopics": [
+        "Typical Pins: routed through crossbar according to the project",
+        "What To Connect: shift registers TFT display SPI ADC or DAC",
+        "Ch09_SPI_1_Simple: 3 דוגמאות קוד",
+        "Ch09_SPI_2_Average: 2 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "spi01_send_byte_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch09_SPI/Ch09_SPI_1_Simple/spi01_send_byte_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "spi04_display_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch09_SPI/Ch09_SPI_1_Simple/spi04_display_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "spi_avg01_tft_init_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch09_SPI/Ch09_SPI_2_Average/spi_avg01_tft_init_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "tft_spi",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch09_SPI/Ch09_SPI_2_Average/tft_spi.c"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "תצוגות מתקדמות — OLED, מטריצת LED, TM1637 ו-TFT SPI",
+      "badge": "34 קבצי C",
+      "badge_note": "build a rich display chapter for C8051F380 • from simple `7-segment` and LCD to OLED, LED matrix, TM1637 and TFT SPI",
+      "subtopics": [
+        "Ch10_Displays_1_7Segment: 2 דוגמאות קוד",
+        "Ch10_Displays_3_Mixed: 5 דוגמאות קוד",
+        "Ch10_Displays_4_OLED: 3 דוגמאות קוד",
+        "Ch10_Displays_5_DotMatrix_Parallel: 5 דוגמאות קוד",
+        "Ch10_Displays_6_DotMatrix_Serial: 4 דוגמאות קוד",
+        "Ch10_Displays_7_TM1637: 2 דוגמאות קוד",
+        "Ch10_Displays_8_TFT_SPI: 6 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "master",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_1_7Segment/master.c"
+        },
+        {
+          "kind": "code",
+          "label": "display01_timer_lcd_stub",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_3_Mixed/display01_timer_lcd_stub.c"
+        },
+        {
+          "kind": "code",
+          "label": "display02_adc_lcd_stub",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_3_Mixed/display02_adc_lcd_stub.c"
+        },
+        {
+          "kind": "code",
+          "label": "oled01_init_pattern",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_4_OLED/oled01_init_pattern.c"
+        },
+        {
+          "kind": "code",
+          "label": "oled02_checkerboard",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_4_OLED/oled02_checkerboard.c"
+        },
+        {
+          "kind": "code",
+          "label": "dotmatrix_parallel",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_5_DotMatrix_Parallel/dotmatrix_parallel.c"
+        },
+        {
+          "kind": "code",
+          "label": "matrixs01_max7219_smile",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_6_DotMatrix_Serial/matrixs01_max7219_smile.c"
+        },
+        {
+          "kind": "code",
+          "label": "matrixs02_max7219_arrow_right",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_6_DotMatrix_Serial/matrixs02_max7219_arrow_right.c"
+        },
+        {
+          "kind": "code",
+          "label": "tm163701_count_0000_9999",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_7_TM1637/tm163701_count_0000_9999.c"
+        },
+        {
+          "kind": "code",
+          "label": "tm163702_clock_like_demo",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_7_TM1637/tm163702_clock_like_demo.c"
+        },
+        {
+          "kind": "code",
+          "label": "font8",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch10_Displays/Ch10_Displays_8_TFT_SPI/font8.c"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "פרויקטי גמר ומשולבים ב-C8051F380",
+      "badge": "15 קבצי C",
+      "badge_note": "stronger integrated end-of-course projects for C8051F380 • combinations of LCD, TM1637, I2C, OneWire, ADC, UART, PCA/PWM and display devices",
+      "subtopics": [
+        "Ch11_Final_Projects_2_Average: 8 דוגמאות קוד",
+        "Ch11_Final_Projects_3_Advanced: 5 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "ds18b20",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch11_Final_Projects/Ch11_Final_Projects_2_Average/ds18b20.c"
+        },
+        {
+          "kind": "code",
+          "label": "proj06_weather_station_lcd_i2c",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch11_Final_Projects/Ch11_Final_Projects_3_Advanced/proj06_weather_station_lcd_i2c.c"
+        },
+        {
+          "kind": "code",
+          "label": "proj07_dual_display_temp_station",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch11_Final_Projects/Ch11_Final_Projects_3_Advanced/proj07_dual_display_temp_station.c"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "חיישני OneWire (DS18B20) — מדידת טמפרטורה",
+      "badge": "31 קבצי C",
+      "badge_note": "dedicated OneWire chapter for C8051F380 • DS18B20 temperature work, ROM operations, matched sensors, templates for EEPROM/ID devices, and mixed LCD/TM1637 scenarios",
+      "subtopics": [
+        "Typical Pins: OneWire data line examples use `P1.2` status LED examples usually use `P0.5` LCD examples reuse the existing `4-bit LCD` helper TM1637 examples reuse the existing TM1637 helper",
+        "What To Connect: DS18B20 or DS18S20 optional second DS18B20 on the same bus optional TM1637 display optional LCD `2x16` optional iButton / ROM-based OneWire device for identification templates",
+        "Ch12_OneWire_1_Simple: 10 דוגמאות קוד",
+        "Ch12_OneWire_2_Average: 10 דוגמאות קוד",
+        "Ch12_OneWire_3_Advanced: 9 דוגמאות קוד"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "onewire01_presence_detect",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_1_Simple/onewire01_presence_detect.c"
+        },
+        {
+          "kind": "code",
+          "label": "onewire02_read_rom_to_port",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_1_Simple/onewire02_read_rom_to_port.c"
+        },
+        {
+          "kind": "code",
+          "label": "onewire11_lcd_basic_temperature",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_2_Average/onewire11_lcd_basic_temperature.c"
+        },
+        {
+          "kind": "code",
+          "label": "onewire12_lcd_hot_cold_meter",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_2_Average/onewire12_lcd_hot_cold_meter.c"
+        },
+        {
+          "kind": "code",
+          "label": "onewire21_search_rom_template",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_3_Advanced/onewire21_search_rom_template.c"
+        },
+        {
+          "kind": "code",
+          "label": "onewire22_match_rom_sensor1",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/Ch12_OneWire/Ch12_OneWire_3_Advanced/onewire22_match_rom_sensor1.c"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "icon": 13,
+      "title": "מסמכי האתר הישן — דפי שיעור ותיקיות דוגמאות (PDF + RAR)",
+      "badge": "24 קבצים",
+      "subtopics": [
+        "פלט ספרתי — הפעלת לדים (Ch01_DigIO)",
+        "קלט ספרתי — הפעלת לחצנים (Ch01_DigIOSw)",
+        "הפעלת 7 סגמנט (Ch01_DigIO7Seg)",
+        "הפעלת 7 סגמנט יחד עם מפסקים (Ch01_DigIOSw7Seg)",
+        "בונוס: מסך נומרי LCD 2×16 — 4 bit (Ch02_LCD_2x16)",
+        "בונוס: מסך נומרי ומנוע מתח ישר (Ch02_DC_Motor)",
+        "פסיקות חיצוניות (Ch03_INT01)",
+        "טיימרים — Timer0, Timer1, Timer2 (Ch04_Timers)",
+        "קלט אנלוגי — ADC in (Ch05_ADC)",
+        "תקשורת טורית 8 סיביות, 9 סיביות (Ch06_Serial)",
+        "פלט דמוי אנלוגי PCM/PWM (Ch07_PCA)",
+        "תקשורת SPI (Ch08_SPI)",
+        "מסך TFT/Magic Touch — SPI (TFTTouch)"
+      ],
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "פלט ספרתי — הפעלת לדים (Ch01_DigIO)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIO.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "קלט ספרתי — הפעלת לחצנים (Ch01_DigIOSw)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIOSw.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "הפעלת 7 סגמנט (Ch01_DigIO7Seg)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIO7Seg.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "הפעלת 7 סגמנט יחד עם מפסקים (Ch01_DigIOSw7Seg)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIOSw7Seg.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "בונוס: מסך נומרי LCD 2×16 — 4 bit (Ch02_LCD_2x16)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch02_LCD_2x16.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "בונוס: מסך נומרי ומנוע מתח ישר (Ch02_DC_Motor)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch02_DC_Motor.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "פסיקות חיצוניות (Ch03_INT01)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch03_INT01.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "טיימרים — Timer0, Timer1, Timer2 (Ch04_Timers)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch04_Timers.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "קלט אנלוגי — ADC in (Ch05_ADC)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch05_ADC.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תקשורת טורית 8 סיביות, 9 סיביות (Ch06_Serial)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch06_Serial.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "פלט דמוי אנלוגי PCM/PWM (Ch07_PCA)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch07_PCA.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "תקשורת SPI (Ch08_SPI)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch08_SPI.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסך TFT/Magic Touch — SPI (TFTTouch)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/TFTTouch.pdf"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch01_DigIO (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIO.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch01_DigIO7Seg (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIO7Seg.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch01_DigIOSw (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIOSw.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch01_DigIOSw7Seg (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch01_DigIOSw7Seg.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch02_DC_Motor (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch02_DC_Motor.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch02_LCD_2x16 (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch02_LCD_2x16.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch03_INT01 (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch03_INT01.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch04_Timers (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch04_Timers.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch05_ADC (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch05_ADC.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch06_Serial (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch06_Serial.rar"
+        },
+        {
+          "kind": "archive",
+          "label": "דוגמאות מהאתר הישן — Ch07_PCA (RAR)",
+          "url": "../../materials/mcu/c8051f380-silicon-labs/wpdl/Ch07_PCA.rar"
+        }
+      ]
+    }
+  ],
+  "slug": "c8051f380"
+}

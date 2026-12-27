@@ -1,0 +1,3 @@
+const int sensorPin=34, buttonPin=13; const int redPin=2, greenPin=4, bluePin=5; int modeValue=0;
+void setup(){ Serial.begin(115200); analogSetPinAttenuation(sensorPin, ADC_11db); pinMode(buttonPin,INPUT_PULLUP); ledcSetup(0,5000,8); ledcSetup(1,5000,8); ledcSetup(2,5000,8); ledcAttachPin(redPin,0); ledcAttachPin(greenPin,1); ledcAttachPin(bluePin,2); }
+void loop(){ if(digitalRead(buttonPin)==LOW){ modeValue=(modeValue+1)%3; delay(220); } int value=map(analogRead(sensorPin),0,4095,0,255); if(modeValue==0){ ledcWrite(0,value); ledcWrite(1,0); ledcWrite(2,0);} if(modeValue==1){ ledcWrite(0,0); ledcWrite(1,value); ledcWrite(2,0);} if(modeValue==2){ ledcWrite(0,0); ledcWrite(1,0); ledcWrite(2,value);} }

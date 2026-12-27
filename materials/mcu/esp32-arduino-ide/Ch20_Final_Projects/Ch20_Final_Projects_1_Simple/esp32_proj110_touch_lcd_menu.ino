@@ -1,0 +1,1 @@
+#include <LiquidCrystal.h>\nLiquidCrystal lcd(23,22,21,19,18,5); int itemValue=0; void setup(){lcd.begin(16,2);} void loop(){if(touchRead(T0)<40) itemValue=0; if(touchRead(T3)<40) itemValue=1; if(touchRead(T4)<40) itemValue=2; lcd.setCursor(0,0); lcd.print("Menu "); lcd.print(itemValue); lcd.print("    "); delay(100);}

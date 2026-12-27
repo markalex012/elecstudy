@@ -1,0 +1,1 @@
+const int in1=18, in2=19, enA=23; int speedValue=0; void setup(){pinMode(in1,OUTPUT); pinMode(in2,OUTPUT); digitalWrite(in1,HIGH); digitalWrite(in2,LOW); ledcSetup(0,1000,8); ledcAttachPin(enA,0);} void loop(){if(touchRead(T0)<40) speedValue+=20; if(touchRead(T3)<40) speedValue-=20; speedValue=constrain(speedValue,0,255); ledcWrite(0,speedValue); delay(80);}

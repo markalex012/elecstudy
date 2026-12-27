@@ -1,0 +1,1 @@
+void buttonTask(void *pvParameters){ pinMode(13,INPUT_PULLUP); while(true){ if(digitalRead(13)==LOW) Serial.println("Pressed"); vTaskDelay(100 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(buttonTask,"Button",2048,NULL,1,NULL);} void loop(){}

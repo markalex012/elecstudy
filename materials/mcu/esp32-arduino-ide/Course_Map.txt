@@ -1,0 +1,117 @@
+ESP32 Arduino IDE Course Map
+
+Ch01_Basics_ESP32
+- Board setup in Arduino IDE
+- GPIO basics
+- Serial Monitor and debugging
+- Built-in LED and timing
+
+Ch02_Digital_Input_Output
+- LEDs
+- Buttons
+- Port-style thinking
+- 7-segment and LCD examples
+
+Ch03_PWM_LEDC
+- LEDC channels
+- LED dimming
+- RGB LED
+- DC motor speed
+- Servo with ESP32-friendly control
+
+Ch04_ADC
+- analogRead on ESP32
+- attenuation and scaling
+- filtering and averaging
+- ADC control projects
+
+Ch05_Interrupts
+- attachInterrupt
+- volatile variables
+- event counting
+- interrupt-driven systems
+
+Ch06_UART_Serial
+- UART basics
+- multiple serial channels
+- command protocols
+- external UART devices
+
+Ch07_SPI
+- SPI bus
+- chip select logic
+- sensors and display drivers
+- storage and RFID
+
+Ch08_I2C
+- Wire library
+- I2C scanners
+- sensors, RTC, displays, expanders
+
+Ch09_OneWire
+- DS18B20
+- OneWire ROM codes
+- multiple sensors on one bus
+
+Ch10_DAC
+- DAC pins on ESP32
+- analog output waveforms
+- audio tones
+- mixed ADC + DAC control
+
+Ch11_Touch_Pins
+- capacitive touch pads
+- thresholds
+- touch control systems
+
+Ch12_WiFi
+- station mode
+- access point mode
+- connecting to router
+- basic WiFi projects
+
+Ch13_WebServer
+- local web interface
+- sensor pages
+- control pages
+- dashboard basics
+
+Ch14_Bluetooth_Classic
+- Bluetooth serial
+- phone control
+- command links
+
+Ch15_BLE
+- BLE advertising
+- services and characteristics
+- sensor broadcasting
+
+Ch16_Preferences_EEPROM_NVS
+- saving settings
+- reading saved data
+- persistent state
+
+Ch17_ESP_NOW
+- peer-to-peer ESP32 communication
+- sender/receiver examples
+- wireless control links
+
+Ch18_FreeRTOS_Dual_Core
+- tasks
+- delays and scheduling
+- pinned tasks
+- producer-consumer style demos
+
+Ch19_Sleep_Wakeup
+- light sleep
+- deep sleep
+- timer wakeup
+- touch and external wakeup
+
+Ch20_Final_Projects
+- mixed-topic systems
+- WiFi + sensors + display
+- control stations
+- monitoring nodes
+Ch21_RTC_BuiltIn
+Ch22_I2S

@@ -1,0 +1,1 @@
+#include <LiquidCrystal.h>\nLiquidCrystal lcd(23,22,21,19,18,5); void setup(){lcd.begin(16,2); lcd.print("Sleep demo"); delay(800); esp_sleep_enable_timer_wakeup(3000000); esp_deep_sleep_start();} void loop(){}

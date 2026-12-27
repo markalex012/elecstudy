@@ -1,0 +1,3 @@
+const int pins[] = {32,33,34,35}; const int checkButton=13; int password[] = {1,2,3,4};
+void setup(){ Serial.begin(115200); for(int i=0;i<4;i++) analogSetPinAttenuation(pins[i], ADC_11db); pinMode(checkButton,INPUT_PULLUP); }
+void loop(){ int d0=map(analogRead(pins[0]),0,4095,0,9); int d1=map(analogRead(pins[1]),0,4095,0,9); int d2=map(analogRead(pins[2]),0,4095,0,9); int d3=map(analogRead(pins[3]),0,4095,0,9); Serial.print(d0); Serial.print(d1); Serial.print(d2); Serial.println(d3); if(digitalRead(checkButton)==LOW){ bool ok=d0==password[0]&&d1==password[1]&&d2==password[2]&&d3==password[3]; Serial.println(ok ? "ACCESS" : "DENIED"); delay(500);} delay(180); }

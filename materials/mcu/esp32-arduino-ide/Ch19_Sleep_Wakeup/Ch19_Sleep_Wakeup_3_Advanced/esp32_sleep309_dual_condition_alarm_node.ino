@@ -1,0 +1,1 @@
+RTC_DATA_ATTR bool alarmValue=false; void setup(){Serial.begin(115200); alarmValue = touchRead(T0)<40 || analogRead(34)>2000; Serial.println(alarmValue); esp_sleep_enable_timer_wakeup(3000000); esp_deep_sleep_start();} void loop(){}

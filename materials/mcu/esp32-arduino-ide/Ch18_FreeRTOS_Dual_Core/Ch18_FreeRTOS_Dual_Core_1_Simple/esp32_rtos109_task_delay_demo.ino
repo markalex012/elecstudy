@@ -1,0 +1,1 @@
+void fastTask(void *pvParameters){ while(true){ Serial.println("Fast"); vTaskDelay(200 / portTICK_PERIOD_MS);} } void slowTask(void *pvParameters){ while(true){ Serial.println("Slow"); vTaskDelay(1000 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(fastTask,"Fast",2048,NULL,1,NULL); xTaskCreate(slowTask,"Slow",2048,NULL,1,NULL);} void loop(){}

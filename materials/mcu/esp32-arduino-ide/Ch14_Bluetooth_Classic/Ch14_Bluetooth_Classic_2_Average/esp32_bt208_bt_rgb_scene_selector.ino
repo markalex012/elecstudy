@@ -1,0 +1,2 @@
+#include <BluetoothSerial.h>
+BluetoothSerial SerialBT; const int r=2,g=4,b=5; void setup(){pinMode(r,OUTPUT); pinMode(g,OUTPUT); pinMode(b,OUTPUT); SerialBT.begin("ESP32_BT");} void loop(){if(SerialBT.available()){char c=SerialBT.read(); if(c=='1'){digitalWrite(r,1);digitalWrite(g,0);digitalWrite(b,0);} if(c=='2'){digitalWrite(r,0);digitalWrite(g,1);digitalWrite(b,0);} if(c=='3'){digitalWrite(r,0);digitalWrite(g,0);digitalWrite(b,1);}}}

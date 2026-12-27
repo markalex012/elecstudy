@@ -439,6 +439,30 @@
   color: #124a24;
 }
 
+.subpage-btn.code {
+  border-color: #9fc8d6;
+  background: linear-gradient(180deg, #eef8fb, #d8eef5);
+  color: #13404f;
+}
+
+.subpage-btn.archive {
+  border-color: #e6c58a;
+  background: linear-gradient(180deg, #fff9ec, #fdebc8);
+  color: #5a3a08;
+}
+
+.subpage-btn.doc {
+  border-color: #b9c4da;
+  background: linear-gradient(180deg, #f3f6fb, #e2e9f4);
+  color: #26364f;
+}
+
+.subpage-btn.link {
+  border-color: #9fd6cf;
+  background: linear-gradient(180deg, #effbf8, #d5f1ec);
+  color: #0f4a44;
+}
+
 a.subpage-btn:hover {
   transform: translateY(-1px);
   filter: brightness(0.97);
@@ -814,3 +838,235 @@ a.subpage-btn.pdf:hover {
     padding: 10px 12px;
   }
 }
+
+/* ---- Migrated legacy content (projects, books, links, tools, html blocks) ---- */
+.html-block-body {
+  display: grid;
+  gap: 10px;
+}
+.html-block-body > p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #4b4263;
+}
+.html-block-body ul {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: #3d2358;
+}
+.html-block-body h4 {
+  margin: 6px 0 0;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+/* Project cards with thumbnails (Automation / Robotics) */
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+.proj-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  border: 1.5px solid #e5ddf7;
+  box-shadow: 0 2px 10px rgba(74, 38, 138, 0.06);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.proj-card:hover {
+  transform: translateY(-2px);
+  border-color: #6d28d9;
+  box-shadow: 0 8px 22px rgba(109, 40, 217, 0.14);
+}
+.proj-thumb {
+  display: block;
+  aspect-ratio: 521 / 193;
+  background: #f5f0ff;
+  overflow: hidden;
+}
+.proj-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.proj-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  flex: 1;
+}
+.proj-title {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.proj-body .subpage-btn {
+  min-height: 36px;
+  font-size: 0.82rem;
+  margin-top: auto;
+}
+
+/* Books grid — book cover used as icon (per owner request) */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+}
+.book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #e5ddf7;
+  box-shadow: 0 2px 10px rgba(74, 38, 138, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.book-card:hover {
+  transform: translateY(-2px);
+  border-color: #7d40aa;
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.16);
+}
+.book-cover {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border-radius: 10px;
+  background: linear-gradient(160deg, #f6f0ff, #ebe0fb);
+}
+.book-cover img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 8px 18px rgba(40, 16, 82, 0.28);
+  display: block;
+}
+.book-title {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink);
+  text-align: center;
+  line-height: 1.35;
+}
+.book-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #4f2d6e;
+  text-align: center;
+  line-height: 1.45;
+}
+.book-card .subpage-btn {
+  width: 100%;
+  min-height: 36px;
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+/* Link collections (Arduino / Silicon Labs / ESP32 links & CAM projects) */
+.link-groups {
+  display: grid;
+  gap: 18px;
+}
+.link-group-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 1.04rem;
+  color: var(--ink);
+}
+.link-group-count {
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f3ecff;
+  color: #5b21b6;
+  border: 1px solid #d9cdf5;
+}
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 12px;
+}
+.link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #e5ddf7;
+  box-shadow: 0 2px 8px rgba(74, 38, 138, 0.05);
+}
+.link-card h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #1e1238;
+  line-height: 1.35;
+}
+.link-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: #4b4263;
+  line-height: 1.5;
+}
+.link-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.link-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f3ecff;
+  color: #5b21b6;
+}
+.link-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+.link-actions .subpage-btn {
+  min-height: 34px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+/* Embedded interactive tools */
+.tool-embed {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.tool-embed-body {
+  padding: 14px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #e5ddf7;
+  overflow-x: auto;
+}
+

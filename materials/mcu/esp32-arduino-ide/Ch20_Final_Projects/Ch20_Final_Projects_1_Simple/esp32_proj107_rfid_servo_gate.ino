@@ -1,0 +1,1 @@
+#include <SPI.h>\n#include <MFRC522.h>\n#include <ESP32Servo.h>\nMFRC522 rfid(5,27); Servo myServo; void setup(){SPI.begin(18,19,23,5); rfid.PCD_Init(); myServo.attach(13);} void loop(){if(!rfid.PICC_IsNewCardPresent() || !rfid.PICC_ReadCardSerial()) return; if(rfid.uid.uidByte[0]==0xDE) myServo.write(180); else myServo.write(0); delay(800);}

@@ -1,0 +1,1 @@
+void blinkTask(void *pvParameters){ pinMode(2,OUTPUT); while(true){ digitalWrite(2,!digitalRead(2)); vTaskDelay(300 / portTICK_PERIOD_MS);} } void setup(){ xTaskCreate(blinkTask,"Blink",2048,NULL,1,NULL);} void loop(){}

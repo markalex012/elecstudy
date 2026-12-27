@@ -1,0 +1,1 @@
+RTC_DATA_ATTR int lastCause=0; void setup(){Serial.begin(115200); lastCause=(int)esp_sleep_get_wakeup_cause(); Serial.println(lastCause); esp_sleep_enable_timer_wakeup(2000000); esp_deep_sleep_start();} void loop(){}

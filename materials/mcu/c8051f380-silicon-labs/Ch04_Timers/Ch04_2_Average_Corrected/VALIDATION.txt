@@ -1,0 +1,16 @@
+PASS: transformed ISO C90 syntax for all 18 C files, zero GCC diagnostics.
+PASS: 12 Keil Targets, all source/include paths, one main each, unique output folders.
+PASS: example 02 ISR logic and boundary assertions.
+PASS: example 03 ISR logic and boundary assertions.
+PASS: example 04 ISR logic and boundary assertions.
+PASS: example 05 ISR logic and boundary assertions.
+PASS: example 06 ISR logic and boundary assertions.
+PASS: example 07 ISR logic and boundary assertions.
+PASS: example 08 ISR logic and boundary assertions.
+PASS: example 09 ISR logic and boundary assertions.
+PASS: example 10 ISR logic and boundary assertions.
+PASS: example 11 ISR logic and boundary assertions.
+PASS: example 12 ISR logic and boundary assertions.
+PASS: zero delay is a no-op; all 65536 delay_us arithmetic inputs; timer reloads.
+NOT TESTED: native Keil C51 compile/link, SFR/bit hardware behavior, ISR timing, physical wiring.
+Host tests use ordinary volatile variables for SFR/bits and invoke ISR functions manually.

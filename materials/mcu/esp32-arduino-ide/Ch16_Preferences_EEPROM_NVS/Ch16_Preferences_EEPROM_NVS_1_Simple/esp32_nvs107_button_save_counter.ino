@@ -1,0 +1,2 @@
+#include <Preferences.h>
+Preferences prefs; const int buttonPin=13; int countValue=0; bool armed=true; void setup(){Serial.begin(115200); pinMode(buttonPin,INPUT_PULLUP); prefs.begin("demo", false); countValue=prefs.getInt("count",0);} void loop(){if(digitalRead(buttonPin)==LOW && armed){countValue++; prefs.putInt("count",countValue); Serial.println(countValue); armed=false;} if(digitalRead(buttonPin)==HIGH) armed=true; delay(40);}

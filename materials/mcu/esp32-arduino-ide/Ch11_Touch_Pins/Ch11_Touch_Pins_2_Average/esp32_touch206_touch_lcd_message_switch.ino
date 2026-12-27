@@ -1,0 +1,1 @@
+#include <LiquidCrystal.h>\nLiquidCrystal lcd(23,22,21,19,18,5); void setup(){lcd.begin(16,2);} void loop(){if(touchRead(T0)<40){lcd.clear(); lcd.print("Hello");} if(touchRead(T3)<40){lcd.clear(); lcd.print("ESP32");} if(touchRead(T4)<40){lcd.clear(); lcd.print("Touch mode");} delay(120);}

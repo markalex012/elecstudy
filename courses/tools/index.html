@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="מחשבונים וסימולטורים — מחשבון נגדים, מחולל C8051F380 (Silicon Labs) וסימולטור BJT — ElecStudy.">
+<title>מחשבונים וסימולטורים | ElecStudy</title>
+<link rel="icon" href="../../Icon.jpg">
+<link rel="stylesheet" href="../../style.css?v=14">
+<link rel="stylesheet" href="../../course.css?v=13">
+<link rel="stylesheet" href="../../assets/tools/resistor-calculator.css?v=1">
+<link rel="stylesheet" href="../../assets/tools/configurator.css?v=1">
+<style>
+.tool-bjt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.tool-bjt-fig { margin: 0; padding: 10px; border-radius: 12px; background: #fff; border: 1.5px solid #e5ddf7; text-align: center; }
+.tool-bjt-fig img { max-width: 100%; height: auto; display: block; margin: 0 auto 6px; border-radius: 8px; }
+.tool-bjt-fig figcaption { font-size: .82rem; font-weight: 700; color: #441d66; }
+</style>
+</head>
+<body>
+<a class="skip" href="#tools-root">לכלים</a>
+<div class="layout">
+<main>
+<header class="hero hero-banner">
+<h1 class="sr-only">מחשבונים וסימולטורים — כלים אינטראקטיביים לאלקטרוניקה</h1>
+<img class="hero-banner-img" src="../../assets/banners/equipment-hero.jpg" alt="מחשבונים וסימולטורים — ElecStudy">
+</header>
+
+<div class="course-shell" id="tools-root">
+  <nav class="breadcrumbs" aria-label="פירורי לחם">
+    <a href="../../index.html">ראשי</a>
+    <span aria-hidden="true">/</span>
+    <a href="../../index.html">ספרים, כלים ושיעורים</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">מחשבונים וסימולטורים</span>
+  </nav>
+  <header class="course-head">
+    <div class="course-head-main">
+      <h1>מחשבונים וסימולטורים</h1>
+      <p class="course-sub">כלים אינטראקטיביים ללימוד אלקטרוניקה ומיקרובקרים: מחשבון נגדים, מחולל אוגרים ל-C8051F380 (Silicon Labs) וסימולטור BJT.</p>
+    </div>
+    <div class="course-meta">
+      <span class="meta-pill accent">4 כלים</span>
+      <span class="meta-pill">Resistor · C8051 · BJT</span>
+      <span class="meta-pill">פועל בדפדפן</span>
+    </div>
+  </header>
+  <section class="section-card" id="tool-resistor" style="margin-bottom:16px">
+    <div class="section-card-head"><h3>מחשבון נגדים — צפייה ופענוח צבעים</h3></div>
+    <div class="section-card-body">
+      <div class="tool-embed">
+        <div class="tool-embed-body">
+          <div class="elecstudy-resistor-calculator" data-resistor-calculator>
+            <noscript>צריך להפעיל JavaScript כדי להשתמש במחשבון הנגדים.</noscript>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-card" id="tool-c8051-config" style="margin-bottom:16px">
+    <div class="section-card-head"><h3>C8051F380 Silicon Labs — מחולל קונפיגורציה (Full Configurator)</h3></div>
+    <div class="section-card-body">
+      <div class="tool-embed">
+        <div class="tool-embed-body">
+          <div class="c8051-app" data-c8051-configurator>
+            <noscript>צריך להפעיל JavaScript כדי להשתמש במחולל הקונפיגורציה.</noscript>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-card" id="tool-c8051-crossbar" style="margin-bottom:16px">
+    <div class="section-card-head"><h3>C8051F380 Silicon Labs — Basic Crossbar Simulator</h3></div>
+    <div class="section-card-body">
+      <div class="tool-embed">
+        <div class="tool-embed-body">
+          <div class="c8051-app" data-c8051-basic-crossbar>
+            <noscript>צריך להפעיל JavaScript כדי להשתמש בסימולטור ה-Crossbar.</noscript>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-card" id="tool-bjt" style="margin-bottom:16px">
+    <div class="section-card-head"><h3>סימולטור BJT DC — טרנזיסטור NPN</h3></div>
+    <div class="section-card-body">
+      <div class="tool-bjt-grid">
+        <figure class="tool-bjt-fig"><img loading="lazy" src="../../assets/tools/transistor/NPN_Fixed_Bias-1.jpg" alt="NPN Fixed Bias"><figcaption>NPN Fixed Bias</figcaption></figure><figure class="tool-bjt-fig"><img loading="lazy" src="../../assets/tools/transistor/NPN_Collector_To_Base_Bias-1.jpg" alt="Collector-to-Base Feedback Bias"><figcaption>Collector-to-Base Feedback Bias</figcaption></figure><figure class="tool-bjt-fig"><img loading="lazy" src="../../assets/tools/transistor/NPN_Base_with_Emitter_Bias-1.jpg" alt="Emitter Bias"><figcaption>Emitter Bias</figcaption></figure><figure class="tool-bjt-fig"><img loading="lazy" src="../../assets/tools/transistor/NPN_Voltage_Divide_Bias-1.jpg" alt="Voltage Divider Bias"><figcaption>Voltage Divider Bias</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <p class="section-lead">כלים נוספים וקישורים: <a href="../links/index.html">קישורים ומשאבים</a> · <a href="../books/index.html">ספרים אלקטרוניים</a> · <a href="../multisim/index.html">סימולציות MultiSim</a>.</p>
+</div>
+</main>
+<aside aria-label="אתרים נוספים" data-shell-sidebar data-base-path="../../"></aside>
+</div>
+<footer class="site-footer" dir="ltr" lang="en" role="contentinfo">
+<p class="site-footer-text">Copyright © 2026 ElecStudy.org – Electronics Education Taslitski Mark <a href="mailto:markalex012@gmail.com">markalex012@gmail.com</a> <a href="https://wa.me/972507612239" target="_blank" rel="noopener">WhatsApp 050-7612239</a></p>
+</footer>
+<script src="../../shared/site-config.js?v=5" defer></script>
+<script src="../../shared/shell.js?v=6" defer></script>
+<script src="../../assets/tools/resistor-calculator.js"></script>
+<script src="../../assets/tools/configurator.js"></script>
+<script src="../../assets/tools/basic-crossbar.js"></script>
+</body>
+</html>

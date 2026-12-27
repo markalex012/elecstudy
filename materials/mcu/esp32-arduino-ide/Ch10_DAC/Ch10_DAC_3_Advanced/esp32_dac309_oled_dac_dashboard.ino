@@ -1,0 +1,6 @@
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+Adafruit_SSD1306 display(128,64,&Wire,-1); int value=0;
+void setup(){ Wire.begin(21,22); display.begin(SSD1306_SWITCHCAPVCC,0x3C); }
+void loop(){ dacWrite(25,value); display.clearDisplay(); display.setTextSize(2); display.setTextColor(SSD1306_WHITE); display.setCursor(0,0); display.print("DAC "); display.println(value); display.display(); value=(value+8)%256; delay(120); }

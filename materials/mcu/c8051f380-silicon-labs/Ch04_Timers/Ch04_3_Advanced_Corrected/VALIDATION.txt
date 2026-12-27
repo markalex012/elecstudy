@@ -1,0 +1,16 @@
+PASS: transformed C90 syntax for all firmware/support C files; zero GCC diagnostics.
+PASS: example 01, algorithm boundary tests using actual transformed source.
+PASS: example 02, algorithm boundary tests using actual transformed source.
+PASS: example 03, algorithm boundary tests using actual transformed source.
+PASS: example 04, algorithm boundary tests using actual transformed source.
+PASS: example 05, algorithm boundary tests using actual transformed source.
+PASS: example 06, algorithm boundary tests using actual transformed source.
+PASS: example 07, algorithm boundary tests using actual transformed source.
+PASS: example 08, algorithm boundary tests using actual transformed source.
+PASS: example 09, algorithm boundary tests using actual transformed source.
+PASS: example 10, algorithm boundary tests using actual transformed source.
+PASS: example 11, algorithm boundary tests using actual transformed source.
+PASS: example 12, algorithm boundary tests using actual transformed source.
+PASS: 12 Targets, one main each, all local dependencies, separate output folders.
+NOT TESTED: native C51 build/link, hardware registers, interrupt execution time or physical board.
+Host uses uint32_t for C51 U32, volatile variables for SFR/bits, manually injected timer/edge events.

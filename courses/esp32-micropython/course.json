@@ -1,0 +1,4242 @@
+{
+  "title": "ESP32 MicroPython",
+  "subtitle": "קורס ESP32-WROOM ב-MicroPython — 21 פרקים: REPL, GPIO, PWM, ADC, DAC, Touch, פסיקות, UART, SPI, I2C, OneWire, RTC/NTP, I2S, Wi-Fi, WebServer, BLE, מערכת קבצים, uasyncio, ESP-NOW ו-Sleep",
+  "heroSummary": "קורס ESP32 ב-MicroPython: 21 פרקים, 714 סקריפטים (.py) ו-31 מסמכי Word/PDF — מ-REPL ו-boot.py ועד WebServer, BLE, uasyncio, ESP-NOW ו-I2S.",
+  "groupName": "מיקרובקרים",
+  "meta": [
+    {
+      "label": "ESP32-WROOM · MicroPython"
+    },
+    {
+      "label": "21 פרקים · 714 סקריפטים"
+    },
+    {
+      "label": "31 מסמכים · 7 תתי-פרקים מרובי-רמה"
+    },
+    {
+      "label": "MicroPython",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "פרקי הקורס",
+  "docsTabLabel": "מקורות והתקנה",
+  "officialDocsTitle": "מקורות, פינים, התקנה ומפת קורס",
+  "officialDocs": [
+    {
+      "kind": "doc",
+      "label": "מפת הקורס — ESP32 MicroPython (TXT)",
+      "url": "../../materials/mcu/esp32-upython/Course_Map.txt"
+    },
+    {
+      "kind": "doc",
+      "label": "מדריך פינים — ESP32 MicroPython (Markdown)",
+      "url": "../../materials/mcu/esp32-upython/ESP32_uPython_Pin_Guide.md",
+      "primary": true
+    },
+    {
+      "kind": "doc",
+      "label": "ספריות והתקנה — MicroPython (Markdown)",
+      "url": "../../materials/mcu/esp32-upython/Libraries_And_Setup.md"
+    },
+    {
+      "kind": "link",
+      "label": "פלייליסט יוטיוב — ESP32",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1ggig2II5_RCJMCl_34Jy0"
+    },
+    {
+      "kind": "lesson",
+      "label": "ספר: Python — מהדורה 3",
+      "url": "../books/"
+    },
+    {
+      "kind": "lesson",
+      "label": "ספר: ESP32 עם Arduino IDE — בסיס",
+      "url": "../books/"
+    },
+    {
+      "kind": "lesson",
+      "label": "ESP32 Arduino IDE — גרסה חלופית",
+      "url": "../esp32-arduino/"
+    },
+    {
+      "kind": "lesson",
+      "label": "פרויקטים עם ESP32-CAM",
+      "url": "../esp32-cam/"
+    },
+    {
+      "kind": "lesson",
+      "label": "קישורים ומשאבים — ESP32",
+      "url": "../links/"
+    },
+    {
+      "kind": "lesson",
+      "label": "מחשבונים וסימולטורים",
+      "url": "../tools/"
+    }
+  ],
+  "chaptersLeadTitle": "איך עובדים עם הקורס",
+  "chaptersLead": "קורס MicroPython ל-ESP32-WROOM: 21 פרקים. פרקים 1–7 כוללים תת-תיקיות לפי רמות (Simple / Average / Advanced) עם מסמכי Word/PDF ו-10 סקריפטים בכל תת-פרק; פרקים 8–21 כוללים 3 רמות של דוגמאות קוד (.py) לנושאים מתקדמים: Wi-Fi, WebServer, BLE, מערכת קבצים, uasyncio, ESP-NOW ו-Sleep.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מבוא — MicroPython על ESP32: REPL, boot.py ו-main.py",
+      "badge": "10 סקריפטים (.py)",
+      "subtopics": [
+        "first contact with MicroPython on ESP32-WROOM • REPL, `boot.py`, `main.py`, simple serial output, built-in LED"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך — Ch01 Basic Ex 01",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_01.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Basic Ex 01",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_01.pdf"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך — Ch01 Basic Ex 02",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_02.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Basic Ex 02",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_02.pdf"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך — Ch01 Basic Ex 03",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_03.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך — Ch01 Basic Ex 03",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/Ch01_Basic_Ex_03.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy01_hello_repl",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy01_hello_repl.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy02_simple_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy02_simple_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy03_builtin_led_blink",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy03_builtin_led_blink.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy04_led_patterns",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy04_led_patterns.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy05_user_input_repl_game",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy05_user_input_repl_game.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy06_time_uptime_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy06_time_uptime_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy07_random_number_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy07_random_number_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy08_boot_message_example",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy08_boot_message_example.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy09_main_loop_example",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy09_main_loop_example.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy10_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch01_Basics_REPL_boot_main/upy10_status_console.py"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "קלט ופלט ספרתי — לדים, לחצנים, 7 סגמנט ו-LCD",
+      "badge": "94 סקריפטים (.py)",
+      "subtopics": [
+        "פלט ספרתי — לדים",
+        "קלט ספרתי — לחצנים",
+        "פלט לפי פורט",
+        "קלט ופלט משולב",
+        "7 סגמנט CC/CA",
+        "7 סגמנט עם לחצנים",
+        "LCD 2×16",
+        "LCD 2×16 דרך UART",
+        "פרויקטי I/O מעניינים"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/Ch02_1_Digital_Output.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_1_Digital_Output",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/Ch02_1_Digital_Output.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out01_single_led_blink",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out01_single_led_blink.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out02_two_led_alternate",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out02_two_led_alternate.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out03_three_led_runner",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out03_three_led_runner.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out04_ping_pong_leds",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out04_ping_pong_leds.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out05_binary_count_3_leds",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out05_binary_count_3_leds.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out06_police_flashers",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out06_police_flashers.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out07_traffic_light_basic",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out07_traffic_light_basic.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out08_random_show",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out08_random_show.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out09_fill_and_empty",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out09_fill_and_empty.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_out10_knight_rider",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_1_Digital_Output/upy_out10_knight_rider.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/Ch02_2_Digital_Input.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_2_Digital_Input",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/Ch02_2_Digital_Input.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in01_read_button",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in01_read_button.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in02_button_controls_led",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in02_button_controls_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in03_two_buttons_two_leds",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in03_two_buttons_two_leds.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in04_toggle_led_on_press",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in04_toggle_led_on_press.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in05_count_presses",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in05_count_presses.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in06_button_changes_speed",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in06_button_changes_speed.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in07_reaction_test",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in07_reaction_test.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in08_secret_code_two_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in08_secret_code_two_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in09_quiz_buzzer_two_players",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in09_quiz_buzzer_two_players.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_in10_button_menu_console",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_2_Digital_Input/upy_in10_button_menu_console.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_3_Digital_Output_Port",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/Ch02_3_Digital_Output_Port.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_3_Digital_Output_Port",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/Ch02_3_Digital_Output_Port.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp01_all_leds_blink",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp01_all_leds_blink.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp02_runner_left",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp02_runner_left.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp03_runner_right",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp03_runner_right.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp04_ping_pong_bar",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp04_ping_pong_bar.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp05_binary_counter_8bit",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp05_binary_counter_8bit.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp06_fill_from_left",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp06_fill_from_left.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp07_two_sides_to_center",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp07_two_sides_to_center.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp08_even_odd_flash",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp08_even_odd_flash.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp09_random_mask_show",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp09_random_mask_show.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_grp10_wave_show",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_3_Digital_Output_Port/upy_grp10_wave_show.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_4_Digital_Output_Input_Port_Port",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/Ch02_4_Digital_Output_Input_Port_Port.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_4_Digital_Output_Input_Port_Port",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/Ch02_4_Digital_Output_Input_Port_Port.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio01_show_button_on_led",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio01_show_button_on_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio02_two_buttons_choose_direction",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio02_two_buttons_choose_direction.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio03_three_buttons_speed_control",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio03_three_buttons_speed_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio04_mode_switch_light_show",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio04_mode_switch_light_show.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio05_reaction_catch_center",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio05_reaction_catch_center.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio06_quiz_fastest_player",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio06_quiz_fastest_player.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio07_binary_from_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio07_binary_from_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio08_memory_pattern",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio08_memory_pattern.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio09_piano_lights",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio09_piano_lights.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_portio10_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_4_Digital_Output_Input_Port_Port/upy_portio10_control_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_5_7SegmentCC_CA",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/Ch02_5_7SegmentCC_CA.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_5_7SegmentCC_CA",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/Ch02_5_7SegmentCC_CA.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "מדריך — Ch02_5_7SegmentCC_CA (Markdown)",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/README.md"
+        },
+        {
+          "kind": "code",
+          "label": "seg7_helper",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/seg7_helper.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg01_show_zero_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg01_show_zero_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg02_count_0_to_9_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg02_count_0_to_9_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg03_count_9_to_0_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg03_count_9_to_0_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg04_even_numbers_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg04_even_numbers_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg05_segment_wave_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg05_segment_wave_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg06_show_zero_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg06_show_zero_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg07_count_0_to_9_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg07_count_0_to_9_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg08_count_9_to_0_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg08_count_9_to_0_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg09_odd_numbers_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg09_odd_numbers_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_seg10_rotating_segment_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_5_7SegmentCC_CA/upy_seg10_rotating_segment_ca.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_6_7SegmentCC_CA_With_Buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/Ch02_6_7SegmentCC_CA_With_Buttons.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_6_7SegmentCC_CA_With_Buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/Ch02_6_7SegmentCC_CA_With_Buttons.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "מדריך — Ch02_6_7SegmentCC_CA_With_Buttons (Markdown)",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/README.md"
+        },
+        {
+          "kind": "code",
+          "label": "seg7_helper",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/seg7_helper.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn01_button_count_up_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn01_button_count_up_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn02_up_down_counter_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn02_up_down_counter_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn03_counter_reset_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn03_counter_reset_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn04_even_odd_mode_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn04_even_odd_mode_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn05_reaction_stop_cc",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn05_reaction_stop_cc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn06_button_count_up_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn06_button_count_up_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn07_up_down_counter_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn07_up_down_counter_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn08_counter_reset_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn08_counter_reset_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn09_small_big_select_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn09_small_big_select_ca.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_segbtn10_guess_hidden_digit_ca",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_6_7SegmentCC_CA_With_Buttons/upy_segbtn10_guess_hidden_digit_ca.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/Ch02_7_LCD_2x16.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_7_LCD_2x16",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/Ch02_7_LCD_2x16.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "מדריך — Ch02_7_LCD_2x16 (Markdown)",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/README.md"
+        },
+        {
+          "kind": "code",
+          "label": "lcd_4bit",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/lcd_4bit.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd01_hello_text",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd01_hello_text.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd02_two_lines_text",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd02_two_lines_text.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd03_counter_screen",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd03_counter_screen.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd04_seconds_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd04_seconds_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd05_scroll_text",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd05_scroll_text.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd06_bouncing_word",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd06_bouncing_word.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd07_loading_bar",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd07_loading_bar.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd08_story_screen",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd08_story_screen.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd09_status_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd09_status_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcd10_menu_screen",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_7_LCD_2x16/upy_lcd10_menu_screen.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_8_LCD_2x16_Serial",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/Ch02_8_LCD_2x16_Serial.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_8_LCD_2x16_Serial",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/Ch02_8_LCD_2x16_Serial.pdf"
+        },
+        {
+          "kind": "link",
+          "label": "מדריך — Ch02_8_LCD_2x16_Serial (Markdown)",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/README.md"
+        },
+        {
+          "kind": "code",
+          "label": "lcd_4bit",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/lcd_4bit.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser01_show_serial_char",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser01_show_serial_char.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser02_show_serial_word",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser02_show_serial_word.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser03_serial_counter_command",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser03_serial_counter_command.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser04_button_changes_message",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser04_button_changes_message.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser05_two_buttons_menu",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser05_two_buttons_menu.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser06_name_button_show",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser06_name_button_show.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser07_story_control",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser07_story_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser08_quiz_true_false",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser08_quiz_true_false.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser09_serial_or_button_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser09_serial_or_button_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_lcdser10_reaction_game",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_8_LCD_2x16_Serial/upy_lcdser10_reaction_game.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/Ch02_9_Interesting_IO.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch02_9_Interesting_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/Ch02_9_Interesting_IO.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io01_buzzer_alarm_button",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io01_buzzer_alarm_button.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io02_relay_control",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io02_relay_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io03_tilt_sensor_alarm",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io03_tilt_sensor_alarm.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io04_pir_motion_guard",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io04_pir_motion_guard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io05_dark_light_switch",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io05_dark_light_switch.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io06_l298n_forward_backward",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io06_l298n_forward_backward.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io07_l298n_car_5_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io07_l298n_car_5_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io08_parking_sensor_console",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io08_parking_sensor_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io09_security_console",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io09_security_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_io10_light_show_station",
+          "url": "../../materials/mcu/esp32-upython/Ch02_Digital_Input_Output/Ch02_9_Interesting_IO/upy_io10_light_show_station.py"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "PWM — בהירות, צבעי RGB, זמזם, מנוע DC וסרוו",
+      "badge": "50 סקריפטים (.py)",
+      "subtopics": [
+        "PWM Simple",
+        "PWM Average",
+        "PWM Advanced",
+        "פרויקטי PWM",
+        "PWM מורחב"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch03_PWM_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/Ch03_PWM_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch03_PWM_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/Ch03_PWM_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm101_led_50_percent",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm101_led_50_percent.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm102_led_four_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm102_led_four_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm103_led_fade_up",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm103_led_fade_up.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm104_led_fade_down",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm104_led_fade_down.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm105_led_breathing",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm105_led_breathing.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm106_two_led_alternate",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm106_two_led_alternate.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm107_two_led_crossfade",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm107_two_led_crossfade.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm108_candle_effect",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm108_candle_effect.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm109_night_twinkle",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm109_night_twinkle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm110_soft_traffic_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_1_Simple/upy_pwm110_soft_traffic_levels.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch03_PWM_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/Ch03_PWM_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch03_PWM_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/Ch03_PWM_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm201_rgb_cc_basic_colors",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm201_rgb_cc_basic_colors.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm202_rgb_cc_mixed_colors",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm202_rgb_cc_mixed_colors.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm203_rgb_smooth_cycle",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm203_rgb_smooth_cycle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm204_rgb_ca_basic_colors",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm204_rgb_ca_basic_colors.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm205_rgb_ca_soft_shades",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm205_rgb_ca_soft_shades.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm206_dc_motor_three_speeds",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm206_dc_motor_three_speeds.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm207_dc_motor_accel_decel",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm207_dc_motor_accel_decel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm208_servo_0_90_180",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm208_servo_0_90_180.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm209_servo_sweep_0_to_180",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm209_servo_sweep_0_to_180.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm210_servo_gate_open_close",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_2_Average/upy_pwm210_servo_gate_open_close.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch03_PWM_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/Ch03_PWM_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch03_PWM_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/Ch03_PWM_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm301_rgb_rainbow_cycle",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm301_rgb_rainbow_cycle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm302_rgb_police_mode",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm302_rgb_police_mode.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm303_rgb_campfire_mood",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm303_rgb_campfire_mood.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm304_dc_motor_soft_start_stop",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm304_dc_motor_soft_start_stop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm305_dc_motor_forward_backward_ramp",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm305_dc_motor_forward_backward_ramp.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm306_dc_motor_fan_modes",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm306_dc_motor_fan_modes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm307_servo_radar_scan",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm307_servo_radar_scan.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm308_servo_barrier_system",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm308_servo_barrier_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm309_servo_two_zone_patrol",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm309_servo_two_zone_patrol.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm310_servo_with_rgb_status",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_3_Advanced/upy_pwm310_servo_with_rgb_status.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch03_PWM_4_PWM_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/Ch03_PWM_4_PWM_IO.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch03_PWM_4_PWM_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/Ch03_PWM_4_PWM_IO.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm401_rgb_modes_button_console",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm401_rgb_modes_button_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm402_rgb_brightness_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm402_rgb_brightness_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm403_rgb_mixer_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm403_rgb_mixer_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm404_motor_speed_up_down",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm404_motor_speed_up_down.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm405_motor_direction_stop",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm405_motor_direction_stop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm406_motor_fan_selector",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm406_motor_fan_selector.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm407_servo_manual_positions",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm407_servo_manual_positions.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm408_servo_angle_stepper",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm408_servo_angle_stepper.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm409_servo_scan_start_stop",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm409_servo_scan_start_stop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm410_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_4_PWM_IO/upy_pwm410_control_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch03_PWM_5_PWM_IO_Extended",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/Ch03_PWM_5_PWM_IO_Extended.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch03_PWM_5_PWM_IO_Extended",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/Ch03_PWM_5_PWM_IO_Extended.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm501_rgb_scene_selector",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm501_rgb_scene_selector.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm502_rgb_alarm_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm502_rgb_alarm_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm503_rgb_memory_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm503_rgb_memory_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm504_motor_mode_console",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm504_motor_mode_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm505_motor_cruise_steps",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm505_motor_cruise_steps.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm506_motor_drive_trainer",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm506_motor_drive_trainer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm507_servo_checkpoint_system",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm507_servo_checkpoint_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm508_servo_patrol_speed_modes",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm508_servo_patrol_speed_modes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm509_servo_rgb_gate",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm509_servo_rgb_gate.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_pwm510_training_station",
+          "url": "../../materials/mcu/esp32-upython/Ch03_PWM/Ch03_PWM_5_PWM_IO_Extended/upy_pwm510_training_station.py"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "קלט אנלוגי (ADC) — מדידה, סינון והשוואת ספים",
+      "badge": "40 סקריפטים (.py)",
+      "subtopics": [
+        "ADC Simple",
+        "ADC Average",
+        "ADC Advanced",
+        "פרויקטי ADC"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch04_ADC_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/Ch04_ADC_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch04_ADC_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/Ch04_ADC_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc101_read_raw_value",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc101_read_raw_value.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc102_voltage_console",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc102_voltage_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc103_threshold_led",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc103_threshold_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc104_three_level_indicator",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc104_three_level_indicator.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc105_average_of_4",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc105_average_of_4.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc106_average_of_10",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc106_average_of_10.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc107_min_max_tracker",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc107_min_max_tracker.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc108_average10_drop_min_max",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc108_average10_drop_min_max.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc109_bar_text_console",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc109_bar_text_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc110_simple_station",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_1_Simple/upy_adc110_simple_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch04_ADC_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/Ch04_ADC_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch04_ADC_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/Ch04_ADC_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc201_pot_controls_led_brightness",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc201_pot_controls_led_brightness.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc202_pot_controls_blink_speed",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc202_pot_controls_blink_speed.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc203_pot_controls_bargraph",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc203_pot_controls_bargraph.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc204_pot_controls_rgb",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc204_pot_controls_rgb.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc205_pot_controls_buzzer",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc205_pot_controls_buzzer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc206_pot_controls_motor_speed",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc206_pot_controls_motor_speed.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc207_pot_controls_servo",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc207_pot_controls_servo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc208_two_channel_compare",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc208_two_channel_compare.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc209_filtered_led_meter",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc209_filtered_led_meter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc210_average_station",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_2_Average/upy_adc210_average_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch04_ADC_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/Ch04_ADC_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch04_ADC_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/Ch04_ADC_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc301_dual_pot_rgb_mixer",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc301_dual_pot_rgb_mixer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc302_dual_pot_servo_motor",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc302_dual_pot_servo_motor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc303_filtered_compare",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc303_filtered_compare.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc304_mode_selector_console",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc304_mode_selector_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc305_smart_threshold_alarm",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc305_smart_threshold_alarm.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc306_rgb_and_buzzer",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc306_rgb_and_buzzer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc307_window_motor_control",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc307_window_motor_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc308_dual_sensor_servo_decision",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc308_dual_sensor_servo_decision.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc309_adc_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc309_adc_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc310_filtered_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_3_Advanced/upy_adc310_filtered_command_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch04_ADC_4_ADC_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/Ch04_ADC_4_ADC_IO.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch04_ADC_4_ADC_IO",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/Ch04_ADC_4_ADC_IO.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc401_pot_led_modes_buttons",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc401_pot_led_modes_buttons.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc402_set_threshold_with_button",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc402_set_threshold_with_button.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc403_rgb_mode_with_adc",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc403_rgb_mode_with_adc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc404_motor_speed_direction",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc404_motor_speed_direction.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc405_servo_checkpoint_save",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc405_servo_checkpoint_save.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc406_freeze_measurement",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc406_freeze_measurement.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc407_dual_pot_console",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc407_dual_pot_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc408_password_4pots_4digit",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc408_password_4pots_4digit.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc409_password_1pot_1button",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc409_password_1pot_1button.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_adc410_adc_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch04_ADC/Ch04_ADC_4_ADC_IO/upy_adc410_adc_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "פסיקות וטיימרים (Pin IRQ & Timers)",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "פסיקות Simple",
+        "פסיקות Average",
+        "פסיקות Advanced"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch05_Interrupts_Timers_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/Ch05_Interrupts_Timers_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch05_Interrupts_Timers_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/Ch05_Interrupts_Timers_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it101_button_irq_toggle_led",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it101_button_irq_toggle_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it102_irq_press_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it102_irq_press_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it103_irq_changes_blink_speed",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it103_irq_changes_blink_speed.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it104_timer_blink_basic",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it104_timer_blink_basic.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it105_timer_counter_console",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it105_timer_counter_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it106_timer_one_shot_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it106_timer_one_shot_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it107_two_buttons_two_leds_irq",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it107_two_buttons_two_leds_irq.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it108_emergency_stop_flag",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it108_emergency_stop_flag.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it109_safe_shared_value_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it109_safe_shared_value_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it110_basic_interrupt_station",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_1_Simple/upy_it110_basic_interrupt_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch05_Interrupts_Timers_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/Ch05_Interrupts_Timers_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch05_Interrupts_Timers_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/Ch05_Interrupts_Timers_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it201_irq_pwm_brightness_steps",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it201_irq_pwm_brightness_steps.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it202_irq_servo_positions",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it202_irq_servo_positions.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it203_irq_start_stop_motor",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it203_irq_start_stop_motor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it204_irq_rgb_mode_cycle",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it204_irq_rgb_mode_cycle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it205_lap_timer",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it205_lap_timer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it206_event_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it206_event_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it207_quiz_buzzer_two_players",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it207_quiz_buzzer_two_players.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it208_timer_alarm_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it208_timer_alarm_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it209_pause_resume_runner",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it209_pause_resume_runner.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it210_timer_station",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_2_Average/upy_it210_timer_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch05_Interrupts_Timers_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/Ch05_Interrupts_Timers_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch05_Interrupts_Timers_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/Ch05_Interrupts_Timers_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it301_pwm_override_station",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it301_pwm_override_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it302_servo_emergency_lock",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it302_servo_emergency_lock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it303_motor_priority_stop",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it303_motor_priority_stop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it304_dual_player_reaction_console",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it304_dual_player_reaction_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it305_adc_logger_freeze",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it305_adc_logger_freeze.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it306_rgb_alarm_console",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it306_rgb_alarm_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it307_serial_command_override",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it307_serial_command_override.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it308_pulse_rate_meter",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it308_pulse_rate_meter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it309_gate_system_rgb_servo",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it309_gate_system_rgb_servo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_it310_training_station",
+          "url": "../../materials/mcu/esp32-upython/Ch05_Interrupts_Timers/Ch05_Interrupts_Timers_3_Advanced/upy_it310_training_station.py"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "תקשורת טורית UART — ערוצי פיקוד והתקנים",
+      "badge": "40 סקריפטים (.py)",
+      "subtopics": [
+        "UART Simple",
+        "UART Average",
+        "UART Advanced",
+        "התקני UART"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch06_UART_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/Ch06_UART_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch06_UART_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/Ch06_UART_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart101_simplex_tx_hello",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart101_simplex_tx_hello.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart102_simplex_tx_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart102_simplex_tx_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart103_simplex_tx_status",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart103_simplex_tx_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart104_simplex_rx_char",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart104_simplex_rx_char.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart105_simplex_rx_word",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart105_simplex_rx_word.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart106_half_duplex_echo_char",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart106_half_duplex_echo_char.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart107_half_duplex_echo_line",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart107_half_duplex_echo_line.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart108_half_duplex_command_menu",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart108_half_duplex_command_menu.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart109_full_duplex_heartbeat",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart109_full_duplex_heartbeat.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart110_live_counter_control",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_1_Simple/upy_uart110_live_counter_control.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch06_UART_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/Ch06_UART_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch06_UART_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/Ch06_UART_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart201_led_control_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart201_led_control_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart202_pwm_brightness_console",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart202_pwm_brightness_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart203_password_check",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart203_password_check.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart204_motor_speed_commands",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart204_motor_speed_commands.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart205_servo_angle_console",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart205_servo_angle_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart206_chat_console",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart206_chat_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart207_status_center",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart207_status_center.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart208_string_until_null",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart208_string_until_null.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart209_string_until_null_echo",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart209_string_until_null_echo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart210_serial_station",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_2_Average/upy_uart210_serial_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch06_UART_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/Ch06_UART_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch06_UART_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/Ch06_UART_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart301_text_protocol_led",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart301_text_protocol_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart302_text_protocol_pwm",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart302_text_protocol_pwm.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart303_text_protocol_servo",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart303_text_protocol_servo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart304_text_protocol_motor",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart304_text_protocol_motor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart305_password_attempts",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart305_password_attempts.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart306_status_center",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart306_status_center.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart307_chat_led_console",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart307_chat_led_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart308_full_duplex_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart308_full_duplex_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart309_data_logger_style",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart309_data_logger_style.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart310_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_3_Advanced/upy_uart310_control_station.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch06_UART_4_Devices",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/Ch06_UART_4_Devices.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch06_UART_4_Devices",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/Ch06_UART_4_Devices.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart401_gsm_at_test",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart401_gsm_at_test.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart402_gsm_send_sms_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart402_gsm_send_sms_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart403_gps_raw_nmea_monitor",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart403_gps_raw_nmea_monitor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart404_gps_gprmc_detector",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart404_gps_gprmc_detector.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart405_rfid_reader",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart405_rfid_reader.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart406_mp3_player_basic",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart406_mp3_player_basic.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart407_bluetooth_bridge",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart407_bluetooth_bridge.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart408_esp_at_bridge",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart408_esp_at_bridge.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart409_barcode_reader",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart409_barcode_reader.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_uart410_device_console_selector",
+          "url": "../../materials/mcu/esp32-upython/Ch06_UART/Ch06_UART_4_Devices/upy_uart410_device_console_selector.py"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "תקשורת SPI — תצוגות, ממירים, אחסון ו-RFID",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "SPI Simple",
+        "SPI Average",
+        "SPI Advanced"
+      ],
+      "items": [
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch07_SPI_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/Ch07_SPI_1_Simple.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch07_SPI_1_Simple",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/Ch07_SPI_1_Simple.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi101_begin_master",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi101_begin_master.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi102_send_one_byte",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi102_send_one_byte.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi103_send_counter_byte",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi103_send_counter_byte.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi104_send_with_cs_control",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi104_send_with_cs_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi105_send_two_bytes",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi105_send_two_bytes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi106_send_text_as_bytes",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi106_send_text_as_bytes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi107_read_return_byte",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi107_read_return_byte.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi108_shift_register_one_led",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi108_shift_register_one_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi109_shift_register_runner",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi109_shift_register_runner.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi110_shift_register_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_1_Simple/upy_spi110_shift_register_counter.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch07_SPI_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/Ch07_SPI_2_Average.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch07_SPI_2_Average",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/Ch07_SPI_2_Average.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi201_shift_register_two_bytes",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi201_shift_register_two_bytes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi202_shift_register_knight_rider",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi202_shift_register_knight_rider.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi203_max7219_basic_init",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi203_max7219_basic_init.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi204_max7219_single_digit",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi204_max7219_single_digit.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi205_mcp3008_read_channel0",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi205_mcp3008_read_channel0.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi206_mcp3008_two_channels",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi206_mcp3008_two_channels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi207_sd_init_test",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi207_sd_init_test.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi208_sd_write_log",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi208_sd_write_log.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi209_rc522_uid_reader",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi209_rc522_uid_reader.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi210_rc522_simple_access",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_2_Average/upy_spi210_rc522_simple_access.py"
+        },
+        {
+          "kind": "doc",
+          "label": "מסמך Word — Ch07_SPI_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/Ch07_SPI_3_Advanced.docx"
+        },
+        {
+          "kind": "pdf",
+          "label": "מסמך PDF — Ch07_SPI_3_Advanced",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/Ch07_SPI_3_Advanced.pdf"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi301_two_shift_registers",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi301_two_shift_registers.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi302_max7219_with_mcp3008",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi302_max7219_with_mcp3008.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi303_sd_logger_with_mcp3008",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi303_sd_logger_with_mcp3008.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi304_rc522_with_servo",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi304_rc522_with_servo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi305_rc522_with_rgb",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi305_rc522_with_rgb.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi306_max7219_bargraph_adc",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi306_max7219_bargraph_adc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi307_sd_text_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi307_sd_text_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi308_dual_channel_led_system",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi308_dual_channel_led_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi309_two_chip_select_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi309_two_chip_select_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_spi310_spi_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch07_SPI/Ch07_SPI_3_Advanced/upy_spi310_spi_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "תקשורת I2C — LCD, OLED, RTC, מרחיבים וחיישנים",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "I2C Simple",
+        "I2C Average",
+        "I2C Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_i2c_101_begin_master",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_101_begin_master.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_102_scan_bus",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_102_scan_bus.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_103_send_one_byte",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_103_send_one_byte.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_104_send_two_bytes",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_104_send_two_bytes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_105_request_one_byte",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_105_request_one_byte.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_106_request_multiple_bytes",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_106_request_multiple_bytes.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_107_i2c_lcd_hello",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_107_i2c_lcd_hello.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_108_rtc_read_time",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_108_rtc_read_time.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_109_pcf8574_write_outputs",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_109_pcf8574_write_outputs.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_110_bmp280_temperature_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_1_Simple/upy_i2c_110_bmp280_temperature_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_201_oled_hello",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_201_oled_hello.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_202_oled_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_202_oled_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_203_oled_adc_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_203_oled_adc_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_204_rtc_lcd_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_204_rtc_lcd_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_205_rtc_serial_oled",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_205_rtc_serial_oled.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_206_pcf8574_input_reader",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_206_pcf8574_input_reader.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_207_pcf8574_led_control_serial",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_207_pcf8574_led_control_serial.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_208_eeprom_write_read_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_208_eeprom_write_read_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_209_bmp280_oled_weather",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_209_bmp280_oled_weather.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_210_i2c_dashboard_station",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_2_Average/upy_i2c_210_i2c_dashboard_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_301_oled_rtc_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_301_oled_rtc_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_302_oled_bmp280_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_302_oled_bmp280_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_303_lcd_rtc_bmp280_station",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_303_lcd_rtc_bmp280_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_304_pcf8574_lcd_menu",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_304_pcf8574_lcd_menu.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_305_eeprom_password_memory",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_305_eeprom_password_memory.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_306_oled_mode_switch_serial",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_306_oled_mode_switch_serial.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_307_multi_device_scanner_report",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_307_multi_device_scanner_report.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_308_rtc_eeprom_event_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_308_rtc_eeprom_event_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_309_bmp280_lcd_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_309_bmp280_lcd_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2c_310_i2c_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch08_I2C/Ch08_I2C_3_Advanced/upy_i2c_310_i2c_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "חיישני OneWire (DS18B20) — ריבוי חיישנים ותרמוסטט",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "OneWire Simple",
+        "OneWire Average",
+        "OneWire Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_onewire_101_find_devices",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_101_find_devices.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_102_read_one_sensor",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_102_read_one_sensor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_103_read_all_sensors",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_103_read_all_sensors.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_104_temperature_alarm_serial",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_104_temperature_alarm_serial.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_105_min_max_tracker",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_105_min_max_tracker.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_106_average_of_4",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_106_average_of_4.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_107_rom_address_printer",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_107_rom_address_printer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_108_ds18b20_two_sensor_compare",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_108_ds18b20_two_sensor_compare.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_109_parasite_power_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_109_parasite_power_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_110_simple_thermostat_console",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_1_Simple/upy_onewire_110_simple_thermostat_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_201_lcd_temperature_display",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_201_lcd_temperature_display.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_202_rgb_temperature_alarm",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_202_rgb_temperature_alarm.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_203_buzzer_temperature_alarm",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_203_buzzer_temperature_alarm.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_204_relay_thermostat",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_204_relay_thermostat.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_205_oled_multi_sensor_view",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_205_oled_multi_sensor_view.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_206_filtered_temperature_average",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_206_filtered_temperature_average.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_207_serial_temperature_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_207_serial_temperature_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_208_temperature_trend_station",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_208_temperature_trend_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_209_dual_zone_compare",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_209_dual_zone_compare.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_210_onewire_dashboard_station",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_2_Average/upy_onewire_210_onewire_dashboard_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_301_multi_sensor_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_301_multi_sensor_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_302_temperature_password_lock",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_302_temperature_password_lock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_303_temperature_event_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_303_temperature_event_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_304_heating_controller",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_304_heating_controller.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_305_cooling_controller",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_305_cooling_controller.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_306_room_monitor_station",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_306_room_monitor_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_307_dual_relay_decision_system",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_307_dual_relay_decision_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_308_temperature_alarm_memory",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_308_temperature_alarm_memory.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_309_serial_command_thermostat",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_309_serial_command_thermostat.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_onewire_310_onewire_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch09_OneWire/Ch09_OneWire_3_Advanced/upy_onewire_310_onewire_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "DAC דיגיטלי-אנלוגי — גלים וניסויי אודיו",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "DAC Simple",
+        "DAC Average",
+        "DAC Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_dac_101_output_mid_level",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_101_output_mid_level.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_102_output_low_high",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_102_output_low_high.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_103_four_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_103_four_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_104_sawtooth_wave_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_104_sawtooth_wave_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_105_triangle_wave_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_105_triangle_wave_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_106_dual_dac_alternate",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_106_dual_dac_alternate.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_107_adc_to_dac",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_107_adc_to_dac.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_108_simple_audio_steps",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_108_simple_audio_steps.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_109_dac_console_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_109_dac_console_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_110_dual_channel_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_1_Simple/upy_dac_110_dual_channel_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_201_dac_with_serial_levels",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_201_dac_with_serial_levels.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_202_dac_with_pwm_mix",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_202_dac_with_pwm_mix.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_203_dac_led_wave_visualizer",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_203_dac_led_wave_visualizer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_204_dac_servo_status_station",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_204_dac_servo_status_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_205_dual_dac_crossfade",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_205_dual_dac_crossfade.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_206_dac_rgb_mood_generator",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_206_dac_rgb_mood_generator.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_207_adc_filtered_to_dac",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_207_adc_filtered_to_dac.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_208_dac_alarm_pattern",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_208_dac_alarm_pattern.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_209_dac_scope_training_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_209_dac_scope_training_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_210_dac_dashboard_station",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_2_Average/upy_dac_210_dac_dashboard_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_301_dual_dac_signal_station",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_301_dual_dac_signal_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_302_dac_audio_pattern_console",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_302_dac_audio_pattern_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_303_dac_memory_player",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_303_dac_memory_player.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_304_dac_scope_challenge",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_304_dac_scope_challenge.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_305_dac_monitoring_console",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_305_dac_monitoring_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_306_dac_event_generator",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_306_dac_event_generator.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_307_dac_with_wifi_status",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_307_dac_with_wifi_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_308_dac_plotter_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_308_dac_plotter_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_309_dac_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_309_dac_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_dac_310_dac_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch10_DAC/Ch10_DAC_3_Advanced/upy_dac_310_dac_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "חיישני מגע (Touch Pins)",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "Touch Simple",
+        "Touch Average",
+        "Touch Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_touch_101_read_one_pad",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_101_read_one_pad.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_102_touch_threshold_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_102_touch_threshold_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_103_touch_led_toggle",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_103_touch_led_toggle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_104_two_pads_compare",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_104_two_pads_compare.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_105_touch_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_105_touch_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_106_touch_reaction_led",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_106_touch_reaction_led.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_107_touch_buzzer_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_107_touch_buzzer_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_108_touch_serial_console",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_108_touch_serial_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_109_dual_touch_choice",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_109_dual_touch_choice.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_110_touch_start_stop_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_1_Simple/upy_touch_110_touch_start_stop_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_201_touch_rgb_mode",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_201_touch_rgb_mode.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_202_touch_servo_position",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_202_touch_servo_position.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_203_touch_pwm_brightness",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_203_touch_pwm_brightness.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_204_touch_password_steps",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_204_touch_password_steps.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_205_touch_menu_console",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_205_touch_menu_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_206_touch_adc_freeze",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_206_touch_adc_freeze.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_207_touch_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_207_touch_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_208_touch_game_start",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_208_touch_game_start.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_209_dual_touch_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_209_dual_touch_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_210_touch_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_2_Average/upy_touch_210_touch_control_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_301_touch_multi_pad_console",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_301_touch_multi_pad_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_302_touch_security_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_302_touch_security_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_303_touch_rgb_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_303_touch_rgb_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_304_touch_wifi_trigger_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_304_touch_wifi_trigger_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_305_touch_servo_gate",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_305_touch_servo_gate.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_306_touch_music_steps",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_306_touch_music_steps.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_307_touch_memory_game",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_307_touch_memory_game.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_308_touch_event_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_308_touch_event_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_309_touch_dual_zone_system",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_309_touch_dual_zone_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_touch_310_touch_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch11_Touch_Pins/Ch11_Touch_Pins_3_Advanced/upy_touch_310_touch_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "שעון בזמן אמת RTC וסנכרון NTP",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "RTC Simple",
+        "RTC Average",
+        "RTC/NTP Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_rtc_101_read_rtc_datetime",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_101_read_rtc_datetime.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_102_set_manual_datetime",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_102_set_manual_datetime.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_103_simple_clock_console",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_103_simple_clock_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_104_uptime_with_rtc",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_104_uptime_with_rtc.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_105_rtc_memory_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_105_rtc_memory_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_106_ntp_sync_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_106_ntp_sync_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_107_ntp_sync_and_print_loop",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_107_ntp_sync_and_print_loop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_108_alarm_time_check",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_108_alarm_time_check.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_109_seconds_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_109_seconds_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_110_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_1_Simple/upy_rtc_110_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_201_ntp_oled_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_201_ntp_oled_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_202_ntp_lcd_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_202_ntp_lcd_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_203_rtc_event_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_203_rtc_event_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_204_rtc_password_timeout",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_204_rtc_password_timeout.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_205_rtc_wifi_status_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_205_rtc_wifi_status_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_206_rtc_dual_timezone_console",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_206_rtc_dual_timezone_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_207_rtc_memory_schedule",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_207_rtc_memory_schedule.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_208_rtc_daily_alarm_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_208_rtc_daily_alarm_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_209_rtc_serial_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_209_rtc_serial_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_210_rtc_station",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_2_Average/upy_rtc_210_rtc_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_301_rtc_scheduler_console",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_301_rtc_scheduler_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_302_ntp_logger_station",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_302_ntp_logger_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_303_rtc_access_timekeeper",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_303_rtc_access_timekeeper.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_304_rtc_wifi_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_304_rtc_wifi_control_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_305_rtc_event_memory_system",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_305_rtc_event_memory_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_306_rtc_alarm_manager",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_306_rtc_alarm_manager.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_307_rtc_multi_mode_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_307_rtc_multi_mode_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_308_rtc_sleep_wakeup_log",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_308_rtc_sleep_wakeup_log.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_309_rtc_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_309_rtc_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_rtc_310_rtc_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch12_RTC_NTP/Ch12_RTC_NTP_3_Advanced/upy_rtc_310_rtc_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "אודיו I2S — קלט מיקרופון וניגון WAV",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "I2S Simple",
+        "I2S Average",
+        "I2S Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_i2s_101_output_configuration_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_101_output_configuration_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_102_input_configuration_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_102_input_configuration_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_103_play_silence_buffer",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_103_play_silence_buffer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_104_play_square_wave_buffer",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_104_play_square_wave_buffer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_105_record_samples_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_105_record_samples_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_106_pass_through_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_106_pass_through_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_107_wav_playback_structure",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_107_wav_playback_structure.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_108_audio_level_console",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_108_audio_level_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_109_stereo_mono_explainer",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_109_stereo_mono_explainer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_110_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_1_Simple/upy_i2s_110_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_201_mic_level_bargraph",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_201_mic_level_bargraph.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_202_wav_player_console",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_202_wav_player_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_203_tone_generator_i2s",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_203_tone_generator_i2s.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_204_audio_monitor_station",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_204_audio_monitor_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_205_i2s_recorder_structure",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_205_i2s_recorder_structure.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_206_i2s_loopback_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_206_i2s_loopback_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_207_i2s_oled_level_meter",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_207_i2s_oled_level_meter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_208_i2s_voice_trigger_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_208_i2s_voice_trigger_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_209_i2s_serial_control_audio",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_209_i2s_serial_control_audio.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_210_i2s_station",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_2_Average/upy_i2s_210_i2s_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_301_audio_logger_system",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_301_audio_logger_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_302_i2s_streaming_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_302_i2s_streaming_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_303_voice_command_frontend",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_303_voice_command_frontend.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_304_audio_event_detector",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_304_audio_event_detector.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_305_i2s_wifi_audio_bridge",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_305_i2s_wifi_audio_bridge.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_306_i2s_record_playback_station",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_306_i2s_record_playback_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_307_i2s_dual_mode_console",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_307_i2s_dual_mode_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_308_i2s_fft_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_308_i2s_fft_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_309_i2s_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_309_i2s_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_i2s_310_i2s_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch13_I2S/Ch13_I2S_3_Advanced/upy_i2s_310_i2s_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Wi-Fi — Station, Access Point וסריקה",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "WiFi Simple",
+        "WiFi Average",
+        "WiFi Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_wifi_101_sta_connect_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_101_sta_connect_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_102_print_ip_info",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_102_print_ip_info.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_103_signal_strength_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_103_signal_strength_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_104_disconnect_reconnect",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_104_disconnect_reconnect.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_105_access_point_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_105_access_point_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_106_sta_and_ap_status",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_106_sta_and_ap_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_107_mac_address_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_107_mac_address_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_108_wifi_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_108_wifi_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_109_scan_networks",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_109_scan_networks.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_110_basic_wifi_console",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_1_Simple/upy_wifi_110_basic_wifi_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_201_auto_reconnect_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_201_auto_reconnect_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_202_ntp_wifi_clock",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_202_ntp_wifi_clock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_203_wifi_led_status",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_203_wifi_led_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_204_wifi_oled_status",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_204_wifi_oled_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_205_wifi_ap_control_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_205_wifi_ap_control_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_206_wifi_signal_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_206_wifi_signal_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_207_wifi_adc_reporter",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_207_wifi_adc_reporter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_208_wifi_servo_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_208_wifi_servo_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_209_wifi_rgb_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_209_wifi_rgb_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_210_wifi_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_2_Average/upy_wifi_210_wifi_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_301_wifi_failover_console",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_301_wifi_failover_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_302_wifi_data_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_302_wifi_data_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_303_wifi_password_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_303_wifi_password_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_304_wifi_sensor_hub",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_304_wifi_sensor_hub.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_305_wifi_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_305_wifi_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_306_wifi_multi_mode_system",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_306_wifi_multi_mode_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_307_wifi_event_reporter",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_307_wifi_event_reporter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_308_wifi_remote_status_board",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_308_wifi_remote_status_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_309_wifi_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_309_wifi_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_wifi_310_wifi_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch14_WiFi/Ch14_WiFi_3_Advanced/upy_wifi_310_wifi_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "סוקטים ושרת Web — דפי סטטוס ובקרה",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "Sockets Simple",
+        "WebServer Average",
+        "WebServer Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_web_101_socket_server_hello",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_101_socket_server_hello.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_102_html_page_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_102_html_page_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_103_request_printer",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_103_request_printer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_104_led_on_off_links",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_104_led_on_off_links.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_105_query_string_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_105_query_string_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_106_text_response_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_106_text_response_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_107_json_response_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_107_json_response_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_108_form_page_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_108_form_page_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_109_refresh_page_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_109_refresh_page_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_110_basic_status_page",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_1_Simple/upy_web_110_basic_status_page.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_201_led_web_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_201_led_web_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_202_pwm_web_slider_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_202_pwm_web_slider_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_203_adc_dashboard_page",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_203_adc_dashboard_page.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_204_wifi_status_page",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_204_wifi_status_page.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_205_servo_web_control",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_205_servo_web_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_206_rgb_web_console",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_206_rgb_web_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_207_sensor_text_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_207_sensor_text_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_208_form_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_208_form_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_209_web_logger_console",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_209_web_logger_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_210_web_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_2_Average/upy_web_210_web_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_301_password_web_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_301_password_web_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_302_multi_page_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_302_multi_page_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_303_json_sensor_api",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_303_json_sensor_api.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_304_remote_control_board",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_304_remote_control_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_305_web_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_305_web_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_306_web_data_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_306_web_data_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_307_web_command_router",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_307_web_command_router.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_308_web_event_monitor",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_308_web_event_monitor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_309_web_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_309_web_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_web_310_web_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch15_Sockets_WebServer/Ch15_Sockets_WebServer_3_Advanced/upy_web_310_web_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "BLE — פרסום, IRQ וחיישנים",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "BLE Simple",
+        "BLE Average",
+        "BLE Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_ble_101_activate_ble",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_101_activate_ble.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_102_ble_irq_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_102_ble_irq_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_103_advertising_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_103_advertising_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_104_scan_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_104_scan_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_105_mac_address_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_105_mac_address_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_106_name_config_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_106_name_config_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_107_simple_beacon_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_107_simple_beacon_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_108_ble_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_108_ble_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_109_ble_event_printer",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_109_ble_event_printer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_110_ble_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_1_Simple/upy_ble_110_ble_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_201_ble_led_control",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_201_ble_led_control.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_202_ble_sensor_reporter",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_202_ble_sensor_reporter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_203_ble_name_selector",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_203_ble_name_selector.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_204_ble_rgb_console",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_204_ble_rgb_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_205_ble_password_station",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_205_ble_password_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_206_ble_uart_style_service",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_206_ble_uart_style_service.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_207_ble_touch_trigger",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_207_ble_touch_trigger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_208_ble_oled_status",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_208_ble_oled_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_209_ble_control_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_209_ble_control_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_210_ble_station",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_2_Average/upy_ble_210_ble_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_301_ble_multi_service_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_301_ble_multi_service_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_302_ble_sensor_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_302_ble_sensor_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_303_ble_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_303_ble_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_304_ble_servo_gateway",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_304_ble_servo_gateway.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_305_ble_data_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_305_ble_data_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_306_ble_remote_status_board",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_306_ble_remote_status_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_307_ble_event_router",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_307_ble_event_router.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_308_ble_security_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_308_ble_security_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_309_ble_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_309_ble_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_ble_310_ble_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch16_BLE/Ch16_BLE_3_Advanced/upy_ble_310_ble_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "מערכת קבצים — לוגים, CSV והגדרות",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "FileSystem Simple",
+        "FileSystem Average",
+        "FileSystem Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_fs_101_write_text_file",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_101_write_text_file.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_102_read_text_file",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_102_read_text_file.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_103_append_log_file",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_103_append_log_file.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_104_list_directory",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_104_list_directory.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_105_make_and_remove_dir",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_105_make_and_remove_dir.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_106_csv_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_106_csv_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_107_counter_save_load",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_107_counter_save_load.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_108_settings_file_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_108_settings_file_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_109_file_exists_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_109_file_exists_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_110_simple_log_console",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_1_Simple/upy_fs_110_simple_log_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_201_wifi_log_file",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_201_wifi_log_file.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_202_adc_data_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_202_adc_data_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_203_password_file_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_203_password_file_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_204_event_history_log",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_204_event_history_log.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_205_settings_loader",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_205_settings_loader.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_206_boot_counter_file",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_206_boot_counter_file.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_207_sensor_csv_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_207_sensor_csv_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_208_file_browser_console",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_208_file_browser_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_209_log_rotation_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_209_log_rotation_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_210_file_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_2_Average/upy_fs_210_file_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_301_file_dashboard_memory",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_301_file_dashboard_memory.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_302_multi_log_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_302_multi_log_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_303_state_restore_system",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_303_state_restore_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_304_sensor_archive_console",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_304_sensor_archive_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_305_file_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_305_file_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_306_file_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_306_file_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_307_data_packager_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_307_data_packager_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_308_web_log_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_308_web_log_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_309_config_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_309_config_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_fs_310_file_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch17_FileSystem/Ch17_FileSystem_3_Advanced/upy_fs_310_file_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "uasyncio — ריבוי משימות שיתופי",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "uasyncio Simple",
+        "uasyncio Average",
+        "uasyncio Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_async_101_single_task_blink",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_101_single_task_blink.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_102_two_tasks_console",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_102_two_tasks_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_103_periodic_counter",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_103_periodic_counter.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_104_led_and_print",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_104_led_and_print.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_105_soft_timer_style_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_105_soft_timer_style_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_106_button_poll_task",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_106_button_poll_task.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_107_adc_task_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_107_adc_task_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_108_queue_style_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_108_queue_style_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_109_cancel_task_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_109_cancel_task_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_110_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_1_Simple/upy_async_110_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_201_async_led_and_web_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_201_async_led_and_web_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_202_async_sensor_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_202_async_sensor_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_203_async_wifi_status",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_203_async_wifi_status.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_204_async_rgb_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_204_async_rgb_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_205_async_servo_console",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_205_async_servo_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_206_async_logger_loop",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_206_async_logger_loop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_207_async_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_207_async_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_208_async_button_menu",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_208_async_button_menu.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_209_async_monitor_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_209_async_monitor_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_210_async_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_2_Average/upy_async_210_async_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_301_async_command_router",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_301_async_command_router.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_302_async_multi_service_board",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_302_async_multi_service_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_303_async_data_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_303_async_data_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_304_async_alarm_manager",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_304_async_alarm_manager.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_305_async_sensor_gateway",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_305_async_sensor_gateway.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_306_async_ble_wifi_bridge",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_306_async_ble_wifi_bridge.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_307_async_control_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_307_async_control_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_308_async_event_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_308_async_event_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_309_async_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_309_async_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_async_310_async_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch18_uasyncio/Ch18_uasyncio_3_Advanced/upy_async_310_async_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "ESP-NOW — הודעות ישירות בין ESP32",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "ESP-NOW Simple",
+        "ESP-NOW Average",
+        "ESP-NOW Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_espnow_101_role_explainer",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_101_role_explainer.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_102_init_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_102_init_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_103_peer_add_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_103_peer_add_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_104_send_message_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_104_send_message_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_105_receive_message_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_105_receive_message_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_106_ping_pong_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_106_ping_pong_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_107_sensor_packet_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_107_sensor_packet_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_108_led_control_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_108_led_control_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_109_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_109_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_110_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_1_Simple/upy_espnow_110_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_201_led_remote_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_201_led_remote_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_202_sensor_sender_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_202_sensor_sender_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_203_receiver_dashboard_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_203_receiver_dashboard_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_204_button_trigger_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_204_button_trigger_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_205_rgb_remote_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_205_rgb_remote_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_206_servo_remote_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_206_servo_remote_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_207_touch_trigger_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_207_touch_trigger_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_208_data_packet_station",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_208_data_packet_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_209_monitor_console",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_209_monitor_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_210_station",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_2_Average/upy_espnow_210_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_301_multi_node_network",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_301_multi_node_network.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_302_alarm_mesh_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_302_alarm_mesh_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_303_sensor_hub_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_303_sensor_hub_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_304_data_logger_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_304_data_logger_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_305_command_router_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_305_command_router_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_306_remote_status_board",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_306_remote_status_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_307_wifi_bridge_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_307_wifi_bridge_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_308_control_network_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_308_control_network_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_309_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_309_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_espnow_310_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch19_ESP_NOW/Ch19_ESP_NOW_3_Advanced/upy_espnow_310_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Sleep & Wakeup — חיסכון באנרגיה",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "Sleep Simple",
+        "Sleep Average",
+        "Sleep Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_sleep_101_deepsleep_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_101_deepsleep_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_102_lightsleep_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_102_lightsleep_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_103_reset_cause_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_103_reset_cause_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_104_wake_reason_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_104_wake_reason_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_105_rtc_memory_sleep_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_105_rtc_memory_sleep_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_106_boot_counter_sleep",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_106_boot_counter_sleep.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_107_status_console",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_107_status_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_108_led_before_sleep",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_108_led_before_sleep.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_109_short_sleep_loop",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_109_short_sleep_loop.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_110_sleep_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_1_Simple/upy_sleep_110_sleep_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_201_button_wakeup_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_201_button_wakeup_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_202_touch_wakeup_concept",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_202_touch_wakeup_concept.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_203_timer_wakeup_console",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_203_timer_wakeup_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_204_power_saver_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_204_power_saver_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_205_sensor_sleep_logger",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_205_sensor_sleep_logger.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_206_wifi_sleep_cycle",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_206_wifi_sleep_cycle.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_207_rtc_sleep_memory",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_207_rtc_sleep_memory.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_208_alarm_sleep_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_208_alarm_sleep_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_209_monitor_console",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_209_monitor_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_210_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_2_Average/upy_sleep_210_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_301_power_manager_system",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_301_power_manager_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_302_remote_sleep_node",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_302_remote_sleep_node.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_303_sleep_logger_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_303_sleep_logger_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_304_alarm_recovery_system",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_304_alarm_recovery_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_305_sensor_duty_cycle_node",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_305_sensor_duty_cycle_node.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_306_wifi_low_power_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_306_wifi_low_power_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_307_multi_source_wakeup",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_307_multi_source_wakeup.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_308_energy_saver_console",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_308_energy_saver_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_309_command_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_309_command_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_sleep_310_control_station",
+          "url": "../../materials/mcu/esp32-upython/Ch20_Sleep_Wakeup/Ch20_Sleep_Wakeup_3_Advanced/upy_sleep_310_control_station.py"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "פרויקטי גמר משולבים",
+      "badge": "30 סקריפטים (.py)",
+      "subtopics": [
+        "פרויקטי גמר Simple",
+        "פרויקטי גמר Average",
+        "פרויקטי גמר Advanced"
+      ],
+      "items": [
+        {
+          "kind": "code",
+          "label": "upy_proj101_wifi_led_dashboard",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj101_wifi_led_dashboard.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj102_adc_logger_console",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj102_adc_logger_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj103_touch_rgb_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj103_touch_rgb_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj104_rtc_clock_console",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj104_rtc_clock_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj105_uart_command_panel",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj105_uart_command_panel.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj106_i2c_sensor_page",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj106_i2c_sensor_page.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj107_onewire_thermostat",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj107_onewire_thermostat.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj108_dac_signal_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj108_dac_signal_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj109_file_logger_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj109_file_logger_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj110_project_ready_demo",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_1_Simple/upy_proj110_project_ready_demo.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj201_web_servo_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj201_web_servo_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj202_wifi_sensor_hub",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj202_wifi_sensor_hub.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj203_ble_led_console",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj203_ble_led_console.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj204_async_monitor_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj204_async_monitor_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj205_sleep_logger_node",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj205_sleep_logger_node.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj206_audio_console_project",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj206_audio_console_project.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj207_espnow_receiver_scaffold",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj207_espnow_receiver_scaffold.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj208_file_dashboard_project",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj208_file_dashboard_project.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj209_rtc_alarm_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj209_rtc_alarm_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj210_project_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_2_Average/upy_proj210_project_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj301_remote_sensor_network",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj301_remote_sensor_network.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj302_smart_alarm_system",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj302_smart_alarm_system.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj303_async_web_control_board",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj303_async_web_control_board.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj304_touch_ble_lock",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj304_touch_ble_lock.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj305_iot_logger_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj305_iot_logger_station.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj306_power_saver_controller",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj306_power_saver_controller.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj307_audio_event_monitor",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj307_audio_event_monitor.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj308_multi_protocol_gateway",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj308_multi_protocol_gateway.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj309_command_center",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj309_command_center.py"
+        },
+        {
+          "kind": "code",
+          "label": "upy_proj310_capstone_station",
+          "url": "../../materials/mcu/esp32-upython/Ch21_Final_Projects/Ch21_Final_Projects_3_Advanced/upy_proj310_capstone_station.py"
+        }
+      ]
+    }
+  ],
+  "slug": "esp32-micropython"
+}

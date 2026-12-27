@@ -1,0 +1,1 @@
+const int redPin=2, greenPin=4, bluePin=5; void setup(){pinMode(redPin,OUTPUT); pinMode(greenPin,OUTPUT); pinMode(bluePin,OUTPUT);} void loop(){digitalWrite(redPin,touchRead(T0)<40); digitalWrite(greenPin,touchRead(T3)<40); digitalWrite(bluePin,touchRead(T4)<40);}

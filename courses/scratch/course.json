@@ -1,0 +1,116 @@
+{
+  "title": "Scratch",
+  "subtitle": "פרויקטים ב-Scratch — MasterClass מודפסים, משחקים, אנימציה, חיישנים וארדואינו עם Scratch",
+  "heroSummary": "קורס Scratch: 10 פרויקטי MasterClass (משחקים, מחשבון, אנימציה, מונה) ו-5 סרטוני וידאו (תחליף Scratch, Tinkercad Scratch, רמזור ומכונית ארדואינו).",
+  "groupName": "הנדסת תוכנה",
+  "meta": [
+    {
+      "label": "Scratch"
+    },
+    {
+      "label": "10 פרויקטי MasterClass"
+    },
+    {
+      "label": "5 סרטוני וידאו"
+    },
+    {
+      "label": "Scratch + Tinkercad",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "פרויקטים וסרטונים",
+  "chaptersLeadTitle": "סקירה",
+  "chaptersLead": "מדריכי MasterClass להדפסה לפרויקטים ב-Scratch, וסרטוני תיאוריה ותרגול (Scratch, Tinkercad וארדואינו).",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "פרויקטי MasterClass להדפסה",
+      "badge": "10 מדריכים",
+      "items": [
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק צל",
+          "url": "../../materials/scratch/docs/צל.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — מחשבון",
+          "url": "../../materials/scratch/docs/Calculator.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק כדורים",
+          "url": "../../materials/scratch/docs/circles.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק פינג-פונג",
+          "url": "../../materials/scratch/docs/Ping-Pong.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — אנימציה",
+          "url": "../../materials/scratch/docs/אנימציה.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק מבוך",
+          "url": "../../materials/scratch/docs/מבוך.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק מוקשים",
+          "url": "../../materials/scratch/docs/מוקשים.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — בניית סרטון",
+          "url": "../../materials/scratch/docs/סרטון_מס-1.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — משחק נחש (Snake)",
+          "url": "../../materials/scratch/docs/Snake.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "MasterClass — מונה (Timer)",
+          "url": "../../materials/scratch/docs/timer.pdf"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "סרטוני וידאו",
+      "badge": "5 סרטונים",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — תחליף Scratch",
+          "url": "https://youtu.be/ijBIeTl5yOw"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — מבוא לתוכנת Tinkercad Scratch",
+          "url": "https://youtu.be/m0vL047bMEQ"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — רמזור ארדואינו Scratch",
+          "url": "https://youtu.be/Y47Fzu3ficA"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — משחק מבוך",
+          "url": "https://youtu.be/hTxW6tHmAJE"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — מכונית ארדואינו Scratch",
+          "url": "https://youtu.be/1SQd6hluSZA"
+        }
+      ]
+    }
+  ],
+  "slug": "scratch"
+}

@@ -1,0 +1,3 @@
+#include <WiFi.h>
+#include <WebServer.h>
+WebServer server(80); const int ledPin=2; String makePage(){return String("<h1>LED Dashboard</h1><p>State: ")+(digitalRead(ledPin)?"ON":"OFF")+"</p><a href=/on>ON</a> <a href=/off>OFF</a>";} void setup(){pinMode(ledPin,OUTPUT); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); while(WiFi.status()!=WL_CONNECTED) delay(300); server.on("/", [](){server.send(200,"text/html",makePage());}); server.on("/on", [](){digitalWrite(ledPin,HIGH); server.send(200,"text/html",makePage());}); server.on("/off", [](){digitalWrite(ledPin,LOW); server.send(200,"text/html",makePage());}); server.begin();} void loop(){server.handleClient();}

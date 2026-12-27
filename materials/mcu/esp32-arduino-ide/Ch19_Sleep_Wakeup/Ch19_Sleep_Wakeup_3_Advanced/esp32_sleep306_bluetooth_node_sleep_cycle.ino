@@ -1,0 +1,1 @@
+#include <BluetoothSerial.h>\nBluetoothSerial SerialBT; RTC_DATA_ATTR int bootCount=0; void setup(){bootCount++; SerialBT.begin("ESP32_BT"); SerialBT.println(bootCount); delay(800); esp_sleep_enable_timer_wakeup(5000000); esp_deep_sleep_start();} void loop(){}

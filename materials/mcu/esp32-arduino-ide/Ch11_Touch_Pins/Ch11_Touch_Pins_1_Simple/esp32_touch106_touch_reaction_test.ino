@@ -1,0 +1,1 @@
+const int ledPin=2; bool waiting=false; unsigned long startTime=0; void setup(){Serial.begin(115200); pinMode(ledPin,OUTPUT);} void loop(){if(!waiting){delay(random(1500,4000)); digitalWrite(ledPin,HIGH); startTime=millis(); waiting=true;} if(waiting && touchRead(T0)<40){Serial.println(millis()-startTime); digitalWrite(ledPin,LOW); waiting=false; delay(800);}}

@@ -1,0 +1,1 @@
+const int ledPin=2; int modeValue=0; void setup(){ledcSetup(0,5000,8); ledcAttachPin(ledPin,0);} void loop(){if(touchRead(T0)<40) modeValue=0; if(touchRead(T3)<40) modeValue=1; if(touchRead(T4)<40) modeValue=2; if(modeValue==0) ledcWrite(0,40); if(modeValue==1) ledcWrite(0,140); if(modeValue==2) ledcWrite(0,255); delay(100);}

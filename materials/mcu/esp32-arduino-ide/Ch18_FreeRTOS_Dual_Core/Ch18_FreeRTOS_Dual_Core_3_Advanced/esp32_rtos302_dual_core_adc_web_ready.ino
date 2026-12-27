@@ -1,0 +1,1 @@
+volatile int adcValue=0; void adcTask(void *pvParameters){ analogSetPinAttenuation(34, ADC_11db); while(true){ adcValue=analogRead(34); vTaskDelay(200 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreatePinnedToCore(adcTask,"ADC",2048,NULL,1,NULL,0);} void loop(){Serial.println(adcValue); delay(500);}

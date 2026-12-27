@@ -1,0 +1,132 @@
+{
+  "title": "תקשורת מחשבים (תק״מ)",
+  "subtitle": "תקשורת מחשבים — מודל OSI/TCP-IP, שכבות פיזית, קישור נתונים, רשת, תובלה, תרגולי IP, דייקסטרה ו-RS232",
+  "heroSummary": "קורס תקשורת מחשבים: מצגות תיאוריה ותרגול לפי שכבות המודל, תרגולי כתובות IP ואלגוריתם דייקסטרה, קורס MIT חיצוני ופלייליסט יוטיוב.",
+  "groupName": "נושאים מתקדמים",
+  "meta": [
+    {
+      "label": "תקשורת מחשבים"
+    },
+    {
+      "label": "13 מצגות"
+    },
+    {
+      "label": "תיאוריה + תרגול"
+    },
+    {
+      "label": "מודל OSI/TCP-IP",
+      "accent": true
+    }
+  ],
+  "chaptersTabLabel": "חומרי לימוד",
+  "docsTabLabel": "מקורות ופלייליסטים",
+  "officialDocs": [
+    {
+      "label": "פלייליסט יוטיוב — ComputerNetworks",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct0dEGU56QtcDeNhKl-VH5Hd",
+      "kind": "link"
+    },
+    {
+      "label": "קורס תקשורת מחשבים — MIT OpenCourseWare (Introduction)",
+      "url": "../../materials/takam/presentations/lec01Introduction.pdf",
+      "kind": "pdf",
+      "primary": true
+    }
+  ],
+  "chaptersLeadTitle": "סקירה",
+  "chaptersLead": "מצגות תיאוריה ותרגול של קורס תקשורת מחשבים: מודל שכבות OSI/TCP-IP, שכבה פיזית וכבלים, שכבת קישור נתונים, שכבת רשת עם תרגולי IP ודייקסטרה, שכבת תובלה ו-RS232.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "מצגות תיאוריה — שכבות המודל",
+      "badge": "8 מצגות",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — מבוא",
+          "url": "../../materials/takam/presentations/01_Introduction.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — מודל שכבות OSI / TCP-IP",
+          "url": "../../materials/takam/presentations/02_OSI_TCP_IP.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבת תצוגה (Application Layer)",
+          "url": "../../materials/takam/presentations/03_ApplicationLayer.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבה פיזית",
+          "url": "../../materials/takam/presentations/04_Physical_Layer.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבה פיזית: כבלים",
+          "url": "../../materials/takam/presentations/05_Physical_Layer_Cables.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבת קישור נתונים (Data Link)",
+          "url": "../../materials/takam/presentations/06_DataLink.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבת רשת (Network Layer)",
+          "url": "../../materials/takam/presentations/07_Network_Layer.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — שכבת תובלה (Transport Layer)",
+          "url": "../../materials/takam/presentations/08_Transport_Layer.pdf"
+        },
+        {
+          "kind": "pdf",
+          "label": "מצגת תיאוריה — RS232",
+          "url": "../../materials/takam/presentations/09_RS232.pdf"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "מצגות תרגול — IP ודייקסטרה",
+      "badge": "4 מצגות",
+      "items": [
+        {
+          "kind": "practice",
+          "label": "מצגת תרגול — שכבת רשת: תרגול 1 (כתובות IP)",
+          "url": "../../materials/takam/presentations/תרגול_IP.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "מצגת תרגול — שכבת רשת: תרגול 2",
+          "url": "../../materials/takam/presentations/תרגולIP2.pdf"
+        },
+        {
+          "kind": "practice",
+          "label": "מצגת תרגול — אלגוריתם דייקסטרה",
+          "url": "../../materials/takam/presentations/דייקסטרה.pdf"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "מקורות חיצוניים",
+      "badge": "MIT + YouTube",
+      "items": [
+        {
+          "kind": "pdf",
+          "label": "קורס תקשורת מחשבים — MIT (מצגת Introduction)",
+          "url": "../../materials/takam/presentations/lec01Introduction.pdf"
+        },
+        {
+          "kind": "video",
+          "label": "פלייליסט יוטיוב — ComputerNetworks",
+          "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct0dEGU56QtcDeNhKl-VH5Hd"
+        }
+      ]
+    }
+  ],
+  "slug": "takam"
+}

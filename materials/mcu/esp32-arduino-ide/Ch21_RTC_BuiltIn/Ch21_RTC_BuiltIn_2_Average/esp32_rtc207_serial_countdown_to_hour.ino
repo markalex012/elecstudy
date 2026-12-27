@@ -1,0 +1,1 @@
+#include <WiFi.h>`n#include <time.h>`nvoid setup(){Serial.begin(115200); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); while(WiFi.status()!=WL_CONNECTED) delay(300); configTime(2*3600,0,"pool.ntp.org");}`nvoid loop(){struct tm timeinfo; if(getLocalTime(&timeinfo)){int remain=3600-(timeinfo.tm_min*60+timeinfo.tm_sec); Serial.println(remain);} delay(1000);}

@@ -52,11 +52,6 @@
           "label": "פתרון תרגילים — מעגלי דפקים וקטימה",
           "url": "lesson.html?pack=ch01-solutions&id=sol-dig-01",
           "kind": "solution"
-        },
-        {
-          "label": "וידאו תרגול — משוואת הדפקים",
-          "url": "https://elecstudy.org/wp-content/uploads/Files/Sifratit/Dfakim1.mp4",
-          "kind": "video"
         }
       ],
       "sections": [
@@ -237,16 +232,6 @@
           "label": "פתרון תרגילים — משווים אנלוגיים ושמיט",
           "url": "lesson.html?pack=ch02-solutions&id=sol-dig-02",
           "kind": "solution"
-        },
-        {
-          "label": "וידאו תרגול — תרגול במשווים",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ComparOpAmp1.mp4",
-          "kind": "video"
-        },
-        {
-          "label": "וידאו תיאוריה — משווה עם משוב חיובי (שמיט)",
-          "url": "https://elecstudy.org/wp-content/uploads/Files/Sifratit/Schmitt.mp4",
-          "kind": "video"
         }
       ],
       "sections": [

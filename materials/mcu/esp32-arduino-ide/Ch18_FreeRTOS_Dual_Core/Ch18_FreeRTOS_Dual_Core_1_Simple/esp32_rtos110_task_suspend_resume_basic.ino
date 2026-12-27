@@ -1,0 +1,1 @@
+TaskHandle_t taskHandle; void printerTask(void *pvParameters){ while(true){ Serial.println("Running"); vTaskDelay(500 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(printerTask,"Printer",2048,NULL,1,&taskHandle);} void loop(){ vTaskSuspend(taskHandle); delay(2000); vTaskResume(taskHandle); delay(2000);}

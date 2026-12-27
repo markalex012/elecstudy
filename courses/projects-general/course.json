@@ -1,0 +1,228 @@
+{
+  "title": "תכנון פרויקט",
+  "subtitle": "מתודולוגיה לתכנון פרויקט אלקטרוני, חומרה, תרשימי זרימה, ארכיטקטורה ודגם — סרטוני עזר, דפי נתונים וספריות Proteus",
+  "heroSummary": "תכנון פרויקט: סרטוני עזר לתכנון פרויקטי גמר, בניית שרטוט חשמלי, SPI/I2C, תרשימי זרימה וארכיטקטורה, ספריות Proteus ומפת חשיבה.",
+  "groupName": "פרויקטים",
+  "meta": [
+    {
+      "label": "תכנון פרויקט"
+    },
+    {
+      "label": "17 סרטוני וידאו"
+    },
+    {
+      "label": "Proteus + MultiSim",
+      "accent": true
+    }
+  ],
+  "officialDocsTitle": "חומרים וספריות",
+  "docsTabLabel": "חומרים וספריות",
+  "officialDocs": [
+    {
+      "kind": "archive",
+      "label": "ארכיון — Proteus.rar (ספריות Proteus)",
+      "url": "../../materials/projects-general/Proteus.rar"
+    },
+    {
+      "kind": "archive",
+      "label": "ארכיון — 78 ספריות Proteus (.LIB) ב-ZIP",
+      "url": "../../materials/projects-general/proteus-libs.zip"
+    },
+    {
+      "kind": "doc",
+      "label": "MindMap.xlsx — מפת חשיבה לתכנון פרויקט",
+      "url": "../../materials/projects-general/MindMap.xlsx"
+    },
+    {
+      "kind": "doc",
+      "label": "מה מקבלים בקנייה — רשימת רכיבים (Word)",
+      "url": "../../materials/projects-general/מה_מקבלים_בקניה.docx"
+    },
+    {
+      "label": "פלייליסט יוטיוב — פרויקטים של מרק טסליצקי",
+      "url": "https://www.youtube.com/playlist?list=PLfOLrvQnsct1Th6fPx2s_sbluvTxhecI9",
+      "kind": "link"
+    },
+    {
+      "label": "ספרים אלקטרוניים — כל הספרים",
+      "url": "../books/",
+      "kind": "lesson"
+    },
+    {
+      "label": "תקשורת מחשבים (תק״מ)",
+      "url": "../takam/",
+      "kind": "lesson"
+    },
+    {
+      "label": "סימולציות MultiSim",
+      "url": "../multisim/",
+      "kind": "lesson"
+    },
+    {
+      "label": "אוטומציה",
+      "url": "../automation/",
+      "kind": "lesson"
+    },
+    {
+      "label": "רובוטים",
+      "url": "../robotics/",
+      "kind": "lesson"
+    },
+    {
+      "label": "קישורים ומשאבים — Arduino, ESP32 ו-Silicon Labs",
+      "url": "../links/",
+      "kind": "lesson"
+    },
+    {
+      "label": "מחשבונים וסימולטורים",
+      "url": "../tools/",
+      "kind": "link"
+    }
+  ],
+  "chaptersTabLabel": "שעורי עזר",
+  "chaptersLeadTitle": "כך בונים פרויקט",
+  "chaptersLead": "סדרת סרטונים המלווה את תכנון פרויקט הגמר: מעבודה עם דפי נתונים, בניית שרטוט חשמלי ותרשימי זרימה, ועד תכנות סביבת Keil ובניית דגם. את כל הקישורים והכלים אפשר למצוא ב-Proteus ו-MultiSim.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "עבודה על ספר פרויקט",
+      "badge": "8 סרטונים",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — עבודה עם דפי נתונים",
+          "url": "https://youtu.be/Jge9XonVUbg"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — איך לא צריך לכתוב ספר פרויקט",
+          "url": "https://youtu.be/a0_WISSB3es"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — בניית שרטוט חשמלי, פרק א",
+          "url": "https://youtu.be/xAu_w6_rss8"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — בניית שרטוט חשמלי, פרק ב",
+          "url": "https://youtu.be/yMVNKPwWR1s"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — שרטוט חשמלי אקווריום",
+          "url": "https://youtu.be/lMydxwR6SzM"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — SPI ו-I2C",
+          "url": "https://youtu.be/fvg6ViQrEwc"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — תרשימי זרימה",
+          "url": "https://youtu.be/mjc1WBaNGOU"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — תרשימי מלבנים",
+          "url": "https://youtu.be/IYBXJPNVWg4"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "תכנות C8051F380 (Silicon Labs)",
+      "badge": "3 סרטונים",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — תכנות רובוט",
+          "url": "https://youtu.be/3WhniI7ceds"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — תכנות אקווריום",
+          "url": "https://youtu.be/qX1KHuORJrA"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — תיבת קוד ב-Keil",
+          "url": "https://youtu.be/9_BGaXdGm2A"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "בניית דגם פרויקט",
+      "badge": "2 סרטונים",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — בניית דגם פרויקט",
+          "url": "https://youtu.be/e2yHh8uzuPw"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תרגול — בניית דגם פרויקט, חממה",
+          "url": "https://youtu.be/ZVOYLgsLAW8"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "רובוטים",
+      "badge": "4 סרטונים/מצגות",
+      "items": [
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — רובוט ארכיטק",
+          "url": "https://youtu.be/xbA6B-fF8bM"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — רובוט שואב אבק",
+          "url": "https://youtu.be/rm92b3-ZCpQ"
+        },
+        {
+          "kind": "video",
+          "label": "וידאו תיאוריה — רובוט צייר",
+          "url": "https://youtu.be/ZPTLvDapY-o"
+        },
+        {
+          "kind": "link",
+          "label": "מצגת תרגול — רובוט שומר (Raybrook)",
+          "url": "https://raybrook-radar-system.netlify.app/"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "כלים ומידע",
+      "badge": "כלים",
+      "items": [
+        {
+          "kind": "code",
+          "label": "ספרייה — Proteus.lib (Proteus)",
+          "url": "../../materials/projects-general/Proteus.rar"
+        },
+        {
+          "kind": "code",
+          "label": "ספריות Proteus (ZIP .LIB)",
+          "url": "../../materials/projects-general/proteus-libs.zip"
+        },
+        {
+          "kind": "doc",
+          "label": "MindMap.xlsx — מפת חשיבה",
+          "url": "../../materials/projects-general/MindMap.xlsx"
+        },
+        {
+          "kind": "doc",
+          "label": "מה מקבלים בקנייה (Word)",
+          "url": "../../materials/projects-general/מה_מקבלים_בקניה.docx"
+        }
+      ]
+    }
+  ],
+  "slug": "projects-general"
+}

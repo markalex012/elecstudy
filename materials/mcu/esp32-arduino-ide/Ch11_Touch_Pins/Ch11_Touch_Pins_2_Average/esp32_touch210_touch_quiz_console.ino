@@ -1,0 +1,1 @@
+void setup(){Serial.begin(115200); Serial.println("Touch T0 for A, T3 for B, T4 for C");} void loop(){if(touchRead(T0)<40) Serial.println("A"); if(touchRead(T3)<40) Serial.println("B"); if(touchRead(T4)<40) Serial.println("C"); delay(120);}

@@ -1,0 +1,1 @@
+volatile int counterValue=0; void countTask(void *pvParameters){ while(true){ counterValue++; vTaskDelay(500 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(countTask,"Counter",2048,NULL,1,NULL);} void loop(){ Serial.println(counterValue); delay(500);}

@@ -1,0 +1,1 @@
+#include <WiFi.h>\n#include <WebServer.h>\nWebServer server(80); void setup(){analogSetPinAttenuation(34, ADC_11db); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); while(WiFi.status()!=WL_CONNECTED) delay(300); server.on("/", [](){int v=analogRead(34); server.send(200,"text/html",String("<h1>ADC ")+v+"</h1>");}); server.begin();} void loop(){server.handleClient();}

@@ -1,0 +1,2 @@
+#include <WiFi.h>
+WiFiServer server(23); const int ledPin=2; void setup(){Serial.begin(115200); pinMode(ledPin,OUTPUT); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); while(WiFi.status()!=WL_CONNECTED) delay(300); server.begin();} void loop(){WiFiClient client=server.available(); if(client && client.available()){char c=client.read(); if(c=='1') digitalWrite(ledPin,HIGH); if(c=='0') digitalWrite(ledPin,LOW);}}

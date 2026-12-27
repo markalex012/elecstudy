@@ -1,0 +1,1 @@
+#include <Preferences.h>\n#include <ESP32Servo.h>\nPreferences prefs; Servo myServo; int angleValue=0; void setup(){myServo.attach(13); prefs.begin("gate", false); angleValue=prefs.getInt("angle",0); myServo.write(angleValue);} void loop(){if(touchRead(T0)<40){angleValue = angleValue==0 ? 180 : 0; myServo.write(angleValue); prefs.putInt("angle",angleValue); delay(300);}}

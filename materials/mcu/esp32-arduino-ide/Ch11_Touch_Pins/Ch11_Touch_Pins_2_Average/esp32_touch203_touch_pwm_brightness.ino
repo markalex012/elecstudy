@@ -1,0 +1,1 @@
+const int ledPin=2; int brightnessValue=0; void setup(){ledcSetup(0,5000,8); ledcAttachPin(ledPin,0);} void loop(){if(touchRead(T0)<40) brightnessValue+=8; if(touchRead(T3)<40) brightnessValue-=8; brightnessValue=constrain(brightnessValue,0,255); ledcWrite(0,brightnessValue); delay(60);}

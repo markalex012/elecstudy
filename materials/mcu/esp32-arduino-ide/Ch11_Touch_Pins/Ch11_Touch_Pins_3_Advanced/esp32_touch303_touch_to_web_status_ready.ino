@@ -1,0 +1,1 @@
+String stateText="IDLE"; void setup(){Serial.begin(115200);} void loop(){if(touchRead(T0)<40) stateText="RED"; if(touchRead(T3)<40) stateText="GREEN"; if(touchRead(T4)<40) stateText="BLUE"; Serial.println(stateText); delay(300);}

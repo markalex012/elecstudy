@@ -1,0 +1,1 @@
+#include <Preferences.h>\nPreferences prefs; void setup(){Serial.begin(115200); prefs.begin("wifi", false); prefs.putString("ssid","ClassNet"); prefs.putString("pass","12345678"); Serial.println(prefs.getString("ssid","none"));} void loop(){}

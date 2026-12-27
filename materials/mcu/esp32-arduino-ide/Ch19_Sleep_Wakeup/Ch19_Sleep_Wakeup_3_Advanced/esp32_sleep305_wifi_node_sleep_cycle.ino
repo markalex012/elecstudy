@@ -1,0 +1,1 @@
+#include <WiFi.h>\nRTC_DATA_ATTR int bootCount=0; void setup(){Serial.begin(115200); bootCount++; WiFi.begin("YOUR_WIFI","YOUR_PASSWORD"); delay(1000); Serial.println(bootCount); WiFi.disconnect(true); esp_sleep_enable_timer_wakeup(5000000); esp_deep_sleep_start();} void loop(){}

@@ -1,0 +1,1 @@
+#include <WiFi.h>\nconst int redPin=2, greenPin=4; void setup(){pinMode(redPin,OUTPUT); pinMode(greenPin,OUTPUT); WiFi.begin("YOUR_WIFI","YOUR_PASSWORD");} void loop(){bool touch = touchRead(T0)<40; digitalWrite(redPin,touch); digitalWrite(greenPin,!touch); Serial.println(WiFi.status()); delay(200);}

@@ -1,0 +1,1 @@
+void touchTask(void *pvParameters){ while(true){ Serial.println(touchRead(T0)); vTaskDelay(200 / portTICK_PERIOD_MS);} } void setup(){Serial.begin(115200); xTaskCreate(touchTask,"Touch",2048,NULL,1,NULL);} void loop(){}

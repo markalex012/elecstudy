@@ -1,0 +1,1 @@
+void fadeTask(void *pvParameters){ ledcSetup(0,5000,8); ledcAttachPin(2,0); int v=0; int step=5; while(true){ ledcWrite(0,v); v+=step; if(v<=0||v>=255) step=-step; vTaskDelay(30 / portTICK_PERIOD_MS);} } void setup(){ xTaskCreate(fadeTask,"Fade",2048,NULL,1,NULL);} void loop(){}

@@ -1,0 +1,1 @@
+#include <ESP32Servo.h>\nServo myServo; const int redPin=2, greenPin=4; void setup(){myServo.attach(13); pinMode(redPin,OUTPUT); pinMode(greenPin,OUTPUT);} void loop(){if(touchRead(T0)<40){myServo.write(180); digitalWrite(greenPin,HIGH); digitalWrite(redPin,LOW);} if(touchRead(T3)<40){myServo.write(0); digitalWrite(greenPin,LOW); digitalWrite(redPin,HIGH);} delay(80);}

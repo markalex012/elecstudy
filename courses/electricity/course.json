@@ -139,21 +139,6 @@
           "url": "../../materials/electricity/presentations/ch02.pdf"
         },
         {
-          "label": "נגדים בטור ובמקביל",
-          "kind": "video",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/ParallelAnSeriesRR.mp4"
-        },
-        {
-          "label": "מקור ורשת נגדים",
-          "kind": "video",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source1.mp4"
-        },
-        {
-          "label": "מקור ורשת נגדים המשך",
-          "kind": "video",
-          "url": "https://elecstudy.org/wp-content/uploads/2026/03/DC_1Source2.mp4"
-        },
-        {
           "kind": "practice",
           "label": "תרגול מעגלים מעורבים DC",
           "url": "../../materials/electricity/practice/ch02-practice.pdf"
