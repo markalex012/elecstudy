@@ -73,7 +73,6 @@
 
   global.ELECSTUDY_CONFIG = Object.freeze({
     projectId: "005",
-    counterUrl: "https://elecstudy-counter.markalex012.workers.dev",
     copyright: COPYRIGHT,
     sidebar: SIDEBAR
   });

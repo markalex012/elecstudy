@@ -66,39 +66,7 @@
     );
 
     parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi>PayPal</bdi></span>`);
-    if (cfg.counterUrl) {
-      parts.push(
-        `<div class="side-counter" aria-label="סטטיסטיקת כניסות לאתר">` +
-        `<div class="side-counter-cell"><span class="side-counter-num" data-counter="total">—</span><span class="side-counter-lbl">סה״כ כניסות</span></div>` +
-        `<div class="side-counter-div" aria-hidden="true"></div>` +
-        `<div class="side-counter-cell"><span class="side-counter-num" data-counter="today">—</span><span class="side-counter-lbl">היום</span></div>` +
-        `</div>`
-      );
-    }
     aside.innerHTML = parts.join("");
-
-    if (cfg.counterUrl) {
-      const baseApi = cfg.counterUrl.replace(/\/+$/, "");
-      let endpoint = "/hit";
-      try {
-        if (sessionStorage.getItem("elecstudy_counted") === "1") {
-          endpoint = "/stats";
-        } else {
-          sessionStorage.setItem("elecstudy_counted", "1");
-        }
-      } catch (_) {}
-      fetch(baseApi + endpoint, { method: "GET", mode: "cors", cache: "no-store" })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((data) => {
-          if (!data) return;
-          const fmt = (n) => Number(n || 0).toLocaleString("he-IL");
-          const elTot = aside.querySelector('[data-counter="total"]');
-          const elDay = aside.querySelector('[data-counter="today"]');
-          if (elTot) elTot.textContent = fmt(data.total);
-          if (elDay) elDay.textContent = fmt(data.today);
-        })
-        .catch(() => {});
-    }
 
     const layout = aside.closest(".layout");
     const toggleBtn = aside.querySelector(".sidebar-toggle");
@@ -123,20 +91,35 @@
   }
 
   function renderFooter() {
-    if (document.querySelector("footer.site-footer")) return;
-    const c = cfg.copyright;
-    const footer = document.createElement("footer");
-    footer.className = "site-footer";
-    footer.setAttribute("dir", "ltr");
-    footer.setAttribute("lang", "en");
-    footer.setAttribute("role", "contentinfo");
-    footer.innerHTML =
-      `<p class="site-footer-text">` +
-      `Copyright © ${c.year} ${c.siteName} – ${c.brand} ${c.author} ` +
-      `<a href="${c.emailHref}">${c.email}</a> ` +
-      `<a href="${c.whatsappHref}" target="_blank" rel="noopener">WhatsApp ${c.whatsappDisplay}</a>` +
-      `</p>`;
-    document.body.appendChild(footer);
+    const aside = document.querySelector("aside[data-shell-sidebar]");
+    const base = aside ? aside.getAttribute("data-base-path") || "./" : "./";
+    let footer = document.querySelector("footer.site-footer");
+    if (!footer) {
+      const c = cfg.copyright;
+      footer = document.createElement("footer");
+      footer.className = "site-footer";
+      footer.setAttribute("dir", "ltr");
+      footer.setAttribute("lang", "en");
+      footer.setAttribute("role", "contentinfo");
+      footer.innerHTML =
+        `<p class="site-footer-text">` +
+        `Copyright © ${c.year} ${c.siteName} – ${c.brand} ${c.author} ` +
+        `<a href="${c.emailHref}">${c.email}</a> ` +
+        `<a href="${c.whatsappHref}" target="_blank" rel="noopener">WhatsApp ${c.whatsappDisplay}</a>` +
+        `</p>`;
+      document.body.appendChild(footer);
+    }
+
+    const text = footer.querySelector(".site-footer-text");
+    if (text && !text.querySelector("[data-about-link]")) {
+      const link = document.createElement("a");
+      link.href = `${base}about.html`;
+      link.setAttribute("data-about-link", "");
+      link.setAttribute("dir", "rtl");
+      link.setAttribute("lang", "he");
+      link.textContent = "על המרצה והאתר";
+      text.append(document.createTextNode(" · "), link);
+    }
   }
 
   function init() {
