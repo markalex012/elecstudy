@@ -8,10 +8,16 @@
       "label": "כיתה י״ג"
     },
     {
-      "label": "סמל 11.9001 · 112 שעות"
+      "label": "בלוק 11.9001 · 112 שעות"
     },
     {
       "label": "מעבדה 11.9011"
+    },
+    {
+      "label": "מגמת חשמל 33.9001"
+    },
+    {
+      "label": "מגמת חשמל 33.9011"
     },
     {
       "label": "שאלון 711001",
@@ -26,15 +32,6 @@
     {
       "label": "סילבוס מעבדה 11.9011 (PDF)",
       "url": "https://drive.google.com/file/d/12yOKzjyyOqE7jAbEH4kWrMdotMZ1z7S7/view?usp=sharing"
-    },
-    {
-      "label": "נוסחאון 711001 (PDF)",
-      "url": "https://drive.google.com/file/d/1vaowJiTY64IhokHgWNMIzsBDNbjoggAL/view?usp=sharing"
-    },
-    {
-      "label": "מאגר הבחינות (bagmgr)",
-      "url": "https://meyda.education.gov.il/bagmgr/default.html#/",
-      "primary": true
     }
   ],
   "chapters": [
@@ -307,7 +304,6 @@
     {
       "number": 5,
       "title": "אלקטרומגנטיות והשראות",
-      "badge": "השלמה",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -933,12 +929,23 @@
         "איתור הקיבול האופטימלי (cos φ ≈ 1) וזיהוי תופעת תיקון-יתר."
       ],
       "chapterRef": "פרק 8"
+    },
+    {
+      "title": "ניסוי 10 (בחירת המרצה) — מעגל תהודה מקבילי ושיפור גורם הספק",
+      "items": [
+        {
+          "label": "מדריך הכנה ופתרון תיאורטי",
+          "kind": "lesson",
+          "url": "lesson.html?id=lab10"
+        }
+      ]
     }
   ],
   "formulas": {
+    "showPageCards": false,
     "lead": "נוסחאון רשמי במבוא להנדסת חשמל לכיתה י״ג (שאלון 711001, 7 עמודים).",
     "pdfUrl": "https://drive.google.com/file/d/1vaowJiTY64IhokHgWNMIzsBDNbjoggAL/view?usp=sharing",
-    "pdfLabel": "פתיחת הנוסחאון המלא (PDF)",
+    "pdfLabel": "נוסחאון 711001 (PDF)",
     "pages": [
       {
         "page": 1,
@@ -1187,7 +1194,7 @@
       "tabLabel": "בחינות מה״ט 90711",
       "code": "90711",
       "heading": "בחינות חיצוניות של מה״ט — תורת החשמל, שאלון 90711 (2018–2023)",
-      "lead": "22 שאלונים ממלכתיים מקוריים של מה״ט בתורת החשמל (סמל 90711, מועדי אביב וקיץ א׳/ב׳ 2018–2023). החל מקיץ 2023 עברה מה״ט לרפורמה (סמל 97160).",
+      "lead": "22 שאלונים ממלכתיים מקוריים של מה״ט בתורת החשמל (סמל 90711, מועדי אביב וקיץ א׳/ב׳ 2018–2023). החל מקיץ 2023 עברה מה״ט לרפורמה (סמל 97160). חומרי רפורמת 97160 יתווספו לאחר אימות המקורות הרשמיים.",
       "portalUrl": "https://data.labor.gov.il/Mahat/mahat_tests_search.aspx",
       "portalLabel": "חיפוש בחינות באתר מה״ט",
       "items": [

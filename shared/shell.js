@@ -65,7 +65,7 @@
       `<details class="side-group"><summary class="youtube-summary">${renderIcon(s.youtube)}<span class="side-link-label"><bdi>${s.youtube.title}</bdi></span><b class="side-caret" aria-hidden="true">⌄</b></summary>${ytHtml}</details>`
     );
 
-    parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi>PayPal</bdi></span>`);
+    parts.push(`<span class="button paypal" aria-disabled="true">תרומה דרך <bdi dir="ltr">PayPal</bdi></span>`);
     aside.innerHTML = parts.join("");
 
     const layout = aside.closest(".layout");

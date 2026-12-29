@@ -139,10 +139,18 @@
   const hasFormulaPages = course.formulas && Array.isArray(course.formulas.pages) && course.formulas.pages.length;
   const hasOfficialDocs = Array.isArray(course.officialDocs) && course.officialDocs.length;
   if (hasFormulaPages || hasOfficialDocs) {
+    const documentUrls = new Set(
+      (course.officialDocs || [])
+        .map((doc) => doc.url)
+        .filter((url) => typeof url === "string" && url)
+    );
+    if (course.formulas && course.formulas.pdfUrl) {
+      documentUrls.add(course.formulas.pdfUrl);
+    }
     sections.push({
       id: "formulas",
       label: course.docsTabLabel || (hasFormulaPages ? "נוסחאון ומסמכים" : "מסמכים ותכניות לימוד"),
-      count: hasFormulaPages ? course.formulas.pages.length : course.officialDocs.length,
+      count: documentUrls.size,
       render: (goTab) => renderDocsAndFormulas(course, goTab)
     });
   }
@@ -281,7 +289,7 @@
   const searchInput = el("input", {
     type: "search",
     className: "course-search-input",
-    placeholder: "חיפוש מהיר בפרקים, מעבדות, נוסחאות ובחינות…",
+    placeholder: "חיפוש בתוך הלשונית הפעילה…",
     "aria-label": "חיפוש בתוכן הקורס"
   });
   const searchStatus = el("span", { className: "course-search-status", "aria-live": "polite" });
@@ -345,9 +353,15 @@
   root.replaceChildren(courseBar, panelsWrap);
 
   const hashId = location.hash.replace(/^#/, "");
-  if (hashId && sections.some((s) => s.id === hashId)) {
+  if (hashId && sections.some((section) => section.id === hashId)) {
     activateTab(hashId);
   }
+  window.addEventListener("hashchange", () => {
+    const nextHashId = location.hash.replace(/^#/, "");
+    if (sections.some((section) => section.id === nextHashId)) {
+      activateTab(nextHashId);
+    }
+  });
 
   /* ---- Catalog Renderers ---- */
   function renderChaptersCatalog(data, goTab) {
@@ -381,11 +395,15 @@
           );
         }
         if (ch.relatedLabs) {
+          const relatedLabsParts = ch.relatedLabs
+            .split(/(\d+[–-]\d+)/)
+            .filter(Boolean)
+            .map((part) => (/^\d+[–-]\d+$/.test(part) ? el("bdi", { dir: "ltr" }, part) : part));
           crossChips.push(
             el(
               "button",
               { type: "button", className: "cross-chip", onClick: () => goTab("labs", { updateHash: true }) },
-              `מעבדה: ${ch.relatedLabs}`
+              ["מעבדה: ", ...relatedLabsParts]
             )
           );
         }
@@ -393,6 +411,15 @@
         const allItems = ch.items || [];
         const regularItems = allItems.filter((it) => (it.kind || "lesson") !== "video");
         const videoItems = allItems.filter((it) => it.kind === "video");
+        const videoCount = videoItems.reduce((total, item) => {
+          const count = (item.label || "").match(/\((\d+)\)/);
+          return total + (count ? Number(count[1]) : 0);
+        }, 0);
+        const videoHeading = videoCount
+          ? `סרטוני הסבר (${videoCount})`
+          : videoItems.length === 1
+            ? videoItems[0].label || "סרטוני הסבר"
+            : "סרטוני הסבר";
 
         const subpages = el(
           "div",
@@ -438,7 +465,7 @@
 
         const videoSection = videoItems.length
           ? el("div", { className: "video-thumb-section" }, [
-              el("div", { className: "video-thumb-heading" }, `סרטוני וידאו (${videoItems.length})`),
+              el("div", { className: "video-thumb-heading" }, videoHeading),
               el("div", { className: "video-thumb-grid" }, videoItems.map(makeVideoThumbCard))
             ])
           : null;
@@ -535,15 +562,23 @@
   }
 
   function renderDocsAndFormulas(data, goTab) {
+    const documents = [...(data.officialDocs || [])];
+    if (data.formulas && data.formulas.pdfUrl) {
+      documents.splice(Math.min(1, documents.length), 0, {
+        label: data.formulas.pdfLabel || "פתיחת הנוסחאון (PDF)",
+        url: data.formulas.pdfUrl,
+        kind: "pdf"
+      });
+    }
     const docsCard =
-      Array.isArray(data.officialDocs) && data.officialDocs.length
+      documents.length
         ? el("section", { className: "section-card" }, [
             el("div", { className: "section-card-head" }, [el("h3", {}, data.officialDocsTitle || "מסמכי משרד החינוך הרשמיים")]),
             el("div", { className: "section-card-body" }, [
               el(
                 "div",
                 { className: "docs-row" },
-                data.officialDocs.map((doc) =>
+                documents.map((doc) =>
                   makeTileBtn({
                     label: doc.label,
                     url: doc.url,
@@ -560,13 +595,10 @@
     const formulasCard = f && Array.isArray(f.pages) && f.pages.length ? el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
         el("h3", {}, f.title || "מיפוי נוסחאון 711001 לפי עמודים"),
-        f.pdfUrl
-          ? makeTileBtn({ label: f.pdfLabel || "פתיחת הנוסחאון (PDF)", url: f.pdfUrl, kind: "pdf" })
-          : null
       ]),
       el("div", { className: "section-card-body" }, [
         f.lead ? el("p", { className: "section-lead" }, f.lead) : null,
-        el(
+        f.showPageCards === false ? null : el(
           "div",
           { className: "formula-grid" },
           f.pages.map((p) =>
