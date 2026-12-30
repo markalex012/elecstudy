@@ -54,12 +54,73 @@
     return node;
   };
 
+  const isElectricityPilot = document.body.classList.contains("electricity-course");
+  const pilotSearchEntries = [];
+  let pilotSearchSequence = 0;
+  const pilotIconFiles = {
+    lesson: "icon-lesson.webp",
+    summary: "icon-summary.webp",
+    presentation: "icon-presentation.webp",
+    practice: "icon-practice.webp",
+    solution: "icon-solution.webp",
+    lab: "icon-lab.webp",
+    video: "icon-video.webp",
+    official: "icon-official.webp",
+    exam: "icon-exam.webp",
+    missing: "icon-missing.webp"
+  };
+  const pilotFallbackIcons = {
+    lesson: ICONS.lesson,
+    summary: ICONS.pdf,
+    presentation: ICONS.pdf,
+    practice: ICONS.practice,
+    solution: ICONS.solution,
+    lab: ICONS.lab,
+    video: ICONS.video,
+    official: ICONS.doc,
+    exam: ICONS.pdf,
+    missing: ICONS.archive
+  };
+  const makePilotIcon = (kind) => {
+    const image = el("img", {
+      src: `../../assets/icons-3d/${pilotIconFiles[kind] || pilotIconFiles.official}`,
+      alt: "",
+      "aria-hidden": "true"
+    });
+    image.addEventListener("error", () => {
+      image.replaceWith(el("span", {
+        className: "pilot-icon-fallback",
+        innerHTML: pilotFallbackIcons[kind] || ICONS.doc,
+        "aria-hidden": "true"
+      }));
+    }, { once: true });
+    return image;
+  };
+
+  const makeSearchableTile = (item, tabId, tabLabel, groupLabel, terms = []) => {
+    if (!isElectricityPilot) return makeTileBtn(item);
+
+    const searchId = `course-search-target-${++pilotSearchSequence}`;
+    pilotSearchEntries.push({
+      id: searchId,
+      label: item.label,
+      kind: item.url ? item.kind || "lesson" : "missing",
+      tabId,
+      tabLabel,
+      groupLabel,
+      terms: [groupLabel, ...terms].filter(Boolean).join(" ")
+    });
+    return makeTileBtn({ ...item, searchTarget: searchId });
+  };
+
   const makeTileBtn = (item) => {
-    const kind = item.kind || "lesson";
+    const kind = isElectricityPilot && !item.url ? "missing" : item.kind || "lesson";
     const cls = ["subpage-btn", kind !== "lesson" ? kind : "", item.full ? "full" : "", !item.url ? "pending" : ""]
       .filter(Boolean)
       .join(" ");
-    const icon = el("span", { className: "subpage-icon", innerHTML: ICONS[kind] || ICONS.lesson });
+    const icon = isElectricityPilot
+      ? el("span", { className: "subpage-icon" }, [makePilotIcon(kind)])
+      : el("span", { className: "subpage-icon", innerHTML: ICONS[kind] || ICONS.lesson });
     let displayLabel = item.label;
     if (item.url && typeof displayLabel === "string") {
       const m = item.url.match(/id=(sol\d+)/);
@@ -77,13 +138,18 @@
         {
           className: cls,
           href: item.url,
+          "data-search-target": item.searchTarget,
           target: openNew ? "_blank" : null,
           rel: openNew ? "noopener" : null
         },
         [icon, label]
       );
     }
-    return el("span", { className: cls, title: "חומר חסר — יתווסף בהמשך" }, [icon, label]);
+    return el("span", {
+      className: cls,
+      title: "חומר חסר — יתווסף בהמשך",
+      "data-search-target": item.searchTarget
+    }, [icon, label]);
   };
 
   let course;
@@ -183,7 +249,7 @@
       id: "exams",
       label: course.exams.tabLabel || "בחינות גמר",
       count: course.exams.items.length,
-      render: () => renderExamsCatalog(course.exams)
+      render: () => renderExamsCatalog(course.exams, "exams", course.exams.tabLabel || "בחינות גמר")
     });
   }
 
@@ -191,11 +257,12 @@
     course.extraExams.forEach((ex, i) => {
       if (!ex || !ex.tabLabel) return;
       const items = Array.isArray(ex.items) ? ex.items : [];
+      if (!items.length) return;
       sections.push({
         id: ex.id || `exams-extra-${i + 1}`,
         label: ex.tabLabel,
         count: items.length,
-        render: () => renderExamsCatalog(ex)
+        render: () => renderExamsCatalog(ex, ex.id || `exams-extra-${i + 1}`, ex.tabLabel)
       });
     });
   }
@@ -289,10 +356,21 @@
   const searchInput = el("input", {
     type: "search",
     className: "course-search-input",
-    placeholder: "חיפוש בתוך הלשונית הפעילה…",
-    "aria-label": "חיפוש בתוכן הקורס"
+    placeholder: isElectricityPilot ? "חיפוש בכל הקורס…" : "חיפוש בתוך הלשונית הפעילה…",
+    "aria-label": isElectricityPilot ? "חיפוש בכל הקורס" : "חיפוש בתוכן הקורס",
+    autocomplete: "off",
+    "aria-controls": isElectricityPilot ? "course-search-results" : null,
+    "aria-expanded": isElectricityPilot ? "false" : null
   });
   const searchStatus = el("span", { className: "course-search-status", "aria-live": "polite" });
+  const searchResults = isElectricityPilot
+    ? el("div", {
+        id: "course-search-results",
+        className: "course-search-results",
+        role: "listbox",
+        hidden: true
+      })
+    : null;
 
   const applySearch = () => {
     const q = searchInput.value.trim().toLowerCase();
@@ -312,7 +390,153 @@
     });
     searchStatus.textContent = shown ? `נמצאו ${shown} התאמות` : "לא נמצאו התאמות בלשונית זו";
   };
-  searchInput.addEventListener("input", applySearch);
+
+  const normalizeSearchText = (value) => value
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[ךםןףץ]/g, (letter) => ({ ך: "כ", ם: "מ", ן: "נ", ף: "פ", ץ: "צ" })[letter])
+    .replace(/[׳״'‘’“”"]/g, "")
+    .replace(/[\u0591-\u05C7]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  let visibleSearchOptions = [];
+  let activeSearchOption = -1;
+  let searchHighlightTimer = 0;
+  let highlightedSearchTarget = null;
+  const hideSearchResults = () => {
+    if (!searchResults) return;
+    searchResults.hidden = true;
+    searchInput.setAttribute("aria-expanded", "false");
+    searchInput.removeAttribute("aria-activedescendant");
+    visibleSearchOptions = [];
+    activeSearchOption = -1;
+  };
+
+  const chooseSearchResult = (entry) => {
+    activateTab(entry.tabId, { updateHash: true });
+    hideSearchResults();
+    searchInput.value = "";
+    searchStatus.textContent = "";
+    const target = root.querySelector(`[data-search-target="${entry.id}"]`);
+    if (!target) return;
+    for (let parent = target; parent && parent !== root; parent = parent.parentElement) {
+      if (parent.tagName === "DETAILS") parent.open = true;
+    }
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (highlightedSearchTarget) highlightedSearchTarget.classList.remove("search-result-highlight");
+    window.clearTimeout(searchHighlightTimer);
+    highlightedSearchTarget = target;
+    target.classList.add("search-result-highlight");
+    searchHighlightTimer = window.setTimeout(() => {
+      target.classList.remove("search-result-highlight");
+      if (highlightedSearchTarget === target) highlightedSearchTarget = null;
+    }, 2000);
+  };
+
+  const setActiveSearchOption = (index) => {
+    activeSearchOption = (index + visibleSearchOptions.length) % visibleSearchOptions.length;
+    visibleSearchOptions.forEach((option, optionIndex) => {
+      const active = optionIndex === activeSearchOption;
+      option.setAttribute("aria-selected", active ? "true" : "false");
+      if (active) {
+        searchInput.setAttribute("aria-activedescendant", option.id);
+        option.scrollIntoView({ block: "nearest" });
+      }
+    });
+  };
+
+  const renderGlobalSearch = () => {
+    const query = normalizeSearchText(searchInput.value);
+    searchResults.replaceChildren();
+    activeSearchOption = -1;
+    visibleSearchOptions = [];
+    if (!query) {
+      hideSearchResults();
+      searchStatus.textContent = "";
+      return;
+    }
+
+    const matches = pilotSearchEntries.filter((entry) =>
+      normalizeSearchText(`${entry.label} ${entry.tabLabel} ${entry.terms}`).includes(query)
+    );
+    if (!matches.length) {
+      searchResults.append(el("div", { className: "course-search-empty", role: "status" }, "אין תוצאות"));
+    } else {
+      const groups = new Map();
+      matches.forEach((entry) => {
+        if (!groups.has(entry.tabLabel)) groups.set(entry.tabLabel, []);
+        groups.get(entry.tabLabel).push(entry);
+      });
+      for (const [label, entries] of groups) {
+        searchResults.append(el("div", { className: "course-search-group", role: "presentation" }, label));
+        entries.forEach((entry) => {
+          const option = el(
+            "button",
+            {
+              type: "button",
+              id: `course-search-option-${visibleSearchOptions.length}`,
+              className: `course-search-option kind-${entry.kind}`,
+              role: "option",
+              "aria-selected": "false",
+              onClick: () => chooseSearchResult(entry)
+            },
+            [
+              makePilotIcon(entry.kind),
+              el("span", { className: "course-search-option-copy" }, [
+                el("span", { className: "course-search-option-title" }, entry.label),
+                entry.groupLabel ? el("small", {}, entry.groupLabel) : null
+              ])
+            ]
+          );
+          visibleSearchOptions.push(option);
+          searchResults.append(option);
+        });
+      }
+    }
+    searchResults.hidden = false;
+    searchInput.setAttribute("aria-expanded", "true");
+    searchStatus.textContent = matches.length ? `נמצאו ${matches.length} תוצאות` : "";
+  };
+
+  let clearSearchButton = null;
+  if (isElectricityPilot) {
+    clearSearchButton = el("button", {
+      type: "button",
+      className: "course-search-clear",
+      "aria-label": "נקה חיפוש",
+      title: "נקה חיפוש",
+      onClick: () => {
+        searchInput.value = "";
+        renderGlobalSearch();
+        searchInput.focus();
+      }
+    }, "×");
+    searchInput.addEventListener("input", renderGlobalSearch);
+    searchInput.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown" && visibleSearchOptions.length) {
+        event.preventDefault();
+        setActiveSearchOption(activeSearchOption + 1);
+      } else if (event.key === "ArrowUp" && visibleSearchOptions.length) {
+        event.preventDefault();
+        setActiveSearchOption(activeSearchOption < 0 ? visibleSearchOptions.length - 1 : activeSearchOption - 1);
+      } else if (event.key === "Enter" && activeSearchOption >= 0) {
+        event.preventDefault();
+        visibleSearchOptions[activeSearchOption].click();
+      } else if (event.key === "Escape") {
+        hideSearchResults();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".course-search-control")) hideSearchResults();
+    });
+  } else {
+    searchInput.addEventListener("input", applySearch);
+  }
+
+  const searchControl = isElectricityPilot
+    ? el("div", { className: "course-search-control" }, [searchInput, clearSearchButton, searchResults])
+    : searchInput;
 
   const hasPending = (course.chapters || []).some((ch) =>
     (ch.items || []).some((it) => !it.url)
@@ -342,24 +566,30 @@
       el("h2", {}, course.title),
       course.subtitle ? el("p", { className: "course-subtitle" }, course.subtitle) : null
     ]),
-    el("div", { className: "course-search-row" }, [searchInput, searchStatus]),
-    tablist
+    el("div", { className: "course-search-row" }, [searchControl, searchStatus])
   ]);
 
   tablist.addEventListener("click", () => {
-    if (searchInput.value.trim()) applySearch();
+    if (!isElectricityPilot && searchInput.value.trim()) applySearch();
   });
 
-  root.replaceChildren(courseBar, panelsWrap);
+  const courseTabs = isElectricityPilot
+    ? el("div", { className: "course-tabs-sticky" }, tablist)
+    : tablist;
+  root.replaceChildren(courseBar, courseTabs, panelsWrap);
 
   const hashId = location.hash.replace(/^#/, "");
   if (hashId && sections.some((section) => section.id === hashId)) {
     activateTab(hashId);
+  } else if (sections.length) {
+    activateTab(sections[0].id);
   }
   window.addEventListener("hashchange", () => {
     const nextHashId = location.hash.replace(/^#/, "");
     if (sections.some((section) => section.id === nextHashId)) {
       activateTab(nextHashId);
+    } else if (sections.length) {
+      activateTab(sections[0].id);
     }
   });
 
@@ -384,6 +614,20 @@
       "div",
       { className: "topic-catalog" },
       data.chapters.map((ch) => {
+        const chapterSearchTarget = isElectricityPilot
+          ? `course-search-target-${++pilotSearchSequence}`
+          : null;
+        if (isElectricityPilot) {
+          pilotSearchEntries.push({
+            id: chapterSearchTarget,
+            label: `${ch.number}. ${ch.title}`,
+            kind: "lesson",
+            tabId: "chapters",
+            tabLabel: data.chaptersTabLabel || "פרקי לימוד",
+            groupLabel: `${ch.number}. ${ch.title}`,
+            terms: ch.title
+          });
+        }
         const crossChips = [];
         if (ch.formulaPages) {
           crossChips.push(
@@ -409,8 +653,12 @@
         }
 
         const allItems = ch.items || [];
-        const regularItems = allItems.filter((it) => (it.kind || "lesson") !== "video");
-        const videoItems = allItems.filter((it) => it.kind === "video");
+        const regularItems = allItems.filter((it) =>
+          (it.kind || "lesson") !== "video" || (isElectricityPilot && !it.url)
+        );
+        const videoItems = allItems.filter((it) =>
+          it.kind === "video" && (!isElectricityPilot || it.url)
+        );
         const videoCount = videoItems.reduce((total, item) => {
           const count = (item.label || "").match(/\((\d+)\)/);
           return total + (count ? Number(count[1]) : 0);
@@ -424,16 +672,35 @@
         const subpages = el(
           "div",
           { className: "subpage-grid" },
-          regularItems.map(makeTileBtn)
+          regularItems.map((item) =>
+            makeSearchableTile(
+              item,
+              "chapters",
+              data.chaptersTabLabel || "פרקי לימוד",
+              `${ch.number}. ${ch.title}`,
+              [ch.title]
+            )
+          )
         );
 
         const makeVideoThumbCard = (v) => {
           const rawLabel = v.label || "וידאו הסבר";
           const isPractice = /תרגול/.test(rawLabel);
-          const cleanTitle = rawLabel
-            .replace(/^וידאו\s+(תיאוריה|תרגול)\s*[—–-]\s*/i, "")
-            .trim();
           const badgeText = v.duration || (isPractice ? "וידאו תרגול" : "וידאו תיאוריה");
+          const videoSearchTarget = isElectricityPilot
+            ? `course-search-target-${++pilotSearchSequence}`
+            : null;
+          if (isElectricityPilot) {
+            pilotSearchEntries.push({
+              id: videoSearchTarget,
+              label: rawLabel,
+              kind: v.url ? "video" : "missing",
+              tabId: "chapters",
+              tabLabel: data.chaptersTabLabel || "פרקי לימוד",
+              groupLabel: `${ch.number}. ${ch.title}`,
+              terms: ch.title
+            });
+          }
           const circuitSvg =
             '<svg class="video-thumb-bg" viewBox="0 0 240 135" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">' +
             '<defs><pattern id="vg" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e4e8f0" stroke-width="0.7"/></pattern></defs>' +
@@ -445,20 +712,20 @@
             '<path d="M40 104c18-24 36-24 54 0s36 24 54 0 36-24 54 0" stroke="#7533a3" stroke-width="1.4" opacity="0.55"/>' +
             '</g></svg>';
           return el(
-            "a",
+            v.url ? "a" : "span",
             {
               className: `video-thumb-card${isPractice ? " is-practice" : ""}`,
-              href: v.url,
-              target: "_blank",
-              rel: "noopener"
+              href: v.url || null,
+              "data-search-target": videoSearchTarget,
+              target: v.url ? "_blank" : null,
+              rel: v.url ? "noopener" : null
             },
             [
               el("div", { className: "video-thumb-box" }, [
                 el("div", { className: "video-thumb-art", innerHTML: circuitSvg }),
                 el("span", { className: "video-thumb-play", "aria-hidden": "true" }, "▶"),
                 el("span", { className: "video-thumb-badge" }, badgeText)
-              ]),
-              el("span", { className: "video-thumb-title" }, cleanTitle)
+              ])
             ]
           );
         };
@@ -466,7 +733,21 @@
         const videoSection = videoItems.length
           ? el("div", { className: "video-thumb-section" }, [
               el("div", { className: "video-thumb-heading" }, videoHeading),
-              el("div", { className: "video-thumb-grid" }, videoItems.map(makeVideoThumbCard))
+              el(
+                "div",
+                { className: "video-thumb-grid" },
+                isElectricityPilot
+                  ? videoItems.map((item) =>
+                      makeSearchableTile(
+                        { ...item, label: "לצפייה בסרטונים", full: true },
+                        "chapters",
+                        data.chaptersTabLabel || "פרקי לימוד",
+                        `${ch.number}. ${ch.title}`,
+                        [ch.title, item.label || ""]
+                      )
+                    )
+                  : videoItems.map(makeVideoThumbCard)
+              )
             ])
           : null;
 
@@ -492,7 +773,7 @@
 
         const chIconSvg = ch.iconSvg || CHAPTER_ICONS[ch.icon !== undefined ? ch.icon : ch.number] || CHAPTER_ICONS[0];
 
-        return el("details", { className: cardCls }, [
+        return el("details", { className: cardCls, "data-search-target": chapterSearchTarget }, [
           el("summary", { className: "topic-card-head" }, [
             el("span", { className: "topic-head-title" }, [
               el("span", { className: "topic-chevron", "aria-hidden": "true" }, "⌄"),
@@ -521,7 +802,12 @@
             el("div", { className: "section-card-head" }, [
               el("h3", {}, data.labsTitle || "מעבדה במבוא להנדסת חשמל (11.9011)"),
               data.labsBooklet
-                ? makeTileBtn({ label: data.labsBooklet.label, url: data.labsBooklet.url, kind: "pdf" })
+                ? makeSearchableTile(
+                    { ...data.labsBooklet, kind: data.labsBooklet.kind || (isElectricityPilot ? "lab" : "pdf") },
+                    "labs",
+                    data.labsTabLabel || "מעבדות",
+                    data.labsBooklet.label
+                  )
                 : null
             ]),
             data.labsLead
@@ -533,8 +819,22 @@
     const grid = el(
       "div",
       { className: "topic-catalog" },
-      data.labs.map((lab) =>
-        el("article", { className: "topic-card" }, [
+      data.labs.map((lab) => {
+        const labSearchTarget = isElectricityPilot
+          ? `course-search-target-${++pilotSearchSequence}`
+          : null;
+        if (isElectricityPilot) {
+          pilotSearchEntries.push({
+            id: labSearchTarget,
+            label: lab.title,
+            kind: "lab",
+            tabId: "labs",
+            tabLabel: data.labsTabLabel || "מעבדות",
+            groupLabel: lab.title,
+            terms: lab.chapterRef || ""
+          });
+        }
+        return el("article", { className: "topic-card", "data-search-target": labSearchTarget }, [
           el("div", { className: "topic-card-head" }, [
             el("h3", {}, lab.title),
             lab.chapterRef
@@ -546,7 +846,19 @@
               : null
           ]),
           el("div", { className: "topic-card-body" }, [
-            el("div", { className: "subpage-grid" }, (lab.items || []).map(makeTileBtn)),
+            el(
+              "div",
+              { className: "subpage-grid" },
+              (lab.items || []).map((item) =>
+                makeSearchableTile(
+                  item,
+                  "labs",
+                  data.labsTabLabel || "מעבדות",
+                  lab.title,
+                  [lab.chapterRef || ""]
+                )
+              )
+            ),
             lab.tasks && lab.tasks.length
               ? el("details", { className: "syllabus-fold" }, [
                   el("summary", {}, `מטרות הניסוי (${lab.tasks.length})`),
@@ -554,20 +866,21 @@
                 ])
               : null
           ])
-        ])
-      )
+        ]);
+      })
     );
 
     return [intro, grid];
   }
 
   function renderDocsAndFormulas(data, goTab) {
+    const docsTabLabel = data.docsTabLabel || "נוסחאון ומסמכים";
     const documents = [...(data.officialDocs || [])];
     if (data.formulas && data.formulas.pdfUrl) {
       documents.splice(Math.min(1, documents.length), 0, {
         label: data.formulas.pdfLabel || "פתיחת הנוסחאון (PDF)",
         url: data.formulas.pdfUrl,
-        kind: "pdf"
+        kind: data.formulas.kind || (isElectricityPilot ? "official" : "pdf")
       });
     }
     const docsCard =
@@ -579,12 +892,12 @@
                 "div",
                 { className: "docs-row" },
                 documents.map((doc) =>
-                  makeTileBtn({
-                    label: doc.label,
-                    url: doc.url,
-                    kind: doc.kind || (doc.primary ? "pdf" : "lesson"),
-                    full: doc.full
-                  })
+                  makeSearchableTile(
+                    { ...doc, kind: doc.kind || (doc.primary ? "official" : "lesson") },
+                    "formulas",
+                    docsTabLabel,
+                    data.officialDocsTitle || "מסמכים ונוסחאון"
+                  )
                 )
               )
             ])
@@ -622,7 +935,7 @@
     return [docsCard, formulasCard];
   }
 
-  function renderExamsCatalog(exams) {
+  function renderExamsCatalog(exams, tabId, tabLabel) {
     const card = el("section", { className: "section-card" }, [
       el("div", { className: "section-card-head" }, [
         el("h3", {}, exams.heading || exams.title || "מאגר בחינות גמר לפי שנים")
@@ -633,23 +946,42 @@
           ? el(
               "div",
               { className: "exams-grid" },
-              exams.items.map((item) =>
-                el("article", { className: "exam-card" }, [
+              exams.items.map((item) => {
+                const examTarget = isElectricityPilot
+                  ? `course-search-target-${++pilotSearchSequence}`
+                  : null;
+                if (isElectricityPilot) {
+                  pilotSearchEntries.push({
+                    id: examTarget,
+                    label: `${item.year} — ${item.code || exams.code || ""}`,
+                    kind: item.kind || (isElectricityPilot ? "exam" : "pdf"),
+                    tabId,
+                    tabLabel,
+                    groupLabel: `${item.year} — ${item.code || exams.code || ""}`,
+                    terms: `${item.year} ${item.code || exams.code || ""} ${item.session || ""}`
+                  });
+                }
+                return el("article", { className: "exam-card", "data-search-target": examTarget }, [
                   el("div", { className: "exam-card-top" }, [
                     el("span", { className: "exam-year" }, String(item.year)),
                     item.session ? el("span", { className: "exam-session" }, item.session) : null
                   ]),
                   el("div", { className: "exam-actions" }, [
-                    makeTileBtn({ label: `שאלון ${item.code || exams.code || ""} (PDF)`, url: item.pdfUrl || item.examUrl, kind: "pdf", full: true }),
-                    makeTileBtn({
+                    makeSearchableTile({
+                      label: `שאלון ${item.code || exams.code || ""} (PDF)`,
+                      url: item.pdfUrl || item.examUrl,
+                      kind: item.kind || "exam",
+                      full: true
+                    }, tabId, tabLabel, `${item.year} — ${item.code || exams.code || ""}`, [item.year, item.code || exams.code || "", item.session || ""]),
+                    makeSearchableTile({
                       label: item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)",
                       url: item.solutionUrl || null,
-                      kind: "practice",
+                      kind: item.solutionKind || (isElectricityPilot ? "solution" : "practice"),
                       full: true
-                    })
+                    }, tabId, tabLabel, `${item.year} — ${item.code || exams.code || ""}`, [item.year, item.code || exams.code || "", item.session || ""])
                   ])
-                ])
-              )
+                ]);
+              })
             )
           : (exams.emptyNotice ? el("p", { className: "section-lead" }, exams.emptyNotice) : null)
       ])

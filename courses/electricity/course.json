@@ -27,11 +27,13 @@
   "officialDocs": [
     {
       "label": "תכנית לימודים 11.9001 (PDF)",
-      "url": "https://drive.google.com/file/d/19iL73H_IEHcyHaoFCJ378Luvi3I_kVz8/view?usp=sharing"
+      "url": "https://drive.google.com/file/d/19iL73H_IEHcyHaoFCJ378Luvi3I_kVz8/view?usp=sharing",
+      "kind": "official"
     },
     {
       "label": "סילבוס מעבדה 11.9011 (PDF)",
-      "url": "https://drive.google.com/file/d/12yOKzjyyOqE7jAbEH4kWrMdotMZ1z7S7/view?usp=sharing"
+      "url": "https://drive.google.com/file/d/12yOKzjyyOqE7jAbEH4kWrMdotMZ1z7S7/view?usp=sharing",
+      "kind": "official"
     }
   ],
   "chapters": [
@@ -47,11 +49,11 @@
         },
         {
           "label": "סיכום יסודות DC (PDF)",
-          "kind": "pdf",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-dc-base.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — נושאים בסיסיים (PDF)",
           "url": "../../materials/electricity/presentations/ch00.pdf"
         },
@@ -90,7 +92,7 @@
           "url": "lesson.html?id=ch1"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מקורות אנרגיה DC (PDF)",
           "url": "../../materials/electricity/presentations/ch01.pdf"
         },
@@ -131,7 +133,7 @@
           "url": "lesson.html?id=ch2"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלים מעורבים DC (PDF)",
           "url": "../../materials/electricity/presentations/ch02.pdf"
         },
@@ -182,7 +184,7 @@
           "url": "lesson.html?id=ch3"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — שיטות ומשפטי רשת (PDF)",
           "url": "../../materials/electricity/presentations/ch03.pdf"
         },
@@ -265,7 +267,7 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — אלקטרוסטטיקה וקיבול (PDF)",
           "url": "../../materials/electricity/presentations/ch04.pdf"
         },
@@ -276,7 +278,7 @@
         },
         {
           "label": "סיכום קבלים (PDF)",
-          "kind": "practice",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-capacitors.pdf"
         },
         {
@@ -311,13 +313,13 @@
           "url": "lesson.html?id=ch5"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — אלקטרומגנטיות והשראות (PDF)",
           "url": "../../materials/electricity/presentations/ch05.pdf"
         },
         {
           "label": "השראות וסלילים (PDF)",
-          "kind": "pdf",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-inductance.pdf"
         },
         {
@@ -327,7 +329,7 @@
         },
         {
           "label": "מעגלים מגנטיים (PDF)",
-          "kind": "practice",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-magnetic-circuits.pdf"
         },
         {
@@ -373,7 +375,7 @@
           "url": "lesson.html?id=ch6"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מספרים מרוכבים (PDF)",
           "url": "../../materials/electricity/presentations/ch06.pdf"
         },
@@ -411,13 +413,13 @@
           "url": "lesson.html?id=ch7"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלי זרם חילופין (AC) (PDF)",
           "url": "../../materials/electricity/presentations/ch07.pdf"
         },
         {
           "label": "סיכום RL / RC / RLC",
-          "kind": "lesson",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-ac-rlc.pdf"
         },
         {
@@ -471,13 +473,13 @@
           "url": "lesson.html?id=ch8"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — הספקים בזרם חילופין (PDF)",
           "url": "../../materials/electricity/presentations/ch08.pdf"
         },
         {
           "label": "סיכום הספקים P, Q, S",
-          "kind": "lesson",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-ac-power.pdf"
         },
         {
@@ -516,13 +518,13 @@
           "url": "lesson.html?id=ch9"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלי תהודה (PDF)",
           "url": "../../materials/electricity/presentations/ch09.pdf"
         },
         {
           "label": "סיכום תהודה (PDF)",
-          "kind": "lesson",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-resonance.pdf"
         },
         {
@@ -561,13 +563,13 @@
           "url": "lesson.html?id=ch10"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — יסודות במדידות (PDF)",
           "url": "../../materials/electricity/presentations/ch10.pdf"
         },
         {
           "label": "סיכום מדידות (PDF)",
-          "kind": "pdf",
+          "kind": "summary",
           "url": "../../materials/electricity/summary-measurements.pdf"
         },
         {
@@ -605,7 +607,7 @@
           "url": "lesson.html?id=ch11"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — תופעות מעבר עם קבלים או סלילים (PDF)",
           "url": "../../materials/electricity/presentations/ch11.pdf"
         },
@@ -633,7 +635,7 @@
           "url": "lesson.html?id=ch12"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מצב מתמיד ב-DC עם קבלים וסלילים (PDF)",
           "url": "../../materials/electricity/presentations/ch12.pdf"
         },
@@ -661,7 +663,7 @@
           "url": "lesson.html?id=ch13"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ניתוח רשתות חשמליות במטריצות (PDF)",
           "url": "../../materials/electricity/presentations/ch13.pdf"
         },
@@ -699,7 +701,7 @@
           "url": "lesson.html?id=ch14"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלים תלת-מופעיים סימטריים ולא סימטריים (PDF)",
           "url": "../../materials/electricity/presentations/ch14.pdf"
         },
@@ -727,7 +729,7 @@
           "url": "lesson.html?id=ch15"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — רשתות זוגיים (PDF)",
           "url": "../../materials/electricity/presentations/ch15.pdf"
         },
@@ -747,7 +749,8 @@
   "labsLead": "מעבדה במבוא להנדסת חשמל (סמל מקצוע 11.9011): 8 ניסויי חובה ו-2 ניסויי בחירה של המרצה. ניתן לבצע עד שני ניסויים מתוך העשרה בהדמייה.",
   "labsBooklet": {
     "label": "חוברת ניסויים י״ג מעבדות (PDF)",
-    "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf"
+    "url": "../../materials/electricity/labs-yud-gimel-booklet.pdf",
+    "kind": "lab"
   },
   "labs": [
     {
@@ -761,7 +764,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab1"
         }
       ],
@@ -781,7 +784,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab2"
         }
       ],
@@ -801,7 +804,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab3"
         }
       ],
@@ -821,7 +824,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab4"
         }
       ],
@@ -841,7 +844,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab5"
         }
       ],
@@ -861,7 +864,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab6"
         }
       ],
@@ -881,7 +884,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab7"
         }
       ],
@@ -901,7 +904,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab8"
         }
       ],
@@ -920,7 +923,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "solution",
           "url": "lesson.html?id=lab9"
         }
       ],
@@ -935,7 +938,7 @@
       "items": [
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "lesson",
+          "kind": "solution",
           "url": "lesson.html?id=lab10"
         }
       ]
@@ -989,7 +992,8 @@
         "summary": "תדירות תהודה f0, רוחב פס BW וגורם הטיב Q0.",
         "chapterRef": "פרק 9"
       }
-    ]
+    ],
+    "kind": "official"
   },
   "exams": {
     "tabLabel": "בחינות גמר 711001",
@@ -1005,91 +1009,121 @@
         "year": 2026,
         "session": "אביב תשפ״ו",
         "pdfUrl": "../../materials/electricity/exams/711001-2026-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2025,
         "session": "אביב תשפ״ה",
         "pdfUrl": "../../materials/electricity/exams/711001-2025-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2025"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2025",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2024,
         "session": "אביב תשפ״ד",
         "pdfUrl": "../../materials/electricity/exams/711001-2024-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2024"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2024",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2023,
         "session": "אביב תשפ״ג",
         "pdfUrl": "../../materials/electricity/exams/711001-2023-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2022,
         "session": "אביב תשפ״ב",
         "pdfUrl": "../../materials/electricity/exams/711001-2022-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2021,
         "session": "אביב תשפ״א",
         "pdfUrl": "../../materials/electricity/exams/711001-2021-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2021"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2021",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2020,
         "session": "אביב תש״ף",
         "pdfUrl": "../../materials/electricity/exams/711001-2020-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2020"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2020",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2019,
         "session": "אביב תשע״ט",
         "pdfUrl": "../../materials/electricity/exams/711001-2019-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2019"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2019",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2018,
         "session": "אביב תשע״ח",
         "pdfUrl": "../../materials/electricity/exams/711001-2018-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2017,
         "session": "אביב תשע״ז",
         "pdfUrl": "../../materials/electricity/exams/711001-2017-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2017"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2017",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2016,
         "session": "אביב תשע״ו",
         "pdfUrl": "../../materials/electricity/exams/711001-2016-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2015,
         "session": "אביב תשע״ה",
         "pdfUrl": "../../materials/electricity/exams/711001-2015-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2015"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2015",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2014,
         "session": "אביב תשע״ד",
         "pdfUrl": "../../materials/electricity/exams/711001-2014-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2014"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2014",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2013,
         "session": "אביב תשע״ג",
         "pdfUrl": "../../materials/electricity/exams/711001-2013-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": 2012,
         "session": "אביב תשע״ב",
         "pdfUrl": "../../materials/electricity/exams/711001-2012-electricity.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012",
+        "kind": "exam",
+        "solutionKind": "solution"
       }
     ]
   },
@@ -1108,84 +1142,108 @@
           "code": "815381",
           "session": "מועד קיץ תשפ״ו",
           "pdfUrl": "../../materials/electricity/exams/815381-2026-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2025,
           "code": "815381",
           "session": "מועד קיץ תשפ״ה",
           "pdfUrl": "../../materials/electricity/exams/815381-2025-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2024,
           "code": "815381",
           "session": "מועד קיץ תשפ״ד",
           "pdfUrl": "../../materials/electricity/exams/815381-2024-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2023,
           "code": "815381",
           "session": "מועד קיץ תשפ״ג",
           "pdfUrl": "../../materials/electricity/exams/815381-2023-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "815381",
           "session": "מועד קיץ תשפ״ב",
           "pdfUrl": "../../materials/electricity/exams/815381-2022-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ תשפ״א",
           "pdfUrl": "../../materials/electricity/exams/815381-2021-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ נבצרים תשפ״א",
           "pdfUrl": "../../materials/electricity/exams/815381-2021-niv-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "815381",
           "session": "מועד ספטמבר תש״ף",
           "pdfUrl": "../../materials/electricity/exams/815381-2020-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "815381",
           "session": "מועד קיץ תשע״ט",
           "pdfUrl": "../../materials/electricity/exams/815381-2019-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "815381",
           "session": "מועד קיץ תשע״ח",
           "pdfUrl": "../../materials/electricity/exams/815381-2018-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2017,
           "code": "815381",
           "session": "מועד קיץ תשע״ז",
           "pdfUrl": "../../materials/electricity/exams/815381-2017-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2016,
           "code": "815381",
           "session": "מועד קיץ תשע״ו",
           "pdfUrl": "../../materials/electricity/exams/815381-2016-electricity.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016",
+          "kind": "exam",
+          "solutionKind": "solution"
         }
       ]
     },
@@ -1203,154 +1261,198 @@
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2023-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2023-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2023-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2023,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2023-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2023-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2023-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "90711",
           "session": "קיץ מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2022-summer-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-summer-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-summer-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "90711",
           "session": "קיץ מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2022-summer-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-summer-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-summer-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2022-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2022-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2022-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "90711",
           "session": "קיץ מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2021-summer-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-summer-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-summer-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "90711",
           "session": "קיץ מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2021-summer-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-summer-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-summer-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2021-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2021-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2021-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "קיץ מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "קיץ מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2020-summer-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-summer-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2020-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2020-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "קיץ מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "קיץ מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2019-summer-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-summer-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2019-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2019-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "קיץ מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "קיץ מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2018-summer-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-summer-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "אביב מועד ב׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-b.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-b"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-b",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "90711",
           "session": "אביב מועד א׳",
           "pdfUrl": "../../materials/electricity/exams/90711-2018-spring-a.pdf",
-          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-a"
+          "solutionUrl": "lesson.html?pack=exams-90711&id=exam-90711-2018-spring-a",
+          "kind": "exam",
+          "solutionKind": "solution"
         }
       ]
     }

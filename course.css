@@ -856,6 +856,341 @@ a.subpage-btn.pdf:hover {
   }
 }
 
+/* Electricity pilot: 3D material tiles, global search, and compact mobile tabs. */
+.electricity-course .course-search-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 280px;
+  max-width: 620px;
+}
+
+.electricity-course .course-search-control .course-search-input {
+  width: 100%;
+  max-width: none;
+  padding-inline-end: 42px;
+}
+
+.electricity-course .course-search-control .course-search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.electricity-course .course-search-clear {
+  position: absolute;
+  inset-inline-end: 7px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #5a3a78;
+  font: inherit;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.electricity-course .course-search-clear:hover,
+.electricity-course .course-search-clear:focus-visible {
+  background: #e9def5;
+}
+
+.electricity-course .course-search-clear:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 1px;
+}
+
+.electricity-course .course-search-results {
+  position: absolute;
+  inset: calc(100% + 5px) 0 auto;
+  z-index: 40;
+  max-height: min(60vh, 440px);
+  overflow: auto;
+  padding: 5px;
+  border: 1px solid #d5c4e7;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 30px #29143c24;
+}
+
+.electricity-course .course-search-group {
+  padding: 7px 10px 4px;
+  color: #61417d;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.electricity-course .course-search-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.electricity-course .course-search-option:hover,
+.electricity-course .course-search-option[aria-selected="true"] {
+  background: #f0e8f8;
+}
+
+.electricity-course .course-search-option:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: -2px;
+}
+
+.electricity-course .course-search-option img {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.electricity-course .course-search-option-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.electricity-course .course-search-option-title {
+  font-size: 0.9rem;
+  font-weight: 750;
+}
+
+.electricity-course .course-search-option small {
+  color: #62566d;
+  font-size: 0.77rem;
+}
+
+.electricity-course .course-search-empty {
+  padding: 13px;
+  color: #5f4b6c;
+  font-weight: 750;
+  text-align: center;
+}
+
+.electricity-course .subpage-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.electricity-course .subpage-btn {
+  min-height: 58px;
+  padding: 8px 13px;
+  border-radius: 18px;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: right;
+  line-height: 1.25;
+  box-shadow: 0 4px 10px #38244d16;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.electricity-course .subpage-grid > .subpage-btn {
+  flex: 1 1 calc(33.333% - 6px);
+  min-width: min(100%, 170px);
+}
+
+.electricity-course .subpage-grid > .subpage-btn.full {
+  flex-basis: 100%;
+}
+
+.electricity-course .subpage-btn > span:last-child {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.electricity-course .subpage-icon {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+}
+
+.electricity-course .subpage-icon img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.electricity-course .pilot-icon-fallback {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+}
+
+.electricity-course .pilot-icon-fallback svg {
+  display: block;
+  width: 27px;
+  height: 27px;
+}
+
+.electricity-course .course-search-option .pilot-icon-fallback {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+}
+
+.electricity-course .docs-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.electricity-course .docs-row > .subpage-btn {
+  flex: 1 1 calc(33.333% - 6px);
+  min-width: min(100%, 210px);
+}
+
+.electricity-course .subpage-btn.lesson {
+  border-color: #bfdbfe;
+  background: linear-gradient(180deg, #dbeafe, #eff6ff);
+  color: #1e3a5f;
+}
+
+.electricity-course .subpage-btn.summary,
+.electricity-course .subpage-btn.presentation,
+.electricity-course .subpage-btn.exam {
+  border-color: #7453ad;
+  background: linear-gradient(180deg, #8e6cc8, #5e35b1);
+  color: #fff;
+}
+
+.electricity-course .subpage-btn.practice {
+  border-color: #d3c4e8;
+  background: linear-gradient(180deg, #f3eefb, #e1d5f3);
+  color: #4527a0;
+}
+
+.electricity-course .subpage-btn.solution {
+  border-color: #b7d9bb;
+  background: linear-gradient(180deg, #e8f5e9, #c8e6c9);
+  color: #1b5e20;
+}
+
+.electricity-course .subpage-btn.lab {
+  border-color: #9dcac5;
+  background: linear-gradient(180deg, #e0f2f1, #b2dfdb);
+  color: #004d40;
+}
+
+.electricity-course .subpage-btn.video {
+  border-color: #261e34;
+  background: linear-gradient(180deg, #3a2e4e, #261e34);
+  color: #fff;
+}
+
+.electricity-course .subpage-btn.official {
+  border-color: #d0c9bf;
+  background: linear-gradient(180deg, #f5f3f0, #e0dbd3);
+  color: #372f28;
+}
+
+.electricity-course .subpage-btn.pending {
+  border: 1.5px dashed #e6a46a;
+  background: linear-gradient(180deg, #fff3e0, #ffe0b2);
+  color: #bf360c;
+  box-shadow: none;
+}
+
+.electricity-course a.subpage-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 14px #38244d22;
+  filter: none;
+}
+
+.electricity-course .subpage-btn:focus-visible,
+.electricity-course .video-thumb-card:focus-visible {
+  outline: 3px solid #51217a;
+  outline-offset: 3px;
+}
+
+.electricity-course .video-thumb-section {
+  width: 100%;
+  grid-column: 1 / -1;
+}
+
+.electricity-course .video-thumb-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.electricity-course .video-thumb-title {
+  display: none;
+}
+
+.electricity-course .search-result-highlight {
+  outline: 3px solid #7c4cc0;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #7c4cc022, 0 8px 22px #39165e24;
+  transition: outline-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (max-width: 720px) {
+  .electricity-course .course-tabs-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    padding: 5px 0 7px;
+    background: #fff;
+    box-shadow: 0 5px 12px #29143c12;
+  }
+
+  .electricity-course .tablist {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    overflow: visible;
+    padding: 4px;
+    border: 0;
+  }
+
+  .electricity-course .tablist [role="tab"] {
+    min-width: 0;
+    min-height: 42px;
+    padding: 5px 4px;
+    justify-content: center;
+    gap: 4px;
+    border: 1px solid #e0d4eb;
+    border-radius: 10px;
+    font-size: clamp(0.69rem, 2.7vw, 0.84rem);
+    white-space: normal;
+    text-align: center;
+  }
+
+  .electricity-course .tablist [role="tab"][aria-selected="true"] {
+    border-color: #5e35b1;
+    background: #5e35b1;
+    color: #fff;
+  }
+
+  .electricity-course .tablist [role="tab"][aria-selected="true"]::after {
+    display: none;
+  }
+
+  .electricity-course .tab-count {
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    font-size: 0.72rem;
+  }
+}
+
 /* ---- Migrated legacy content (projects, books, links, tools, html blocks) ---- */
 .html-block-body {
   display: grid;
