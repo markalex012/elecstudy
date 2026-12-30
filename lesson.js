@@ -7,8 +7,9 @@
   const params = new URLSearchParams(location.search);
   const requestedId = params.get("id") || "ch1";
   const packParam = params.get("pack") || "";
-  const dataUrl = packParam && /^[a-z0-9_-]+$/i.test(packParam)
-    ? `solutions/${packParam}.json?v=6`
+  const validPackParam = /^[a-z0-9_-]+$/i.test(packParam) ? packParam : "";
+  const dataUrl = validPackParam
+    ? `solutions/${validPackParam}.json?v=6`
     : (root.dataset.lessons || "lessons.json");
 
   const formatRichText = (text) => {
@@ -92,6 +93,14 @@
     ]),
     el("h2", {}, lesson.title),
     lesson.lead ? el("p", { className: "lesson-lead" }, lesson.lead) : null,
+    Array.isArray(lesson.channels) && lesson.channels.length
+      ? el("div", { className: "course-meta lesson-video-channels", "aria-label": "ערוצי YouTube" }, [
+          el("strong", {}, "ערוצים:"),
+          ...lesson.channels.map((channel) =>
+            el("span", { className: "meta-pill", dir: "auto" }, channel)
+          )
+        ])
+      : null,
     el("div", { className: "lesson-actions" }, [
       el("a", { className: "subpage-btn practice", href: backHref }, "→ חזרה לקטלוג הקורס"),
       ...(lesson.links || []).map((lnk) =>
@@ -197,19 +206,35 @@
             const vidMatch = (v.url || "").match(/(?:v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
             const vidId = v.videoId || (vidMatch ? vidMatch[1] : "");
             const thumbUrl = vidId ? `https://i.ytimg.com/vi/${vidId}/hqdefault.jpg` : "";
+            const thumb = thumbUrl
+              ? el("img", { src: thumbUrl, alt: v.title || "", loading: "lazy" })
+              : null;
+            if (thumb) {
+              thumb.addEventListener("error", () => {
+                if (thumb.dataset.fallbackAttempted) {
+                  thumb.remove();
+                  return;
+                }
+                thumb.dataset.fallbackAttempted = "true";
+                thumb.src = `https://i.ytimg.com/vi/${vidId}/mqdefault.jpg`;
+              });
+            }
             return el(
               "a",
               { className: "video-card", href: v.url, target: "_blank", rel: "noopener" },
               [
                 el("div", { className: "video-thumb" }, [
-                  thumbUrl ? el("img", { src: thumbUrl, alt: v.title || "", loading: "lazy" }) : null,
+                  thumb,
                   el("span", { className: "video-play-badge", "aria-hidden": "true" }, "▶")
                 ]),
                 el("div", { className: "video-card-body" }, [
                   el("h4", { className: "video-card-title" }, v.title || "סרטון הסבר"),
                   v.note ? el("p", {}, v.note) : null,
                   el("div", { className: "video-card-meta" }, [
-                    el("span", {}, v.channel || "YouTube"),
+                    el("span", { dir: "auto" }, v.channel || "YouTube"),
+                    v.duration
+                      ? el("span", { className: "video-card-duration", dir: "ltr", "aria-label": `משך ${v.duration}` }, v.duration)
+                      : null,
                     el("span", { className: "video-yt-cta" }, [
                       el("span", { "aria-hidden": "true" }, "▶"),
                       "צפייה ב-YouTube"
@@ -368,18 +393,21 @@
   }
 
   /* Prev / Next navigation within same group (ch / lab / practice) */
-  const sameGroup = items.filter((x) => x.group === lesson.group);
+  const sameGroup = validPackParam ? items : items.filter((x) => x.group === lesson.group);
   const gIdx = sameGroup.findIndex((x) => x.id === lesson.id);
   const prev = gIdx > 0 ? sameGroup[gIdx - 1] : null;
   const next = gIdx >= 0 && gIdx < sameGroup.length - 1 ? sameGroup[gIdx + 1] : null;
+  const lessonHref = (id) => validPackParam
+    ? `lesson.html?pack=${encodeURIComponent(validPackParam)}&id=${encodeURIComponent(id)}`
+    : `lesson.html?id=${encodeURIComponent(id)}`;
 
   const pager = el("nav", { className: "lesson-pager", "aria-label": "ניווט בין שיעורים" }, [
     prev
-      ? el("a", { className: "subpage-btn", href: `lesson.html?id=${encodeURIComponent(prev.id)}` }, `→ הקודם: ${prev.shortTitle}`)
+      ? el("a", { className: "subpage-btn", href: lessonHref(prev.id) }, `→ הקודם: ${prev.shortTitle}`)
       : el("span", {}),
     el("a", { className: "subpage-btn practice", href: backHref }, "לכל פרקי הקורס"),
     next
-      ? el("a", { className: "subpage-btn", href: `lesson.html?id=${encodeURIComponent(next.id)}` }, `הבא: ${next.shortTitle} ←`)
+      ? el("a", { className: "subpage-btn", href: lessonHref(next.id) }, `הבא: ${next.shortTitle} ←`)
       : el("span", {})
   ]);
 

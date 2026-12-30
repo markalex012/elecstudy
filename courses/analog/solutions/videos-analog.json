@@ -1,0 +1,380 @@
+{
+  "courseTitle": "אלקטרוניקה תקבילית",
+  "items": [
+    {
+      "id": "vid1",
+      "title": "סרטוני הסבר — פרק 1: דיודת צומת ו-LED",
+      "shortTitle": "סרטוני הסבר — פרק 1",
+      "backHash": "#chapters",
+      "channels": ["יוסי ישי"],
+      "badges": [
+        { "label": "פרק 1 · דיודת צומת ו-LED" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "1.5 קירובי דיודה ונקודת עבודה",
+          "videos": [
+            {
+              "videoId": "Sbs9m4x7tuk",
+              "url": "https://www.youtube.com/watch?v=Sbs9m4x7tuk",
+              "title": "דיודות - מודל דיודה אידאלית ומודל מפל המתח הקבוע. קו עבודה ונקודת עבודה",
+              "channel": "יוסי ישי",
+              "duration": "39:44"
+            },
+            {
+              "videoId": "J4fH075lpq0",
+              "url": "https://www.youtube.com/watch?v=J4fH075lpq0",
+              "title": "דיודות - מודל הסוללה והנגד. קו עבודה ונקודת עבודה",
+              "channel": "יוסי ישי",
+              "duration": "24:51"
+            }
+          ]
+        },
+        {
+          "heading": "1.5 דיודת זנר",
+          "videos": [
+            {
+              "videoId": "dbJWML7We0M",
+              "url": "https://www.youtube.com/watch?v=dbJWML7We0M",
+              "title": "דיודת זנר - מבוא",
+              "channel": "יוסי ישי",
+              "duration": "37:39"
+            },
+            {
+              "videoId": "-X2FVUX7Saw",
+              "url": "https://www.youtube.com/watch?v=-X2FVUX7Saw",
+              "title": "דיודת זנר - חלק ב",
+              "channel": "יוסי ישי",
+              "duration": "1:44:16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid2",
+      "title": "סרטוני הסבר — פרק 2: טרנזיסטור דו-נושאי (BJT)",
+      "shortTitle": "סרטוני הסבר — פרק 2",
+      "backHash": "#chapters",
+      "channels": ["יוסי ישי"],
+      "badges": [
+        { "label": "פרק 2 · טרנזיסטור דו-נושאי (BJT)" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "2.1 מבנה ועקרון פעולה",
+          "videos": [
+            {
+              "videoId": "CkF0lMnDbAc",
+              "url": "https://www.youtube.com/watch?v=CkF0lMnDbAc",
+              "title": "סרטון מבוא לטרנזיסטור ביפולרי - תקבילית א'",
+              "channel": "יוסי ישי",
+              "duration": "10:53"
+            }
+          ]
+        },
+        {
+          "heading": "2.2-2.3 נקודת עבודה וקו עבודה",
+          "videos": [
+            {
+              "videoId": "ASvIwZzaLks",
+              "url": "https://www.youtube.com/watch?v=ASvIwZzaLks",
+              "title": "נקודת עבודה - טרנזיסטור ביפולרי + השפעת AC על המעגל",
+              "channel": "יוסי ישי",
+              "duration": "1:24:48"
+            }
+          ]
+        },
+        {
+          "heading": "2.4 מגבר CE",
+          "videos": [
+            {
+              "videoId": "9wITVl7gQiY",
+              "url": "https://www.youtube.com/watch?v=9wITVl7gQiY",
+              "title": "תקבילית מגבר CE",
+              "channel": "יוסי ישי",
+              "duration": "1:05:45"
+            }
+          ]
+        },
+        {
+          "heading": "2.4 מגבר CC",
+          "videos": [
+            {
+              "videoId": "mAfiizNouqA",
+              "url": "https://www.youtube.com/watch?v=mAfiizNouqA",
+              "title": "תקבילית מגבר CC",
+              "channel": "יוסי ישי",
+              "duration": "1:03:29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid3",
+      "title": "סרטוני הסבר — פרק 3: טרנזיסטור תופעת שדה (JFET ו-MOSFET)",
+      "shortTitle": "סרטוני הסבר — פרק 3",
+      "backHash": "#chapters",
+      "channels": ["יוסי ישי", "Avi Yomtovian"],
+      "badges": [
+        { "label": "פרק 3 · טרנזיסטור תופעת שדה (JFET ו-MOSFET)" },
+        { "label": "5 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "3.3 נקודת עבודה FET",
+          "videos": [
+            {
+              "videoId": "8CxRBIBTi4M",
+              "url": "https://www.youtube.com/watch?v=8CxRBIBTi4M",
+              "title": "תקבילית - נקודת עבודה FET",
+              "channel": "יוסי ישי",
+              "duration": "1:26:12"
+            }
+          ]
+        },
+        {
+          "heading": "3.4 ניתוח אות קטן JFET",
+          "videos": [
+            {
+              "videoId": "_EHVSMp5Ags",
+              "url": "https://www.youtube.com/watch?v=_EHVSMp5Ags",
+              "title": "טרנזיסטור (JFET) ניתוח AC - צעירים 2020 - חלק 1",
+              "channel": "Avi Yomtovian",
+              "duration": "33:23"
+            }
+          ]
+        },
+        {
+          "heading": "3.5 מגבר CS",
+          "videos": [
+            {
+              "videoId": "gJJA6LmkpF4",
+              "url": "https://www.youtube.com/watch?v=gJJA6LmkpF4",
+              "title": "מגבר CS ללא RS",
+              "channel": "יוסי ישי",
+              "duration": "17:37"
+            },
+            {
+              "videoId": "R4zD9u1K4mU",
+              "url": "https://www.youtube.com/watch?v=R4zD9u1K4mU",
+              "title": "מגבר CS עם RS",
+              "channel": "יוסי ישי",
+              "duration": "27:27"
+            }
+          ]
+        },
+        {
+          "heading": "3.6 MOSFET מבנה ואופיינים",
+          "videos": [
+            {
+              "videoId": "rRlWPYN6cDg",
+              "url": "https://www.youtube.com/watch?v=rRlWPYN6cDg",
+              "title": "טרנזיסטורי MOSFET (תקבילית) - צעירים 2012 - חלק 1",
+              "channel": "Avi Yomtovian",
+              "duration": "40:03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid4",
+      "title": "סרטוני הסבר — פרק 4: מערכות הגברה עם משוב שלילי",
+      "shortTitle": "סרטוני הסבר — פרק 4",
+      "backHash": "#chapters",
+      "channels": ["משה עינת", "אקסטרא סטודנט"],
+      "badges": [
+        { "label": "פרק 4 · מערכות הגברה עם משוב שלילי" },
+        { "label": "2 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "4.1-4.2 משוב שלילי והשפעותיו",
+          "videos": [
+            {
+              "videoId": "M6FtD9dnUbA",
+              "url": "https://www.youtube.com/watch?v=M6FtD9dnUbA",
+              "title": "מעגלים ליניאריים 10.5 - משוב שלילי",
+              "channel": "משה עינת",
+              "duration": "22:38"
+            }
+          ]
+        },
+        {
+          "heading": "4.1 הגבר בחוג סגור",
+          "videos": [
+            {
+              "videoId": "ubJPB0oYzXo",
+              "url": "https://www.youtube.com/watch?v=ubJPB0oYzXo",
+              "title": "מגבר שרת עם משוב שלילי: איך גוזרים את נוסחת ההגבר?",
+              "channel": "אקסטרא סטודנט",
+              "duration": "4:46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid5",
+      "title": "סרטוני הסבר — פרק 5: מגברי שרת ומגברי מכשור",
+      "shortTitle": "סרטוני הסבר — פרק 5",
+      "backHash": "#chapters",
+      "channels": ["יוסי ישי", "Avi Yomtovian"],
+      "badges": [
+        { "label": "פרק 5 · מגברי שרת ומגברי מכשור" },
+        { "label": "7 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "5.3 מגבר לא הופך",
+          "videos": [
+            {
+              "videoId": "Ex8F_6eHvHs",
+              "url": "https://www.youtube.com/watch?v=Ex8F_6eHvHs",
+              "title": "מגברי שרת - מגבר לא הופך",
+              "channel": "יוסי ישי",
+              "duration": "21:51"
+            }
+          ]
+        },
+        {
+          "heading": "5.3 מגבר הופך",
+          "videos": [
+            {
+              "videoId": "6XOjd3ZLaLg",
+              "url": "https://www.youtube.com/watch?v=6XOjd3ZLaLg",
+              "title": "מגברי שרת - מגבר הופך מופע",
+              "channel": "יוסי ישי",
+              "duration": "10:59"
+            }
+          ]
+        },
+        {
+          "heading": "5.3 מגבר מסכם",
+          "videos": [
+            {
+              "videoId": "S6LS_mjBUoQ",
+              "url": "https://www.youtube.com/watch?v=S6LS_mjBUoQ",
+              "title": "מגברי שרת - מגבר מסכם",
+              "channel": "יוסי ישי",
+              "duration": "12:38"
+            }
+          ]
+        },
+        {
+          "heading": "5.3 מגבר מחסר",
+          "videos": [
+            {
+              "videoId": "sUZ8Rkh3c5M",
+              "url": "https://www.youtube.com/watch?v=sUZ8Rkh3c5M",
+              "title": "מגברי שרת - מגבר מחסר",
+              "channel": "יוסי ישי",
+              "duration": "19:32"
+            }
+          ]
+        },
+        {
+          "heading": "5.6 מגבר הפרש",
+          "videos": [
+            {
+              "videoId": "mUqLif6Xodc",
+              "url": "https://www.youtube.com/watch?v=mUqLif6Xodc",
+              "title": "מבוא למגבר הפרש",
+              "channel": "יוסי ישי",
+              "duration": "42:04"
+            }
+          ]
+        },
+        {
+          "heading": "5.6 מגבר הפרש Ad Ac CMRR",
+          "videos": [
+            {
+              "videoId": "iUgnI21WTXY",
+              "url": "https://www.youtube.com/watch?v=iUgnI21WTXY",
+              "title": "מאפייני מגבר הפרש - AD AC CMRR",
+              "channel": "יוסי ישי",
+              "duration": "1:00:44"
+            }
+          ]
+        },
+        {
+          "heading": "5.7 מגבר מכשור",
+          "videos": [
+            {
+              "videoId": "qj3fTYxAd2E",
+              "url": "https://www.youtube.com/watch?v=qj3fTYxAd2E",
+              "title": "מגברי שרת (תקבילית) מגבר מיכשור - עקרונות ותירגול - צעירים 2026 - חלק 12",
+              "channel": "Avi Yomtovian",
+              "duration": "58:04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid6",
+      "title": "סרטוני הסבר — פרק 6: ספקי כוח מיוצבים",
+      "shortTitle": "סרטוני הסבר — פרק 6",
+      "backHash": "#chapters",
+      "channels": ["משה מימון"],
+      "badges": [
+        { "label": "פרק 6 · ספקי כוח מיוצבים" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "6.3 מיישרים",
+          "videos": [
+            {
+              "videoId": "UuUxiRrLkrc",
+              "url": "https://www.youtube.com/watch?v=UuUxiRrLkrc",
+              "title": "מיישר חצי גל וגל שלם (הדיודה - התאוריה על רגל אחת)",
+              "channel": "משה מימון",
+              "duration": "10:03"
+            }
+          ]
+        },
+        {
+          "heading": "6.3 מיישר גשר",
+          "videos": [
+            {
+              "videoId": "op2Q5tsAY3s",
+              "url": "https://www.youtube.com/watch?v=op2Q5tsAY3s",
+              "title": "דיודה - מיישר דו דרכי/מיישר גשר. תאוריה ותרגול",
+              "channel": "משה מימון",
+              "duration": "13:32"
+            }
+          ]
+        },
+        {
+          "heading": "6.6 ייצוב עם דיודת זנר",
+          "videos": [
+            {
+              "videoId": "_--LLqxX9gk",
+              "url": "https://www.youtube.com/watch?v=_--LLqxX9gk",
+              "title": "מייצב מתח מקבילי דיודת זנר",
+              "channel": "משה מימון",
+              "duration": "18:23"
+            }
+          ]
+        },
+        {
+          "heading": "6.5-6.7 מייצבי מתח",
+          "videos": [
+            {
+              "videoId": "cWgZcs_joic",
+              "url": "https://www.youtube.com/watch?v=cWgZcs_joic",
+              "title": "מייצבי מתח / ספק כח",
+              "channel": "משה מימון",
+              "duration": "33:10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -59,6 +59,7 @@
   const isMissingMaterial = (item) =>
     !item || !item.url || item.kind === "missing" || item.status === "missing" || item.status === "absent";
   const pilotSearchEntries = [];
+  const videoSearchItemsByUrl = new Map();
   let pilotSearchSequence = 0;
   const pilotIconFiles = {
     lesson: "icon-lesson.webp",
@@ -100,7 +101,7 @@
     return image;
   };
 
-  const makeSearchableTile = (item, tabId, tabLabel, groupLabel, terms = []) => {
+  const makeSearchableTile = (item, tabId, tabLabel, groupLabel, terms = [], searchItems = []) => {
     if (!isElectricityPilot) return makeTileBtn(item);
     if (isMissingMaterial(item)) return isPilotAdmin ? makeTileBtn(item) : null;
 
@@ -113,6 +114,17 @@
       tabLabel,
       groupLabel,
       terms: [groupLabel, ...terms].filter(Boolean).join(" ")
+    });
+    searchItems.forEach((searchItem) => {
+      pilotSearchEntries.push({
+        id: searchId,
+        label: searchItem.label,
+        kind: item.kind || "video",
+        tabId,
+        tabLabel,
+        groupLabel: searchItem.terms ? `${groupLabel} · ${searchItem.terms}` : groupLabel,
+        terms: [groupLabel, ...terms, searchItem.terms].filter(Boolean).join(" ")
+      });
     });
     return makeTileBtn({ ...item, searchTarget: searchId });
   };
@@ -175,6 +187,42 @@
         if (it.id && Array.isArray(it.questions) && it.questions.length) {
           lessonCounts[it.id] = it.questions.length;
         }
+      });
+    }
+    if (isElectricityPilot) {
+      const baseUrl = new URL(dataUrl, location.href);
+      const videoRefs = [];
+      const packNames = new Set();
+      (course.chapters || []).forEach((chapter) => {
+        (chapter.items || []).forEach((item) => {
+          if (item.kind !== "video" || isMissingMaterial(item)) return;
+          const videoUrl = new URL(item.url, baseUrl);
+          const pack = videoUrl.searchParams.get("pack");
+          const id = videoUrl.searchParams.get("id");
+          if (!pack && !id) return;
+          if (!pack || !id || !/^[a-z0-9_-]+$/i.test(pack) || !/^[a-z0-9_-]+$/i.test(id)) {
+            throw new Error(`Invalid video pack reference: ${item.url}`);
+          }
+          videoRefs.push({ item, pack, id });
+          packNames.add(pack);
+        });
+      });
+      const packData = new Map(await Promise.all(
+        [...packNames].map(async (pack) => {
+          const response = await fetch(new URL(`solutions/${pack}.json`, baseUrl));
+          if (!response.ok) throw new Error(`Video index ${pack}: HTTP ${response.status}`);
+          return [pack, await response.json()];
+        })
+      ));
+      videoRefs.forEach(({ item, pack, id }) => {
+        const packItem = (packData.get(pack).items || []).find((entry) => entry.id === id);
+        if (!packItem) throw new Error(`Video entry ${id} not found in ${pack}`);
+        const searchItems = (packItem.sections || []).flatMap((section) =>
+          (section.videos || [])
+            .filter((video) => video.title)
+            .map((video) => ({ label: video.title, terms: section.heading || "" }))
+        );
+        videoSearchItemsByUrl.set(item.url, searchItems);
       });
     }
   } catch (err) {
@@ -752,7 +800,8 @@
                         "chapters",
                         data.chaptersTabLabel || "פרקי לימוד",
                         `${ch.number}. ${ch.title}`,
-                        [ch.title, item.label || ""]
+                        [ch.title, item.label || ""],
+                        videoSearchItemsByUrl.get(item.url) || []
                       )
                     )
                   : videoItems.map(makeVideoThumbCard)

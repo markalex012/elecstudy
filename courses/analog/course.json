@@ -91,7 +91,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (4)",
+          "url": "lesson.html?pack=videos-analog&id=vid1"
         }
       ],
       "subtopics": [
@@ -146,7 +147,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (4)",
+          "url": "lesson.html?pack=videos-analog&id=vid2"
         }
       ],
       "subtopics": [
@@ -199,7 +201,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (5)",
+          "url": "lesson.html?pack=videos-analog&id=vid3"
         }
       ],
       "subtopics": [
@@ -230,7 +233,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (2)",
+          "url": "lesson.html?pack=videos-analog&id=vid4"
         }
       ],
       "feedbackBody": [
@@ -334,7 +338,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (7)",
+          "url": "lesson.html?pack=videos-analog&id=vid5"
         }
       ],
       "subtopics": [
@@ -392,7 +397,8 @@
         },
         {
           "kind": "video",
-          "label": "סרטוני הסבר"
+          "label": "סרטוני הסבר (4)",
+          "url": "lesson.html?pack=videos-analog&id=vid6"
         }
       ],
       "subtopics": [
