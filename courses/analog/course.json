@@ -26,21 +26,25 @@
     {
       "label": "תכנית לימודים — אלקטרוניקה תקבילית (11.9002 · כיתה י״ג, גרסה 1.02, 2020)",
       "url": "../../materials/analog/docs/TakbilitA_11.9002.pdf",
-      "primary": true
+      "primary": true,
+      "kind": "official"
     },
     {
       "label": "תכנית לימודים — מעבדה באלקטרוניקה ספרתית ותקבילית (11.9012 · כיתה י״ג, גרסה 1.02, 2020)",
       "url": "../../materials/analog/docs/Lab_11.9012.pdf",
-      "primary": true
+      "primary": true,
+      "kind": "official"
     },
     {
       "label": "נוסחאון רשמי באלקטרוניקה תקבילית — 711001 (PDF)",
       "url": "../../materials/analog/docs/formula-sheet-analog-711001.pdf",
-      "primary": true
+      "primary": true,
+      "kind": "official"
     },
     {
       "label": "אתר תכניות הלימודים לטכנאים והנדסאים (משרד החינוך)",
-      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92"
+      "url": "https://sites.google.com/view/curriculum-for-technicians/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%99%D7%92",
+      "kind": "official"
     }
   ],
   "chapters": [
@@ -56,22 +60,22 @@
           "url": "lesson.html?id=ch1"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מבוא למוליכים למחצה",
           "url": "../../materials/analog/presentations/ch01-semiconductors.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מבוא לדיודות ואופיין",
           "url": "../../materials/analog/presentations/ch01-diodes-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — דיודה במתח חילופין ויישומים",
           "url": "../../materials/analog/presentations/ch01-diodes-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — דיודת זנר",
           "url": "../../materials/analog/presentations/ch01-zener.pdf"
         },
@@ -84,6 +88,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — דיודת צומת",
           "url": "lesson.html?pack=ch01-solutions&id=sol-an-01"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -107,22 +115,22 @@
           "url": "lesson.html?id=ch2"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור דו-נושאי (BJT) — מבוא",
           "url": "../../materials/analog/presentations/ch02-bjt-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — נקודת עבודה בטרנזיסטור BJT",
           "url": "../../materials/analog/presentations/ch02-bjt-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — תרשים תמורה למגברי CE ו-CC",
           "url": "../../materials/analog/presentations/ch02-bjt-ce-cc.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — קו עבודה DC ו-AC",
           "url": "../../materials/analog/presentations/ch02-bjt-dc-ac.pdf"
         },
@@ -135,6 +143,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים טרנזיסטור דו-נושאי (BJT)",
           "url": "lesson.html?pack=ch02-solutions&id=sol-an-02"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -156,22 +168,22 @@
           "url": "lesson.html?id=ch3"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור JFET אפיק N",
           "url": "../../materials/analog/presentations/ch03-jfet-n.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור MOSFET אפיק N",
           "url": "../../materials/analog/presentations/ch03-mosfet-n.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — חישוב נקודת עבודה ב-FET",
           "url": "../../materials/analog/presentations/ch03-fet-qpoint.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ניתוח DC ואות קטן AC ב-FET",
           "url": "../../materials/analog/presentations/ch03-fet-ac-dc.pdf"
         },
@@ -184,6 +196,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים טרנזיסטור תוצא שדה (FET)",
           "url": "lesson.html?pack=ch03-solutions&id=sol-an-03"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -208,9 +224,13 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מערכות הגברה עם משוב שלילי",
           "url": "../../materials/analog/presentations/ch15-feedback.pdf"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "feedbackBody": [
@@ -278,27 +298,27 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — תכונות מגבר שרת אידיאלי",
           "url": "../../materials/analog/presentations/ch04-opamp-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — יישומים של מגבר שרת",
           "url": "../../materials/analog/presentations/ch04-opamp-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מערכות הגברה עם מגברי שרת",
           "url": "../../materials/analog/presentations/ch04-opamp-03.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מגבר הפרש ומגבר מכשור",
           "url": "../../materials/analog/presentations/ch04-opamp-04.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מגבר מכשור AD620",
           "url": "../../materials/analog/presentations/ch04-ad620.pdf"
         },
@@ -311,6 +331,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים מגברי שרת ומגברי מכשור",
           "url": "lesson.html?pack=ch04-solutions&id=sol-an-04"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -337,22 +361,22 @@
           "url": "lesson.html?id=ch7"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ספק כוח מיוצב",
           "url": "../../materials/analog/presentations/ch07-power-supply.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מיישר חצי גל",
           "url": "../../materials/analog/presentations/ch06-half-rectifier.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מיישר גל שלם (גשר דיודות)",
           "url": "../../materials/analog/presentations/ch06-bridge-rectifier.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — דיודת זנר",
           "url": "../../materials/analog/presentations/ch01-zener.pdf"
         },
@@ -365,6 +389,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים ספק כוח מיוצב",
           "url": "lesson.html?pack=ch07-solutions&id=sol-an-07"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -390,49 +418,63 @@
         "code": "711001",
         "session": "אביב תשפ״ו",
         "pdfUrl": "../../materials/analog/exams/711001-2026-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2026",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2023",
         "code": "711001",
         "session": "אביב תשפ״ג · כולל נספח",
         "pdfUrl": "../../materials/analog/exams/711001-2023-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2023",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2022",
         "code": "711001",
         "session": "אביב תשפ״ב",
         "pdfUrl": "../../materials/analog/exams/711001-2022-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2022",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2018",
         "code": "711001",
         "session": "אביב תשע״ח",
         "pdfUrl": "../../materials/analog/exams/711001-2018-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2018",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2016",
         "code": "711001",
         "session": "אביב תשע״ו",
         "pdfUrl": "../../materials/analog/exams/711001-2016-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2016",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2013",
         "code": "711001",
         "session": "אביב תשע״ג",
         "pdfUrl": "../../materials/analog/exams/711001-2013-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2013",
+        "kind": "exam",
+        "solutionKind": "solution"
       },
       {
         "year": "2012",
         "code": "711001",
         "session": "אביב תשע״ב",
         "pdfUrl": "../../materials/analog/exams/711001-2012-analog.pdf",
-        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012"
+        "solutionUrl": "lesson.html?pack=exams-711001&id=exam-711001-2012",
+        "kind": "exam",
+        "solutionKind": "solution"
       }
     ]
   },
@@ -440,7 +482,8 @@
   "labsLead": "10 ניסויים רשמיים לפי תכנית 11.9012 (גרסה 1.02, 2020): דיודת צומת וזנר, מגבר שרת עם ספק יחיד, מגבר מכשור עם מתמר, BJT/JFET/MOSFET, מיישרים ומסנן קיבולי, מייצב טורי ו-78XX. כל ניסוי כולל מדריך הכנה, הדמיה ואופן ביצוע במעבדה.",
   "labsBooklet": {
     "label": "סילבוס מעבדה 11.9012 (PDF)",
-    "url": "../../materials/analog/docs/Lab_11.9012.pdf"
+    "url": "../../materials/analog/docs/Lab_11.9012.pdf",
+    "kind": "lab"
   },
   "labs": [
     {
@@ -454,7 +497,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab1"
         }
       ],
@@ -474,7 +517,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab4"
         }
       ],
@@ -494,7 +537,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab5"
         }
       ],
@@ -514,7 +557,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab2"
         }
       ],
@@ -534,7 +577,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab3"
         }
       ],
@@ -554,7 +597,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab3"
         }
       ],
@@ -574,7 +617,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab7"
         }
       ],
@@ -594,7 +637,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab7"
         }
       ],
@@ -614,7 +657,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab7"
         }
       ],
@@ -634,7 +677,7 @@
         },
         {
           "label": "מדריך הכנה ופתרון תיאורטי",
-          "kind": "practice",
+          "kind": "lab",
           "url": "lesson.html?id=lab7"
         }
       ],
@@ -659,86 +702,111 @@
           "code": "815381",
           "session": "מועד קיץ תשפ״ו",
           "pdfUrl": "../../materials/analog/exams/815381-2026-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2026",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2025,
           "code": "815381",
           "session": "מועד קיץ תשפ״ה",
           "pdfUrl": "../../materials/analog/exams/815381-2025-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2025",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2024,
           "code": "815381",
           "session": "מועד קיץ תשפ״ד",
           "pdfUrl": "../../materials/analog/exams/815381-2024-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2024",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2023,
           "code": "815381",
           "session": "מועד קיץ תשפ״ג",
           "pdfUrl": "../../materials/analog/exams/815381-2023-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2023",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2022,
           "code": "815381",
           "session": "מועד קיץ תשפ״ב",
           "pdfUrl": "../../materials/analog/exams/815381-2022-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2022",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ תשפ״א",
           "pdfUrl": "../../materials/analog/exams/815381-2021-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2021,
           "code": "815381",
           "session": "מועד קיץ נבצרים תשפ״א",
           "pdfUrl": "../../materials/analog/exams/815381-2021-niv-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2021-niv",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2020,
           "code": "815381",
           "session": "מועד ספטמבר תש״ף",
           "pdfUrl": "../../materials/analog/exams/815381-2020-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2020",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2019,
           "code": "815381",
           "session": "מועד קיץ תשע״ט",
           "pdfUrl": "../../materials/analog/exams/815381-2019-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2019",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2018,
           "code": "815381",
           "session": "מועד קיץ תשע״ח",
           "pdfUrl": "../../materials/analog/exams/815381-2018-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2018",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2017,
           "code": "815381",
           "session": "מועד קיץ תשע״ז",
           "pdfUrl": "../../materials/analog/exams/815381-2017-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2017",
+          "kind": "exam",
+          "solutionKind": "solution"
         },
         {
           "year": 2016,
           "code": "815381",
           "session": "מועד קיץ תשע״ו",
           "pdfUrl": "../../materials/analog/exams/815381-2016-analog.pdf",
-          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016"
+          "solutionUrl": "lesson.html?pack=exams-815381&id=exam-815381-2016",
+          "kind": "exam",
+          "solutionKind": "solution"
         }
-      ]
+      ],
+      "portalKind": "official"
     }
   ]
 }

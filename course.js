@@ -55,6 +55,9 @@
   };
 
   const isElectricityPilot = document.body.classList.contains("electricity-course");
+  const isPilotAdmin = isElectricityPilot && new URLSearchParams(window.location.search).get("admin") === "1";
+  const isMissingMaterial = (item) =>
+    !item || !item.url || item.kind === "missing" || item.status === "missing" || item.status === "absent";
   const pilotSearchEntries = [];
   let pilotSearchSequence = 0;
   const pilotIconFiles = {
@@ -99,6 +102,7 @@
 
   const makeSearchableTile = (item, tabId, tabLabel, groupLabel, terms = []) => {
     if (!isElectricityPilot) return makeTileBtn(item);
+    if (isMissingMaterial(item)) return isPilotAdmin ? makeTileBtn(item) : null;
 
     const searchId = `course-search-target-${++pilotSearchSequence}`;
     pilotSearchEntries.push({
@@ -114,8 +118,11 @@
   };
 
   const makeTileBtn = (item) => {
-    const kind = isElectricityPilot && !item.url ? "missing" : item.kind || "lesson";
-    const cls = ["subpage-btn", kind !== "lesson" ? kind : "", item.full ? "full" : "", !item.url ? "pending" : ""]
+    const isMissing = isElectricityPilot && isMissingMaterial(item);
+    if (isMissing && !isPilotAdmin) return null;
+    const kind = isMissing ? "missing" : item.kind || "lesson";
+    const isPending = isMissing || !item.url;
+    const cls = ["subpage-btn", kind !== "lesson" ? kind : "", item.full ? "full" : "", isPending ? "pending" : ""]
       .filter(Boolean)
       .join(" ");
     const icon = isElectricityPilot
@@ -131,7 +138,7 @@
       }
     }
     const label = el("span", {}, displayLabel);
-    if (item.url) {
+    if (item.url && !isMissing) {
       const openNew = /^https?:\/\//i.test(item.url) || /\.(pdf|pptx?|docx?|xlsx?|rar|zip|ms14|ino|py|c|h|lib|md|json|txt|uvproj|uvopt|hex|lst|exe)(\?|#|$)/i.test(item.url);
       return el(
         "a",
@@ -539,7 +546,9 @@
     : searchInput;
 
   const hasPending = (course.chapters || []).some((ch) =>
-    (ch.items || []).some((it) => !it.url)
+    (ch.items || []).some((item) =>
+      isElectricityPilot ? isPilotAdmin && isMissingMaterial(item) : !item.url
+    )
   );
 
   const courseBar = el("section", { className: "course-bar", "aria-label": course.title }, [
@@ -654,10 +663,10 @@
 
         const allItems = ch.items || [];
         const regularItems = allItems.filter((it) =>
-          (it.kind || "lesson") !== "video" || (isElectricityPilot && !it.url)
+          (it.kind || "lesson") !== "video" || (isElectricityPilot && isMissingMaterial(it))
         );
         const videoItems = allItems.filter((it) =>
-          it.kind === "video" && (!isElectricityPilot || it.url)
+          it.kind === "video" && (!isElectricityPilot || !isMissingMaterial(it))
         );
         const videoCount = videoItems.reduce((total, item) => {
           const count = (item.label || "").match(/\((\d+)\)/);
