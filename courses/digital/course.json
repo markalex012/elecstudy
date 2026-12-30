@@ -56,27 +56,27 @@
           "url": "lesson.html?id=ch1"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלי דפקים RC ו-RL",
           "url": "../../materials/digital/presentations/ch01-pulses-rc-rl.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלי קטימה (חלק א׳)",
           "url": "../../materials/digital/presentations/ch02-clippers-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגלי קטימה (Clipper)",
           "url": "../../materials/digital/presentations/ch02-clippers-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגל הזזה (Clamper)",
           "url": "../../materials/digital/presentations/ch02-clamper.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מכפיל מתח (Doubler)",
           "url": "../../materials/digital/presentations/ch02-doubler.pdf"
         },
@@ -89,6 +89,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — מעגלי דפקים וקטימה",
           "url": "lesson.html?pack=ch01-solutions&id=sol-dig-01"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -112,12 +116,12 @@
           "url": "lesson.html?id=ch2"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מבוא למשווים אנלוגיים",
           "url": "../../materials/digital/presentations/ch03-comparators-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — משווים אנלוגיים (יישומים ותרגול)",
           "url": "../../materials/digital/presentations/ch03-comparators-02.pdf"
         },
@@ -130,6 +134,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — משווים אנלוגיים ושמיט",
           "url": "lesson.html?pack=ch02-solutions&id=sol-dig-02"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -152,12 +160,12 @@
           "url": "lesson.html?id=ch3"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — רב-רטט אל-יציב (שמיט + RC)",
           "url": "../../materials/digital/presentations/ch04-astable.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מעגל מוכלל 555 (חד-יציב ואל-יציב)",
           "url": "../../materials/digital/presentations/ch04-555.pdf"
         },
@@ -170,6 +178,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — רבי-רטט ו-555",
           "url": "lesson.html?pack=ch03-solutions&id=sol-dig-03"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -190,22 +202,22 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ממיר DAC (חלק א׳ — נגדים משוקללים)",
           "url": "../../materials/digital/presentations/ch05-dac-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ממיר DAC (חלק ב׳ — סולם R-2R ו-DAC08)",
           "url": "../../materials/digital/presentations/ch05-dac-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ממיר ADC (מונה ו-SAR)",
           "url": "../../materials/digital/presentations/ch05-adc.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — ממיר ADC Flash",
           "url": "../../materials/digital/presentations/ch05-adc-flash.pdf"
         },
@@ -218,6 +230,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — ממירי DAC ו-ADC",
           "url": "lesson.html?pack=ch04-solutions&id=sol-dig-04"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -245,17 +261,17 @@
           "url": "lesson.html?id=ch5"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור BJT כמתג (חלק א׳)",
           "url": "../../materials/digital/presentations/ch06-bjt-switch-01.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור BJT כמתג (חלק ב׳ — ממסר וזמני מיתוג)",
           "url": "../../materials/digital/presentations/ch06-bjt-switch-02.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טרנזיסטור MOSFET כמתג",
           "url": "../../materials/digital/presentations/ch06-mos-switch.pdf"
         },
@@ -268,6 +284,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — מעגלי מיתוג טרנזיסטורים",
           "url": "lesson.html?pack=ch05-solutions&id=sol-dig-05"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -291,22 +311,22 @@
           "url": "lesson.html?id=ch6"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — משפחות לוגיות TTL ו-CMOS",
           "url": "../../materials/digital/presentations/ch07-ttl-cmos.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — Fan-In, Fan-Out ושולי רעש",
           "url": "../../materials/digital/presentations/ch07-fan-in-out.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — Open Collector, Pull-Up ו-Tri-State",
           "url": "../../materials/digital/presentations/ch07-pullup-3state.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — הפעלת LED באמצעות שער לוגי",
           "url": "../../materials/digital/presentations/ch07-led-drive.pdf"
         },
@@ -319,6 +339,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — משפחות לוגיות",
           "url": "lesson.html?pack=ch06-solutions&id=sol-dig-06"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
