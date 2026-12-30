@@ -1,0 +1,339 @@
+{
+  "courseTitle": "אלקטרוניקה ספרתית",
+  "items": [
+    {
+      "id": "vid1",
+      "title": "סרטוני הסבר — פרק 1: מעגלי דפקים (RC/RL, קטימה והזזה)",
+      "shortTitle": "סרטוני הסבר — פרק 1",
+      "backHash": "#chapters",
+      "channels": ["MATIMATIX", "Physics Department Bar Ilan", "משה סופר"],
+      "badges": [
+        { "label": "פרק 1 · מעגלי דפקים (RC/RL, קטימה והזזה)" },
+        { "label": "3 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "1.2–1.3 קבוע זמן RC",
+          "videos": [
+            {
+              "videoId": "8irqUFnRrTo",
+              "url": "https://www.youtube.com/watch?v=8irqUFnRrTo",
+              "title": "מעגלי זרם: מעגל RC",
+              "channel": "MATIMATIX",
+              "duration": "5:24"
+            }
+          ]
+        },
+        {
+          "heading": "1.3 טעינה ופריקה RC",
+          "videos": [
+            {
+              "videoId": "L4orgJi3VBY",
+              "url": "https://www.youtube.com/watch?v=L4orgJi3VBY",
+              "title": "8 - מעגלי RC - קירכהוף, טעינה ופריקה של קבל",
+              "channel": "Physics Department Bar Ilan",
+              "duration": "19:16"
+            }
+          ]
+        },
+        {
+          "heading": "1.6 מעגל קטימה",
+          "videos": [
+            {
+              "videoId": "wCV63UdhKFE",
+              "url": "https://www.youtube.com/watch?v=wCV63UdhKFE",
+              "title": "תרגיל 10 מהט מעגלי קטימה דיודות",
+              "channel": "משה סופר",
+              "duration": "13:50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid2",
+      "title": "סרטוני הסבר — פרק 2: משווים אנלוגיים ומשווה שמיט",
+      "shortTitle": "סרטוני הסבר — פרק 2",
+      "backHash": "#chapters",
+      "channels": ["shlomo odem", "Amos Bibelnik", "מוטי מצה", "Tohar Barazani"],
+      "badges": [
+        { "label": "פרק 2 · משווים אנלוגיים ומשווה שמיט" },
+        { "label": "5 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "2.1 משווה אנלוגי",
+          "videos": [
+            {
+              "videoId": "hZh1Yn9abCA",
+              "url": "https://www.youtube.com/watch?v=hZh1Yn9abCA",
+              "title": "מגבר משווה- המרת אות אנלוגי לדיגיטלי, קורס אלקטרוניקה ספרתית אוניברסיטת אריאל",
+              "channel": "shlomo odem",
+              "duration": "11:08"
+            }
+          ]
+        },
+        {
+          "heading": "2.2 חיישן LDR",
+          "videos": [
+            {
+              "videoId": "MecslGmcRwg",
+              "url": "https://www.youtube.com/watch?v=MecslGmcRwg",
+              "title": "מגבר שרת משווה עם נגד LDR, שאלת בגרות, הנדסאים",
+              "channel": "Amos Bibelnik",
+              "duration": "7:28"
+            }
+          ]
+        },
+        {
+          "heading": "2.3 משווה שמיט",
+          "videos": [
+            {
+              "videoId": "eTUWY6u-udw",
+              "url": "https://www.youtube.com/watch?v=eTUWY6u-udw",
+              "title": "פתירת תרגילי משווה שמיט טריגר עם מוטי מצה אלקטרוניקה ספרתית א'",
+              "channel": "מוטי מצה",
+              "duration": "14:40"
+            }
+          ]
+        },
+        {
+          "heading": "2.3–2.4 חלון חשל והיסטרזיס",
+          "videos": [
+            {
+              "videoId": "cXMMioYcxwk",
+              "url": "https://www.youtube.com/watch?v=cXMMioYcxwk",
+              "title": "חלון חשל \\ שמידט\\ היסטרזיס בסיסי, שיעור הנדסאי אלקטרוניקה",
+              "channel": "Amos Bibelnik",
+              "duration": "11:56"
+            }
+          ]
+        },
+        {
+          "heading": "2.5 משווה חלון",
+          "videos": [
+            {
+              "videoId": "cVCcOJyWRsE",
+              "url": "https://www.youtube.com/watch?v=cVCcOJyWRsE",
+              "title": "גלאי חלון חלק ב - פתרון הנדסאים 711001 שאלה 3 2019",
+              "channel": "Tohar Barazani",
+              "duration": "8:02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid3",
+      "title": "סרטוני הסבר — פרק 3: רבי-רטט ומעגל מוכלל 555",
+      "shortTitle": "סרטוני הסבר — פרק 3",
+      "backHash": "#chapters",
+      "channels": ["Moshe Maimon", "אשר מוצני"],
+      "badges": [
+        { "label": "פרק 3 · רבי-רטט ומעגל מוכלל 555" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "3.2 רב-רטט חד-יציב 555",
+          "videos": [
+            {
+              "videoId": "nekjOv_6TEs",
+              "url": "https://www.youtube.com/watch?v=nekjOv_6TEs",
+              "title": "רב רטט חד יציב - ה 555",
+              "channel": "Moshe Maimon",
+              "duration": "14:18"
+            },
+            {
+              "videoId": "Bc4HgQDTMVw",
+              "url": "https://www.youtube.com/watch?v=Bc4HgQDTMVw",
+              "title": "חלק 2 רב רטט 555 חד יציב הסבר",
+              "channel": "אשר מוצני",
+              "duration": "19:18"
+            }
+          ]
+        },
+        {
+          "heading": "3.3 רב-רטט אל-יציב 555",
+          "videos": [
+            {
+              "videoId": "ffXVsTv-pdE",
+              "url": "https://www.youtube.com/watch?v=ffXVsTv-pdE",
+              "title": "אלקטרוניקה 2020 - רב רטט חופשי 555 , התאוריה בקצה ופתרון תרגיל בגרות שנת 2015",
+              "channel": "Moshe Maimon",
+              "duration": "41:54"
+            },
+            {
+              "videoId": "2GC1BtKbifA",
+              "url": "https://www.youtube.com/watch?v=2GC1BtKbifA",
+              "title": "רב רטט אל יציב / חופשי - 555",
+              "channel": "Moshe Maimon",
+              "duration": "14:48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid4",
+      "title": "סרטוני הסבר — פרק 4: ממירי DAC ו-ADC",
+      "shortTitle": "סרטוני הסבר — פרק 4",
+      "backHash": "#chapters",
+      "channels": ["Tal Mikdash", "Tohar Barazani", "Moshe Maimon"],
+      "badges": [
+        { "label": "פרק 4 · ממירי DAC ו-ADC" },
+        { "label": "5 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "4.1–4.2 מבוא DAC",
+          "videos": [
+            {
+              "videoId": "tt7ocFwFF8U",
+              "url": "https://www.youtube.com/watch?v=tt7ocFwFF8U",
+              "title": "טל מקדש - ממיר דיגיטלי לאנלוגי DAC - חלק 1",
+              "channel": "Tal Mikdash",
+              "duration": "10:16"
+            }
+          ]
+        },
+        {
+          "heading": "4.3 DAC נגדים משוקללים",
+          "videos": [
+            {
+              "videoId": "pDzrBoqZvGQ",
+              "url": "https://www.youtube.com/watch?v=pDzrBoqZvGQ",
+              "title": "חזרות ספרתית - ממיר DAC נגדים ממושקלים בינארית",
+              "channel": "Tohar Barazani",
+              "duration": "12:48"
+            }
+          ]
+        },
+        {
+          "heading": "4.4 רשת R-2R",
+          "videos": [
+            {
+              "videoId": "DVAuDzO8enM",
+              "url": "https://www.youtube.com/watch?v=DVAuDzO8enM",
+              "title": "ממיר D/A רשת R-2R חלק א",
+              "channel": "Tohar Barazani",
+              "duration": "25:24"
+            }
+          ]
+        },
+        {
+          "heading": "4.6–4.7 ממיר ADC",
+          "videos": [
+            {
+              "videoId": "Vfu0TVMCqD4",
+              "url": "https://www.youtube.com/watch?v=Vfu0TVMCqD4",
+              "title": "ממיר מאנלוגי לדיגיטלי A/D ADC-08",
+              "channel": "Moshe Maimon",
+              "duration": "18:33"
+            },
+            {
+              "videoId": "qL5KZ-utOy4",
+              "url": "https://www.youtube.com/watch?v=qL5KZ-utOy4",
+              "title": "ממיר מאנלוגי לדיגיטאלי ADC-08 פתרון בגרות 2004 ו 2010",
+              "channel": "Moshe Maimon",
+              "duration": "26:11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid5",
+      "title": "סרטוני הסבר — פרק 5: מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET)",
+      "shortTitle": "סרטוני הסבר — פרק 5",
+      "backHash": "#chapters",
+      "channels": ["מדעית הנדסית", "משה מימון", "Amos Bibelnik", "Avi Yomtovian"],
+      "badges": [
+        { "label": "פרק 5 · מעגלי מיתוג טרנזיסטורים (BJT ו-MOSFET)" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "5.2 טרנזיסטור BJT כמתג",
+          "videos": [
+            {
+              "videoId": "mQYShoHBW60",
+              "url": "https://www.youtube.com/watch?v=mQYShoHBW60",
+              "title": "טרנזיסטור ביפולרי כמתג",
+              "channel": "מדעית הנדסית",
+              "duration": "11:31"
+            }
+          ]
+        },
+        {
+          "heading": "5.3 הפעלת LED",
+          "videos": [
+            {
+              "videoId": "oR9jfjxKCMw",
+              "url": "https://www.youtube.com/watch?v=oR9jfjxKCMw",
+              "title": "הנדסת אלקטרוניקה חשמל ומחשבים 2024|טרנזיסטור כמתג|פתרון תרגיל משולב טרנזיסטור עם LED|חישוב נגד RC",
+              "channel": "משה מימון",
+              "duration": "8:17"
+            }
+          ]
+        },
+        {
+          "heading": "5.4 הפעלת ממסר",
+          "videos": [
+            {
+              "videoId": "EWT8poxwBoc",
+              "url": "https://www.youtube.com/watch?v=EWT8poxwBoc",
+              "title": "טרנזיסטור כמתג לעומס השראותי - ממסר, הנדסאים",
+              "channel": "Amos Bibelnik",
+              "duration": "25:43"
+            }
+          ]
+        },
+        {
+          "heading": "5.5 MOSFET כמתג",
+          "videos": [
+            {
+              "videoId": "ZRRV1H1Me34",
+              "url": "https://www.youtube.com/watch?v=ZRRV1H1Me34",
+              "title": "קָצָר וְלָעִנְיָן!│ MOSFET",
+              "channel": "Avi Yomtovian",
+              "duration": "5:41"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid6",
+      "title": "סרטוני הסבר — פרק 6: משפחות לוגיות (TTL ו-CMOS)",
+      "shortTitle": "סרטוני הסבר — פרק 6",
+      "backHash": "#chapters",
+      "channels": ["האקדמיה של דוד אלעזר - David Elazar Academy"],
+      "badges": [
+        { "label": "פרק 6 · משפחות לוגיות (TTL ו-CMOS)" },
+        { "label": "2 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "6.1 משפחות לוגיות CMOS",
+          "videos": [
+            {
+              "videoId": "VjBThDwplDA",
+              "url": "https://www.youtube.com/watch?v=VjBThDwplDA",
+              "title": "הסבר משפחות לוגיות סימוס מרצה דוד אלעזר",
+              "channel": "האקדמיה של דוד אלעזר - David Elazar Academy",
+              "duration": "8:47"
+            },
+            {
+              "videoId": "qLvsbPEiSrw",
+              "url": "https://www.youtube.com/watch?v=qLvsbPEiSrw",
+              "title": "משפחות לוגיות CMOS מתוך בחינה חיצונית מרצה דוד אלעזר",
+              "channel": "האקדמיה של דוד אלעזר - David Elazar Academy",
+              "duration": "5:15"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
