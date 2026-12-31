@@ -685,6 +685,22 @@
             terms: ch.title
           });
         }
+        const subtopicSearchTargets = [];
+        if (isElectricityPilot && Array.isArray(ch.subtopics)) {
+          ch.subtopics.forEach((subtopic) => {
+            const searchTarget = `course-search-target-${++pilotSearchSequence}`;
+            subtopicSearchTargets.push(searchTarget);
+            pilotSearchEntries.push({
+              id: searchTarget,
+              label: subtopic,
+              kind: "lesson",
+              tabId: "chapters",
+              tabLabel: data.chaptersTabLabel || "פרקי לימוד",
+              groupLabel: `${ch.number}. ${ch.title}`,
+              terms: ch.title
+            });
+          });
+        }
         const crossChips = [];
         if (ch.formulaPages) {
           crossChips.push(
@@ -717,8 +733,13 @@
           it.kind === "video" && (!isElectricityPilot || !isMissingMaterial(it))
         );
         const videoCount = videoItems.reduce((total, item) => {
-          const count = (item.label || "").match(/\((\d+)\)/);
-          return total + (count ? Number(count[1]) : 0);
+          const labelCount = (item.label || "").match(/\((\d+)\)/);
+          const count = Number.isInteger(item.videoCount)
+            ? item.videoCount
+            : labelCount
+              ? Number(labelCount[1])
+              : 0;
+          return total + count;
         }, 0);
         const videoHeading = videoCount
           ? `סרטוני הסבר (${videoCount})`
@@ -813,7 +834,13 @@
           ch.subtopics && ch.subtopics.length
             ? el("details", { className: "syllabus-fold" }, [
                 el("summary", {}, `סעיפי סילבוס (${ch.subtopics.length})`),
-                el("ol", { className: "syllabus-list" }, ch.subtopics.map((st) => el("li", {}, st)))
+                el(
+                  "ol",
+                  { className: "syllabus-list" },
+                  ch.subtopics.map((st, index) =>
+                    el("li", { "data-search-target": subtopicSearchTargets[index] || null }, st)
+                  )
+                )
               ])
             : null;
 
@@ -972,8 +999,22 @@
         f.showPageCards === false ? null : el(
           "div",
           { className: "formula-grid" },
-          f.pages.map((p) =>
-            el("article", { className: "formula-card" }, [
+          f.pages.map((p) => {
+            const searchTarget = isElectricityPilot
+              ? `course-search-target-${++pilotSearchSequence}`
+              : null;
+            if (isElectricityPilot) {
+              pilotSearchEntries.push({
+                id: searchTarget,
+                label: `עמוד ${p.page} — ${p.title || ""}`,
+                kind: "official",
+                tabId: "formulas",
+                tabLabel: docsTabLabel,
+                groupLabel: `מיפוי נוסחאון · עמוד ${p.page}`,
+                terms: [p.title, p.summary, p.chapterRef].filter(Boolean).join(" ")
+              });
+            }
+            return el("article", { className: "formula-card", "data-search-target": searchTarget }, [
               el("span", { className: "formula-page" }, `עמוד ${p.page}`),
               el("h4", {}, p.title),
               el("p", {}, p.summary),
@@ -984,8 +1025,8 @@
                     p.chapterRef
                   )
                 : null
-            ])
-          )
+            ]);
+          })
         )
       ])
     ]) : null;

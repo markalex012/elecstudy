@@ -1,0 +1,411 @@
+{
+  "courseTitle": "מיתוג ומערכות ספרתיות",
+  "items": [
+    {
+      "id": "vid1",
+      "title": "סרטוני הסבר — פרק 1: מבוא למערכות ספרתיות",
+      "shortTitle": "סרטוני הסבר — פרק 1",
+      "backHash": "#chapters",
+      "channels": ["Liviu Academy"],
+      "links": [
+        {
+          "label": "פלייליסט קיים — 55 סרטונים",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ",
+          "kind": "video"
+        }
+      ],
+      "badges": [
+        { "label": "פרק 1 · מבוא למערכות ספרתיות" },
+        { "label": "1 סרטון YouTube חדש", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "1. מבוא",
+          "videos": [
+            {
+              "videoId": "rvYUzgAtqF0",
+              "url": "https://www.youtube.com/watch?v=rvYUzgAtqF0",
+              "title": "מערכות ספרתיות עם ליביו - מבוא",
+              "channel": "Liviu Academy",
+              "duration": "~6 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid2",
+      "title": "סרטוני הסבר — פרק 2: שיטות ספירה וקודים",
+      "shortTitle": "סרטוני הסבר — פרק 2",
+      "backHash": "#chapters",
+      "channels": ["tikshuv-CCNA", "Moshe Maimon", "Tohar Barazani"],
+      "badges": [
+        { "label": "פרק 2 · שיטות ספירה וקודים" },
+        { "label": "6 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "2. בסיסים והמרות",
+          "videos": [
+            {
+              "videoId": "ToCQQKi5XkA",
+              "url": "https://www.youtube.com/watch?v=ToCQQKi5XkA",
+              "title": "שיטות הספירה - בסיסי ספירה בינארי עשרוני הקסה-דצימל והמרות ביניהם",
+              "channel": "tikshuv-CCNA",
+              "duration": "~20 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "2. חיבור וחיסור בינארי",
+          "videos": [
+            {
+              "videoId": "hAGh1-jqTlU",
+              "url": "https://www.youtube.com/watch?v=hAGh1-jqTlU",
+              "title": "מערכות ספרתיות - חשבון בינארי .חיבור וחיסור בינארי",
+              "channel": "Moshe Maimon",
+              "duration": "~33 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "2. משלים ל-2",
+          "videos": [
+            {
+              "videoId": "oqsV79NAq8c",
+              "url": "https://www.youtube.com/watch?v=oqsV79NAq8c",
+              "title": "מערכות ספרתיות חיסור באמצעות שיטת המשלים ל 2 . הצגת מספרים בנאריים שליליים",
+              "channel": "Moshe Maimon",
+              "duration": "~15 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "2. BCD",
+          "videos": [
+            {
+              "videoId": "t_0v3r6LlpA",
+              "url": "https://www.youtube.com/watch?v=t_0v3r6LlpA",
+              "title": "מערכות ספרתיות- צופן BCD ,עשרוני מוצפן בינארית תאוריה ותרגול",
+              "channel": "Moshe Maimon",
+              "duration": "~24 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "2. Gray",
+          "videos": [
+            {
+              "videoId": "XmAtWNV2S_g",
+              "url": "https://www.youtube.com/watch?v=XmAtWNV2S_g",
+              "title": "המרה מבינארי לגריי ומגריי לבינארי",
+              "channel": "Tohar Barazani",
+              "duration": "~7 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "2. ASCII",
+          "videos": [
+            {
+              "videoId": "JyIRxQz3OJ4",
+              "url": "https://www.youtube.com/watch?v=JyIRxQz3OJ4",
+              "title": "הצפנה בינרית- קוד מורס,קוד ברייל, קוד ASCII , וקוד BCD",
+              "channel": "Moshe Maimon",
+              "duration": "~17 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid4",
+      "title": "סרטוני הסבר — פרק 4: פונקציות בוליאניות ופישוטן",
+      "shortTitle": "סרטוני הסבר — פרק 4",
+      "backHash": "#chapters",
+      "channels": ["Moshe Maimon", "Liviu Academy"],
+      "badges": [
+        { "label": "פרק 4 · פונקציות בוליאניות ופישוטן" },
+        { "label": "4 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "8. צמצום אלגברי",
+          "videos": [
+            {
+              "videoId": "HMPMD82Zb8Y",
+              "url": "https://www.youtube.com/watch?v=HMPMD82Zb8Y",
+              "title": "מערכות ספרתיות צמצום פונקציות בוליאניות",
+              "channel": "Moshe Maimon",
+              "duration": "~33 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "9. מפות קרנו 2–3 משתנים",
+          "videos": [
+            {
+              "videoId": "b6pmSZXZDJs",
+              "url": "https://www.youtube.com/watch?v=b6pmSZXZDJs",
+              "title": "מערכות ספרתיות עם ליביו - מפות קרנו בשניים ובשלושה משתנים",
+              "channel": "Liviu Academy",
+              "duration": "~19 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "10. מפות קרנו 4 משתנים",
+          "videos": [
+            {
+              "videoId": "EcQSF9EPjhM",
+              "url": "https://www.youtube.com/watch?v=EcQSF9EPjhM",
+              "title": "מערכות ספרתיות עם ליביו - מפות קרנו ב4 משתנים",
+              "channel": "Liviu Academy",
+              "duration": "~25 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "11. יצירת פונקציה וצמצום בקרנו",
+          "videos": [
+            {
+              "videoId": "xVO57t9ODiU",
+              "url": "https://www.youtube.com/watch?v=xVO57t9ODiU",
+              "title": "Copy of מערכות ספרתיות 2020- יצירת פונקציה בוליאנית וצמצום בעזרת מפת קרנו",
+              "channel": "Moshe Maimon",
+              "duration": "~12 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid5",
+      "title": "סרטוני הסבר — פרק 5: תיכון לוגי באמצעות שערים שונים",
+      "shortTitle": "סרטוני הסבר — פרק 5",
+      "backHash": "#chapters",
+      "channels": ["David Elazar Academy", "Liviu Academy"],
+      "badges": [
+        { "label": "פרק 5 · תיכון לוגי באמצעות שערים שונים" },
+        { "label": "2 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "12. מימוש ב-NAND בלבד",
+          "videos": [
+            {
+              "videoId": "vmJZHZNpAho",
+              "url": "https://www.youtube.com/watch?v=vmJZHZNpAho",
+              "title": "תרגול מפת קרנו ומימוש עי שערNAND בלבד מתוך בחינה חיצונית מרצה דוד אלעזר",
+              "channel": "David Elazar Academy",
+              "duration": "~6 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "13. ייצוג ב-NAND ו-NOR",
+          "videos": [
+            {
+              "videoId": "9MMiXaKFHmo",
+              "url": "https://www.youtube.com/watch?v=9MMiXaKFHmo",
+              "title": "מערכות ספרתיות עם ליביו - ייצוג פונקציות בוליאניות בעזרת שערי NAND וNOR",
+              "channel": "Liviu Academy",
+              "duration": "~15 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid6",
+      "title": "סרטוני הסבר — פרק 6: מערכות צירופיות אריתמטיות",
+      "shortTitle": "סרטוני הסבר — פרק 6",
+      "backHash": "#chapters",
+      "channels": ["Liviu Academy", "Tohar Barazani"],
+      "badges": [
+        { "label": "פרק 6 · מערכות צירופיות אריתמטיות" },
+        { "label": "3 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "14. מחברים ומחסרים",
+          "videos": [
+            {
+              "videoId": "4sYBClXn7Cw",
+              "url": "https://www.youtube.com/watch?v=4sYBClXn7Cw",
+              "title": "מערכות ספרתיות עם ליביו - מחברים ומחסרים",
+              "channel": "Liviu Academy",
+              "duration": "~21 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "15. Full Adder",
+          "videos": [
+            {
+              "videoId": "ZIyPvbh1ECY",
+              "url": "https://www.youtube.com/watch?v=ZIyPvbh1ECY",
+              "title": "תרגול מסכם מלא FULL ADDER",
+              "channel": "Tohar Barazani",
+              "duration": "~11 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "16. מחסר מלא",
+          "videos": [
+            {
+              "videoId": "GCsu2BR6o5Q",
+              "url": "https://www.youtube.com/watch?v=GCsu2BR6o5Q",
+              "title": "מחסר מלא full subtractor",
+              "channel": "Tohar Barazani",
+              "duration": "~8 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid7",
+      "title": "סרטוני הסבר — פרק 7: מערכות צירופיות לניתוב, קידוד ופענוח מידע",
+      "shortTitle": "סרטוני הסבר — פרק 7",
+      "backHash": "#chapters",
+      "channels": ["Liviu Academy", "Moshe Maimon"],
+      "badges": [
+        { "label": "פרק 7 · מערכות צירופיות לניתוב, קידוד ופענוח מידע" },
+        { "label": "3 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "17. מקודד ומפענח",
+          "videos": [
+            {
+              "videoId": "cvAbtCGBQnI",
+              "url": "https://www.youtube.com/watch?v=cvAbtCGBQnI",
+              "title": "מערכות ספרתיות עם ליביו - מקודד ומפענח",
+              "channel": "Liviu Academy",
+              "duration": "~16 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "18. מרבב MUX",
+          "videos": [
+            {
+              "videoId": "Pl84oWsSaCE",
+              "url": "https://www.youtube.com/watch?v=Pl84oWsSaCE",
+              "title": "מערכות ספרתיות עם ליביו - מרבב",
+              "channel": "Liviu Academy",
+              "duration": "~9 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "19. מימוש פונקציות במרבב",
+          "videos": [
+            {
+              "videoId": "JyF6lg4WgWQ",
+              "url": "https://www.youtube.com/watch?v=JyF6lg4WgWQ",
+              "title": "מערכות ספרתיות-המרבב/Multiplexer/מולטיפלקסר/MUX, שימושים- מימוש פונקציות בוליאניות",
+              "channel": "Moshe Maimon",
+              "duration": "~18 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid8",
+      "title": "סרטוני הסבר — פרק 8: התקני זיכרון בסיסיים (Latch ו-Flip-Flop)",
+      "shortTitle": "סרטוני הסבר — פרק 8",
+      "backHash": "#chapters",
+      "channels": ["Moshe Maimon", "Liviu Academy"],
+      "badges": [
+        { "label": "פרק 8 · התקני זיכרון בסיסיים (Latch ו-Flip-Flop)" },
+        { "label": "3 סרטוני YouTube", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "20. Latch ו-Flip-Flop",
+          "videos": [
+            {
+              "videoId": "p3ZxRXN0vIk",
+              "url": "https://www.youtube.com/watch?v=p3ZxRXN0vIk",
+              "title": "מערכות ספרתיות המשך: Latch ו-Flip-Flop סינכרוני ואסינכרוני",
+              "channel": "Moshe Maimon",
+              "duration": "~33 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "21. יסודות לוגיקה סדרתית",
+          "videos": [
+            {
+              "videoId": "B3xynRCkiJk",
+              "url": "https://www.youtube.com/watch?v=B3xynRCkiJk",
+              "title": "מערכות ספרתיות עם ליביו - לוגיקה סדרתית חלק 1",
+              "channel": "Liviu Academy",
+              "duration": "~17 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "22. Preset ו-Clear",
+          "videos": [
+            {
+              "videoId": "am18wp6Xe1w",
+              "url": "https://www.youtube.com/watch?v=am18wp6Xe1w",
+              "title": "מערכות ספרתיות - FLIP-FLOP - סיכום וחזרה - כניסות ישירות PRESET ו-CLEAR",
+              "channel": "Moshe Maimon",
+              "duration": "~30 דקות"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vid10",
+      "title": "סרטוני הסבר — פרק 10: אוגרים ומונים מוכנים (ללא תכנון)",
+      "shortTitle": "סרטוני הסבר — פרק 10",
+      "backHash": "#chapters",
+      "channels": ["Liviu Academy"],
+      "links": [
+        {
+          "label": "פלייליסט קיים — מרתון בגרויות",
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6",
+          "kind": "video"
+        }
+      ],
+      "badges": [
+        { "label": "פרק 10 · אוגרים ומונים מוכנים (ללא תכנון)" },
+        { "label": "2 סרטוני YouTube חדשים", "accent": true }
+      ],
+      "sections": [
+        {
+          "heading": "23. אוגרים",
+          "videos": [
+            {
+              "videoId": "9j_27pXQA94",
+              "url": "https://www.youtube.com/watch?v=9j_27pXQA94",
+              "title": "תכן לוגי עם ליביו - אוגרים",
+              "channel": "Liviu Academy",
+              "duration": "~22 דקות"
+            }
+          ]
+        },
+        {
+          "heading": "24. מונים",
+          "videos": [
+            {
+              "videoId": "MvPiwsk_k44",
+              "url": "https://www.youtube.com/watch?v=MvPiwsk_k44",
+              "title": "תכן לוגי עם ליביו - מונים",
+              "channel": "Liviu Academy",
+              "duration": "~16 דקות"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -108,7 +108,7 @@
           "url": "lesson.html?id=ch1"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מבוא למיתוג ומערכות ספרתיות",
           "url": "../../materials/mitug/presentations/ch01-intro.pdf"
         },
@@ -125,7 +125,14 @@
         {
           "kind": "video",
           "label": "וידאו תיאוריה — פלייליסט 55 סרטונים במערכות ספרתיות",
-          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ"
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ",
+          "videoCount": 1
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (1)",
+          "url": "lesson.html?pack=videos-mitug&id=vid1",
+          "videoCount": 1
         }
       ],
       "subtopics": [
@@ -145,17 +152,17 @@
           "url": "lesson.html?id=ch2"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — שיטות ספירה ובסיסים",
           "url": "../../materials/mitug/presentations/ch02-bases.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — פעולות מתמטיות ו-BCD",
           "url": "../../materials/mitug/presentations/ch02-bcd-math.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — שיטות קידוד (Gray, BCD, ASCII)",
           "url": "../../materials/mitug/presentations/ch02-codes.pdf"
         },
@@ -168,6 +175,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — שיטות ספירה וקודים",
           "url": "lesson.html?pack=ch02-solutions&id=sol-mit-02"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (6)",
+          "url": "lesson.html?pack=videos-mitug&id=vid2",
+          "videoCount": 6
         }
       ],
       "subtopics": [
@@ -196,12 +209,12 @@
           "url": "lesson.html?id=ch3"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — פונקציות לוגיות בסיסיות",
           "url": "../../materials/mitug/presentations/ch03-basic-functions.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — טבלאות אמת וייצוג קנוני",
           "url": "../../materials/mitug/presentations/ch03-truth-tables.pdf"
         },
@@ -218,7 +231,8 @@
         {
           "kind": "video",
           "label": "וידאו תיאוריה — 7 סרטונים בנושא לוגיקה ושערים לוגיים",
-          "url": "https://www.youtube.com/playlist?list=PLDePDSMx8-9MSFOAs_L8pcSPpVdHNjxT9"
+          "url": "https://www.youtube.com/playlist?list=PLDePDSMx8-9MSFOAs_L8pcSPpVdHNjxT9",
+          "videoCount": 7
         }
       ],
       "subtopics": [
@@ -245,22 +259,22 @@
           "url": "lesson.html?id=ch4"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — משפטים בוליאניים",
           "url": "../../materials/mitug/presentations/ch04-theorems.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — צמצום בוליאני פשוט",
           "url": "../../materials/mitug/presentations/ch04-simplification.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — צמצום עם חוקי דה-מורגן",
           "url": "../../materials/mitug/presentations/ch04-demorgan.pdf"
         },
         {
-          "kind": "pdf",
+          "kind": "presentation",
           "label": "מצגת — מפות קרנו (2, 3, 4 משתנים ו-Don't Care)",
           "url": "../../materials/mitug/presentations/ch04-karnaugh.pdf"
         },
@@ -273,6 +287,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — פונקציות בוליאניות ופישוטן",
           "url": "lesson.html?pack=ch04-solutions&id=sol-mit-04"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (4)",
+          "url": "lesson.html?pack=videos-mitug&id=vid4",
+          "videoCount": 4
         }
       ],
       "subtopics": [
@@ -306,6 +326,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — תיכון לוגי (NAND, NOR, XOR)",
           "url": "lesson.html?pack=ch05-solutions&id=sol-mit-05"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (2)",
+          "url": "lesson.html?pack=videos-mitug&id=vid5",
+          "videoCount": 2
         }
       ],
       "subtopics": [
@@ -339,6 +365,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — מערכות צירופיות אריתמטיות",
           "url": "lesson.html?pack=ch06-solutions&id=sol-mit-06"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (3)",
+          "url": "lesson.html?pack=videos-mitug&id=vid6",
+          "videoCount": 3
         }
       ],
       "subtopics": [
@@ -373,6 +405,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — MUX, DMUX ומפענחים",
           "url": "lesson.html?pack=ch07-solutions&id=sol-mit-07"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (3)",
+          "url": "lesson.html?pack=videos-mitug&id=vid7",
+          "videoCount": 3
         }
       ],
       "subtopics": [
@@ -407,6 +445,12 @@
           "kind": "solution",
           "label": "פתרון תרגילים — Latch ו-Flip-Flops",
           "url": "lesson.html?pack=ch08-solutions&id=sol-mit-08"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (3)",
+          "url": "lesson.html?pack=videos-mitug&id=vid8",
+          "videoCount": 3
         }
       ],
       "subtopics": [
@@ -439,6 +483,10 @@
           "kind": "solution",
           "label": "פתרון תרגילים — אילוצי תזמון של Flip-Flops",
           "url": "lesson.html?pack=ch09-solutions&id=sol-mit-09"
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר"
         }
       ],
       "subtopics": [
@@ -473,7 +521,14 @@
         {
           "kind": "video",
           "label": "וידאו תרגול — מרתון בגרויות במערכות ספרתיות",
-          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6"
+          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6",
+          "videoCount": 1
+        },
+        {
+          "kind": "video",
+          "label": "סרטוני הסבר (2)",
+          "url": "lesson.html?pack=videos-mitug&id=vid10",
+          "videoCount": 2
         }
       ],
       "subtopics": [
