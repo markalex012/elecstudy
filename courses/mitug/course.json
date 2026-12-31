@@ -143,7 +143,6 @@
       "number": 2,
       "title": "שיטות ספירה וקודים",
       "hours": 12,
-      "formulaPages": "עמ׳ 1",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><path d=\"M15 4h2v7M14 11h6M4 17c0-2 1.5-3 3-3s3 1 3 3-1.5 3-3 3-3-1-3-3zM14 14h6v6h-6z\"/></svg>",
       "items": [
         {
@@ -199,8 +198,6 @@
       "number": 3,
       "title": "יסודות האלגברה הבוליאנית",
       "hours": 13,
-      "formulaPages": "עמ׳ 2–3",
-      "relatedLabs": "ניסוי 1–2",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h4M3 16h4M7 5h5a7 7 0 0 1 0 14H7V5zM19 12h2\"/></svg>",
       "items": [
         {
@@ -250,7 +247,6 @@
       "number": 4,
       "title": "פונקציות בוליאניות ופישוטן",
       "hours": 8,
-      "formulaPages": "עמ׳ 2–3",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18M3 15h18M9 3v18M15 3v18\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" fill=\"currentColor\" fill-opacity=\"0.18\"/></svg>",
       "items": [
         {
@@ -308,14 +304,22 @@
       "number": 5,
       "title": "תיכון לוגי באמצעות שערים שונים",
       "hours": 6,
-      "formulaPages": "עמ׳ 2",
-      "relatedLabs": "ניסוי 2",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 8h4M2 16h4M6 5h5a7 7 0 0 1 0 14H6V5z\"/><circle cx=\"19.5\" cy=\"12\" r=\"1.8\"/><path d=\"M21.3 12H23\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch5"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — מימוש ב-NAND ו-NOR בלבד",
+          "url": "https://gamma.app/docs/kqrls62j6tzj89n"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — שער XOR ויישומיו",
+          "url": "https://gamma.app/docs/twxnnsbiy1e85c7"
         },
         {
           "kind": "practice",
@@ -347,14 +351,27 @@
       "number": 6,
       "title": "מערכות צירופיות אריתמטיות",
       "hours": 10,
-      "formulaPages": "עמ׳ 4",
-      "relatedLabs": "ניסוי 3–4, 6",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2.5\"/><path d=\"M9 9h4M11 7v4M9 16h6\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch6"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — מחבר ומחסר",
+          "url": "https://gamma.app/docs/mshyzemubio6ieq"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — משווה (Comparator)",
+          "url": "https://gamma.app/docs/57s6lh3cv7lrcdx"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — תכנון עם רכיבים אריתמטיים ו-ALU",
+          "url": "https://gamma.app/docs/fcktfrzhcb362mt"
         },
         {
           "kind": "practice",
@@ -387,14 +404,22 @@
       "number": 7,
       "title": "מערכות צירופיות לניתוב, קידוד ופענוח מידע",
       "hours": 6,
-      "formulaPages": "עמ׳ 5",
-      "relatedLabs": "ניסוי 5",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4l12 3v10L6 20V4zM2 7h4M2 12h4M2 17h4M18 12h4M12 18.5V22\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch7"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — מרבב ומפלג (MUX ו-DMUX)",
+          "url": "https://gamma.app/docs/yh3dw70cfqi9z7a"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — מפענח ומימוש פונקציות לוגיות",
+          "url": "https://gamma.app/docs/k8lgcc4khauz0tb"
         },
         {
           "kind": "practice",
@@ -427,14 +452,22 @@
       "number": 8,
       "title": "התקני זיכרון בסיסיים (Latch ו-Flip-Flop)",
       "hours": 9,
-      "formulaPages": "עמ׳ 6–7",
-      "relatedLabs": "ניסוי 7",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"4\" width=\"12\" height=\"16\" rx=\"2\"/><path d=\"M2 8h4M2 16h4M18 8h4M18 16h4M6 14l2.5 2L6 18\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch8"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — Latch ו-Gated Latch",
+          "url": "https://gamma.app/docs/f4rt38rttjijxmb"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — Flip-Flops: SR, D, T, JK",
+          "url": "https://gamma.app/docs/zx1gv7z9sc201ma"
         },
         {
           "kind": "practice",
@@ -466,13 +499,17 @@
       "number": 9,
       "title": "אילוצי תזמון של Flip-Flops",
       "hours": 6,
-      "relatedLabs": "ניסוי 7",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16h5V8h5v8h5V8h5\"/><path d=\"M12 4v16\" stroke-dasharray=\"2 2\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch9"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — אילוצי תזמון: Setup, Hold ו-f_max",
+          "url": "https://gamma.app/docs/xs63dusie8ljff4"
         },
         {
           "kind": "practice",
@@ -499,14 +536,22 @@
       "number": 10,
       "title": "אוגרים ומונים מוכנים (ללא תכנון)",
       "hours": 12,
-      "formulaPages": "עמ׳ 6–7",
-      "relatedLabs": "ניסוי 7",
       "iconSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><rect x=\"9.5\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><rect x=\"17\" y=\"6\" width=\"5\" height=\"12\" rx=\"1\"/><path d=\"M7 12h2.5M14.5 12H17\"/></svg>",
       "items": [
         {
           "kind": "lesson",
           "label": "דף שיעור מלא",
           "url": "lesson.html?id=ch10"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — אוגרים ו-74194",
+          "url": "https://gamma.app/docs/lj73yurljjdxuvu"
+        },
+        {
+          "kind": "presentation",
+          "label": "מצגת — מונים מוכנים",
+          "url": "https://gamma.app/docs/dit0w1pxtwvolip"
         },
         {
           "kind": "practice",

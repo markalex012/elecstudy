@@ -124,8 +124,6 @@
       "number": 2,
       "title": "מעגלים מעורבים DC",
       "hours": 12,
-      "formulaPages": "עמ׳ 1",
-      "relatedLabs": "ניסויים 1–2",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -175,8 +173,6 @@
       "number": 3,
       "title": "שיטות ומשפטי רשת",
       "hours": 26,
-      "formulaPages": "עמ׳ 2",
-      "relatedLabs": "ניסוי 3",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -259,7 +255,6 @@
       "number": 4,
       "title": "אלקטרוסטטיקה וקיבול",
       "hours": 8,
-      "formulaPages": "עמ׳ 3",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -404,8 +399,6 @@
       "number": 7,
       "title": "מעגלי זרם חילופין (AC)",
       "hours": 32,
-      "formulaPages": "עמ׳ 4–5",
-      "relatedLabs": "ניסויים 4–7",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -465,7 +458,6 @@
       "number": 8,
       "title": "הספקים בזרם חילופין",
       "hours": 10,
-      "formulaPages": "עמ׳ 6",
       "items": [
         {
           "label": "דף שיעור מלא",
@@ -509,8 +501,6 @@
       "number": 9,
       "title": "מעגלי תהודה",
       "hours": 12,
-      "formulaPages": "עמ׳ 7",
-      "relatedLabs": "ניסוי 8",
       "items": [
         {
           "label": "דף שיעור מלא",
