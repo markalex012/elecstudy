@@ -124,15 +124,9 @@
         },
         {
           "kind": "video",
-          "label": "וידאו תיאוריה — פלייליסט 55 סרטונים במערכות ספרתיות",
-          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_skY-3jbztjH5XGzgtYShXxQ",
-          "videoCount": 1
-        },
-        {
-          "kind": "video",
-          "label": "סרטוני הסבר (1)",
+          "label": "סרטוני הסבר (2)",
           "url": "lesson.html?pack=videos-mitug&id=vid1",
-          "videoCount": 1
+          "videoCount": 2
         }
       ],
       "subtopics": [
@@ -529,15 +523,9 @@
         },
         {
           "kind": "video",
-          "label": "וידאו תרגול — מרתון בגרויות במערכות ספרתיות",
-          "url": "https://www.youtube.com/playlist?list=PLwpA_W7iT_snp_1SctRYQ1OIRtpiMV5v6",
-          "videoCount": 1
-        },
-        {
-          "kind": "video",
-          "label": "סרטוני הסבר (2)",
+          "label": "סרטוני הסבר (3)",
           "url": "lesson.html?pack=videos-mitug&id=vid10",
-          "videoCount": 2
+          "videoCount": 3
         }
       ],
       "subtopics": [
