@@ -1008,11 +1008,7 @@ a.subpage-btn.pdf:hover {
 .electricity-course .subpage-btn > span:last-child {
   flex: 1 1 auto;
   min-width: 0;
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
+  overflow-wrap: anywhere;
 }
 
 .electricity-course .subpage-icon {
