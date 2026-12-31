@@ -313,13 +313,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — מימוש ב-NAND ו-NOR בלבד",
-          "url": "https://gamma.app/docs/kqrls62j6tzj89n"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — שער XOR ויישומיו",
-          "url": "https://gamma.app/docs/twxnnsbiy1e85c7"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
@@ -360,18 +354,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — מחבר ומחסר",
-          "url": "https://gamma.app/docs/mshyzemubio6ieq"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — משווה (Comparator)",
-          "url": "https://gamma.app/docs/57s6lh3cv7lrcdx"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — תכנון עם רכיבים אריתמטיים ו-ALU",
-          "url": "https://gamma.app/docs/fcktfrzhcb362mt"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
@@ -413,13 +396,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — מרבב ומפלג (MUX ו-DMUX)",
-          "url": "https://gamma.app/docs/yh3dw70cfqi9z7a"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — מפענח ומימוש פונקציות לוגיות",
-          "url": "https://gamma.app/docs/k8lgcc4khauz0tb"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
@@ -461,13 +438,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — Latch ו-Gated Latch",
-          "url": "https://gamma.app/docs/f4rt38rttjijxmb"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — Flip-Flops: SR, D, T, JK",
-          "url": "https://gamma.app/docs/zx1gv7z9sc201ma"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
@@ -508,8 +479,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — אילוצי תזמון: Setup, Hold ו-f_max",
-          "url": "https://gamma.app/docs/xs63dusie8ljff4"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
@@ -545,13 +515,7 @@
         },
         {
           "kind": "presentation",
-          "label": "מצגת — אוגרים ו-74194",
-          "url": "https://gamma.app/docs/lj73yurljjdxuvu"
-        },
-        {
-          "kind": "presentation",
-          "label": "מצגת — מונים מוכנים",
-          "url": "https://gamma.app/docs/dit0w1pxtwvolip"
+          "label": "מצגת"
         },
         {
           "kind": "practice",
