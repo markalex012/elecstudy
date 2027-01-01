@@ -249,10 +249,15 @@
   }
 
   if (Array.isArray(course.labs) && course.labs.length) {
+    const visibleLabs = course.slug === "linear-circuits" && isElectricityPilot
+      ? course.labs.filter((lab) => isPilotAdmin
+          ? true
+          : (lab.items || []).some((item) => !isMissingMaterial(item) && item.url))
+      : course.labs;
     sections.push({
       id: "labs",
       label: course.labsTabLabel || "מעבדות",
-      count: course.labs.length,
+      count: visibleLabs.length,
       render: (goTab) => renderLabsCatalog(course, goTab)
     });
   }
@@ -904,7 +909,13 @@
     const grid = el(
       "div",
       { className: "topic-catalog" },
-      data.labs.map((lab) => {
+      data.labs.filter((lab) =>
+        data.slug !== "linear-circuits" || !isElectricityPilot
+          ? true
+          : isPilotAdmin
+            ? true
+            : (lab.items || []).some((item) => !isMissingMaterial(item) && item.url)
+      ).map((lab) => {
         const labSearchTarget = isElectricityPilot
           ? `course-search-target-${++pilotSearchSequence}`
           : null;
