@@ -696,21 +696,24 @@
         "session": "אביב תשפ״א · אלקטרוניקה תקבילית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2021-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2021"
       },
       {
         "year": 2020,
         "session": "אביב תש״ף · אלקטרוניקה תקבילית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2020-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2020"
       },
       {
         "year": 2019,
         "session": "אביב תשע״ט · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2019-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2019"
       },
       {
         "year": 2018,
