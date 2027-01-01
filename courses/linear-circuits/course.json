@@ -792,14 +792,16 @@
         "session": "אביב תשס״ט · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2009-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2009"
       },
       {
         "year": 2008,
         "session": "אביב תשס״ח · אלקטרוניקה תקבילית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2008-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2008"
       }
     ]
   }
