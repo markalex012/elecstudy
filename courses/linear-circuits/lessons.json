@@ -6,14 +6,14 @@
       "group": "chapters",
       "shortTitle": "פרק 1: מכונות מצבים סינכרוניות",
       "title": "פרק 1 — תכנון, ניתוח ומימוש של מכונות מצבים סינכרוניות",
-      "lead": "שיעור מלא ומעמיק לפי תוכנית משרד החינוך (30 שעות · כיתה י״ד): חזרה על דלגלגים וטבלאות עירור, שיטת 7 השלבים למונים ומערכות עקיבה, השוואת Moore מול Mealy, ניתוח מעגלים נתונים, בעיות זמנים ותדר מקסימלי f_max והקצאת מצבים One-Hot.",
+      "lead": "שיעור מלא ומעמיק לפי תוכנית משרד החינוך (30 שעות · כיתה י״ד · שאלון 711003): דלגלגים וטבלאות עירור, תכנון מונים ומכונות מצבים בשיטת 7 השלבים, השוואת Moore מול Mealy, גלאי רצפים וניתוח מעגלים, בעיות זמנים ותדר מקסימלי והקצאת One-Hot — עם דוגמאות פתורות, אזהרות מטעויות נפוצות וקישור ישיר ל-30 תרגילים ולבחינות 711003.",
       "backHash": "#chapters",
       "badges": [
         {
           "label": "פרק 1 · מעגלים אלקטרוניים"
         },
         {
-          "label": "30 שעות לימוד · כיתה י״ד",
+          "label": "30 שעות לימוד · כיתה י״ד · 30 תרגילים",
           "accent": true
         }
       ],
@@ -24,108 +24,154 @@
           "kind": "pdf"
         },
         {
-          "label": "מצגת פרק 1 (PDF)",
+          "label": "מצגת פרק 1 — 15 שקפים (PDF)",
           "url": "../../materials/linear-circuits/presentations/ch01.pdf",
           "kind": "pdf"
         },
         {
-          "label": "דף תרגול — 12 שאלות (PDF)",
+          "label": "דף תרגול — 30 שאלות (PDF)",
           "url": "../../materials/linear-circuits/practice/ch01-practice.pdf",
           "kind": "pdf"
         },
         {
-          "label": "פתרון מלא לתרגילים (סגנון מייק)",
+          "label": "פתרון 30 תרגילים (סגנון מייק)",
           "url": "lesson.html?pack=ch01-solutions&id=sol-lc-01",
           "kind": "solution"
         }
       ],
       "sections": [
         {
-          "heading": "1.1 חזרה על דלגלגים (Flip-Flops), טבלאות מצבים וטבלאות עירור",
+          "heading": "1.1 חזרה על דלגלגים (D, T, SR, JK), טבלאות מצבים וטבלאות עירור",
           "paragraphs": [
-            "דלגלג (Flip-Flop) הוא יחידת הזיכרון הבסיסית ביותר במערכות ספרתיות — הוא מסוגל לאגור סיבית אחת ('0' או '1') ולעדכן אותה בסנכרון עם קצה השעון (עליית שעון ↑ ללא בועה, או ירידת שעון ↓ עם בועה ברגל CLK). בניגוד למערכת צירופית (קומבינטורית), שבה המוצא תלוי במבואות הנוכחיים בלבד, במערכת עקיבה (סינכרונית) המוצא והמצב הבא תלויים גם במבואות וגם במצב הזיכרון הקודם.",
-            "קיימים ארבעה סוגי דלגלגים עיקריים (מופיעים בעמודים 12–13 בנוסחאון): D-FF (מעביר את כניסת הנתונים D למוצא בקצה השעון), T-FF (הופך מצב כאשר T=1 ושומר מצב כאשר T=0), SR-FF (קובע '1' ב-S=1, מאפס ב-R=1, והצירוף S=R=1 אסור), ו-JK-FF (זהה ל-SR-FF, אך הצירוף J=K=1 חוקי והופך מצב — ולכן מכיל הכי הרבה תנאי אדישות X בטבלת העירור ומאפשר מימוש מינימלי)."
+            "למה זה חשוב? כל מכונת מצבים סינכרונית בנויה מאוגר דלגלגים (Flip-Flops) השומר את המצב הנוכחי ומתעדכן יחד בקצה הפעיל של אות השעון (↑ עליית שעון ללא בועה, ↓ ירידת שעון עם בועה). טעות קטנה בטבלת העירור מובילה לשגיאה בכל מפות הקרנו ובמימוש.",
+            "שיטת העבודה: בניתוח מעגל נתון משתמשים במשוואה האופיינית (מכניסות ← למצב הבא Q⁺); בתכנון מעגל חדש משתמשים בטבלת העירור (ממעבר Q → Q⁺ ← לכניסות הנדרשות). שימו לב שכל ארבעת הדלגלגים מופיעים בעמודים 12–13 בנוסחאון 711003.",
+            "דוגמה 1 (מלאה): נדרש לעקוב אחר מעבר 0 → 1 → 1 → 0 בדלגלג JK-FF: ב-0→1 נדרש J=1, K=X; ב-1→1 נדרש J=X, K=0; ב-1→0 נדרש J=X, K=1. בזכות ערכי האדישות (X), חצי ממפת הקרנו חופשי לקיבוץ. דוגמה 2 (קצרה — המרת דלגלגים): חיבור J = K = T הופך JK-FF ל-T-FF, וחיבור J = D, K = D̄ הופך JK-FF ל-D-FF.",
+            "טעויות נפוצות ומה שואלים ב-711003: תלמידים שוכחים ש-SR-FF אוסר S = R = 1 (חובה לבדוק S·R = 0 לאחר פישוט!) או מבלבלים בין טבלת עירור של JK ל-SR. בשאלון 711003 (ראו פתרונות 2010 שאלה 4 ו-2018 שאלה 3) תכנון עם SR-FF ו-JK-FF מופיע כמעט מדי שנה. לתרגול בנושא: שאלות 1, 2, 3, 11 ו-21 בדף התרגול."
           ],
           "formulas": [
             {
               "label": "משוואות אופייניות של ארבעת הדלגלגים",
-              "eq": "D: Q⁺ = D · T: Q⁺ = T ⊕ Q · SR: Q⁺ = S + R̄·Q (S·R=0) · JK: Q⁺ = J·Q̄ + K̄·Q",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>D</mi><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>T</mi><mo>⊕</mo><mi>Q</mi><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>J</mi><mover><mi>Q</mi><mo>¯</mo></mover><mo>+</mo><mover><mi>K</mi><mo>¯</mo></mover><mi>Q</mi></math>",
-              "note": "בניתוח מעגל נתון משתמשים במשוואה האופיינית; בתכנון מעגל חדש משתמשים בטבלת העירור"
+              "eq": "D: Q⁺ = D  |  T: Q⁺ = T ⊕ Q  |  SR: Q⁺ = S + R̄Q (S·R=0)  |  JK: Q⁺ = JQ̄ + K̄Q",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>D</mi><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>T</mi><mo>⊕</mo><mi>Q</mi><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>J</mi><mover><mi>Q</mi><mo>¯</mo></mover><mo>+</mo><mover><mi>K</mi><mo>¯</mo></mover><mi>Q</mi></math>",
+              "note": "ב-SR-FF חובה לאמת S·R = 0 בכל צירוף מצב וכניסה"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 580 238\" width=\"100%\" style=\"max-width:580px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"572\" height=\"230\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n  <text x=\"290\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">טבלת עירור מאוחדת לארבעת הדלגלגים (נוסחאון עמ׳ 12–13)</text>\n  <rect x=\"20\" y=\"40\" width=\"122\" height=\"184\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/>\n  <text x=\"81\" y=\"60\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">D-FF</text>\n  <text x=\"81\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Q⁺ = D</text>\n  <line x1=\"30\" y1=\"84\" x2=\"132\" y2=\"84\" stroke=\"#e2e8f0\"/>\n  <text x=\"81\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 0 : D = 0</text>\n  <text x=\"81\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 1 : D = 1</text>\n  <text x=\"81\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 0 : D = 0</text>\n  <text x=\"81\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 1 : D = 1</text>\n  <text x=\"81\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">פשוט · One-Hot</text>\n\n  <rect x=\"156\" y=\"40\" width=\"122\" height=\"184\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/>\n  <text x=\"217\" y=\"60\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7533a3\">T-FF</text>\n  <text x=\"217\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Q⁺ = T ⊕ Q</text>\n  <line x1=\"166\" y1=\"84\" x2=\"268\" y2=\"84\" stroke=\"#e2e8f0\"/>\n  <text x=\"217\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 0 : T = 0</text>\n  <text x=\"217\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 1 : T = 1</text>\n  <text x=\"217\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 0 : T = 1</text>\n  <text x=\"217\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 1 : T = 0</text>\n  <text x=\"217\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">הופך מצב ב-T=1</text>\n\n  <rect x=\"292\" y=\"40\" width=\"130\" height=\"184\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/>\n  <text x=\"357\" y=\"60\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">SR-FF</text>\n  <text x=\"357\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">S·R = 0 (אסור 11)</text>\n  <line x1=\"302\" y1=\"84\" x2=\"412\" y2=\"84\" stroke=\"#e2e8f0\"/>\n  <text x=\"357\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 0 : S=0, R=X</text>\n  <text x=\"357\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 1 : S=1, R=0</text>\n  <text x=\"357\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 0 : S=0, R=1</text>\n  <text x=\"357\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 1 : S=X, R=0</text>\n  <text x=\"357\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" fill=\"#c62828\">חובה לבדוק S·R=0</text>\n\n  <rect x=\"436\" y=\"40\" width=\"124\" height=\"184\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/>\n  <text x=\"498\" y=\"60\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">JK-FF</text>\n  <text x=\"498\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">Q⁺ = JQ̄ + K̄Q</text>\n  <line x1=\"446\" y1=\"84\" x2=\"550\" y2=\"84\" stroke=\"#e2e8f0\"/>\n  <text x=\"498\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 0 : J=0, K=X</text>\n  <text x=\"498\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">0 → 1 : J=1, K=X</text>\n  <text x=\"498\" y=\"154\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 0 : J=X, K=1</text>\n  <text x=\"498\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">1 → 1 : J=X, K=0</text>\n  <text x=\"498\" y=\"208\" text-anchor=\"middle\" font-size=\"9\" fill=\"#14804a\">הרבה X ⇒ פישוט מירבי</text>\n</svg>",
+          "svg": "<svg viewBox=\"0 0 820 280\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"272\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">טבלת עירור מאוחדת לארבעת הדלגלגים (נוסחאון 711003 עמ׳ 12–13)</text>\n  <rect x=\"24\" y=\"48\" width=\"180\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"114\" y=\"74\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">D-FF (Data)</text>\n  <text x=\"114\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" fill=\"#475569\">Q⁺ = D</text>\n  <line x1=\"38\" y1=\"106\" x2=\"190\" y2=\"106\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/>\n  <text x=\"114\" y=\"132\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 0 : D = 0</text>\n  <text x=\"114\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 1 : D = 1</text>\n  <text x=\"114\" y=\"188\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 0 : D = 0</text>\n  <text x=\"114\" y=\"216\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 1 : D = 1</text>\n  <text x=\"114\" y=\"248\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">אוגרי הזזה · One-Hot</text>\n\n  <rect x=\"220\" y=\"48\" width=\"180\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"310\" y=\"74\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#7533a3\">T-FF (Toggle)</text>\n  <text x=\"310\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" fill=\"#475569\">Q⁺ = T ⊕ Q</text>\n  <line x1=\"234\" y1=\"106\" x2=\"386\" y2=\"106\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/>\n  <text x=\"310\" y=\"132\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 0 : T = 0</text>\n  <text x=\"310\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 1 : T = 1</text>\n  <text x=\"310\" y=\"188\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 0 : T = 1</text>\n  <text x=\"310\" y=\"216\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 1 : T = 0</text>\n  <text x=\"310\" y=\"248\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7533a3\">הופך מצב ב-T = 1</text>\n\n  <rect x=\"416\" y=\"48\" width=\"186\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"509\" y=\"74\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#c62828\">SR-FF (Set/Reset)</text>\n  <text x=\"509\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" fill=\"#c62828\">אסור S = R = 1</text>\n  <line x1=\"430\" y1=\"106\" x2=\"588\" y2=\"106\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/>\n  <text x=\"509\" y=\"132\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 0 : S=0 , R=X</text>\n  <text x=\"509\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 1 : S=1 , R=0</text>\n  <text x=\"509\" y=\"188\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 0 : S=0 , R=1</text>\n  <text x=\"509\" y=\"216\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 1 : S=X , R=0</text>\n  <text x=\"509\" y=\"248\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">חובה לוודא S·R = 0</text>\n\n  <rect x=\"618\" y=\"48\" width=\"178\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"707\" y=\"74\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#14804a\">JK-FF</text>\n  <text x=\"707\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" fill=\"#475569\">Q⁺ = JQ̄ + K̄Q</text>\n  <line x1=\"632\" y1=\"106\" x2=\"782\" y2=\"106\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/>\n  <text x=\"707\" y=\"132\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 0 : J=0 , K=X</text>\n  <text x=\"707\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">0 → 1 : J=1 , K=X</text>\n  <text x=\"707\" y=\"188\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 0 : J=X , K=1</text>\n  <text x=\"707\" y=\"216\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#1e293b\">1 → 1 : J=X , K=0</text>\n  <text x=\"707\" y=\"248\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">הכי הרבה X ⇒ מינימום שערים</text>\n</svg>",
           "table": {
             "headers": [
               "מעבר Q → Q⁺",
-              "D",
-              "T",
-              "S , R",
-              "J , K"
+              "D-FF",
+              "T-FF",
+              "SR-FF (S, R)",
+              "JK-FF (J, K)"
             ],
             "rows": [
               [
-                "0 → 0",
-                "0",
-                "0",
-                "0 , X",
-                "0 , X"
+                {
+                  "html": "<bdi dir='ltr'>0 → 0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0 , X</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0 , X</bdi>"
+                }
               ],
               [
-                "0 → 1",
-                "1",
-                "1",
-                "1 , 0",
-                "1 , X"
+                {
+                  "html": "<bdi dir='ltr'>0 → 1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1 , 0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1 , X</bdi>"
+                }
               ],
               [
-                "1 → 0",
-                "0",
-                "1",
-                "0 , 1",
-                "X , 1"
+                {
+                  "html": "<bdi dir='ltr'>1 → 0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0 , 1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>X , 1</bdi>"
+                }
               ],
               [
-                "1 → 1",
-                "1",
-                "0",
-                "X , 0",
-                "X , 0"
+                {
+                  "html": "<bdi dir='ltr'>1 → 1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>1</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>X , 0</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>X , 0</bdi>"
+                }
               ]
             ]
           }
         },
         {
-          "heading": "1.2 שיטת 7 השלבים לתכנון מכונות מצבים ומונים סינכרוניים",
+          "heading": "1.2 תכנון מכונת מצבים כמונה סינכרוני (עם ובלי כניסות) והתכנסות מצבים",
           "paragraphs": [
-            "כל תכנון של מערכת עקיבה סינכרונית (מונה או גלאי סדרה) מתבצע לפי 7 שלבים קבועים: (1) הבנת הבעיה ובדיקת דוגמת קלט/פלט; (2) שרטוט דיאגרמת בועות (מצבים); (3) בניית טבלת מצבים וצמצום מצבים שקולים; (4) הקצאת קודים בינאריים (בינרי / Gray / One-Hot) ובניית טבלת מעברים; (5) בניית טבלת עירור לפי סוג הדלגלג הנדרש; (6) פישוט משוואות העירור והמוצא בעזרת מפות קרנו (תוך ניצול תנאי אדישות X למצבים לא-בשימוש); (7) שרטוט המימוש עם שעון משותף לכל הדלגלגים.",
-            "במונים סינכרוניים מבחינים בין מונה מחזורי (חוזר מהמצב האחרון אל הראשון בלולאה אינסופית, למשל 0→1→3→5→7→0) לבין מונה לא-מחזורי (נעצר וננעל במצב האחרון, למשל 000→001→011→111→111). מצבים שאינם מופיעים ברצף הספירה מקבלים תנאי אדישות X, אך חשוב לבדוק לאחר התכנון שהמונה מתכנס חזרה לרצף (Self-Correcting) ואינו נתקע בלולאה פנימית."
+            "למה זה חשוב? מונה סינכרוני הוא המקרה הפרטי הנפוץ ביותר של מכונת מצבים: כל הדלגלגים מחוברים לאות שעון משותף, ולכן אין השהיה מצטברת כמו במונה אסינכרוני. מבחינים בין מונה מחזורי (חוזר מהמצב האחרון לראשון) לבין מונה לא-מחזורי (נעצר וננעל במצב סופי).",
+            "שיטת 7 השלבים: (1) הגדרת רצף הספירה ומספר הדלגלגים n = ⌈log₂N⌉; (2) דיאגרמת בועות; (3) טבלת מצבים וזיהוי מצבים לא-בשימוש (X); (4) טבלת מעברים; (5) טבלת עירור לפי סוג הדלגלג; (6) פישוט במפות קרנו; (7) שרטוט המימוש ובדיקת התכנסות (Self-Correction) של כל המצבים הלא-בשימוש.",
+            "דוגמה 1 (מלאה): מונה מחזורי אי-זוגי ⁦0 → 1 → 3 → 5 → 7 → 0⁩ בעזרת JK-FF (מצבים 2, 4, 6 הם X). ממפות הקרנו מתקבל J₂ = K₂ = Q₁, J₁ = Q₀, K₁ = 1, J₀ = 1, K₀ = Q₂·Q₁ (שער AND אחד בלבד!). בדיקת התכנסות: 010→101, 100→101, 110→001 — כל המצבים מתכנסים לרצף תוך דופק אחד. דוגמה 2 (קצרה — לא-מחזורי): במונה ⁦000 → 001 → 011 → 111 → 111⁩ (בגרות 2012 שאלה 4) מתקבל ב-D-FF אוגר הזזה טהור: D₀=1, D₁=Q₀, D₂=Q₁ ללא שערים.",
+            "טעויות נפוצות ומה שואלים ב-711003: שכחת בדיקת התכנסות מצבים לא-בשימוש (אם המצבים יוצרים לולאה סגורה כמו 2↔6, המונה עלול להיתקע בהדלקה!), ובלבול בין MSB (Q₂) ל-LSB (Q₀). ראו פתרונות 711003: 2019 שאלה 4 ו-2012 שאלה 4. לתרגול בנושא: שאלות 4, 5, 6, 12, 13 ו-22 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "דוגמה פתורה: מונה מחזורי אי-זוגי 0→1→3→5→7→0 עם JK-FF",
-              "eq": "J2 = K2 = Q1 · J1 = Q0 , K1 = 1 · J0 = 1 , K0 = Q2·Q1",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>J</mi><mn>2</mn></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mspace width='1.2em'/><mo>,</mo><mspace width='1.2em'/><msub><mi>J</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mspace width='0.6em'/><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mspace width='1.2em'/><mo>,</mo><mspace width='1.2em'/><msub><mi>J</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn><mspace width='0.6em'/><msub><mi>K</mi><mn>0</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>2</mn></msub><msub><mi>Q</mi><mn>1</mn></msub></math>",
-              "note": "המצבים 2, 4, 6 הם Don't Care (X) — נדרש שער AND אחד בלבד לכל המונה!"
+              "label": "משוואות מונה מחזורי 0→1→3→5→7→0 (JK-FF)",
+              "eq": "J2 = K2 = Q1  |  J1 = Q0 , K1 = 1  |  J0 = 1 , K0 = Q2·Q1",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>J</mi><mn>2</mn></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msub><mi>J</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mo>,</mo><mtext> </mtext><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msub><mi>J</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn><mo>,</mo><mtext> </mtext><msub><mi>K</mi><mn>0</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>2</mn></msub><msub><mi>Q</mi><mn>1</mn></msub></math>",
+              "note": "תנאי האדישות של 2, 4, 6 מצמצמים את כל הלוגיקה לשער AND בודד"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 580 220\" width=\"100%\" style=\"max-width:580px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"572\" height=\"212\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n  <defs><marker id=\"a12\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1565c0\"/></marker></defs>\n  <text x=\"290\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">דוגמה: מונה מחזורי אי-זוגי 0 → 1 → 3 → 5 → 7 → 0 (מצבים 2,4,6 = X)</text>\n  <circle cx=\"95\" cy=\"115\" r=\"28\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"95\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1565c0\">000</text>\n  <text x=\"95\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(0)</text>\n\n  <circle cx=\"195\" cy=\"75\" r=\"28\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"195\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1565c0\">001</text>\n  <text x=\"195\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(1)</text>\n\n  <circle cx=\"315\" cy=\"75\" r=\"28\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"315\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1565c0\">011</text>\n  <text x=\"315\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(3)</text>\n\n  <circle cx=\"435\" cy=\"115\" r=\"28\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"435\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1565c0\">101</text>\n  <text x=\"435\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(5)</text>\n\n  <circle cx=\"265\" cy=\"165\" r=\"28\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n  <text x=\"265\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">111</text>\n  <text x=\"265\" y=\"178\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#14804a\">(7)</text>\n\n  <line x1=\"121\" y1=\"104\" x2=\"167\" y2=\"85\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#a12)\"/>\n  <line x1=\"223\" y1=\"75\" x2=\"285\" y2=\"75\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#a12)\"/>\n  <line x1=\"342\" y1=\"84\" x2=\"407\" y2=\"105\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#a12)\"/>\n  <line x1=\"408\" y1=\"125\" x2=\"294\" y2=\"156\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#a12)\"/>\n  <line x1=\"238\" y1=\"157\" x2=\"123\" y2=\"124\" stroke=\"#1565c0\" stroke-width=\"2\" marker-end=\"url(#a12)\"/>\n\n  <rect x=\"480\" y=\"55\" width=\"88\" height=\"120\" rx=\"8\" fill=\"#fff\" stroke=\"#e2e8f0\"/>\n  <text x=\"524\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#7533a3\">JK-FF:</text>\n  <text x=\"524\" y=\"92\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e293b\">J2 = K2 = Q1</text>\n  <text x=\"524\" y=\"110\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e293b\">J1 = Q0</text>\n  <text x=\"524\" y=\"128\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e293b\">K1 = 1</text>\n  <text x=\"524\" y=\"146\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e293b\">J0 = 1</text>\n  <text x=\"524\" y=\"164\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e293b\">K0 = Q2·Q1</text>\n</svg>"
+          "svg": "<svg viewBox=\"0 0 820 270\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"262\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <defs><marker id=\"a12b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1565c0\"/></marker>\n  <marker id=\"a12g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#14804a\"/></marker></defs>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">דוגמה מלאה: מונה מחזורי 0 → 1 → 3 → 5 → 7 → 0 (JK-FF) + התכנסות מצבים 2, 4, 6</text>\n  <circle cx=\"115\" cy=\"140\" r=\"34\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"115\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">000</text>\n  <text x=\"115\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">(0)</text>\n\n  <circle cx=\"245\" cy=\"84\" r=\"34\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"245\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">001</text>\n  <text x=\"245\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">(1)</text>\n\n  <circle cx=\"405\" cy=\"84\" r=\"34\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"405\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">011</text>\n  <text x=\"405\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">(3)</text>\n\n  <circle cx=\"545\" cy=\"140\" r=\"34\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"545\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">101</text>\n  <text x=\"545\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">(5)</text>\n\n  <circle cx=\"330\" cy=\"205\" r=\"34\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.6\"/>\n  <text x=\"330\" y=\"202\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#14804a\">111</text>\n  <text x=\"330\" y=\"221\" text-anchor=\"middle\" font-size=\"12\" fill=\"#14804a\">(7)</text>\n\n  <line x1=\"147\" y1=\"126\" x2=\"211\" y2=\"98\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a12b)\"/>\n  <line x1=\"279\" y1=\"84\" x2=\"369\" y2=\"84\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a12b)\"/>\n  <line x1=\"437\" y1=\"97\" x2=\"511\" y2=\"126\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a12b)\"/>\n  <line x1=\"512\" y1=\"152\" x2=\"365\" y2=\"195\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a12b)\"/>\n  <line x1=\"296\" y1=\"195\" x2=\"150\" y2=\"151\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a12b)\"/>\n\n  <rect x=\"612\" y=\"54\" width=\"184\" height=\"190\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"704\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#5b21b6\">משוואות JK-FF:</text>\n  <text x=\"704\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">J2 = K2 = Q1</text>\n  <text x=\"704\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">J1 = Q0 , K1 = 1</text>\n  <text x=\"704\" y=\"146\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">J0 = 1 , K0 = Q2·Q1</text>\n  <line x1=\"628\" y1=\"160\" x2=\"780\" y2=\"160\" stroke=\"#e2e8f0\"/>\n  <text x=\"704\" y=\"180\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#14804a\">מצבים לא-בשימוש:</text>\n  <text x=\"704\" y=\"202\" text-anchor=\"middle\" font-size=\"12\" fill=\"#14804a\">010 → 101 · 100 → 101</text>\n  <text x=\"704\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" fill=\"#14804a\">110 → 001 (מתכנס ✓)</text>\n</svg>"
         },
         {
-          "heading": "1.3 מכונות מצבים מסוג Moore ו-Mealy — ארכיטקטורה והשוואה",
+          "heading": "1.3 תכנון ומימוש מכונות Moore ו-Mealy — השוואה, צמצום מצבים וזמן תגובה",
           "paragraphs": [
-            "מכונת מצבים סינכרונית מחולקת לשני דגמים מרכזיים: במכונת Moore המוצא תלוי במצב הנוכחי בלבד Y = λ(Q), ולכן ערך המוצא רשום בתוך הבועה ומשתנה רק בסנכרון עם קצה השעון (נקי מגליצ'ים). במכונת Mealy המוצא תלוי גם במצב הנוכחי וגם בכניסה הנוכחית Y = λ(Q, X), ולכן ערך המוצא רשום על הקשתות בפורמט X/Z.",
-            "יתרון מכונת Mealy הוא שהיא דורשת לרוב פחות מצבים (למשל בגלאי הסדרה 110: ל-Mealy מספיקים 3 מצבים S0,S1,S2 לעומת 4 מצבים ב-Moore), ומגיבה מיד עם הגעת הסיבית האחרונה ללא המתנה לעוד פולס שעון. לעומת זאת, ב-Moore היציאה יציבה לאורך כל מחזור השעון."
+            "למה זה חשוב? בחירה נכונה בין Moore ל-Mealy חוסכת דלגלגים ושערים וקובעת את זמן התגובה של המערכת ואת עמידותה להפרעות (גליצ'ים).",
+            "הגדרות ושיטת צמצום מצבים: במכונת Moore המוצא תלוי במצב הנוכחי בלבד Z = λ(Q) ונרשם בתוך הבועה; במכונת Mealy המוצא תלוי גם בכניסה Z = λ(Q, X) ונרשם על קשת המעבר (X/Z). שני מצבים הם שקולים וניתנים לאיחוד אם לכל ערך X יש להם אותו מוצא ואותו מצב הבא.",
+            "דוגמה 1 (מלאה — אותה בעיה בשתי השיטות, גלאי '110' עם D-FF וקידוד Gray): במכונת Moore נדרשים 4 מצבים (S0=00, S1=01, S2=11, S3=10) ומתקבל D₀=X, D₁=Q₀(Q₁+X), Y=Q₁·Q̄₀. במכונת Mealy נדרשים 3 מצבים בלבד (מצב 10 הופך ל-X!) ומתקבל D₀=X, D₁=Q₀·X, Y=Q₁·X̄ — פחות שערים ותגובה מיידית! דוגמה 2 (קצרה — גלאי '011'): ב-Moore נדרשים 4 מצבים וב-Mealy רק 3 מצבים (ראו שאלה 23).",
+            "טעויות נפוצות ומה שואלים ב-711003: הצבת מוצא בתוך בועה במכונת Mealy (או על הקשת ב-Moore), או שכחת מצב אחד במעבר מ-Mealy ל-Moore. בשאלון 711003 (למשל 2017 שאלה 3 ו-2018 שאלה 3) מכונות Mealy חוסכות דלגלג שלם (4 מצבים = 2 FF במקום 5 מצבים = 3 FF). לתרגול בנושא: שאלות 7, 14, 15 ו-23 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "השוואת גלאי סדרה '110' עם D-FF (קידוד Gray: S0=00, S1=01, S2=11, S3=10)",
-              "eq": "Moore: D0=X, D1=Q0(Q1+X), Y=Q1·Q̄0  |  Mealy: D0=X, D1=Q0·X, Y=Q1·X̄",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>Moore: </mtext><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mi>X</mi><mo>,</mo><mtext> </mtext><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mo>(</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><mi>X</mi><mo>)</mo><mo>,</mo><mtext> </mtext><mi>Y</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mover><msub><mi>Q</mi><mn>0</mn></msub><mo>¯</mo></mover><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><mtext>Mealy: </mtext><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mi>X</mi><mo>,</mo><mtext> </mtext><mi>Y</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mover><mi>X</mi><mo>¯</mo></mover></math>",
-              "note": "במכונת Mealy המצב 10 הופך ל-Don't Care ומפשט משמעותית את D1 ואת המוצא Y"
+              "label": "השוואת גלאי '110' ב-Moore לעומת Mealy (D-FF, קידוד Gray)",
+              "eq": "Moore (4 מצבים): D0=X, D1=Q0(Q1+X), Y=Q1Q̄0  |  Mealy (3 מצבים): D0=X, D1=Q0X, Y=Q1X̄",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>Moore: </mtext><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mo>(</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><mi>X</mi><mo>)</mo><mo>,</mo><mtext> </mtext><mi>Y</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mover><msub><mi>Q</mi><mn>0</mn></msub><mo>¯</mo></mover><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><mtext>Mealy: </mtext><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mi>X</mi><mo>,</mo><mtext> </mtext><mi>Y</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mover><mi>X</mi><mo>¯</mo></mover></math>",
+              "note": "ב-Moore היציאה מתעכבת בדופק שעון אחד אך נקייה מגליצ׳ים"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 580 224\" width=\"100%\" style=\"max-width:580px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"572\" height=\"216\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n  <defs><marker id=\"a13\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1f1630\"/></marker></defs>\n  <text x=\"290\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">מבנה מכונת מצבים סינכרונית: Moore (קו רציף) לעומת Mealy (קו מקווקו)</text>\n  <!-- Input -->\n  <text x=\"26\" y=\"114\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Inputs (X)</text>\n  <line x1=\"88\" y1=\"110\" x2=\"128\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#a13)\"/>\n  <!-- Next State Logic -->\n  <rect x=\"130\" y=\"80\" width=\"110\" height=\"62\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">לוגיקת</text>\n  <text x=\"185\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">מצב הבא (δ)</text>\n  <!-- State Register -->\n  <line x1=\"240\" y1=\"110\" x2=\"278\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#a13)\"/>\n  <rect x=\"280\" y=\"80\" width=\"105\" height=\"62\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2\"/>\n  <text x=\"332\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">אוגר מצבים</text>\n  <text x=\"332\" y=\"124\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#14804a\">(D / JK / SR FF)</text>\n  <line x1=\"332\" y1=\"164\" x2=\"332\" y2=\"144\" stroke=\"#7533a3\" stroke-width=\"2\" marker-end=\"url(#a13)\"/>\n  <text x=\"332\" y=\"177\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7533a3\">CLK / RST</text>\n  <!-- Output Logic -->\n  <line x1=\"385\" y1=\"110\" x2=\"423\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#a13)\"/>\n  <rect x=\"425\" y=\"80\" width=\"100\" height=\"62\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"475\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">לוגיקת</text>\n  <text x=\"475\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">מוצא (λ)</text>\n  <line x1=\"525\" y1=\"110\" x2=\"555\" y2=\"110\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#a13)\"/>\n  <text x=\"562\" y=\"114\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">Z</text>\n  <!-- Feedback Q -->\n  <polyline points=\"402,110 402,195 106,195 106,125 128,125\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#a13)\"/>\n  <text x=\"255\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">מצב נוכחי (Current State Q)</text>\n  <!-- Mealy dashed line -->\n  <polyline points=\"104,110 104,50 475,50 475,78\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2\" stroke-dasharray=\"6,4\" marker-end=\"url(#a13)\"/>\n  <text x=\"290\" y=\"44\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#c62828\">מסלול Mealy בלבד: היציאה Z תלויה ישירות גם בכניסה X</text>\n</svg>",
+          "svg": "<svg viewBox=\"0 0 820 268\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"260\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <defs><marker id=\"a13b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1f1630\"/></marker>\n  <marker id=\"a13r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#c62828\"/></marker></defs>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">מבנה מכונת מצבים סינכרונית: Moore (רציף) לעומת Mealy (קו מקווקו)</text>\n  <text x=\"32\" y=\"138\" font-size=\"14\" font-weight=\"700\" fill=\"#1565c0\">Inputs (X)</text>\n  <line x1=\"112\" y1=\"133\" x2=\"178\" y2=\"133\" stroke=\"#1f1630\" stroke-width=\"2.4\" marker-end=\"url(#a13b)\"/>\n\n  <rect x=\"182\" y=\"96\" width=\"150\" height=\"76\" rx=\"10\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"257\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1565c0\">לוגיקת מצב הבא</text>\n  <text x=\"257\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1565c0\">Q⁺ = δ(Q, X)</text>\n\n  <line x1=\"332\" y1=\"133\" x2=\"394\" y2=\"133\" stroke=\"#1f1630\" stroke-width=\"2.4\" marker-end=\"url(#a13b)\"/>\n  <rect x=\"398\" y=\"96\" width=\"144\" height=\"76\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n  <text x=\"470\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#14804a\">אוגר מצבים</text>\n  <text x=\"470\" y=\"150\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#14804a\">(D / JK / SR FF)</text>\n  <line x1=\"470\" y1=\"202\" x2=\"470\" y2=\"176\" stroke=\"#7533a3\" stroke-width=\"2.4\" marker-end=\"url(#a13b)\"/>\n  <text x=\"470\" y=\"218\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7533a3\">CLK / RST</text>\n\n  <line x1=\"542\" y1=\"133\" x2=\"604\" y2=\"133\" stroke=\"#1f1630\" stroke-width=\"2.4\" marker-end=\"url(#a13b)\"/>\n  <rect x=\"608\" y=\"96\" width=\"138\" height=\"76\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <text x=\"677\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#92400e\">לוגיקת מוצא</text>\n  <text x=\"677\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" fill=\"#92400e\">Z = λ(Q[, X])</text>\n\n  <line x1=\"746\" y1=\"133\" x2=\"788\" y2=\"133\" stroke=\"#1f1630\" stroke-width=\"2.4\" marker-end=\"url(#a13b)\"/>\n  <text x=\"798\" y=\"138\" font-size=\"15\" font-weight=\"800\" fill=\"#c62828\">Z</text>\n\n  <polyline points=\"568,133 568,236 146,236 146,154 178,154\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.2\" marker-end=\"url(#a13b)\"/>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">משוב מצב נוכחי (Current State Q)</text>\n\n  <polyline points=\"140,133 140,62 677,62 677,92\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\" marker-end=\"url(#a13r)\"/>\n  <text x=\"410\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c62828\">מסלול Mealy בלבד: הכניסה X משפיעה ישירות על המוצא Z (תגובה מיידית, פחות מצבים)</text>\n</svg>",
           "table": {
             "headers": [
               "מאפיין",
@@ -135,13 +181,13 @@
             "rows": [
               [
                 "תלות המוצא",
-                "במצב הנוכחי בלבד Y = λ(Q)",
-                "במצב ובכניסה Y = λ(Q, X)"
+                "במצב הנוכחי בלבד Z = λ(Q)",
+                "במצב ובכניסה Z = λ(Q, X)"
               ],
               [
-                "מיקום המוצא בדיאגרמה",
-                "בתוך בועת המצב (S / Y)",
-                "על קשת המעבר (X / Y)"
+                "סימון בדיאגרמת בועות",
+                "בתוך הבועה (State / Z)",
+                "על הקשת (X / Z)"
               ],
               [
                 "מספר מצבים (גלאי n סיביות)",
@@ -149,102 +195,116 @@
                 "לרוב n מצבים (חוסך דלגלגים)"
               ],
               [
-                "תגובת המוצא והפרעות",
-                "מסונכרנת לשעון (ללא גליצ׳ים)",
-                "מיידית בשינוי X (רגישה לגליצ׳ים)"
+                "זמן תגובה וגליצ׳ים",
+                "עוקב אחרי קצה השעון (ללא גליצ׳ים)",
+                "מיידי בשינוי X (רגיש לגליצ׳ים)"
               ]
             ]
           }
         },
         {
-          "heading": "1.4 תכנון מערכות עקיבה סינכרוניות (גלאי רצפים) וניתוח מעגל נתון",
+          "heading": "1.4 תכנון וניתוח מערכות עקיבה סינכרוניות (גלאי רצפים חופפים ולא-חופפים)",
           "paragraphs": [
-            "בתכנון גלאי רצפים יש לשים לב להבחנה בין גילוי חופף (Overlapping) — שבו סוף רצף שזוהה יכול לשמש גם כהתחלת הרצף הבא (למשל ברצף 1111, כל '1' נוסף ממשיך להפיק Z=1) — לבין גילוי לא-חופף שבו חוזרים למצב ההתחלתי. צמצום מצבים שקולים מתבצע כאשר לשני מצבים יש בדיוק אותו מצב הבא ואותו מוצא עבור כל ערכי הכניסה X.",
-            "בשאלות ניתוח (כמו בגרות 2009 שאלה 1), נתון המעגל הלוגי ומבקשים להבין את פעולתו: (1) כותבים את משוואות העירור של כל דלגלג מתוך השערים; (2) מחשבים את המצב הבא לכל צירוף של Q_i (בטבלת מעברים); (3) עוקבים אחר הרצף ממצב התחלתי נתון ומזהים האם המערכת מחזורית או נכנסת למצב מלכודת (למשל 000→010→110→011→101→101)."
+            "למה זה חשוב? רוב שאלות מכונות המצבים בבגרות 711003 הן תכנון גלאי רצף (כמו '1110', '1111', '1101') או ניתוח הפוך של מעגל דלגלגים נתון.",
+            "שיטת העבודה: בגלאי רצף חובה לבדוק מה קורה מיד אחרי זיהוי הרצף (חופף — עוברים למצב המייצג את התחילית הארוכה ביותר שעדיין תקפה; לא-חופף — חוזרים ל-S0). בניתוח הפוך: כותבים משוואות כניסה מהשרטוט, בונים טבלת מעברים לכל 2ⁿ המצבים ועוקבים אחר הרצף ממצב ההתחלה.",
+            "דוגמה 1 (מלאה — חופף מול לא-חופף בגלאי '101', Mealy, D-FF): בשתי הגרסאות D₁ = Q₀·X̄ ו-Z = Q₁·X. ההבדל כולו הוא בחץ מ-S2 (10) ב-X=1: בגלאי חופף חוזרים ל-S1 ('1') ולכן D₀ = X; בגלאי לא-חופף חוזרים ל-S0 ('00') ולכן D₀ = Q̄₁·X. דוגמה 2 (קצרה — ניתוח 2009 שאלה 1): מ-D₀=Q₂+Q₀, D₁=Q̄₀, D₂=Q₁Q̄₂+Q₀ מתקבל המסלול ⁦000 → 010 → 110 → 011 → 101 → 101⁩ (מצב מלכודת 101).",
+            "טעויות נפוצות ומה שואלים ב-711003: שכחת חפיפה חלקית (למשל בגלאי '1110', קבלת '1' רביעי במצב '111' נשארת במצב '111' ולא חוזרת ל-Start!). ראו פתרונות 711003: 2018 שאלה 3 ('1110'), 2017 שאלה 3 ('1101'), 2010 שאלה 4 ('1111') ו-2009 שאלה 1. לתרגול בנושא: שאלות 8, 16, 17, 24, 25 ו-26 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "דוגמת גלאי רצף '1110' (Mealy, קידוד Gray, JK-FF — בגרות 2018)",
-              "eq": "J1 = Q0·X , K1 = X̄ · J0 = Q̄1·X , K0 = X̄ + Q1 · Z = Q1·Q̄0·X̄",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>J</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mi>X</mi><mtext> , </mtext><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mover><mi>X</mi><mo>¯</mo></mover><mspace width='1.2em'/><msub><mi>J</mi><mn>0</mn></msub><mo>=</mo><mover><msub><mi>Q</mi><mn>1</mn></msub><mo>¯</mo></mover><mi>X</mi><mtext> , </mtext><msub><mi>K</mi><mn>0</mn></msub><mo>=</mo><mover><mi>X</mi><mo>¯</mo></mover><mo>+</mo><msub><mi>Q</mi><mn>1</mn></msub><mspace width='1.2em'/><mi>Z</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mover><msub><mi>Q</mi><mn>0</mn></msub><mo>¯</mo></mover><mover><mi>X</mi><mo>¯</mo></mover></math>",
-              "note": "במכונת Mealy מספיקים 4 מצבים (2 דלגלגי JK); ב-Moore היו נדרשים 5 מצבים (3 דלגלגים)"
+              "label": "גלאי '101' (Mealy, D-FF): חופף לעומת לא-חופף",
+              "eq": "חופף: D1 = Q0X̄ , D0 = X , Z = Q1X   |   לא-חופף: D1 = Q0X̄ , D0 = Q̄1X , Z = Q1X",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>חופף: </mtext><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mi>X</mi><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><mtext>לא-חופף: </mtext><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mover><msub><mi>Q</mi><mn>1</mn></msub><mo>¯</mo></mover><mi>X</mi><mspace width='1.2em'/><mo>(</mo><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><msub><mi>Q</mi><mn>0</mn></msub><mover><mi>X</mi><mo>¯</mo></mover><mo>,</mo><mtext> </mtext><mi>Z</mi><mo>=</mo><msub><mi>Q</mi><mn>1</mn></msub><mi>X</mi><mo>)</mo></math>",
+              "note": "ברצף 10101: הגלאי החופף מפיק שני דפקי Z=1; הלא-חופף מפיק דופק אחד בלבד"
             }
-          ]
+          ],
+          "svg": "<svg viewBox=\"0 0 820 250\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"242\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <defs><marker id=\"a14\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1565c0\"/></marker>\n  <marker id=\"a14g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#14804a\"/></marker>\n  <marker id=\"a14r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#c62828\"/></marker></defs>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">גלאי סדרה '101' (Mealy): חופף (חץ ירוק S2→S1) מול לא-חופף (חץ אדום S2→S0)</text>\n  <circle cx=\"150\" cy=\"128\" r=\"36\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"150\" y=\"125\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">S0</text>\n  <text x=\"150\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">00</text>\n\n  <circle cx=\"410\" cy=\"128\" r=\"36\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"410\" y=\"125\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1565c0\">S1 ('1')</text>\n  <text x=\"410\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">01</text>\n\n  <circle cx=\"670\" cy=\"128\" r=\"36\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.6\"/>\n  <text x=\"670\" y=\"125\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#14804a\">S2 ('10')</text>\n  <text x=\"670\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" fill=\"#14804a\">10</text>\n\n  <line x1=\"186\" y1=\"128\" x2=\"372\" y2=\"128\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a14)\"/>\n  <text x=\"280\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1565c0\">1 / 0</text>\n\n  <line x1=\"446\" y1=\"128\" x2=\"632\" y2=\"128\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a14)\"/>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1565c0\">0 / 0</text>\n\n  <path d=\"M 642 100 Q 540 46 438 100\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\" marker-end=\"url(#a14g)\"/>\n  <text x=\"540\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">חופף: 1 / 1 (D0 = X)</text>\n\n  <path d=\"M 645 156 Q 410 232 176 156\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"2.2\" stroke-dasharray=\"6,4\" marker-end=\"url(#a14r)\"/>\n  <text x=\"410\" y=\"216\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c62828\">לא-חופף: 1 / 1 חוזר ל-S0 (D0 = Q̄1·X) | ב-0/0 תמיד ל-S0</text>\n</svg>"
         },
         {
           "heading": "1.5 בעיות זמנים במכונת מצבים ותדר שעון מקסימלי (f_max)",
           "paragraphs": [
-            "כדי שמכונת מצבים סינכרונית תעבוד באמינות ללא שגיאות דגימה, חייבים להתקיים שני תנאי תזמון בין כל זוג דלגלגים המחוברים דרך לוגיקה צירופית: תנאי Setup (זמן הכנה) המבטיח שהאות יגיע ויירגע לפני קצה השעון הבא, ותנאי Hold (זמן החזקה) המבטיח שהאות החדש לא ימחוק את האות הקודם מהר מדי לאחר קצה השעון.",
-            "הנתיב הקריטי (Critical Path) הוא המסלול בעל השהיית ההתפשטות המרבית t_comb(max) ממוצא דלגלג ועד כניסת הדלגלג הבא. תדר העבודה המקסימלי נקבע אך ורק מתנאי ה-Setup: f_max = 1 / T_min. אם קיים הפרש זמני הגעה של השעון בין דלגלגים (Clock Skew — t_skew), הוא עלול להחמיר את תנאי ה-Hold ולגרום לכשל שלא ניתן לתקן על ידי הורדת תדר השעון!"
+            "למה זה חשוב? מעגל לוגי תקין לחלוטין על הנייר עלול להיכשל במעבדה אם תדר השעון גבוה מדי (הפרת Setup) או אם האות מגיע מהר מדי לדלגלג הבא (הפרת Hold).",
+            "הגדרות ושיטת החישוב: (1) מזהים את הנתיב הארוך ביותר (Critical Path) ממוצא דלגלג דרך השערים עד כניסת הדלגלג הבא ומחשבים T_min = t_pd(FF) + t_comb(max) + t_su, ומכאן f_max = 1 / T_min; (2) מזהים את הנתיב הקצר ביותר ובודקים t_cd(FF) + t_comb(min) ≥ t_h + t_skew.",
+            "דוגמה 1 (מלאה): נתון t_pd(FF)=12 ns, t_comb(max)=18 ns, t_su=5 ns ⇒ T_min = 35.0 ns ⇒ f_max = 28.6 MHz. לבדיקת Hold עם t_cd(FF)=4 ns, t_comb(min)=3 ns, t_h=5 ns: מתקבל 4 + 3 = 7 ns ≥ 5 ns (תקין, מרווח 2 ns). דוגמה 2 (וריאנט עם Clock Skew): אם השעון מאחר ב-3 ns לדלגלג הקולט, נדרש 7 ≥ 5 + 3 = 8 ns — כשל Hold! הורדת תדר השעון לא תעזור כי Hold אינו תלוי ב-T_clk; הפתרון הוא הוספת חוצץ (Buffer) במסלול הקצר.",
+            "טעויות נפוצות ומה שואלים ב-711003: שכחת t_su בחישוב T_min, שימוש ב-t_comb(min) במקום t_comb(max), או הנחה שגויה שהורדת תדר השעון פותרת הפרת Hold. לתרגול בנושא: שאלות 9, 18, 27 ו-28 בדף התרגול."
           ],
           "formulas": [
             {
               "label": "תנאי Setup ותדר שעון מקסימלי f_max",
               "eq": "T_min = t_pd(FF) + t_comb(max) + t_su  ⇒  f_max = 1 / T_min",
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>=</mo><msub><mi>t</mi><mrow><mi>p</mi><mi>d</mi><mo>(</mo><mi>F</mi><mi>F</mi><mo>)</mo></mrow></msub><mo>+</mo><msub><mi>t</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi><mi>b</mi><mo>(</mo><mi>m</mi><mi>a</mi><mi>x</mi><mo>)</mo></mrow></msub><mo>+</mo><msub><mi>t</mi><mrow><mi>s</mi><mi>u</mi></mrow></msub><mspace width='1.2em'/><mo>⇒</mo><mspace width='1.2em'/><msub><mi>f</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub></mfrac></math>",
-              "note": "דוגמה: t_pd(FF)=12 ns, t_comb(max)=18 ns, t_su=5 ns ⇒ T_min = 35 ns ⇒ f_max = 28.6 MHz"
+              "note": "כולל t_skew שלילי (הגעה מוקדמת ל-FF2) המחמיר את T_min"
             },
             {
-              "label": "תנאי Hold (בדיקת תקינות השהיה מינימלית)",
+              "label": "תנאי Hold (בדיקת הנתיב המהיר)",
               "eq": "t_cd(FF) + t_comb(min) ≥ t_h + t_skew",
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>t</mi><mrow><mi>c</mi><mi>d</mi><mo>(</mo><mi>F</mi><mi>F</mi><mo>)</mo></mrow></msub><mo>+</mo><msub><mi>t</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi><mi>b</mi><mo>(</mo><mi>m</mi><mi>i</mi><mi>n</mi><mo>)</mo></mrow></msub><mo>≥</mo><msub><mi>t</mi><mi>h</mi></msub><mo>+</mo><msub><mi>t</mi><mrow><mi>s</mi><mi>k</mi><mi>e</mi><mi>w</mi></mrow></msub></math>",
-              "note": "אינו תלוי בתדר השעון! הפרת Hold דורשת הוספת חוצץ (Buffer) או תיקון עץ השעון"
+              "note": "תנאי זה בלתי תלוי בתדר השעון — הפרתו דורשת תיקון חומרתי"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 580 214\" width=\"100%\" style=\"max-width:580px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"572\" height=\"206\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n  <text x=\"290\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">נתיב קריטי במכונת מצבים סינכרונית: תנאי Setup ותנאי Hold</text>\n  <rect x=\"26\" y=\"54\" width=\"110\" height=\"46\" rx=\"6\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"81\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">FF1 (שידור)</text>\n  <text x=\"81\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">t_pd(FF), t_cd(FF)</text>\n  <line x1=\"136\" y1=\"77\" x2=\"180\" y2=\"77\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n  <rect x=\"180\" y=\"54\" width=\"185\" height=\"46\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"272\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">לוגיקה צירופית (שערים)</text>\n  <text x=\"272\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#92400e\">t_comb(max) / t_comb(min)</text>\n  <line x1=\"365\" y1=\"77\" x2=\"410\" y2=\"77\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n  <rect x=\"410\" y=\"54\" width=\"140\" height=\"46\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n  <text x=\"480\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">FF2 (קליטה)</text>\n  <text x=\"480\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#14804a\">t_su (הכנה) · t_h (החזקה)</text>\n  <!-- Timeline bar -->\n  <rect x=\"36\" y=\"124\" width=\"150\" height=\"26\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#1565c0\"/>\n  <text x=\"111\" y=\"141\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1565c0\">t_pd(FF)</text>\n  <rect x=\"186\" y=\"124\" width=\"210\" height=\"26\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"291\" y=\"141\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">t_comb(max)</text>\n  <rect x=\"396\" y=\"124\" width=\"94\" height=\"26\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#14804a\"/>\n  <text x=\"443\" y=\"141\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">t_su</text>\n  <rect x=\"490\" y=\"124\" width=\"54\" height=\"26\" rx=\"4\" fill=\"#f3e8ff\" stroke=\"#7533a3\"/>\n  <text x=\"517\" y=\"141\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#7533a3\">מרווח</text>\n  <text x=\"290\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">Setup: T_clk ≥ t_pd(FF) + t_comb(max) + t_su  ⇒  f_max = 1 / T_min</text>\n  <text x=\"290\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c62828\">Hold: t_cd(FF) + t_comb(min) ≥ t_h + t_skew</text>\n</svg>"
+          "svg": "<svg viewBox=\"0 0 820 260\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"252\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">נתיב קריטי במכונת מצבים סינכרונית: תנאי Setup, תנאי Hold ו-Clock Skew</text>\n  <rect x=\"34\" y=\"54\" width=\"170\" height=\"58\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"119\" y=\"79\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1565c0\">FF1 (משדר)</text>\n  <text x=\"119\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">t_pd(FF) / t_cd(FF)</text>\n  <line x1=\"204\" y1=\"83\" x2=\"262\" y2=\"83\" stroke=\"#1f1630\" stroke-width=\"2.4\"/>\n\n  <rect x=\"262\" y=\"54\" width=\"286\" height=\"58\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"405\" y=\"79\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#92400e\">לוגיקה צירופית (נתיב קריטי)</text>\n  <text x=\"405\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#92400e\">t_comb(max) | t_comb(min)</text>\n  <line x1=\"548\" y1=\"83\" x2=\"606\" y2=\"83\" stroke=\"#1f1630\" stroke-width=\"2.4\"/>\n\n  <rect x=\"606\" y=\"54\" width=\"180\" height=\"58\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2\"/>\n  <text x=\"696\" y=\"79\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#14804a\">FF2 (קולט)</text>\n  <text x=\"696\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#14804a\">t_su (הכנה) · t_h (החזקה)</text>\n\n  <rect x=\"40\" y=\"138\" width=\"200\" height=\"34\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1565c0\" stroke-width=\"1.6\"/>\n  <text x=\"140\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1565c0\">t_pd(FF) = 12 ns</text>\n  <rect x=\"240\" y=\"138\" width=\"300\" height=\"34\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <text x=\"390\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#92400e\">t_comb(max) = 18 ns</text>\n  <rect x=\"540\" y=\"138\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"1.6\"/>\n  <text x=\"600\" y=\"160\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#14804a\">t_su = 5 ns</text>\n  <rect x=\"660\" y=\"138\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#f3e8ff\" stroke=\"#7533a3\" stroke-width=\"1.6\"/>\n  <text x=\"720\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7533a3\">T_min=35 ns</text>\n\n  <text x=\"410\" y=\"206\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1565c0\">Setup: T_min = t_pd(FF) + t_comb(max) + t_su  ⇒  f_max = 1 / T_min = 28.6 MHz</text>\n  <text x=\"410\" y=\"234\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c62828\">Hold: t_cd(FF) + t_comb(min) ≥ t_h + t_skew  (אינו תלוי בתדר השעון!)</text>\n</svg>"
         },
         {
-          "heading": "1.6 הקצאת מצבים One-Hot (מכונת מצבים One-Hot)",
+          "heading": "1.6 הקצאת מצבים One-Hot — כתיבה ישירה, אתחול והשוואה לבינרי ו-Gray",
           "paragraphs": [
-            "בהקצאת One-Hot כל מצב מיוצג על ידי דלגלג D-FF נפרד (n_FF = N), כך שבכל רגע נתון בדיוק דלגלג אחד נמצא ב-'1' וכל השאר ב-'0' (למשל ל-4 מצבים: 0001, 0010, 0100, 1000). באתחול (Reset) מקבעים את דלגלג המצב ההתחלתי ל-'1' (Preset) ואת כל השאר ל-'0' (Clear).",
-            "היתרון העצום של One-Hot הוא שאין צורך בטבלאות עירור ובמפות קרנו כלל! את משוואת הכניסה D_i של כל דלגלג כותבים ישירות מדיאגרמת הבועות כסכום (OR) של כל החצים הנכנסים למצב i: כל חץ ממצה j בתנאי X תורם את המכפלה X·Q_j. גם לוגיקת המוצא פשוטה במיוחד (לעתים ישירות מוצא הדלגלג, כמו Y = Q_3 בגלאי '111' או Red = Q_0, Green = Q_2 בבקר הנוריות), ולכן ההשהיה הקומבינטורית מינימלית והתדר f_max גבוה במיוחד — שיטה מועדפת ב-FPGA."
+            "למה זה חשוב? ברכיבי FPGA עשירים בדלגלגים, הקצאת One-Hot מאפשרת תכנון מיידי ללא מפות קרנו, לוגיקה צירופית זעירה ותדר עבודה f_max גבוה במיוחד.",
+            "השיטה בשני צעדים: (1) מקצים דלגלג D-FF נפרד לכל מצב (n_FF = N), כך שתמיד בדיוק דלגלג אחד ב-'1' והשאר ב-'0'; (2) כותבים את D_i ישירות מדיאגרמת הבועות כסכום (OR) של כל החצים הנכנסים לבועה i (חץ ממצב j בתנאי X תורם X·Q_j). באתחול (Reset) חובה לחבר Preset לדלגלג המצב ההתחלתי ו-Clear לכל השאר.",
+            "דוגמה 1 (מלאה — גלאי '111' ב-One-Hot, 4 D-FF): ישירות מהחצים: D₀ = X̄(Q₀+Q₁+Q₂+Q₃), D₁ = X·Q₀, D₂ = X·Q₁, D₃ = X(Q₂+Q₃), Y = Q₃ — ללא שום טבלת עירור או מפת קרנו! דוגמה 2 (קצרה — בקר נוריות Red/Green): במצב 0001 דולק Red=Q₀, בלחיצה X=1 עוברים 0010 (כבוי) → 0100 (Green=Q₂) → 1000 (כבוי) → 0001: משוואות D₀=X̄Q₀+Q₃, D₁=XQ₀, D₂=Q₁, D₃=Q₂.",
+            "טעויות נפוצות ומה שואלים ב-711003: חיבור Clear לכל הדלגלגים באתחול (גורם למצב 0000 שתקוע לנצח!), או שכחת חץ חוזר (Self-Loop) בכתיבת D_i. לתרגול בנושא: שאלות 10, 19, 20, 29 ו-30 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "כלל הכתיבה הישירה ב-One-Hot (דוגמת גלאי '111')",
-              "eq": "D0 = X̄(Q0+Q1+Q2+Q3) · D1 = X·Q0 · D2 = X·Q1 · D3 = X(Q2+Q3) · Y = Q3",
+              "label": "כלל הכתיבה הישירה ב-One-Hot (גלאי '111')",
+              "eq": "D0 = X̄(Q0+Q1+Q2+Q3) · D1 = XQ0 · D2 = XQ1 · D3 = X(Q2+Q3) · Y = Q3",
               "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mover><mi>X</mi><mo>¯</mo></mover><mo>(</mo><msub><mi>Q</mi><mn>0</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>)</mo><mspace width='1em'/><msub><mi>D</mi><mn>1</mn></msub><mo>=</mo><mi>X</mi><msub><mi>Q</mi><mn>0</mn></msub><mspace width='1em'/><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mi>X</mi><msub><mi>Q</mi><mn>1</mn></msub><mspace width='1em'/><msub><mi>D</mi><mn>3</mn></msub><mo>=</mo><mi>X</mi><mo>(</mo><msub><mi>Q</mi><mn>2</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>3</mn></msub><mo>)</mo></math>",
-              "note": "במצב תקין תמיד Q0+Q1+Q2+Q3 = 1, אך שמירת הסכום המלא מגינה בפני שגיאות אתחול"
+              "note": "ב-One-Hot המוצא נלקח לרוב ישירות מרגל Q של הדלגלג ללא שערי מוצא"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 580 210\" width=\"100%\" style=\"max-width:580px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"572\" height=\"202\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/>\n  <defs><marker id=\"a16\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#14804a\"/></marker>\n  <marker id=\"a16r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#c62828\"/></marker></defs>\n  <text x=\"290\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">מכונת One-Hot: גלאי סדרה '111' (דלגלג D לכל מצב, כתיבת משוואות ישירה)</text>\n  <circle cx=\"88\" cy=\"105\" r=\"30\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"88\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">0001</text>\n  <text x=\"88\" y=\"117\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Q0</text>\n\n  <circle cx=\"222\" cy=\"105\" r=\"30\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"222\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">0010</text>\n  <text x=\"222\" y=\"117\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Q1</text>\n\n  <circle cx=\"356\" cy=\"105\" r=\"30\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.2\"/>\n  <text x=\"356\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">0100</text>\n  <text x=\"356\" y=\"117\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Q2</text>\n\n  <circle cx=\"490\" cy=\"105\" r=\"30\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.5\"/>\n  <text x=\"490\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14804a\">1000</text>\n  <text x=\"490\" y=\"117\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#14804a\">Q3 (Y=1)</text>\n\n  <line x1=\"118\" y1=\"105\" x2=\"190\" y2=\"105\" stroke=\"#14804a\" stroke-width=\"2\" marker-end=\"url(#a16)\"/>\n  <text x=\"154\" y=\"97\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">X=1</text>\n  <line x1=\"252\" y1=\"105\" x2=\"324\" y2=\"105\" stroke=\"#14804a\" stroke-width=\"2\" marker-end=\"url(#a16)\"/>\n  <text x=\"288\" y=\"97\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">X=1</text>\n  <line x1=\"386\" y1=\"105\" x2=\"458\" y2=\"105\" stroke=\"#14804a\" stroke-width=\"2\" marker-end=\"url(#a16)\"/>\n  <text x=\"422\" y=\"97\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">X=1</text>\n  <path d=\"M 510 82 C 546 48, 558 106, 520 112\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2\" marker-end=\"url(#a16)\"/>\n  <text x=\"548\" y=\"68\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">X=1</text>\n\n  <path d=\"M 210 132 Q 155 162 104 132\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.6\" marker-end=\"url(#a16r)\"/>\n  <path d=\"M 344 134 Q 215 178 96 135\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.6\" marker-end=\"url(#a16r)\"/>\n  <path d=\"M 476 134 Q 280 194 90 136\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.6\" marker-end=\"url(#a16r)\"/>\n  <text x=\"290\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">D0 = X̄(Q0+Q1+Q2+Q3) | D1 = X·Q0 | D2 = X·Q1 | D3 = X(Q2+Q3) | Y = Q3</text>\n</svg>",
+          "svg": "<svg viewBox=\"0 0 820 260\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"252\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <defs><marker id=\"a16g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#14804a\"/></marker>\n  <marker id=\"a16r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#c62828\"/></marker></defs>\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">מכונת One-Hot: גלאי סדרה חופף '111' (4 דלגלגי D-FF, אפס מפות קרנו)</text>\n  <circle cx=\"115\" cy=\"116\" r=\"38\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"115\" y=\"112\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1565c0\">0001</text>\n  <text x=\"115\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">Q0 (Preset)</text>\n\n  <circle cx=\"305\" cy=\"116\" r=\"38\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"305\" y=\"112\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1565c0\">0010</text>\n  <text x=\"305\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">Q1 (Clear)</text>\n\n  <circle cx=\"495\" cy=\"116\" r=\"38\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <text x=\"495\" y=\"112\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1565c0\">0100</text>\n  <text x=\"495\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">Q2 (Clear)</text>\n\n  <circle cx=\"685\" cy=\"116\" r=\"38\" fill=\"#dcfce7\" stroke=\"#14804a\" stroke-width=\"2.8\"/>\n  <text x=\"685\" y=\"112\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"800\" fill=\"#14804a\">1000</text>\n  <text x=\"685\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14804a\">Q3 (Y=1)</text>\n\n  <line x1=\"153\" y1=\"116\" x2=\"265\" y2=\"116\" stroke=\"#14804a\" stroke-width=\"2.4\" marker-end=\"url(#a16g)\"/>\n  <text x=\"209\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">X = 1</text>\n  <line x1=\"343\" y1=\"116\" x2=\"455\" y2=\"116\" stroke=\"#14804a\" stroke-width=\"2.4\" marker-end=\"url(#a16g)\"/>\n  <text x=\"399\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">X = 1</text>\n  <line x1=\"533\" y1=\"116\" x2=\"645\" y2=\"116\" stroke=\"#14804a\" stroke-width=\"2.4\" marker-end=\"url(#a16g)\"/>\n  <text x=\"589\" y=\"106\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">X = 1</text>\n  <path d=\"M 712 88 C 760 44, 775 118, 725 124\" fill=\"none\" stroke=\"#14804a\" stroke-width=\"2.4\" marker-end=\"url(#a16g)\"/>\n  <text x=\"764\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#14804a\">X=1</text>\n\n  <path d=\"M 290 152 Q 208 188 134 152\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#a16r)\"/>\n  <path d=\"M 480 152 Q 302 206 125 154\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#a16r)\"/>\n  <path d=\"M 670 152 Q 395 224 115 155\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.8\" marker-end=\"url(#a16r)\"/>\n  <text x=\"410\" y=\"240\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e293b\">D0 = X̄(Q0+Q1+Q2+Q3)  |  D1 = X·Q0  |  D2 = X·Q1  |  D3 = X(Q2+Q3)  |  Y = Q3</text>\n</svg>",
           "table": {
             "headers": [
               "שיטת הקצאה",
-              "מספר דלגלגים",
-              "מורכבות לוגיקה צירופית",
-              "שימוש עיקרי"
+              "מספר דלגלגים (N מצבים)",
+              "לוגיקה צירופית ו-f_max",
+              "התאמה עיקרית"
             ],
             "rows": [
               [
                 "בינרי (Binary)",
-                "⌈log₂ N⌉",
+                {
+                  "html": "<bdi dir='ltr'>⌈log₂ N⌉</bdi>"
+                },
                 "בינונית–גבוהה (מפות קרנו)",
-                "חיסכון מרבי בדלגלגים (CPLD/ASIC)"
+                "חיסכון בדלגלגים (מימוש דיסקרטי/ASIC)"
               ],
               [
                 "קוד Gray",
-                "⌈log₂ N⌉",
-                "נמוכה–בינונית (שינוי סיבית אחת)",
-                "מונים וגלאי רצפים עם מינימום גליצ׳ים"
+                {
+                  "html": "<bdi dir='ltr'>⌈log₂ N⌉</bdi>"
+                },
+                "שינוי סיבית אחת בין מצבים סמוכים",
+                "גלאי רצפים ומונים (פחות גליצ׳ים)"
               ],
               [
                 "One-Hot",
-                "N (דלגלג לכל מצב)",
-                "מינימלית (כתיבה ישירה מהבועות)",
-                "תדר גבוה ומימוש מהיר ב-FPGA"
+                {
+                  "html": "<bdi dir='ltr'>N</bdi>"
+                },
+                "מינימלית (כתיבה ישירה) ⇒ f_max גבוה",
+                "תכנון מהיר ויעיל ברכיבי FPGA"
               ]
             ]
           },
           "blocks": [
             {
               "tips": {
-                "title": "דגשים חשובים לתלמידים (סיכום פרק 1)",
+                "title": "דגשים חשובים לפרק 1 ולבחינת גמר 711003",
                 "items": [
-                  "בדוק תמיד בכל בועה בדיאגרמת מצבים שסכום תנאי החצים היוצאים מכסה את כל האפשרויות (X=0 ו-X=1).",
-                  "ב-SR-FF חובה לבדוק בסיום פישוט מפות הקרנו שמתקיים S·R = 0 בכל צירוף, כדי למנוע מצב אסור.",
-                  "בתכנון One-Hot אל תשכח לחבר Preset לדלגלג המצב ההתחלתי ו-Clear לשאר הדלגלגים — אחרת המכונה תיתקע ב-0000!",
-                  "בחישוב f_max אל תשכח את t_su (זמן הכנה) של הדלגלג הקולט, ובדוק בנפרד את תנאי Hold."
+                  "בדוק תמיד בכל בועה בדיאגרמת מצבים שכל ערכי X (0 ו-1) מכוסים בחצים יוצאים.",
+                  "ב-SR-FF חובה לאמת S·R = 0 בכל שורה לאחר פישוט מפות הקרנו.",
+                  "בכל מונה עם מצבים לא-בשימוש בדוק התכנסות (Self-Correction) שלא נוצרה לולאה סגורה.",
+                  "בחישוב f_max אל תשכח t_su, וזכור שהפרת Hold לא נפתרת ע״י הורדת תדר השעון.",
+                  "ב-One-Hot חבר Preset לדלגלג ההתחלתי ו-Clear לשאר — אחרת המערכת נתקעת ב-0000."
                 ]
               }
             }
