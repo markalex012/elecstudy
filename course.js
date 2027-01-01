@@ -1084,7 +1084,7 @@
                       full: true
                     }, tabId, tabLabel, `${item.year} — ${item.code || exams.code || ""}`, [item.year, item.code || exams.code || "", item.session || ""]),
                     makeSearchableTile({
-                      label: item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)",
+                      label: exams.solutionLabel || (item.solutionUrl ? "פתרון והדרכה" : "פתרון (יתווסף)"),
                       url: item.solutionUrl || null,
                       kind: item.solutionKind || (isElectricityPilot ? "solution" : "practice"),
                       full: true

@@ -619,5 +619,33 @@
         { "kind": "missing", "label": "דף מעבדה" }
       ]
     }
-  ]
+  ],
+  "exams": {
+    "tabLabel": "בחינות גמר 711003",
+    "code": "711003",
+    "solutionLabel": "פתרון והדרכה",
+    "heading": "שאלוני בחינות גמר 711003 — מעגלים אלקטרוניים",
+    "lead": "עד 2022 השאלון התחלף בין אלקטרוניקה תקבילית ב׳ לאלקטרוניקה ספרתית ב׳; משנת 2023 הוא נקרא מעגלים אלקטרוניים. בכל קובץ נשארו עמוד השער ופרק ראשון בלבד — שאלות הקורס.",
+    "items": [
+      { "year": 2026, "session": "אביב תשפ״ו · מעגלים אלקטרוניים", "pdfUrl": "../../materials/linear-circuits/exams/711003-2026-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2025, "session": "אביב תשפ״ה · מעגלים אלקטרוניים", "pdfUrl": "../../materials/linear-circuits/exams/711003-2025-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2024, "session": "אביב תשפ״ד · מעגלים אלקטרוניים", "pdfUrl": "../../materials/linear-circuits/exams/711003-2024-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2023, "session": "אביב תשפ״ג · מעגלים אלקטרוניים", "pdfUrl": "../../materials/linear-circuits/exams/711003-2023-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2022, "session": "אביב תשפ״ב · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2022-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2021, "session": "אביב תשפ״א · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2021-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2020, "session": "אביב תש״ף · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2020-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2019, "session": "אביב תשע״ט · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2019-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2018, "session": "אביב תשע״ח · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2018-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2017, "session": "אביב תשע״ז · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2017-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2016, "session": "אביב תשע״ו · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2016-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2015, "session": "אביב תשע״ה · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2015-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2014, "session": "אביב תשע״ד · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2014-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2013, "session": "אביב תשע״ג · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2013-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2012, "session": "אביב תשע״ב · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2012-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2011, "session": "אביב תשע״א · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2011-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2010, "session": "אביב תש״ע · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2010-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2009, "session": "אביב תשס״ט · אלקטרוניקה ספרתית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2009-perek1.pdf", "kind": "exam", "solutionKind": "solution" },
+      { "year": 2008, "session": "אביב תשס״ח · אלקטרוניקה תקבילית ב׳", "pdfUrl": "../../materials/linear-circuits/exams/711003-2008-perek1.pdf", "kind": "exam", "solutionKind": "solution" }
+    ]
+  }
 }
