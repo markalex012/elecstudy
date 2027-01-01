@@ -720,21 +720,24 @@
         "session": "אביב תשע״ח · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2018-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2018"
       },
       {
         "year": 2017,
         "session": "אביב תשע״ז · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2017-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2017"
       },
       {
         "year": 2016,
         "session": "אביב תשע״ו · אלקטרוניקה תקבילית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2016-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2016"
       },
       {
         "year": 2015,
