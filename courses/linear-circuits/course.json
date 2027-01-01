@@ -768,21 +768,24 @@
         "session": "אביב תשע״ב · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2012-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2012"
       },
       {
         "year": 2011,
         "session": "אביב תשע״א · אלקטרוניקה תקבילית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2011-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2011"
       },
       {
         "year": 2010,
         "session": "אביב תש״ע · אלקטרוניקה ספרתית ב׳",
         "pdfUrl": "../../materials/linear-circuits/exams/711003-2010-perek1.pdf",
         "kind": "exam",
-        "solutionKind": "solution"
+        "solutionKind": "solution",
+        "solutionUrl": "lesson.html?pack=exams-711003&id=exam-711003-2010"
       },
       {
         "year": 2009,
