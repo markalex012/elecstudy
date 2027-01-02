@@ -138,6 +138,114 @@
           ]
         }
       ]
+    },
+    {
+      "id": "vid2",
+      "title": "סרטוני הסבר — פרק 2: מקורות זרם",
+      "shortTitle": "סרטוני הסבר — פרק 2",
+      "backHash": "#chapters",
+      "channels": [
+        "משה עינת",
+        "Avi Yomtovian",
+        "יוסי ישי",
+        "Aviel Hariv"
+      ],
+      "badges": [
+        {
+          "label": "פרק 2 · מקורות זרם"
+        },
+        {
+          "label": "10 סרטוני YouTube",
+          "accent": true
+        }
+      ],
+      "sections": [
+        {
+          "heading": "2.1 תכונות מקורות זרם",
+          "videos": [
+            {
+              "videoId": "El7gYG9q7qY",
+              "url": "https://www.youtube.com/watch?v=El7gYG9q7qY",
+              "title": "הסבר על מקור זרם - מה ההבדל בין מקור זרם למקור מתח",
+              "channel": "משה עינת",
+              "duration": "6:40"
+            },
+            {
+              "videoId": "c337IzEcIA8",
+              "url": "https://www.youtube.com/watch?v=c337IzEcIA8",
+              "title": "רְאִי זֶרֶם│ הסבר תאורטי על סוגי מקורות זרם (+לינקים)│ אינטל 2021 - חלק 2",
+              "channel": "Avi Yomtovian",
+              "duration": "1:13:46"
+            },
+            {
+              "videoId": "d9Oit0vdLeU",
+              "url": "https://www.youtube.com/watch?v=d9Oit0vdLeU",
+              "title": "מקורות זרם קבוע - סוגים שונים",
+              "channel": "יוסי ישי",
+              "duration": "1:37:43"
+            }
+          ]
+        },
+        {
+          "heading": "2.2 ראי זרם ווילסון",
+          "videos": [
+            {
+              "videoId": "jbEX4s5X1aM",
+              "url": "https://www.youtube.com/watch?v=jbEX4s5X1aM",
+              "title": "מקור זרם קבוע - ראי זרם א'",
+              "channel": "יוסי ישי",
+              "duration": "42:45"
+            },
+            {
+              "videoId": "J2BfeQY3QUI",
+              "url": "https://www.youtube.com/watch?v=J2BfeQY3QUI",
+              "title": "תקבילית ב' - נושא 2 - מקור זרם קבוע (ראי זרם)",
+              "channel": "Aviel Hariv",
+              "duration": "30:11"
+            },
+            {
+              "videoId": "bhmsjR4TKQU",
+              "url": "https://www.youtube.com/watch?v=bhmsjR4TKQU",
+              "title": "רְאִי זֶרֶם│ פיתרון בחינת מה\"ט תקבילית: שילוב של שני ראי זרם במעגל│ אינטל 2021 - חלק 3",
+              "channel": "Avi Yomtovian",
+              "duration": "51:03"
+            },
+            {
+              "videoId": "b385D6Q2WNA",
+              "url": "https://www.youtube.com/watch?v=b385D6Q2WNA",
+              "title": "רְאִי זֶרֶם│ תרגיל עם מקור זרם מסוג \"וילסון\" ועם מכפלות זרם│ אינטל 2021 - חלק 5",
+              "channel": "Avi Yomtovian",
+              "duration": "1:02:51"
+            }
+          ]
+        },
+        {
+          "heading": "2.3 מקור זרם מבוסס מגבר שרת",
+          "videos": [
+            {
+              "videoId": "H6tlo6u2ilE",
+              "url": "https://www.youtube.com/watch?v=H6tlo6u2ilE",
+              "title": "רְאִי זֶרֶם│ שילוב עם מגבר שרת ונגד משתנה לבניית מקור זרם משתנה│ אינטל 2021 - חלק 1",
+              "channel": "Avi Yomtovian",
+              "duration": "1:37:35"
+            },
+            {
+              "videoId": "uGG7b-AlvIY",
+              "url": "https://www.youtube.com/watch?v=uGG7b-AlvIY",
+              "title": "ניסוי מקור זרם קבוע עם מגבר שרת י\"ד",
+              "channel": "יוסי ישי",
+              "duration": "28:02"
+            },
+            {
+              "videoId": "nszjnrDv9Wo",
+              "url": "https://www.youtube.com/watch?v=nszjnrDv9Wo",
+              "title": "מ. זרם קבוע נגד משוב במגבר שרת + מקור זרם עם טרנזיסטור ודיודת זנר",
+              "channel": "יוסי ישי",
+              "duration": "1:08:35"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

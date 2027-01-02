@@ -129,8 +129,10 @@
           "url": "lesson.html?pack=ch02-solutions&id=sol-lc-02"
         },
         {
-          "kind": "missing",
-          "label": "סרטון"
+          "kind": "video",
+          "label": "סרטוני הסבר (10)",
+          "url": "lesson.html?pack=videos-linear-circuits&id=vid2",
+          "videoCount": 10
         }
       ],
       "subtopics": [
