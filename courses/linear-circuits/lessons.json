@@ -316,173 +316,174 @@
       "id": "ch2",
       "group": "chapters",
       "shortTitle": "פרק 2: מקורות זרם",
-      "title": "פרק 2 — מקורות זרם",
-      "lead": "תכונות מקור זרם אידיאלי ומעשי, מקורות זרם BJT (Sink ו-Source), ראי זרם בסיסי ומקור זרם וילסון (Wilson), ומקורות זרם מבוססי מגבר שרת לעומס צף ולעומס מאורק (Howland).",
+      "title": "פרק 2 — מקורות זרם: עקרונות, ראי זרם, וילסון ומגברי שרת",
+      "lead": "שיעור מלא ומעמיק לפי תוכנית משרד החינוך ומחברות ההוראה (8 שעות · כיתה י״ד · שאלון 711003): תכונות מקור זרם אידיאלי ומעשי ואופיין V(I), ראי זרם NPN/PNP, שגיאת β, אפקט ארלי, טרנזיסטור עזר, וילסון ווידלר, ומקורות זרם מדויקים מבוססי מגבר שרת ודיודת זנר — עם קישור ישיר ל-30 תרגילים ולבחינות 711003.",
       "backHash": "#chapters",
       "badges": [
         {
           "label": "פרק 2 · מעגלים אלקטרוניים"
         },
         {
-          "label": "8 שעות לימוד",
+          "label": "8 שעות לימוד · כיתה י״ד · 30 תרגילים",
           "accent": true
         }
       ],
       "links": [
         {
-          "label": "מצגת — מקורות זרם: ראי זרם ווילסון",
-          "url": "../../materials/linear-circuits/presentations/ch02.pdf",
-          "kind": "lesson"
+          "label": "סיכום פרק 2 (PDF)",
+          "url": "../../materials/linear-circuits/presentations/ch02-current-sources-notes.pdf",
+          "kind": "pdf"
         },
         {
-          "label": "סיכום ותרגול — מקורות זרם (PDF)",
-          "url": "../../materials/linear-circuits/presentations/ch02-current-sources-notes.pdf",
-          "kind": "lesson"
+          "label": "מצגת פרק 2 — 15 שקפים (PDF)",
+          "url": "../../materials/linear-circuits/presentations/ch02.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "דף תרגול — 30 שאלות (PDF)",
+          "url": "../../materials/linear-circuits/practice/ch02-practice.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "פתרון 30 תרגילים (סגנון מייק)",
+          "url": "lesson.html?pack=ch02-solutions&id=sol-lc-02",
+          "kind": "solution"
         }
       ],
       "sections": [
         {
-          "heading": "2.1–2.2 תכונות מקור זרם ומקור זרם BJT בסיסי (Sink / Source)",
+          "heading": "2.1 תכונות מקורות זרם — אידיאלי מול מעשי, אופיין V(I), מתח תאימות ומאזן הספקים",
           "paragraphs": [
-            "מקור זרם אידיאלי מספק זרם קבוע I_o ללא תלות בהתנגדות העומס R_L, ולכן התנגדות המוצא שלו היא אינסופית (R_o → ∞). במעשה, למקור זרם יש התנגדות מוצא סופית R_o ותחום מתח עבודה מותר (Compliance Voltage) שבו הטרנזיסטור נשאר בתחום הפעיל.",
-            "במקור זרם BJT בסיסי (NPN כ-Current Sink או PNP כ-Current Source), קובעים מתח בסיס קבוע V_B (באמצעות מחלק מתח או דיודת זנר). נגד הפולט R_E מספק משוב שלילי המייצב את הזרם ומגדיל משמעותית את התנגדות המוצא."
+            "למה זה חשוב? מקור זרם קבוע הוא אבן בניין יסודית באלקטרוניקה אנלוגית: הוא משמש לקיבוע זרם זנב במגברי הפרש (פרק 3), כעומס אקטיבי להשגת הגבר עצום, לטעינה ליניארית של קבלים במחוללי שן-מסור (פרק 5), ולדחיפת חיישנים בלולאות 4–20 mA.",
+            "הגדרות ושיטת עבודה: מקור זרם אידיאלי מספק זרם קבוע I_S ללא תלות בעומס (התנגדות פנימית r_o → ∞). מקור זרם מעשי ממודל כמקור I_S במקביל לנגד פנימי r_o (או מוליכות g = 1/r_o). באופיין V(I) הקו יורד ליניארית ממתח הריקם V_oc = I_S·r_o אל זרם הקצר I_sc = I_S. במעגלי טרנזיסטור, מתח התאימות (Compliance Voltage) קובע את העומס המרבי R_L(max) לפני שהטרנזיסטור נכנס לרוויה — ומעל R_L(max) המעגל חדל לשמש מקור זרם!",
+            "דוגמה 1 (מלאה ממחברת השיעור): מקור זרם I_S = 4 A בעל מוליכות פנימית g = 20 mS מזין עומס R_L = 20 Ω. תחילה r_o = 1/g = 50 Ω. לפי מחלק זרם I_L = 4 × 50/(50+20) = 2.86 A, מתח ההדקים V_L = 2.86 × 20 = 57.1 V, הספק המקור האידיאלי P_S = 57.1 × 4 = 229 W והספק העומס P_L = 163 W. דוגמה 2 (קצרה — מקור זרם BJT עם זנר): עבור V_CC=12 V, V_z=4.7 V, R_E=400 Ω, β=100 מתקבל I_E = (4.7−0.7)/400 = 10.0 mA, I_C = (100/101)·10 mA = 9.90 mA ו-R_L(max) = (12−4−0.2)/9.90 mA = 788 Ω.",
+            "טעויות נפוצות ומה שואלים ב-711003: (1) הזנחת זרם הבסיס I_B כש-β נתון במפורש — חובה להשתמש ב-I_E = (β+1)I_B; (2) חישוב P_Q המרבי ב-R_L(max) במקום בקצר (R_L = 0, שם V_CE מרבי!). לתרגול בנושא: שאלות 1–4, 11–13 ו-21–23 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "זרם מוצא של מקור זרם BJT בסיסי",
-              "eq": "I_o ≈ I_E = (V_B − V_BE) / R_E",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>o</mi></msub><mo>≈</mo><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>B</mi></msub><mo>−</mo><msub><mi>V</mi><mi>BE</mi></msub></mrow><mrow><msub><mi>R</mi><mi>E</mi></msub></mrow></mfrac></mrow></math>",
-              "note": "בתחום הפעיל (V_CE > V_CE,sat ≈ 0.3 V)"
+              "label": "מחלק זרם ושגיאת העמסה במקור זרם מעשי",
+              "eq": "I_L = I_S · r_o / (r_o + R_L)   |   ε = R_L / (r_o + R_L)",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><msub><mi>I</mi><mi>S</mi></msub><mo>⋅</mo><mfrac><msub><mi>r</mi><mi>o</mi></msub><mrow><msub><mi>r</mi><mi>o</mi></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><mi>ε</mi><mo>=</mo><mfrac><msub><mi>R</mi><mi>L</mi></msub><mrow><msub><mi>r</mi><mi>o</mi></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac></math>",
+              "note": "כדי שהשגיאה תהיה קטנה מ-1% נדרש r_o ≥ 100·R_L"
             },
             {
-              "label": "התנגדות מוצא עם נגד פולט R_E",
-              "eq": "R_o ≈ r_o · (1 + g_m · (R_E || r_π))",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>R</mi><mi>o</mi></msub><mo>≈</mo><msub><mi>r</mi><mi>o</mi></msub><mo>·</mo><mrow><mo>(</mo><mn>1</mn><mo>+</mo><msub><mi>g</mi><mi>m</mi></msub><mo>·</mo><mrow><mo>(</mo><msub><mi>R</mi><mi>E</mi></msub><mo>‖</mo><msub><mi>r</mi><mi>π</mi></msub><mo>)</mo></mrow><mo>)</mo></mrow></mrow></math>",
-              "note": "כאשר r_o = V_A / I_C הוא התנגדות אפקט Early"
+              "label": "יחסי זרמים מדויקים ב-BJT ועומס מרבי לפני רוויה",
+              "eq": "I_E = (β + 1)I_B , I_C = βI_B   |   R_L(max) = (V_CC − V_E − V_CE(SAT)) / I_C",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mo>(</mo><mi>β</mi><mo>+</mo><mn>1</mn><mo>)</mo><msub><mi>I</mi><mi>B</mi></msub><mo>,</mo><mtext> </mtext><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><mfrac><mi>β</mi><mrow><mi>β</mi><mo>+</mo><mn>1</mn></mrow></mfrac><msub><mi>I</mi><mi>E</mi></msub><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msub><mi>R</mi><mrow><mi>L</mi><mo>(</mo><mi>m</mi><mi>a</mi><mi>x</mi><mo>)</mo></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mi>E</mi></msub><mo>−</mo><msub><mi>V</mi><mrow><mi>C</mi><mi>E</mi><mo>(</mo><mi>S</mi><mi>A</mi><mi>T</mi><mo>)</mo></mrow></msub></mrow><msub><mi>I</mi><mi>C</mi></msub></mfrac></math>",
+              "note": "לכל R_L > R_L(max) הטרנזיסטור נכנס לרוויה והזרם יורד!"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 540 215\" width=\"100%\" style=\"max-width:540px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"532\" height=\"207\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"270.0\" y=\"23\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">מקור זרם BJT בסיסי: משאבת זרם (Current Sink) ומספק זרם (Current Source)</text>\n        <!-- Left: NPN Current Sink -->\n        <text x=\"135\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">Current Sink (NPN)</text>\n        <line x1=\"160\" y1=\"54\" x2=\"160\" y2=\"86\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <rect x=\"148\" y=\"60\" width=\"24\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n        <text x=\"180\" y=\"75\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">Load</text>\n        <line x1=\"160\" y1=\"82\" x2=\"160\" y2=\"106\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <!-- NPN symbol -->\n        <circle cx=\"152\" cy=\"118\" r=\"18\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n        <line x1=\"145\" y1=\"108\" x2=\"145\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.4\"/>\n        <line x1=\"145\" y1=\"114\" x2=\"160\" y2=\"106\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"145\" y1=\"122\" x2=\"160\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#ak)\"/>\n        <line x1=\"115\" y1=\"118\" x2=\"145\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"108\" y=\"122\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">V_B (קבוע)</text>\n        <!-- RE -->\n        <line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"148\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <rect x=\"153\" y=\"148\" width=\"14\" height=\"32\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <line x1=\"160\" y1=\"180\" x2=\"160\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"148\" y1=\"195\" x2=\"172\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"174\" y=\"168\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R_E</text>\n        <line x1=\"145\" y1=\"84\" x2=\"145\" y2=\"100\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#ab)\"/>\n        <text x=\"136\" y=\"96\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">I_o</text>\n        <!-- Divider -->\n        <line x1=\"270\" y1=\"44\" x2=\"270\" y2=\"198\" stroke=\"#e4dcf4\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n        <!-- Right: PNP Current Source -->\n        <text x=\"405\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">Current Source (PNP)</text>\n        <line x1=\"382\" y1=\"54\" x2=\"432\" y2=\"54\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"438\" y=\"58\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">+V_CC</text>\n        <line x1=\"406\" y1=\"54\" x2=\"406\" y2=\"66\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <rect x=\"399\" y=\"66\" width=\"14\" height=\"28\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <text x=\"420\" y=\"84\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">R_E</text>\n        <line x1=\"406\" y1=\"94\" x2=\"406\" y2=\"106\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <circle cx=\"398\" cy=\"118\" r=\"18\" fill=\"#ffffff\" stroke=\"#1f1630\" stroke-width=\"1.6\"/>\n        <line x1=\"391\" y1=\"108\" x2=\"391\" y2=\"128\" stroke=\"#1f1630\" stroke-width=\"2.4\"/>\n        <line x1=\"406\" y1=\"106\" x2=\"391\" y2=\"114\" stroke=\"#1f1630\" stroke-width=\"2\" marker-end=\"url(#ak)\"/>\n        <line x1=\"391\" y1=\"122\" x2=\"406\" y2=\"130\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"358\" y1=\"118\" x2=\"391\" y2=\"118\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"352\" y=\"122\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">V_B</text>\n        <line x1=\"406\" y1=\"130\" x2=\"406\" y2=\"154\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <rect x=\"394\" y=\"154\" width=\"24\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n        <text x=\"424\" y=\"170\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">Load</text>\n        <line x1=\"406\" y1=\"178\" x2=\"406\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"394\" y1=\"195\" x2=\"418\" y2=\"195\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"392\" y1=\"134\" x2=\"392\" y2=\"150\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#ag)\"/>\n        <text x=\"384\" y=\"146\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">I_o</text>\n        </svg>",
-          "caption": "משאבת זרם (NPN Current Sink) מול מספק זרם (PNP Current Source) עם נגד פולט R_E לייצוב"
+          "svg": "<svg viewBox=\"0 0 820 280\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"272\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <defs><marker id=\"a21\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1565c0\"/></marker>\n  <marker id=\"a21g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#14804a\"/></marker></defs>\n  <text x=\"410\" y=\"28\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">מקור זרם מעשי (IS במקביל ל-ro) ואופיין המתח-זרם V(I) (דוגמת מחברת מארק)</text>\n  <!-- Left: Circuit -->\n  <rect x=\"26\" y=\"46\" width=\"376\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <line x1=\"88\" y1=\"84\" x2=\"340\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"88\" y1=\"224\" x2=\"340\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"88\" y1=\"84\" x2=\"88\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <line x1=\"88\" y1=\"180\" x2=\"88\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n  <circle cx=\"88\" cy=\"154\" r=\"26\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"2.4\"/>\n  <line x1=\"88\" y1=\"170\" x2=\"88\" y2=\"140\" stroke=\"#1565c0\" stroke-width=\"2.4\" marker-end=\"url(#a21)\"/>\n  <text x=\"54\" y=\"158\" text-anchor=\"end\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1565c0\">IS=4A</text>\n  <line x1=\"200\" y1=\"84\" x2=\"200\" y2=\"124\" stroke=\"#c62828\" stroke-width=\"2.2\"/>\n  <rect x=\"188\" y=\"124\" width=\"24\" height=\"60\" rx=\"4\" fill=\"#fef2f2\" stroke=\"#c62828\" stroke-width=\"2\"/>\n  <line x1=\"200\" y1=\"184\" x2=\"200\" y2=\"224\" stroke=\"#c62828\" stroke-width=\"2.2\"/>\n  <text x=\"218\" y=\"150\" font-size=\"12.5\" font-weight=\"700\" fill=\"#c62828\">ro = 50 Ω</text>\n  <text x=\"218\" y=\"168\" font-size=\"11.5\" fill=\"#c62828\">(g=20mS)</text>\n  <line x1=\"340\" y1=\"84\" x2=\"340\" y2=\"124\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n  <rect x=\"328\" y=\"124\" width=\"24\" height=\"60\" rx=\"4\" fill=\"#f0fdf4\" stroke=\"#14804a\" stroke-width=\"2\"/>\n  <line x1=\"340\" y1=\"184\" x2=\"340\" y2=\"224\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n  <text x=\"358\" y=\"150\" font-size=\"12.5\" font-weight=\"700\" fill=\"#14804a\">RL</text>\n  <text x=\"358\" y=\"168\" font-size=\"11.5\" fill=\"#14804a\">20 Ω</text>\n  <line x1=\"262\" y1=\"74\" x2=\"316\" y2=\"74\" stroke=\"#14804a\" stroke-width=\"2.2\" marker-end=\"url(#a21g)\"/>\n  <text x=\"289\" y=\"66\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#14804a\">IL = 2.86 A</text>\n  <text x=\"214\" y=\"248\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#475569\">VL = 57.1 V  |  PS = 229 W  |  PL = 163 W</text>\n\n  <!-- Right: V(I) characteristic -->\n  <rect x=\"418\" y=\"46\" width=\"376\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <line x1=\"472\" y1=\"224\" x2=\"764\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#a21)\"/>\n  <line x1=\"472\" y1=\"224\" x2=\"472\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"2\" marker-end=\"url(#a21)\"/>\n  <text x=\"768\" y=\"229\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">I [A]</text>\n  <text x=\"472\" y=\"62\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\">V [V]</text>\n  <!-- Ideal line (vertical at IS=4A) -->\n  <line x1=\"712\" y1=\"224\" x2=\"712\" y2=\"82\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n  <text x=\"712\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">אידיאלי (ro=∞)</text>\n  <!-- Practical line from (0, 200V) to (4A, 0V) -->\n  <line x1=\"472\" y1=\"88\" x2=\"712\" y2=\"224\" stroke=\"#c62828\" stroke-width=\"2.6\"/>\n  <text x=\"466\" y=\"92\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">Voc=200V</text>\n  <text x=\"712\" y=\"242\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">Isc=4A</text>\n  <!-- Operating point Q (2.86A, 57.1V) -->\n  <circle cx=\"643\" cy=\"185\" r=\"6\" fill=\"#14804a\"/>\n  <line x1=\"472\" y1=\"185\" x2=\"643\" y2=\"185\" stroke=\"#14804a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"643\" y1=\"185\" x2=\"643\" y2=\"224\" stroke=\"#14804a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"646\" y=\"176\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">Q (2.86A, 57.1V)</text>\n</svg>"
         },
         {
-          "heading": "2.3 ראי זרם (Current Mirror) ומקור זרם וילסון (Wilson)",
+          "heading": "2.2 ראי זרם (NPN, PNP, עזר β, נגדי אמיטר, וידלר ווילסון) — חישובי זרם ומתח",
           "paragraphs": [
-            "במעגלים משולבים (IC) קשה לייצר נגדים מדויקים, אך קל לייצר טרנזיסטורים זהים לחלוטין על אותה פיסת סיליקון. ראי זרם מנצל זאת: Q1 מחובר כדיודה וקובע V_BE משותף ל-Q2, כך ש-I_o משכפל את זרם הייחוס I_ref.",
-            "בראי זרם בסיסי קיימת שגיאה יחסית של 2/β בגלל זרמי הבסיס והתנגדות המוצא היא רק r_o2. מקור זרם וילסון מוסיף טרנזיסטור שלישי Q3 במשוב שלילי: השגיאה צונחת ל-2/β² (זניח!) והתנגדות המוצא קופצת פי β/2."
+            "למה זה חשוב? במעגלים משולבים (IC) קל לייצר שני טרנזיסטורים זהים וסמוכים (אותה טמפרטורה ואותו V_BE), וכך לשכפל זרם ייחוס אחד לעשרות ענפים בדיוק גבוה ללא צורך בדיודות זנר או מגברי שרת.",
+            "שיטת הניתוח בראי זרם בסיסי (ראי זרם 1 — NPN): שני הטרנזיסטורים זהים וחולקים אותו V_BE, ולכן I_B1 = I_B2 = I_B ו-I_C1 = I_C2 = βI_B. לפי KCL בצומת קולט Q₁: I_R1 = I_C1 + 2I_B = (β + 2)I_B, ולכן I_L = I_C2 = I_R1 · β/(β+2). השגיאה היחסית היא 2/(β+2). בראי זרם 2 (PNP עם שני ספקים +V_EE ו-−V_CC) החישוב זהה בסימן הפוך, ומתח התאימות משתרע על פני כל הפרש הספקים (V_EE + V_CC − V_EC(SAT)).",
+            "דוגמה 1 (מלאה ממחברת השיעור — ראי זרם 1): V_CC = 12 V, R₁ = 2.7 kΩ, V_BE = 0.7 V, β = 100 ⇒ I_R1 = (12 − 0.7)/2.7 kΩ = 4.185 mA ⇒ I_B = 4.185 mA / 102 = 41.03 µA ⇒ I_L = 100 × 41.03 µA = 4.10 mA (שגיאה 1.96%). דוגמה 2 (שיפור שגיאת β והתנגדות מוצא — ראי עזר Q₃ וראי וילסון): הוספת טרנזיסטור עזר Q₃ (Beta-Helper) מקטינה את זרם הבסיס הנמשך מ-R₁ ל-2I_B/(β+1), ובראי זרם וילסון (3 טרנזיסטורים במשוב שלילי) גם השגיאה צונחת ל-2/(β²+2β+2) (0.077% ב-β=50!) וגם התנגדות המוצא מזנקת ל-r_out ≈ (β/2)·r_o3 (מגה-אוהמים!). לזרמים זעירים (µA) משתמשים בראי וידלר עם נגד אמיטר R_E2 = (V_T/I_out)·ln(I_ref/I_out).",
+            "טעויות נפוצות ומה שואלים ב-711003: (1) שכחת 2I_B בצומת הקולט של Q₁ (רושמים I_L = I_R1 במקום β/(β+2)); (2) כששואלים מה הזרם עבור R_L* = 2·R_L(max), אסור לכתוב שהזרם נשאר קבוע — הטרנזיסטור ברוויה ויש לחשב מחדש מ-KVL עם V_CE(SAT)! לתרגול בנושא: שאלות 5–7, 14–17 ו-24–26 בדף התרגול."
           ],
           "formulas": [
             {
-              "label": "יחס הזרמים בראי זרם בסיסי",
-              "eq": "I_o = I_ref / (1 + 2/β) , R_o = r_o2 = V_A / I_o",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>o</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>ref</mi></msub></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mi>β</mi></mrow></mfrac></mrow></mfrac><mspace width=\"0.9em\"/><msub><mi>R</mi><mi>o</mi></msub><mo>=</mo><msub><mi>r</mi><mi>o2</mi></msub></mrow></math>",
-              "note": "עבור β = 100 השגיאה היא כ-2%"
+              "label": "ראי זרם בסיסי מול ראי זרם וילסון",
+              "eq": "בסיסי: I_L = I_ref · β/(β+2)   |   וילסון: I_L = I_ref / [1 + 2/(β²+2β)] , r_out ≈ (β/2)·r_o3",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mrow><mi>L</mi><mo>(</mo><mtext>basic</mtext><mo>)</mo></mrow></msub><mo>=</mo><msub><mi>I</mi><mrow><mi>r</mi><mi>e</mi><mi>f</mi></mrow></msub><mo>⋅</mo><mfrac><mi>β</mi><mrow><mi>β</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mspace width='1.1em'/><mo>|</mo><mspace width='1.1em'/><msub><mi>I</mi><mrow><mi>L</mi><mo>(</mo><mtext>Wilson</mtext><mo>)</mo></mrow></msub><mo>=</mo><mfrac><msub><mi>I</mi><mrow><mi>r</mi><mi>e</mi><mi>f</mi></mrow></msub><mrow><mn>1</mn><mo>+</mo><mfrac><mn>2</mn><mrow><msup><mi>β</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>β</mi></mrow></mfrac></mrow></mfrac></math>",
+              "note": "ב-Wilson גם שגיאת β וגם השפעת אפקט ארלי קטנות בסדר גודל של β"
             },
             {
-              "label": "יחס הזרמים והתנגדות המוצא במקור זרם וילסון",
-              "eq": "I_o = I_ref / (1 + 2/(β² + 2β)) , R_o ≈ (β / 2) · r_o3",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>o</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>ref</mi></msub></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><msup><mi>β</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>β</mi></mrow></mfrac></mrow></mfrac><mspace width=\"0.8em\"/><msub><mi>R</mi><mi>o</mi></msub><mo>≈</mo><mfrac><mrow><mi>β</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>·</mo><msub><mi>r</mi><mi>o3</mi></msub></mrow></math>",
-              "note": "שיפור דרמטי בדיוק ובהתנגדות המוצא (V_ref = V_CC − 2V_BE)"
+              "label": "ראי זרם וידלר (Widlar) ואפקט ארלי",
+              "eq": "R_E2 = (V_T / I_out)·ln(I_ref / I_out)   |   r_o = V_A / I_C",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>R</mi><mrow><mi>E</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><msub><mi>V</mi><mi>T</mi></msub><msub><mi>I</mi><mrow><mi>o</mi><mi>u</mi><mi>t</mi></mrow></msub></mfrac><mi>ln</mi><mfenced><mfrac><msub><mi>I</mi><mrow><mi>r</mi><mi>e</mi><mi>f</mi></mrow></msub><msub><mi>I</mi><mrow><mi>o</mi><mi>u</mi><mi>t</mi></mrow></msub></mfrac></mfenced><mspace width='1.2em'/><mo>|</mo><mspace width='1.2em'/><msub><mi>r</mi><mi>o</mi></msub><mo>=</mo><mfrac><msub><mi>V</mi><mi>A</mi></msub><msub><mi>I</mi><mi>C</mi></msub></mfrac></math>",
+              "note": "V_T ≈ 25 mV בטמפרטורת החדר; V_A = מתח ארלי"
             }
           ],
-          "svg": "<svg viewBox=\"0 0 540 215\" width=\"100%\" style=\"max-width:540px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><defs><marker id=\"ab\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1565c0\"/></marker><marker id=\"ag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#14804a\"/></marker><marker id=\"ak\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1f1630\"/></marker><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#c62828\"/></marker></defs><rect x=\"4\" y=\"4\" width=\"532\" height=\"207\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.2\"/><text x=\"270.0\" y=\"23\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1f1630\">ראי זרם בסיסי (Basic Mirror) מול מקור זרם וילסון (Wilson Mirror)</text>\n        <!-- Left: Basic Current Mirror -->\n        <text x=\"130\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1565c0\">ראי זרם בסיסי (Q1, Q2)</text>\n        <line x1=\"78\" y1=\"54\" x2=\"78\" y2=\"70\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <rect x=\"71\" y=\"70\" width=\"14\" height=\"30\" rx=\"2\" fill=\"#fff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <text x=\"64\" y=\"88\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">R_ref</text>\n        <line x1=\"78\" y1=\"100\" x2=\"78\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"178\" y1=\"54\" x2=\"178\" y2=\"132\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n        <!-- Q1 & Q2 boxes -->\n        <rect x=\"60\" y=\"132\" width=\"36\" height=\"34\" rx=\"6\" fill=\"#eef4ff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <text x=\"78\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">Q1</text>\n        <rect x=\"160\" y=\"132\" width=\"36\" height=\"34\" rx=\"6\" fill=\"#eef4ff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n        <text x=\"178\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1565c0\">Q2</text>\n        <!-- Diode-connected base link -->\n        <line x1=\"96\" y1=\"149\" x2=\"160\" y2=\"149\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <polyline points=\"78,116 120,116 120,149\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <circle cx=\"78\" cy=\"116\" r=\"3\" fill=\"#1f1630\"/>\n        <circle cx=\"120\" cy=\"149\" r=\"3\" fill=\"#1f1630\"/>\n        <!-- Emitters to GND -->\n        <line x1=\"78\" y1=\"166\" x2=\"78\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"178\" y1=\"166\" x2=\"178\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"60\" y1=\"188\" x2=\"196\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"92\" y1=\"104\" x2=\"92\" y2=\"122\" stroke=\"#1f1630\" stroke-width=\"1.6\" marker-end=\"url(#ak)\"/>\n        <text x=\"108\" y=\"108\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">I_ref</text>\n        <line x1=\"190\" y1=\"86\" x2=\"190\" y2=\"112\" stroke=\"#1565c0\" stroke-width=\"1.8\" marker-end=\"url(#ab)\"/>\n        <text x=\"200\" y=\"102\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1565c0\">I_o</text>\n        <text x=\"130\" y=\"203\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b5e82\">R_o = r_o2 · שגיאת 2/β</text>\n        <!-- Divider -->\n        <line x1=\"258\" y1=\"42\" x2=\"258\" y2=\"200\" stroke=\"#e4dcf4\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n        <!-- Right: Wilson Current Mirror -->\n        <text x=\"398\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">מקור זרם וילסון (Q1, Q2, Q3)</text>\n        <line x1=\"330\" y1=\"54\" x2=\"330\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"318\" y=\"76\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1f1630\">I_ref</text>\n        <line x1=\"450\" y1=\"54\" x2=\"450\" y2=\"78\" stroke=\"#14804a\" stroke-width=\"2\"/>\n        <line x1=\"464\" y1=\"56\" x2=\"464\" y2=\"74\" stroke=\"#14804a\" stroke-width=\"1.8\" marker-end=\"url(#ag)\"/>\n        <text x=\"472\" y=\"69\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14804a\">I_o</text>\n        <!-- Q3 top right -->\n        <rect x=\"432\" y=\"78\" width=\"36\" height=\"32\" rx=\"6\" fill=\"#edf9f2\" stroke=\"#14804a\" stroke-width=\"2\"/>\n        <text x=\"450\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14804a\">Q3</text>\n        <line x1=\"330\" y1=\"94\" x2=\"432\" y2=\"94\" stroke=\"#14804a\" stroke-width=\"1.8\"/>\n        <circle cx=\"330\" cy=\"94\" r=\"3\" fill=\"#14804a\"/>\n        <!-- Q1 & Q2 bottom -->\n        <rect x=\"312\" y=\"132\" width=\"36\" height=\"34\" rx=\"6\" fill=\"#eef4ff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <text x=\"330\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">Q1</text>\n        <rect x=\"432\" y=\"132\" width=\"36\" height=\"34\" rx=\"6\" fill=\"#eef4ff\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <text x=\"450\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1f1630\">Q2</text>\n        <line x1=\"450\" y1=\"110\" x2=\"450\" y2=\"132\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"348\" y1=\"149\" x2=\"432\" y2=\"149\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <polyline points=\"450,122 396,122 396,149\" fill=\"none\" stroke=\"#1f1630\" stroke-width=\"1.8\"/>\n        <circle cx=\"450\" cy=\"122\" r=\"3\" fill=\"#1f1630\"/>\n        <circle cx=\"396\" cy=\"149\" r=\"3\" fill=\"#1f1630\"/>\n        <line x1=\"330\" y1=\"166\" x2=\"330\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"450\" y1=\"166\" x2=\"450\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <line x1=\"312\" y1=\"188\" x2=\"468\" y2=\"188\" stroke=\"#1f1630\" stroke-width=\"2\"/>\n        <text x=\"398\" y=\"203\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14804a\">R_o ≈ (β/2)·r_o3 · שגיאת 2/β²</text>\n        </svg>",
-          "caption": "השוואה מבנית בין ראי זרם דו-טרנזיסטורי בסיסי למקור זרם וילסון תלת-טרנזיסטורי",
+          "svg": "<svg viewBox=\"0 0 820 280\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"272\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <text x=\"410\" y=\"28\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">השוואת ראי זרם בסיסי (שגיאה 2/β) מול ראי זרם וילסון (שגיאה 2/β², rout ≈ β·ro/2)</text>\n  <!-- Left: Basic Mirror -->\n  <rect x=\"26\" y=\"48\" width=\"374\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"213\" y=\"72\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#1565c0\">ראי זרם בסיסי (Q1, Q2)</text>\n  <text x=\"213\" y=\"96\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">IR1 = IC1 + 2·IB = (β + 2)·IB</text>\n  <text x=\"213\" y=\"120\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#14804a\">IL = IC2 = β/(β + 2) · IR1</text>\n  <line x1=\"48\" y1=\"136\" x2=\"378\" y2=\"136\" stroke=\"#e2e8f0\"/>\n  <text x=\"213\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#475569\">שגיאת β (עבור β = 100):  1.96%</text>\n  <text x=\"213\" y=\"184\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#475569\">התנגדות מוצא:  rout = ro2 = VA / IC</text>\n  <text x=\"213\" y=\"208\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#475569\">מתח מוצא מינימלי:  VCE2(SAT) ≈ 0.2 V</text>\n  <text x=\"213\" y=\"240\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#c62828\">חסרון: רגיש ל-β נמוך ולאפקט ארלי</text>\n\n  <!-- Right: Wilson Mirror -->\n  <rect x=\"420\" y=\"48\" width=\"374\" height=\"214\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#14804a\" stroke-width=\"2\"/>\n  <text x=\"607\" y=\"72\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"#14804a\">ראי זרם וילסון (3 טרנזיסטורים Q1, Q2, Q3)</text>\n  <text x=\"607\" y=\"96\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">משוב שלילי דרך Q3 מקזז את זרמי הבסיס</text>\n  <text x=\"607\" y=\"120\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#14804a\">IL / Iref = 1 / [1 + 2 / (β² + 2β)]</text>\n  <line x1=\"442\" y1=\"136\" x2=\"772\" y2=\"136\" stroke=\"#bbf7d0\"/>\n  <text x=\"607\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#166534\">שגיאת β (עבור β = 50):  0.077% (שיפור פי 50!)</text>\n  <text x=\"607\" y=\"184\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#166534\">התנגדות מוצא:  rout ≈ (β / 2) · ro3 (MΩ!)</text>\n  <text x=\"607\" y=\"208\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#166534\">מתח מוצא מינימלי:  VBE + VCE(SAT) ≈ 0.9 V</text>\n  <text x=\"607\" y=\"240\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1565c0\">גם ראי עזר Q3 (Beta-Helper): שגיאה 2/(β²+β)</text>\n</svg>",
           "table": {
             "headers": [
-              "טופולוגיה",
-              "שגיאת זרם (יחסית)",
-              "התנגדות מוצא R_o",
-              "מתח מינימלי במוצא (V_o,min)"
+              "טופולוגיית ראי זרם",
+              "שגיאת β (ב-β=50)",
+              "התנגדות מוצא r_out",
+              "מתח מוצא מינימלי"
             ],
             "rows": [
               [
-                "ראי זרם בסיסי (2 BJT)",
-                "≈ 2 / β",
-                "r_o2",
-                "V_CE,sat ≈ 0.3 V"
+                "ראי בסיסי (2 BJT)",
+                {
+                  "html": "<bdi dir='ltr'>3.85%</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>r_o2</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>V_CE(SAT) ≈ 0.2 V</bdi>"
+                }
               ],
               [
-                "ראי זרם וילסון (3 BJT)",
-                "≈ 2 / β²",
-                "(β / 2) · r_o3",
-                "V_BE + V_CE,sat ≈ 1.0 V"
+                "ראי עזר Q₃ (Beta-Helper)",
+                {
+                  "html": "<bdi dir='ltr'>0.078%</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>r_o2</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>V_CE(SAT) ≈ 0.2 V</bdi>"
+                }
               ],
               [
-                "מקור זרם BJT עם R_E",
-                "תלוי ב-V_B, R_E",
-                "r_o · (1 + g_m(R_E||r_π))",
-                "V_E + V_CE,sat"
+                "ראי וילסון (Wilson)",
+                {
+                  "html": "<bdi dir='ltr'>0.077%</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>(β/2)·r_o3</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>V_BE + V_CE(SAT) ≈ 0.9 V</bdi>"
+                }
+              ],
+              [
+                "ראי וידלר (Widlar)",
+                "זרמים זעירים (µA)",
+                {
+                  "html": "<bdi dir='ltr'>r_o2(1 + g_m R_E2)</bdi>"
+                },
+                {
+                  "html": "<bdi dir='ltr'>I_out R_E2 + V_CE(SAT)</bdi>"
+                }
               ]
             ]
           }
         },
         {
-          "heading": "2.4 מקורות זרם מבוססי מגבר שרת — עומס צף ועומס מאורק (Howland)",
+          "heading": "2.3 מקורות זרם מבוססי מגבר שרת — עומס צף, עומס מוארק, טרנזיסטור וזנר",
           "paragraphs": [
-            "כאשר העומס יכול להיות 'צף' (Floating Load — אינו מחובר לאדמה), ממקמים אותו בענף המשוב של מגבר שרת הופך או לא-הופך. הודות לאדמה מדומה וזרם כניסה אפסי למגבר השרת, הזרם בעומס הוא I_L = V_in / R_ref בדיוק גבוה מאוד.",
-            "כאשר צד אחד של העומס חייב להיות מחובר לאדמה (Grounded Load), משתמשים במשאבת הזרם של האולנד (Howland Current Pump), המשלבת משוב שלילי וחיובי מאוזן (R_2/R_1 = R_4/R_3)."
+            "למה זה חשוב? זוהי התת-נושא הנפוץ ביותר בבחינת הגמר 711003! שילוב מגבר שרת עם משוב שלילי מבטל לחלוטין את מפל V_BE ואת סחיפת הטמפרטורה שלו, ומייצב את הזרם בעומס (צף או מוארק) בדיוק של חלקי אחוז.",
+            "שיטת הניתוח ב-4 צעדים (עובדת על כל שאלות 711003!): (1) מציאת מתח הייחוס V_+ (מדיודת זנר D_z או מפוטנציומטר R_P); (2) הפעלת קצר מדומה V_− = V_+ עקב המשוב השלילי — זה קובע מיד את המתח על נגד החישה R_E (או R_2/R_5); (3) חישוב מדויק של I_E, I_B = I_E/(β+1) ו-I_C = βI_B (לא להזניח I_B!); (4) בדיקת R_L(max) מתנאי V_CE ≥ V_CE(min) ואימות שמתח מוצא מגבר השרת V_A נמצא בתחום הליניארי (קטן מ-V_CC).",
+            "דוגמה 1 (מלאה — בגרות 711003 אביב 2011 שאלה 1, עומס מוארק PNP): V = +10 V, V_z = 2 V, מגבר לא-מהפך נותן V_A = 2(1 + 4k/2k) = 6.00 V. משוב שלילי בדרגה השנייה מקבע V_C = V_A = 6.00 V ⇒ I_E = (10 − 6)/40 = 100 mA ⇒ I_B = 100/51 = 1.961 mA ⇒ I_o = I_C = 98.0 mA. עבור V_B = 3.7 V: R₄ = (5.3 − 3.7)/1.961 mA = 816 Ω, ומתנאי V_EC ≥ 1 V: R_L(max) = (6 − 1)/98.04 mA = 51.0 Ω! דוגמה 2 (משאבת האולנד לעומס מוארק ללא טרנזיסטור): בגשר מאוזן R₂/R₁ = R₄/R₃ מתקבל I_L = V_in/R₃ עם r_out → ∞ וגבול עומס R_L(max) = (V_sat/2)/I_L.",
+            "טעויות נפוצות ומה שואלים ב-711003: (1) בלבול בין כיוון זרם הבסיס ב-PNP (יוצא מהבסיס, V_Base = V_E − 0.7 V) ל-NPN (נכנס לבסיס, V_Base = V_E + 0.7 V); (2) שכחת בדיקת רוויית מגבר השרת (V_OA). ראו פתרונות 711003 באתר: 2008 שאלה 5, 2011 שאלה 1, 2015 שאלה 1. לתרגול בנושא: שאלות 8–10, 18–20 ו-27–30 (כולל כל 4 שאלות המבחן מהתיקייה!)."
           ],
           "formulas": [
             {
-              "label": "מקור זרם מבוסס מגבר שרת לעומס צף",
-              "eq": "I_L = V_in / R_ref",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>in</mi></msub></mrow><mrow><msub><mi>R</mi><mi>ref</mi></msub></mrow></mfrac></mrow></math>",
-              "note": "בלתי תלוי ב-R_L כל עוד מגבר השרת אינו ברוויה"
-            },
-            {
-              "label": "משאבת זרם האולנד (עומס מאורק, R_1=R_2=R_3=R_4=R)",
-              "eq": "I_L = (V_2 − V_1) / R",
-              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mn>2</mn></msub><mo>−</mo><msub><mi>V</mi><mn>1</mn></msub></mrow><mrow><mi>R</mi></mrow></mfrac></mrow></math>",
-              "note": "תנאי איזון הגשר: R_2/R_1 = R_4/R_3 ⇒ R_o → ∞"
+              "label": "מקור זרם מדויק משולב מגבר שרת + PNP לעומס מוארק (711003)",
+              "eq": "I_E = (V_CC − V_ref) / R_E  ⇒  I_o = [β/(β+1)]·I_E  |  R_L(max) = (V_ref − V_EC(min)) / I_o",
+              "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>I</mi><mi>E</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi>r</mi><mi>e</mi><mi>f</mi></mrow></msub></mrow><msub><mi>R</mi><mi>E</mi></msub></mfrac><mspace width='1em'/><mo>⇒</mo><mspace width='1em'/><msub><mi>I</mi><mi>o</mi></msub><mo>=</mo><mfrac><mi>β</mi><mrow><mi>β</mi><mo>+</mo><mn>1</mn></mrow></mfrac><msub><mi>I</mi><mi>E</mi></msub><mspace width='1em'/><mo>|</mo><mspace width='1em'/><msub><mi>R</mi><mrow><mi>L</mi><mo>(</mo><mi>m</mi><mi>a</mi><mi>x</mi><mo>)</mo></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mrow><mi>r</mi><mi>e</mi><mi>f</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi>E</mi><mi>C</mi><mo>(</mo><mi>m</mi><mi>i</mi><mi>n</mi><mo>)</mo></mrow></msub></mrow><msub><mi>I</mi><mi>o</mi></msub></mfrac></math>",
+              "note": "בטרנזיסטור MOSFET זרם השער I_G = 0 ולכן I_o = I_sense ללא שום שגיאת β"
             }
           ],
+          "svg": "<svg viewBox=\"0 0 820 280\" width=\"100%\" style=\"width:100%;max-width:860px;height:auto;display:block;margin:0 auto;direction:ltr\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"system-ui,Segoe UI,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"812\" height=\"272\" rx=\"12\" fill=\"#faf9fd\" stroke=\"#e4dcf4\" stroke-width=\"1.4\"/>\n  <text x=\"410\" y=\"28\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f1630\">מקורות זרם מבוססי מגבר שרת: עומס צף (Floating) לעומת עומס מוארק (Grounded)</text>\n  <!-- Left: Floating Load -->\n  <rect x=\"26\" y=\"48\" width=\"242\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"147\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1565c0\">1. עומס צף (Floating)</text>\n  <text x=\"147\" y=\"100\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">RL בלולאת המשוב השלילי</text>\n  <text x=\"147\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#14804a\">IL = Vin / Rref</text>\n  <text x=\"147\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">מגבלה: רוויית מגבר השרת</text>\n  <text x=\"147\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">מהפך: RL(max) = Vsat / IL</text>\n  <text x=\"147\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">לא־מהפך: (Vsat−Vin) / IL</text>\n  <text x=\"147\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">העומס אינו מחובר לאדמה!</text>\n\n  <!-- Middle: Op-Amp + BJT + Zener (711003 favorite!) -->\n  <rect x=\"288\" y=\"48\" width=\"244\" height=\"214\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#14804a\" stroke-width=\"2.2\"/>\n  <text x=\"410\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#14804a\">2. משולב זנר + BJT (711003!)</text>\n  <text x=\"410\" y=\"100\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">קצר מדומה: VE = Vz (מדויק!)</text>\n  <text x=\"410\" y=\"126\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#14804a\">IE = (VCC−VE)/RE (ב-PNP)</text>\n  <text x=\"410\" y=\"152\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1565c0\">IL = β/(β+1) · IE</text>\n  <text x=\"410\" y=\"182\" text-anchor=\"middle\" font-size=\"12\" fill=\"#166534\">עומס מוארק (PNP) או צף (NPN)</text>\n  <text x=\"410\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" fill=\"#166534\">RL(max) = (VE − VEC_sat) / IL</text>\n  <text x=\"410\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14804a\">מופיע ב-2008, 2011, 2015!</text>\n\n  <!-- Right: Howland Pump -->\n  <rect x=\"552\" y=\"48\" width=\"242\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#7533a3\" stroke-width=\"1.8\"/>\n  <text x=\"673\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#7533a3\">3. משאבת האולנד (Howland)</text>\n  <text x=\"673\" y=\"100\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#1e293b\">עומס מוארק ללא טרנזיסטור</text>\n  <text x=\"673\" y=\"126\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#7533a3\">גשר מאוזן: R2/R1 = R4/R3</text>\n  <text x=\"673\" y=\"154\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#14804a\">IL = Vin / R3  (rout → ∞)</text>\n  <text x=\"673\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">דו־כיווני (דוחף ומושך זרם)</text>\n  <text x=\"673\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">גבול: Vo = 2·VL ≤ Vsat</text>\n  <text x=\"673\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#c62828\">רגיש מאוד לדיוק הנגדים!</text>\n</svg>",
           "blocks": [
             {
               "tips": {
-                "title": "דגשים חשובים לתלמידים",
+                "title": "דגשים חשובים לפרק 2 ולבחינת גמר 711003",
                 "items": [
-                  "במקור זרם וילסון, ענף הייחוס רואה מפל של 2V_BE ≈ 1.4 V (ולא 0.7 V כמו בראי בסיסי) — שימו לב לכך בחישוב I_ref!",
-                  "בבדיקת התנגדות עומס מרבית R_L,max, ודאו תמיד ש-V_CE ≥ V_CE,sat (ב-BJT) או שמגבר השרת לא מגיע ל-V_sat.",
-                  "במשאבת האולנד, סטייה קטנה בהתאמת הנגדים (אפילו 1%) פוגעת משמעותית ב-R_o, ולכן משתמשים בנגדי דיוק (0.1%)."
+                  "תמיד חשב במדויק עם I_E = (β+1)I_B ואל תעגל ערכי ביניים — בשאלון 711003 זה נותן מספרים שלמים מדויקים (כמו 816 Ω ו-51 Ω ב-2011).",
+                  "בדוק תמיד את סוג הטרנזיסטור (NPN מול PNP) ואת כיוון זרם הבסיס לפני כתיבת KVL לענף הבסיס.",
+                  "וודא שדיודת הזנר אכן בפריצה אחורית (I_R1 > 0) ושהמגבר אינו ברוויה.",
+                  "כאשר R_L > R_L(max), הטרנזיסטור נכנס לרוויה (V_CE = V_CE(SAT)) ויש לחשב את הזרם מחדש מ-KVL."
                 ]
               }
             }
-          ]
-        }
-      ],
-      "examplesHeading": "דוגמאות פתורות בסגנון בחינות מה״ט (711003)",
-      "examples": [
-        {
-          "title": "דוגמה 2.1: תכנון מקור זרם BJT (Current Sink) עם דיודת זנר",
-          "tag": "סעיפים 2.1–2.2",
-          "problem": "במקור זרם NPN (Current Sink) המוזן מ-V_CC = 12 V, מתח הבסיס מיוצב ע״י דיודת זנר V_Z = 3.9 V. נתונים: R_E = 1.6 kΩ, V_BE = 0.7 V, V_CE,sat = 0.3 V, V_A = 100 V (β גדול). חשב את זרם המוצא I_o, את התנגדות העומס המרבית R_L,max (ללא כניסה לרוויה), ואת r_o.",
-          "steps": [
-            "מתח הפולט: V_E = V_Z − V_BE = 3.9 − 0.7 = 3.20 V.",
-            "זרם המוצא: I_o ≈ I_E = V_E / R_E = 3.2 / 1600 = 2.00 mA.",
-            "מתח הקולקטור המינימלי לשמירה על תחום פעיל: V_C,min = V_E + V_CE,sat = 3.2 + 0.3 = 3.50 V.",
-            "התנגדות העומס המרבית: R_L,max = (V_CC − V_C,min) / I_o = (12 − 3.50) / 2.00 mA = 4.25 kΩ.",
-            "התנגדות Early הפנימית: r_o = V_A / I_o = 100 / 2.00 mA = 50.0 kΩ (ובזכות R_E, התנגדות המוצא הכוללת גדלה בעשרות מונים)."
-          ]
-        },
-        {
-          "title": "דוגמה 2.2: השוואה בין ראי זרם בסיסי למקור זרם וילסון",
-          "tag": "סעיף 2.3",
-          "problem": "שני מקורות זרם (ראי בסיסי וראי וילסון) בנויים מטרנזיסטורים זהים בעלי β = 80 ו-V_A = 100 V, ומוזנים מ-V_CC = 10 V דרך R_ref = 4.65 kΩ (V_BE = 0.7 V). חשב לכל אחד: I_ref, זרם מוצא I_o, אחוז השגיאה היחסית והתנגדות המוצא R_o.",
-          "steps": [
-            "בראי בסיסי: I_ref = (10 − 0.7) / 4.65 kΩ = 2.00 mA.",
-            "בראי בסיסי: I_o = 2.00 / (1 + 2/80) = 1.951 mA (שגיאה של 2.44%), ו-R_o = V_A / I_o = 51.2 kΩ.",
-            "במקור וילסון (2V_BE בענף הייחוס): I_ref = (10 − 1.4) / 4.65 kΩ = 1.849 mA.",
-            "במקור וילסון: I_o = 1.849 / (1 + 2/(80·82)) = 1.8489 mA (שגיאה זניחה של 0.030%).",
-            "התנגדות מוצא בווילסון: R_o ≈ (β/2)·r_o3 = 40 · (100 / 1.849 mA) = 2.16 MΩ — שיפור פי 40 לעומת הראי הבסיסי!"
-          ]
-        },
-        {
-          "title": "דוגמה 2.3: מקור זרם מבוסס מגבר שרת לעומס צף ולעומס מאורק (Howland)",
-          "tag": "סעיף 2.4",
-          "problem": "א) במעגל מקור זרם לעומס צף (תצורה לא-הופכת) מוזן V_in = 2.5 V ונגד ייחוס R_ref = 250 Ω. מתח רוויית מגבר השרת הוא ±13 V. חשב את I_L ואת R_L,max. ב) במשאבת האולנד מאוזנת עם R_1 = R_2 = R_3 = R_4 = 1 kΩ, V_1 = 0 V, V_2 = 3 V, חשב את זרם העומס המאורק I_L.",
-          "steps": [
-            "סעיף א׳ (עומס צף): המתח על R_ref שווה ל-V_in = 2.5 V (קצר מדומה), ולכן I_L = V_in / R_ref = 2.5 / 250 = 10.0 mA.",
-            "מתח מוצא מגבר השרת הוא V_o = V_in + I_L·R_L ≤ 13 V ⇒ R_L,max = (13 − 2.5) / 10 mA = 1.05 kΩ.",
-            "סעיף ב׳ (Howland לעומס מאורק): היות שכל ארבעת הנגדים שווים (R = 1 kΩ), הגשר מאוזן וזרם העומס הוא I_L = (V_2 − V_1) / R = (3 − 0) / 1000 = 3.0 mA ללא תלות ב-R_L."
           ]
         }
       ]
