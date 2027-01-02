@@ -436,11 +436,11 @@
 
   const pager = el("nav", { className: "lesson-pager", "aria-label": "ניווט בין שיעורים" }, [
     prev
-      ? el("a", { className: "subpage-btn", href: lessonHref(prev.id) }, `→ הקודם: ${prev.shortTitle}`)
+      ? el("a", { className: "subpage-btn", href: lessonHref(prev.id) }, `→ הקודם: ${prev.shortTitle || prev.title || prev.id}`)
       : el("span", {}),
     el("a", { className: "subpage-btn practice", href: backHref }, "לכל פרקי הקורס"),
     next
-      ? el("a", { className: "subpage-btn", href: lessonHref(next.id) }, `הבא: ${next.shortTitle} ←`)
+      ? el("a", { className: "subpage-btn", href: lessonHref(next.id) }, `הבא: ${next.shortTitle || next.title || next.id} ←`)
       : el("span", {})
   ]);
 
