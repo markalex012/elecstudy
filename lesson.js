@@ -184,6 +184,31 @@
           ])
         );
       }
+      if (Array.isArray(blk.steps) && blk.steps.length) {
+        target.push(
+          el("ol", { className: "solution-steps" }, blk.steps.map((st) => el("li", {}, st)))
+        );
+      }
+      if (Array.isArray(blk.links) && blk.links.length) {
+        target.push(
+          el(
+            "div",
+            { className: "subpage-links", style: "margin-top:8px;" },
+            blk.links.map((lnk) =>
+              el(
+                "a",
+                {
+                  className: `subpage-btn${lnk.kind ? " " + lnk.kind : ""}`,
+                  href: lnk.url,
+                  target: lnk.url && lnk.url.startsWith("http") ? "_blank" : "_self",
+                  rel: lnk.url && lnk.url.startsWith("http") ? "noopener" : undefined
+                },
+                lnk.label
+              )
+            )
+          )
+        );
+      }
     });
   }
 
@@ -296,7 +321,15 @@
               "tbody",
               {},
               (sec.table.rows || []).map((row) =>
-                el("tr", {}, row.map((cell) => el("td", {}, cell)))
+                el(
+                  "tr",
+                  {},
+                  row.map((cell) =>
+                    cell && typeof cell === "object" && cell.html
+                      ? el("td", { innerHTML: cell.html })
+                      : el("td", {}, cell)
+                  )
+                )
               )
             )
           ])
