@@ -445,4 +445,16 @@
   ]);
 
   root.replaceChildren(header, ...bodyNodes, pager);
+
+  /* Auto-open & scroll to anchored question (e.g. #exam-711003-2008-q5) */
+  const hashId = decodeURIComponent((window.location.hash || "").replace(/^#/, ""));
+  if (hashId) {
+    const targetEl = document.getElementById(hashId);
+    if (targetEl) {
+      if (targetEl.tagName === "DETAILS") {
+        root.querySelectorAll("details.mike-q-card").forEach((d) => { d.open = (d === targetEl); });
+      }
+      requestAnimationFrame(() => targetEl.scrollIntoView({ behavior: "instant", block: "start" }));
+    }
+  }
 })();
