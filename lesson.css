@@ -133,13 +133,16 @@
   border-radius: 14px;
   border: 1px solid #e2d5f2;
   background: #ffffff;
+  width: 100%;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   gap: 6px;
 }
 
 .diagram-figure svg {
   direction: ltr;
+  display: block;
   width: 100%;
   max-width: 860px;
   height: auto;
